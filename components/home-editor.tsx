@@ -3,14 +3,7 @@ import { useEffect, useState } from "react";
 import { Download, ArrowUp, ArrowDown } from "lucide-react";
 import { Horizon } from "./horizon";
 import { saveFile } from "./actions";
-type Config = {
-  headline: string;
-  subtitle: string;
-  hero: string;
-  accent: string;
-  featuredSubjects: string[];
-  sections: string[];
-};
+import { isHomeConfig, type HomeConfig as Config } from "../lib/validation";
 export function HomeEditor({
   initial,
   subjects,
@@ -24,12 +17,19 @@ export function HomeEditor({
   useEffect(() => {
     try {
       const d = localStorage.getItem("grid-home-draft");
-      if (d) setDraft(JSON.parse(d));
+      if (d) {
+        const parsed: unknown = JSON.parse(d);
+        if (isHomeConfig(parsed)) setDraft(parsed);
+      }
     } catch {}
     setReady(true);
   }, []);
   useEffect(() => {
-    if (ready) localStorage.setItem("grid-home-draft", JSON.stringify(draft));
+    if (ready) {
+      try {
+        localStorage.setItem("grid-home-draft", JSON.stringify(draft));
+      } catch {}
+    }
   }, [draft, ready]);
   const patch = (p: Partial<Config>) => setDraft((d) => ({ ...d, ...p }));
   function move(i: number, n: number) {
@@ -53,6 +53,7 @@ export function HomeEditor({
           <label>
             Headline
             <input
+              maxLength={160}
               value={draft.headline}
               onChange={(e) => patch({ headline: e.target.value })}
             />
@@ -60,6 +61,7 @@ export function HomeEditor({
           <label>
             Subtitle
             <textarea
+              maxLength={600}
               value={draft.subtitle}
               onChange={(e) => patch({ subtitle: e.target.value })}
             />
@@ -105,10 +107,18 @@ export function HomeEditor({
             <div className="list-item" key={s}>
               {s}
               <div>
-                <button onClick={() => move(i, -1)} aria-label="Move up">
+                <button
+                  disabled={i === 0}
+                  onClick={() => move(i, -1)}
+                  aria-label="Move up"
+                >
                   <ArrowUp size={15} />
                 </button>
-                <button onClick={() => move(i, 1)} aria-label="Move down">
+                <button
+                  disabled={i === draft.sections.length - 1}
+                  onClick={() => move(i, 1)}
+                  aria-label="Move down"
+                >
                   <ArrowDown size={15} />
                 </button>
               </div>
@@ -116,6 +126,7 @@ export function HomeEditor({
           ))}
           <div className="toolbar-actions">
             <button
+              disabled={!isHomeConfig(draft)}
               className="primary"
               onClick={() =>
                 saveFile(
@@ -139,18 +150,9 @@ export function HomeEditor({
                 try {
                   const f = e.target.files?.[0];
                   if (!f) return;
-                  const d = JSON.parse(await f.text());
-                  if (
-                    typeof d.headline !== "string" ||
-                    typeof d.subtitle !== "string" ||
-                    !Array.isArray(d.sections) ||
-                    !d.sections.every((s: string) =>
-                      ["subjects", "exams", "recent"].includes(s),
-                    ) ||
-                    !Array.isArray(d.featuredSubjects) ||
-                    !/^#[0-9a-f]{6}$/i.test(d.accent)
-                  )
-                    throw Error("Invalid settings");
+                  if (f.size > 65536) throw Error("File too large");
+                  const d: unknown = JSON.parse(await f.text());
+                  if (!isHomeConfig(d)) throw Error("Invalid settings");
                   setDraft(d);
                   setMessage("Settings imported");
                 } catch {

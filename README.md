@@ -49,6 +49,17 @@ Run `npm run format:check` to check source formatting and `npm run typecheck` to
 
 Theme application lives in `lib/apply-theme.ts`. The reader's print action opens the generated download. When an original PDF exists in the archive with the matching basename, the build copies it unchanged. HTML-only sources are rendered using their own print styles.
 
+## Quality checks
+
+Run `npm run test:math` for Markdown and LaTeX regression tests, and `npm run typecheck` for TypeScript. Build the static site with `npm run build:site`, then run the browser suite.
+
+```sh
+node tests/run-qa.mjs
+node tests/coverage-report.mjs
+```
+
+The runner starts a local server, creates the local-only math fixture, and runs the state, interaction and route checks. These checks use Chromium through Playwright. Set `CHROME_PATH` if Chromium is not at `/usr/bin/chromium` and `GRID_QA_PORT` to change the runner's port. Individual checks can also target an existing server through `GRID_TEST_URL`. Results are written to `reports/`. The route sweep covers all generated chapter pages at five widths in both color schemes and can take several minutes.
+
 ## Social previews
 
 Page titles, canonical URLs, Open Graph tags and Twitter card metadata are defined in `lib/metadata.ts`. Chapter pages supply their own titles and descriptions. The shared image lives at `public/grid-share.png` and its editable source is `scripts/social-card.html`.

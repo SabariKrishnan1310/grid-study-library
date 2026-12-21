@@ -1,20 +1,41 @@
 "use client";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+
 import { BookOpen, ArrowUpRight, Search, Bookmark, Layers } from "lucide-react";
 import { useGrid } from "./shell";
 import { chapterGroups, variant } from "../lib/groups";
 import type { Chapter } from "../lib/types";
+const getSearch = () => window.location.search;
+function subscribeToSearch(listener: () => void) {
+  window.addEventListener("popstate", listener);
+  window.addEventListener("grid-search-change", listener);
+  return () => {
+    window.removeEventListener("popstate", listener);
+    window.removeEventListener("grid-search-change", listener);
+  };
+}
 export function LibraryView({ chapters }: { chapters: Chapter[] }) {
-  const params = useSearchParams();
-  const [subject, setSubject] = useState(params.get("subject") || "All"),
-    [query, setQuery] = useState(""),
+  const search = useSyncExternalStore(subscribeToSearch, getSearch, () => "");
+  const params = new URLSearchParams(search);
+  const [query, setQuery] = useState(""),
     [grade, setGrade] = useState("All"),
     [saved, setSaved] = useState(false);
   const { state } = useGrid();
   const subjects = [...new Set(chapters.map((c) => c.subject))].sort(),
     grades = [...new Set(chapters.map((c) => c.grade))].sort();
+  const requestedSubject = params.get("subject") || "All";
+  const subject = subjects.includes(requestedSubject)
+    ? requestedSubject
+    : "All";
+  function setSubject(value: string) {
+    const next = new URLSearchParams(params.toString());
+    if (value === "All") next.delete("subject");
+    else next.set("subject", value);
+    const query = next.size ? "?" + next.toString() : "";
+    window.history.pushState(null, "", window.location.pathname + query);
+    window.dispatchEvent(new Event("grid-search-change"));
+  }
   const filtered = chapters.filter(
     (c) =>
       (subject === "All" || c.subject === subject) &&
@@ -28,7 +49,7 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
         c.headings.map((h) => h.text).join(" ")
       )
         .toLowerCase()
-        .includes(query.toLowerCase()),
+        .includes(query.trim().toLowerCase()),
   );
   const groups = chapterGroups(filtered);
   return (
@@ -45,6 +66,7 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
         {["All", ...subjects].map((s) => (
           <button
             key={s}
+            aria-pressed={subject === s}
             className={subject === s ? "selected" : ""}
             onClick={() => setSubject(s)}
           >
@@ -56,6 +78,8 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
         <label className="field-search">
           <Search size={18} />
           <input
+            aria-label="Filter chapters"
+            maxLength={200}
             placeholder="Filter chapters"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -74,6 +98,7 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
           ))}
         </select>
         <button
+          aria-pressed={saved}
           className={saved ? "selected" : ""}
           onClick={() => setSaved(!saved)}
         >
@@ -112,7 +137,17 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
       </div>
       {!groups.length && (
         <p>
-          No chapters match these filters. Try another subject or search term.
+          No chapters match these filters.{" "}
+          <button
+            onClick={() => {
+              setQuery("");
+              setGrade("All");
+              setSaved(false);
+              setSubject("All");
+            }}
+          >
+            Clear filters
+          </button>
         </p>
       )}
     </main>

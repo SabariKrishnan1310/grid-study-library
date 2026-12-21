@@ -1,5 +1,6 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { isTheme } from "../lib/validation";
 import { Palette, Plus, Download, Upload, Trash2 } from "lucide-react";
 import { useGrid } from "./shell";
 import { presets } from "../lib/themes";
@@ -9,9 +10,13 @@ export function Appearance() {
   const { state, update } = useGrid();
   const [draft, setDraft] = useState<Theme>(state.theme),
     [message, setMessage] = useState("");
+  useEffect(() => setDraft(state.theme), [state.theme]);
   const patch = (p: Partial<Theme>) => setDraft((d) => ({ ...d, ...p }));
   function save() {
-    if (!draft.name.trim()) return;
+    if (!isTheme(draft)) {
+      setMessage("Enter a valid theme name and settings.");
+      return;
+    }
     update((s) => ({
       ...s,
       theme: draft,
@@ -19,31 +24,12 @@ export function Appearance() {
     }));
     setMessage("Theme saved");
   }
-  function valid(t: Theme) {
-    return (
-      t &&
-      typeof t.name === "string" &&
-      ["bg", "ink", "accent", "end"].every((k) =>
-        /^#[0-9a-f]{6}$/i.test(String(t[k as keyof Theme])),
-      ) &&
-      ["sans", "serif", "mono"].includes(t.font) &&
-      (!t.mid || /^#[0-9a-f]{6}$/i.test(t.mid)) &&
-      (t.angle === undefined ||
-        (Number.isFinite(t.angle) && t.angle >= 0 && t.angle <= 360)) &&
-      ["linear", "none", "radial"].includes(t.gradient) &&
-      t.size >= 14 &&
-      t.size <= 28 &&
-      t.space >= 1.2 &&
-      t.space <= 2.4 &&
-      t.width >= 480 &&
-      t.width <= 1000
-    );
-  }
   async function importTheme(f?: File) {
     if (!f) return;
     try {
-      const t = JSON.parse(await f.text());
-      if (!valid(t)) throw Error("Invalid theme file");
+      if (f.size > 65536) throw Error("Theme file exceeds 64 KB.");
+      const t: unknown = JSON.parse(await f.text());
+      if (!isTheme(t)) throw Error("Invalid theme file");
       setDraft(t);
       setMessage("Theme imported. Save to keep it.");
     } catch (e) {
@@ -104,6 +90,7 @@ export function Appearance() {
           <label>
             Theme name
             <input
+              maxLength={80}
               value={draft.name}
               onChange={(e) => patch({ name: e.target.value })}
             />

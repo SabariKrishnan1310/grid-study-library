@@ -51,6 +51,32 @@ export function Reader({
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, [c.id, update]);
+  useEffect(() => {
+    const article = ref.current;
+    if (!article) return;
+    const equations = Array.from(
+      article.querySelectorAll<HTMLElement>(".grid-math"),
+    );
+    const updateFocus = () => {
+      for (const equation of equations) {
+        if (equation.scrollWidth > equation.clientWidth + 1) {
+          equation.tabIndex = 0;
+          equation.setAttribute("role", "region");
+          equation.setAttribute("aria-label", "Scrollable equation");
+        } else {
+          equation.removeAttribute("tabindex");
+          equation.removeAttribute("role");
+          equation.removeAttribute("aria-label");
+        }
+      }
+    };
+    const observer = new ResizeObserver(updateFocus);
+    observer.observe(article);
+    for (const equation of equations) observer.observe(equation);
+    updateFocus();
+    document.fonts.ready.then(updateFocus);
+    return () => observer.disconnect();
+  }, [c.id]);
   const toggleBookmark = () =>
     update((s) => ({
       ...s,
@@ -128,6 +154,24 @@ export function Reader({
         </div>
       </div>
       <div className="reader-layout">
+        <details className="mobile-contents no-print">
+          <summary>On this page</summary>
+          <nav aria-label="Chapter outline">
+            {c.headings.map((h) => (
+              <a
+                key={h.id}
+                href={"#" + h.id}
+                onClick={(event) =>
+                  event.currentTarget
+                    .closest("details")
+                    ?.removeAttribute("open")
+                }
+              >
+                {h.text}
+              </a>
+            ))}
+          </nav>
+        </details>
         <aside className="contents no-print">
           <span className="eyebrow">On this page</span>
           {c.headings.map((h) => (

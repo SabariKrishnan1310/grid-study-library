@@ -3,6 +3,8 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { chromium } from "playwright-core";
 import { printCSS } from "./print-style.mjs";
+import { standaloneMathCSS } from "./math-style.mjs";
+const mathCSS = standaloneMathCSS();
 const catalog = JSON.parse(fs.readFileSync("generated/catalog.json", "utf8"));
 fs.mkdirSync("public/downloads", { recursive: true });
 const esc = (s) =>
@@ -61,6 +63,7 @@ for (const c of catalog) {
     esc(c.title) +
     "</title><style>" +
     printCSS +
+    (c.html.includes('class="grid-math') ? mathCSS : "") +
     "</style></head><body><header><p>" +
     esc(c.subject) +
     " · Grade " +

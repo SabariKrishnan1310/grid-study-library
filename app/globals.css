@@ -13,9 +13,9 @@
   --read-size: 18px;
   --read-line: 1.7;
   --read-width: 740px;
-  --read-font: "Space Grotesk", sans-serif;
-  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
-  --sans: "Space Grotesk", system-ui, sans-serif;
+  --read-font: var(--grid-sans), system-ui, sans-serif;
+  --display: var(--grid-display), "Arial Narrow", sans-serif;
+  --sans: var(--grid-sans), system-ui, sans-serif;
 }
 :root[data-scheme="dark"] {
   --bg: #0b111d;
@@ -1330,10 +1330,9 @@ h3 {
 .topbar {
   box-shadow: 0 3px 15px #08182c12;
 }
+/* Theme changes must update foreground and background together. */
 .nav a {
-  transition:
-    background 0.18s,
-    color 0.18s;
+  transition: none;
 }
 .subject-card:focus-visible,
 .note-card:focus-visible {
@@ -1720,4 +1719,145 @@ html {
     gap: 10px;
     padding-block: 22px;
   }
+}
+
+/* Display equations scroll within the reader on narrow screens. */
+.chapter-content .grid-math {
+  overflow-wrap: normal;
+}
+.chapter-content .grid-math-display {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.3em 0;
+}
+.chapter-content .grid-math-display .katex-display {
+  margin: 0.5em 0;
+}
+.chapter-content .katex {
+  font-size: 1.08em;
+}
+.chapter-content .math-error {
+  color: inherit;
+  white-space: pre-wrap;
+}
+@media print {
+  .chapter-content .grid-math-display {
+    overflow: visible;
+  }
+}
+
+.mobile-contents {
+  display: none;
+}
+@media (max-width: 900px) {
+  .reader-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .reader-layout .contents {
+    display: none;
+  }
+  .mobile-contents {
+    display: block;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    border-radius: 8px;
+    padding: 10px 14px;
+  }
+  .mobile-contents summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .mobile-contents nav {
+    display: grid;
+    max-height: 35vh;
+    overflow: auto;
+    margin-top: 8px;
+  }
+  .mobile-contents a {
+    padding: 6px 2px;
+    color: var(--muted);
+  }
+  .topinner {
+    min-height: 60px;
+  }
+  .menu-button {
+    display: inline-flex;
+  }
+  .nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .nav.open {
+    display: flex;
+  }
+  .search-trigger {
+    min-width: 0;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    padding: 0;
+  }
+  .search-trigger span,
+  .search-trigger kbd {
+    display: none;
+  }
+}
+
+/* Long inline equations stay inside their paragraph on small screens. */
+.chapter-content .grid-math:not(.grid-math-display) {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: middle;
+  padding: 0.12em 0;
+}
+.delete-confirm {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.delete-confirm p {
+  margin-bottom: 10px;
+}
+.delete-confirm button {
+  margin-right: 8px;
+}
+
+/* Source diagrams use dark ink on transparent canvases. */
+.chapter-content img {
+  background-color: #f8f8f6;
+  border-radius: 6px;
+}
+
+/* Text links need more contrast than decorative accent strokes. */
+.text-link,
+.variant-list a,
+.contents a:hover {
+  color: color-mix(in srgb, var(--ink) 38%, var(--accent));
+}
+.selected,
+.primary {
+  color: var(--on-accent, #fff);
+}
+
+.collection-row.selected > span,
+.collection-row.selected > svg:last-child {
+  color: inherit;
+}
+
+.chapter-content .grid-math:not(.grid-math-display) {
+  padding: 0.4em 0.08em;
 }

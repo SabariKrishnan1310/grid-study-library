@@ -15,10 +15,14 @@ export function Exams({
   const { state, update } = useGrid();
   const [name, setName] = useState(""),
     [active, setActive] = useState(""),
-    [message, setMessage] = useState("");
+    [message, setMessage] = useState(""),
+    [confirmDelete, setConfirmDelete] = useState(false);
   const list = [...official, ...state.lists].find((l) => l.id === active);
   function create() {
-    if (!name.trim()) return;
+    if (!name.trim()) {
+      setMessage("Enter a name for your exam list.");
+      return;
+    }
     const id = crypto.randomUUID();
     update((s) => ({
       ...s,
@@ -65,6 +69,8 @@ export function Exams({
         <input
           value={name}
           onChange={(e) => setName(e.target.value)}
+          aria-label="Name your exam list"
+          maxLength={100}
           placeholder="Name your exam list"
           required
         />
@@ -80,7 +86,11 @@ export function Exams({
               className={
                 "collection-row " + (active === l.id ? "selected" : "")
               }
-              onClick={() => setActive(l.id)}
+              aria-pressed={active === l.id}
+              onClick={() => {
+                setActive(l.id);
+                setConfirmDelete(false);
+              }}
             >
               <strong>{l.name}</strong>
               <span>{l.ids.length} chapters</span>
@@ -169,19 +179,38 @@ export function Exams({
                   Save offline
                 </button>
               </div>
-              {!official.some((x) => x.id === active) && (
-                <button
-                  onClick={() => {
-                    update((s) => ({
-                      ...s,
-                      lists: s.lists.filter((x) => x.id !== active),
-                    }));
-                    setActive("");
-                  }}
-                >
-                  <Trash2 size={16} /> Delete list
-                </button>
-              )}
+              {!official.some((x) => x.id === active) &&
+                (confirmDelete ? (
+                  <div
+                    className="delete-confirm"
+                    role="group"
+                    aria-label="Confirm list deletion"
+                  >
+                    <p>
+                      Delete this personal list? Its chapter resources will
+                      remain available.
+                    </p>
+                    <button
+                      onClick={() => {
+                        update((s) => ({
+                          ...s,
+                          lists: s.lists.filter((x) => x.id !== active),
+                        }));
+                        setActive("");
+                        setConfirmDelete(false);
+                      }}
+                    >
+                      Confirm deletion
+                    </button>
+                    <button onClick={() => setConfirmDelete(false)}>
+                      Cancel
+                    </button>
+                  </div>
+                ) : (
+                  <button onClick={() => setConfirmDelete(true)}>
+                    <Trash2 size={16} /> Delete list
+                  </button>
+                ))}
             </>
           ) : (
             <p>

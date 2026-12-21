@@ -36,17 +36,35 @@ export async function pack(ids: string[], format: string) {
         return r.text();
       }),
     );
-    const body =
-      format === "html"
-        ? '<!doctype html><html><head><meta charset="utf-8"><title>GRID Exam Pack</title></head><body>' +
-          texts
-            .map(
-              (t) =>
-                new DOMParser().parseFromString(t, "text/html").body.innerHTML,
-            )
-            .join("<hr>") +
-          "</body></html>"
-        : texts.join("\n\n---\n\n");
+    let body = texts.join("\n\n---\n\n");
+    if (format === "html") {
+      const documents = texts.map((text) =>
+        new DOMParser().parseFromString(text, "text/html"),
+      );
+      const styles = [
+        ...new Set(
+          documents.flatMap((doc) =>
+            Array.from(
+              doc.head.querySelectorAll("style"),
+              (style) => style.textContent || "",
+            ),
+          ),
+        ),
+      ];
+      const styleTags = styles
+        .map((css) => {
+          const style = document.createElement("style");
+          style.textContent = css;
+          return style.outerHTML;
+        })
+        .join("");
+      body =
+        '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>GRID Exam Pack</title>' +
+        styleTags +
+        "</head><body>" +
+        documents.map((doc) => doc.body.innerHTML).join("<hr>") +
+        "</body></html>";
+    }
     saveFile(
       new Blob([body], {
         type: format === "html" ? "text/html" : "text/markdown",
@@ -81,5 +99,17 @@ export async function offlineDownload(id: string, images: string[]) {
 }
 export async function offlineRemove(id: string) {
   const reg = await navigator.serviceWorker.getRegistration(url("/"));
-  if (reg?.active) reg.active.postMessage({ type: "REMOVE", id });
+  if (!reg?.active) return;
+  const worker = reg.active;
+  await new Promise<void>((resolve, reject) => {
+    const channel = new MessageChannel();
+    const timer = setTimeout(() => reject(Error("Removal timed out")), 30000);
+    channel.port1.onmessage = (event) => {
+      clearTimeout(timer);
+      event.data.ok
+        ? resolve()
+        : reject(Error(event.data.error || "Removal failed"));
+    };
+    worker.postMessage({ type: "REMOVE", id }, [channel.port2]);
+  });
 }

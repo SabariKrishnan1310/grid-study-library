@@ -5,6 +5,7 @@ import React, {
   useEffect,
   useState,
   useCallback,
+  useRef,
 } from "react";
 import Link from "next/link";
 import {
@@ -23,6 +24,7 @@ import {
 import { usePathname } from "next/navigation";
 import { presets } from "../lib/themes";
 import { applyTheme, isDarkColor } from "../lib/apply-theme";
+import { isTheme } from "../lib/validation";
 import { url, type Theme, type Chapter, type Exam } from "../lib/types";
 type State = {
   theme: Theme;
@@ -77,6 +79,12 @@ export function Shell({ children }: { children: React.ReactNode }) {
     [menu, setMenu] = useState(false),
     [index, setIndex] = useState<Chapter[]>([]);
   const pathname = usePathname();
+  const dialogRef = useRef<HTMLElement>(null);
+  const triggerRef = useRef<HTMLElement | null>(null);
+  const [indexStatus, setIndexStatus] = useState<
+    "idle" | "loading" | "ready" | "error"
+  >("idle");
+  const [retry, setRetry] = useState(0);
   useEffect(() => {
     try {
       const saved = localStorage.getItem("grid-state-v1");
@@ -86,7 +94,41 @@ export function Shell({ children }: { children: React.ReactNode }) {
         theme: matchMedia("(prefers-color-scheme: dark)").matches
           ? presets[0]
           : presets[1],
-        ...parsed,
+        ...(Array.isArray(parsed.themes)
+          ? { themes: parsed.themes.filter(isTheme) }
+          : {}),
+        ...(isTheme(parsed.theme) ? { theme: parsed.theme } : {}),
+        ...(Array.isArray(parsed.lists)
+          ? {
+              lists: parsed.lists.filter(
+                (l: { id?: unknown; name?: unknown; ids?: unknown }) =>
+                  l &&
+                  typeof l.id === "string" &&
+                  typeof l.name === "string" &&
+                  Array.isArray(l.ids) &&
+                  l.ids.every((id: unknown) => typeof id === "string"),
+              ),
+            }
+          : {}),
+        ...(Array.isArray(parsed.bookmarks)
+          ? {
+              bookmarks: parsed.bookmarks.filter(
+                (id: unknown) => typeof id === "string",
+              ),
+            }
+          : {}),
+        ...(Array.isArray(parsed.offline)
+          ? {
+              offline: parsed.offline.filter(
+                (id: unknown) => typeof id === "string",
+              ),
+            }
+          : {}),
+        ...(parsed.progress &&
+        typeof parsed.progress === "object" &&
+        !Array.isArray(parsed.progress)
+          ? { progress: parsed.progress }
+          : {}),
       });
     } catch {}
     setReady(true);
@@ -103,6 +145,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
   }, [state, ready]);
   const update = useCallback((fn: (s: State) => State) => setState(fn), []);
   const search = useCallback(() => {
+    triggerRef.current = document.activeElement as HTMLElement;
     setSearchOpen(true);
     setMenu(false);
   }, []);
@@ -121,12 +164,52 @@ export function Shell({ children }: { children: React.ReactNode }) {
     return () => window.removeEventListener("keydown", key);
   }, [search]);
   useEffect(() => {
-    if (searchOpen && !index.length)
-      fetch(url("/search-index.json"))
-        .then((r) => r.json())
-        .then(setIndex)
-        .catch(() => setIndex([]));
-  }, [searchOpen, index.length]);
+    if (!searchOpen || indexStatus === "ready") return;
+    const controller = new AbortController();
+    setIndexStatus("loading");
+    fetch(url("/search-index.json"), { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw Error("Search index unavailable");
+        return response.json();
+      })
+      .then((data) => {
+        setIndex(data);
+        setIndexStatus("ready");
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setIndexStatus("error");
+      });
+    return () => controller.abort();
+  }, [searchOpen, retry]); // Fetch once per opening until the index is ready.
+  useEffect(() => {
+    if (!searchOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const trapFocus = (event: KeyboardEvent) => {
+      if (event.key !== "Tab") return;
+      const controls = Array.from(
+        dialogRef.current?.querySelectorAll<HTMLElement>(
+          "input, button, a[href]",
+        ) || [],
+      );
+      if (!controls.length) return;
+      const first = controls[0],
+        last = controls[controls.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", trapFocus);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", trapFocus);
+      triggerRef.current?.focus();
+    };
+  }, [searchOpen]);
   useEffect(() => {
     setMenu(false);
     setSearchOpen(false);
@@ -165,7 +248,11 @@ export function Shell({ children }: { children: React.ReactNode }) {
             })}
           </nav>
           <div className="topactions">
-            <button className="search-trigger" onClick={search}>
+            <button
+              className="search-trigger"
+              aria-label="Search library ⌘ K"
+              onClick={search}
+            >
               <Search size={17} />
               <span>Search library</span>
               <kbd>⌘ K</kbd>
@@ -186,6 +273,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
             <button
               className="iconbutton menu-button"
               aria-label="Toggle navigation"
+              aria-expanded={menu}
               onClick={() => setMenu(!menu)}
             >
               {menu ? <X size={20} /> : <Menu size={20} />}
@@ -214,6 +302,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
       {searchOpen && (
         <div className="overlay" onMouseDown={() => setSearchOpen(false)}>
           <section
+            ref={dialogRef}
             className="search-dialog"
             role="dialog"
             aria-modal="true"
@@ -223,6 +312,8 @@ export function Shell({ children }: { children: React.ReactNode }) {
             <div className="search-input">
               <Search size={22} />
               <input
+                aria-label="Search topics, chapters or subjects"
+                maxLength={200}
                 autoFocus
                 placeholder="Search topics, chapters or subjects…"
                 value={query}
@@ -238,28 +329,40 @@ export function Shell({ children }: { children: React.ReactNode }) {
             </div>
             <div className="results">
               <p className="eyebrow">
-                {query ? "Search results" : "Explore chapters"}
+                {query.trim() ? "Search results" : "Explore chapters"}
               </p>
-              {results.map((c) => (
-                <Link
-                  key={c.id}
-                  href={"/chapter/" + c.id + "/"}
-                  onClick={() => {
-                    setSearchOpen(false);
-                    setQuery("");
-                  }}
-                >
-                  <BookOpen size={18} />
-                  <span>
-                    <strong>{c.title}</strong>
-                    <small>
-                      {c.subject} · Grade {c.grade}
-                    </small>
-                  </span>
-                  <ArrowUpRight size={16} />
-                </Link>
-              ))}
-              {!results.length && <p>No chapters found. Try another search.</p>}
+              {indexStatus === "loading" && (
+                <p role="status">Loading the library index…</p>
+              )}
+              {indexStatus === "error" && (
+                <p role="alert">
+                  The search index could not be loaded.{" "}
+                  <button onClick={() => setRetry((n) => n + 1)}>Retry</button>
+                </p>
+              )}
+              {indexStatus === "ready" &&
+                results.map((c) => (
+                  <Link
+                    key={c.id}
+                    href={"/chapter/" + c.id + "/"}
+                    onClick={() => {
+                      setSearchOpen(false);
+                      setQuery("");
+                    }}
+                  >
+                    <BookOpen size={18} />
+                    <span>
+                      <strong>{c.title}</strong>
+                      <small>
+                        {c.subject} · Grade {c.grade}
+                      </small>
+                    </span>
+                    <ArrowUpRight size={16} />
+                  </Link>
+                ))}
+              {indexStatus === "ready" && !results.length && (
+                <p>No chapters found. Try another search.</p>
+              )}
             </div>
           </section>
         </div>

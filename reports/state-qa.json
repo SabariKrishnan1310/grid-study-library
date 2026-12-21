@@ -1,0 +1,578 @@
+[
+  {
+    "name": "Search results dialog",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Search empty state",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Library saved empty state",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Official exam collection",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Personal list deletion confirmation",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme GRID Horizon",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Daylight",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Night",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Minimalism",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Swiss Style",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Neo Swiss",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Editorial Style",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Aurora",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Solar",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Monochrome",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Reader focus mode",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Reader export menu",
+    "width": 1440,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Search results dialog",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Search empty state",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Library saved empty state",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Official exam collection",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Personal list deletion confirmation",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme GRID Horizon",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Daylight",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Night",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Minimalism",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Swiss Style",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Neo Swiss",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Editorial Style",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Aurora",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Solar",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Monochrome",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Reader focus mode",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Reader export menu",
+    "width": 1440,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Search results dialog",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Search empty state",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Mobile navigation expanded",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Library saved empty state",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Official exam collection",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Personal list deletion confirmation",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme GRID Horizon",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Daylight",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Night",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Minimalism",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Swiss Style",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Neo Swiss",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Editorial Style",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Aurora",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Solar",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Monochrome",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Reader focus mode",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Reader export menu",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Mobile chapter outline",
+    "width": 390,
+    "scheme": "light",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Search results dialog",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Search empty state",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Mobile navigation expanded",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Library saved empty state",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Official exam collection",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Personal list deletion confirmation",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme GRID Horizon",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Daylight",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Night",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Minimalism",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Swiss Style",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Neo Swiss",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Editorial Style",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Aurora",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Solar",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Theme Monochrome",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Reader focus mode",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Reader export menu",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "name": "Mobile chapter outline",
+    "width": 390,
+    "scheme": "dark",
+    "errors": [],
+    "violations": [],
+    "overflow": false
+  }
+]

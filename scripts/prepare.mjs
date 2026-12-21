@@ -3,6 +3,9 @@ import path from "node:path";
 import matter from "gray-matter";
 import { marked } from "marked";
 import sanitize from "sanitize-html";
+import { protectMath } from "./math.mjs";
+import { decodeHTML } from "entities";
+import { normalizeImportedMarkdown } from "./markdown.mjs";
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const dir = "content/chapters";
 const tags = [
@@ -139,18 +142,28 @@ for (const file of fs
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(m.id) || ids.has(m.id))
     throw Error(file + ": invalid or duplicate id");
   ids.add(m.id);
-  let html = clean(marked.parse(content));
+  // Imported HTML-to-Markdown notes sometimes omit whitespace between a
+  // bold label and its explanation. Keep the original source for downloads.
+  const readable = m.converted ? normalizeImportedMarkdown(content) : content;
+  const math = protectMath(readable);
+  let html = math.restore(clean(marked.parse(math.source)));
   let headings = [];
   let n = 0;
   html = html.replace(
     /<h([1-4])([^>]*)>([\s\S]*?)<\/h\1>/gi,
     (_, level, at, inner) => {
       const id = "section-" + ++n,
-        text = sanitize(inner, {
-          allowedTags: [],
-          allowedAttributes: {},
-        }).trim();
-      if (text) headings.push({ id, text, level: Number(level) });
+        text = decodeHTML(
+          sanitize(inner, {
+            allowedTags: [],
+            allowedAttributes: {},
+          }),
+        ).trim();
+      if (
+        text &&
+        !(level === "1" && text.toLowerCase() === String(m.title).toLowerCase())
+      )
+        headings.push({ id, text, level: Number(level) });
       return (
         "<h" +
         level +
