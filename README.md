@@ -48,3 +48,9 @@ Enable GitHub Pages with GitHub Actions as its source. Push to `main` to run the
 Run `npm run format:check` to check source formatting and `npm run typecheck` to check TypeScript. Run `npm run build` before publishing to validate content preparation, PDF generation and the static export.
 
 Theme application lives in `lib/apply-theme.ts`. The reader's print action opens the generated download. When an original PDF exists in the archive with the matching basename, the build copies it unchanged. HTML-only sources are rendered using their own print styles.
+
+## Social previews
+
+Page titles, canonical URLs, Open Graph tags and Twitter card metadata are defined in `lib/metadata.ts`. Chapter pages supply their own titles and descriptions. The shared image lives at `public/grid-share.png` and its editable source is `scripts/social-card.html`.
+
+To regenerate the image after editing the source, run `npm run social:card` with Chromium installed. Set `CHROME_PATH` if needed. The static build also publishes a sitemap and robots file. Messaging apps may cache link previews and decide how to display them.

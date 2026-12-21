@@ -1,3 +1,5 @@
+import { homeMetadata } from "../lib/metadata";
+export const metadata = homeMetadata;
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, BookOpen, Layers } from "lucide-react";
 import { Horizon } from "../components/horizon";
