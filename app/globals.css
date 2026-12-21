@@ -82,3 +82,12 @@ html{scrollbar-color:var(--line) var(--bg)}
 :root[data-style="neo-swiss"] .reading-paper{font-family:"Manrope",sans-serif;border-radius:4px}
 :root[data-style="minimalism"] .reading-paper{font-family:"Manrope",sans-serif;background:var(--read-bg);box-shadow:none}
 :root[data-style="grid-horizon"] .chapter-heading h1{font-family:var(--display);text-transform:uppercase;letter-spacing:.01em}
+/* Map SVGs contain unclassified rectangles and multiline tspans. Give every node a readable surface. */
+.chapter-content svg.mindmap rect,.chapter-content svg.map rect,.chapter-content svg.figure rect{fill:#e8eff9;stroke:#8299b8;stroke-width:1.2}
+.chapter-content svg.mindmap rect.root,.chapter-content svg.map rect.root,.chapter-content svg.figure rect.ink{fill:#244473;stroke:#244473}
+.chapter-content svg.mindmap text,.chapter-content svg.map text,.chapter-content svg.figure text,.chapter-content svg text tspan{fill:#182238}
+.chapter-content svg.mindmap text.roottext,.chapter-content svg.map text.roottext,.chapter-content svg.figure text.roottext,.chapter-content svg.figure text.centertext{fill:#fff}
+@media print{
+ .chapter-content svg.mindmap rect,.chapter-content svg.map rect,.chapter-content svg.figure rect{fill:#eee;stroke:#777}
+ .chapter-content svg.mindmap text,.chapter-content svg.map text,.chapter-content svg.figure text{fill:#171614}
+}

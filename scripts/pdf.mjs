@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {pathToFileURL} from 'node:url';
 import {chromium} from 'playwright-core';
 import {printCSS} from './print-style.mjs';
 const catalog=JSON.parse(fs.readFileSync('generated/catalog.json','utf8'));
@@ -19,7 +20,17 @@ for(const c of catalog){
  const doc='<!doctype html><html lang="en"><head><meta charset="utf-8"><title>'+esc(c.title)+'</title><style>'+printCSS+'</style></head><body><header><p>'+esc(c.subject)+' · Grade '+c.grade+'</p><h1>'+esc(c.title)+'</h1></header>'+embedded(clean)+'</body></html>';
  const dest='public/downloads/'+c.id;
  fs.writeFileSync(dest+'.html',doc);fs.writeFileSync(dest+'.md',c.source);
- if(c.pdfOnly&&c.archive?.endsWith('.pdf'))fs.copyFileSync('public/archive/'+c.archive,dest+'.pdf');
- else {await page.setContent(doc,{waitUntil:'load'});await page.pdf({path:dest+'.pdf',printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false})}
+ const originalPdf=c.archive?.replace(/\.html$/i,'.pdf');
+ if(originalPdf&&originalPdf.endsWith('.pdf')&&fs.existsSync('public/archive/'+originalPdf)){
+  fs.copyFileSync('public/archive/'+originalPdf,dest+'.pdf');
+ } else if(c.archive?.endsWith('.html')&&fs.existsSync('public/archive/'+c.archive)){
+  await page.goto(pathToFileURL(path.resolve('public/archive',c.archive)).href,{waitUntil:'domcontentloaded'});
+  await page.emulateMedia({media:'print'});
+  await page.evaluate(()=>Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,3000))]));
+  await page.pdf({path:dest+'.pdf',printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false});
+ } else {
+  await page.setContent(doc,{waitUntil:'load'});
+  await page.pdf({path:dest+'.pdf',printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false});
+ }
 }
 await browser.close();console.log('Generated '+catalog.length+' chapter downloads');

@@ -15,7 +15,7 @@ export function Reader({chapter:c,children}:{chapter:Chapter;children:React.Reac
  <div className="reader-toolbar no-print"><Link href="/library/" className="text-link"><ArrowLeft size={17}/> Library</Link><div className="toolbar-actions">
  <button onClick={toggleBookmark} className={state.bookmarks.includes(c.id)?'selected':''}><Bookmark size={16}/> Save</button>
  <button onClick={()=>setFocus(!focus)}><Maximize2 size={16}/> {focus?'Exit focus':'Reading mode'}</button>
- <button onClick={()=>window.print()}><Printer size={16}/> Print</button>
+ <button onClick={()=>{window.open(url('/downloads/'+c.id+'.pdf'),'_blank','noopener,noreferrer')}}><Printer size={16}/> Print original PDF</button>
  <details className="download-menu"><summary><Download size={16}/> Export</summary><div>{['pdf','html','md'].map(ext=><button key={ext} onClick={()=>downloadChapter(c.id,ext).catch(e=>setNotice(String(e)))}>{ext==='md'?'Markdown':ext.toUpperCase()}</button>)}</div></details>
  </div></div>
  <div className="reader-layout"><aside className="contents no-print"><span className="eyebrow">On this page</span>{c.headings.map(h=><a key={h.id} href={'#'+h.id} className={h.level>2?'subheading':''}>{h.text}</a>)}
