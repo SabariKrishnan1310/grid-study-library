@@ -7,6 +7,7 @@ import "@fontsource/ibm-plex-mono/400.css";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 import { Shell } from "../components/shell";
+import { themeBootstrap } from "../lib/apply-theme";
 
 // Preload the default reading and display faces so text does not move after
 // the first paint. Next includes the files in the static export.
@@ -69,6 +70,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       className={`${gridSans.variable} ${gridDisplay.variable}`}
       suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeBootstrap() }} />
+      </head>
       <body>
         <Shell>{children}</Shell>
       </body>

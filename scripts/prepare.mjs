@@ -130,6 +130,39 @@ function clean(html) {
     disallowedTagsMode: "discard",
   });
 }
+// Reserve space for imported diagrams before their files finish loading.
+function sizeLocalImages(html) {
+  return html.replace(/<img\b[^>]*>/gi, (tag) => {
+    if (/\bwidth=/.test(tag) && /\bheight=/.test(tag)) return tag;
+    const src = tag.match(/\bsrc="[^"]*\/media\/([^"/]+)"/i)?.[1];
+    if (!src) return tag;
+    const file = path.join("public/media", decodeURIComponent(src));
+    if (!fs.existsSync(file)) return tag;
+    const bytes = fs.readFileSync(file);
+    let width, height;
+    if (file.endsWith(".png") && bytes.length >= 24) {
+      width = bytes.readUInt32BE(16);
+      height = bytes.readUInt32BE(20);
+    } else if (file.endsWith(".svg")) {
+      const root = bytes.toString("utf8").match(/<svg\b[^>]*>/i)?.[0] || "";
+      width = Number(root.match(/\bwidth="([\d.]+)(?:px)?"/i)?.[1]);
+      height = Number(root.match(/\bheight="([\d.]+)(?:px)?"/i)?.[1]);
+      if (!width || !height) {
+        const box = root
+          .match(/\bviewBox="([^"]+)"/i)?.[1]
+          .trim()
+          .split(/[ ,]+/)
+          .map(Number);
+        if (box?.length === 4) [width, height] = box.slice(2);
+      }
+    }
+    if (!width || !height || /\b(?:width|height)=/.test(tag)) return tag;
+    return tag.replace(
+      "<img",
+      `<img width="${Math.round(width)}" height="${Math.round(height)}"`,
+    );
+  });
+}
 const catalog = [];
 const ids = new Set();
 for (const file of fs
@@ -149,7 +182,7 @@ for (const file of fs
   // bold label and its explanation. Keep the original source for downloads.
   const readable = m.converted ? normalizeImportedMarkdown(content) : content;
   const math = protectMath(readable);
-  let html = math.restore(clean(marked.parse(math.source)));
+  let html = sizeLocalImages(math.restore(clean(marked.parse(math.source))));
   if (m.pdfOnly) {
     html = html.replace(
       /<h2>Page (\d+)<\/h2>([\s\S]*?)(?=<h2>Page \d+<\/h2>|$)/g,
