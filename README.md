@@ -31,3 +31,20 @@ Enable GitHub Pages with GitHub Actions as its source. Push to `main` to run the
 ## Migration
 
 `content/migration-ledger.json` records imported source files. Original files are retained in `public/archive/`. Some PDF only resources use extracted text for reading and retain their original PDF for the original layout. Review inferred metadata and complex diagrams against the source before relying on them for an exam.
+
+## Project structure
+
+| Directory         | Responsibility                                               |
+| ----------------- | ------------------------------------------------------------ |
+| `app/`            | Static routes, page layouts and shared styles                |
+| `components/`     | Reader, navigation, search and interactive studios           |
+| `lib/`            | Chapter grouping, theme definitions and shared types         |
+| `content/`        | Markdown chapters, homepage settings and official exam lists |
+| `scripts/`        | Content preparation, PDF generation and static export        |
+| `public/archive/` | Original source documents, including editorial PDFs          |
+
+## Review changes
+
+Run `npm run format:check` to check source formatting and `npm run typecheck` to check TypeScript. Run `npm run build` before publishing to validate content preparation, PDF generation and the static export.
+
+Theme application lives in `lib/apply-theme.ts`. The reader's print action opens the generated download. When an original PDF exists in the archive with the matching basename, the build copies it unchanged. HTML-only sources are rendered using their own print styles.

@@ -1,2 +1,4 @@
-import {Appearance} from '../../components/appearance';
-export default function Page(){return <Appearance/>}
+import { Appearance } from "../../components/appearance";
+export default function Page() {
+  return <Appearance />;
+}
