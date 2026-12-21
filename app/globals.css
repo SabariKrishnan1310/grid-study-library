@@ -56,3 +56,29 @@
 html{scrollbar-color:var(--line) var(--bg)}
 @media(prefers-reduced-motion:reduce){.hero .signal{animation:none}.subject-card:hover{transform:none}}
 @media print{.reading-paper{box-shadow:none!important}}
+.subject-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chapter-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.chapter-group{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
+.group-heading{display:flex;align-items:flex-start;gap:12px;margin-bottom:16px}
+.group-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:8px;background:var(--surface2);color:var(--accent);flex-shrink:0}
+.group-heading h2{font-size:1.4rem;overflow-wrap:anywhere}
+.variant-list{display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);padding-top:13px}
+.variant-list a{display:flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid var(--line);border-radius:7px;color:var(--accent)}
+.variant-list a:hover{background:var(--surface2)}
+@media(max-width:700px){.chapter-groups{grid-template-columns:1fr}.chapter-group{padding:15px}}
+/* Style the original diagrams explicitly because SVG class styles are not imported from source documents. */
+.chapter-content svg.mindmap,.chapter-content svg.map,.chapter-content svg.figure{background:#fff;color:#182238;border:1px solid #ccd5e3;border-radius:8px;padding:8px;display:block;margin:12px auto}
+.chapter-content svg text{fill:#182238}
+.chapter-content svg :is(rect.ink,rect.root,rect.center){fill:#244473;stroke:#244473}
+.chapter-content svg :is(text.roottext,text.centertext){fill:#fff}
+.chapter-content svg :is(rect.node,rect.branch){fill:#dce9ff;stroke:#6685b5;stroke-width:1.3}
+.chapter-content svg rect.leaf{fill:#f1f5fb;stroke:#a0b3cf;stroke-width:1}
+.chapter-content svg :is(.edge,.edge-main path,.edge-sub path,.crosslink,.line path){fill:none;stroke:#7186a5;stroke-width:1.6}
+@media print{.chapter-content svg{background:white!important}.chapter-content svg text{fill:#171614}.chapter-content svg :is(rect.ink,rect.root,rect.center,rect.node,rect.branch,rect.leaf){fill:#eee;stroke:#777}.chapter-content svg :is(text.roottext,text.centertext){fill:#171614}}
+:root[data-style="editorial-style"] .reading-paper{font-family:"Newsreader",Georgia,serif}
+:root[data-style="editorial-style"] .chapter-content :is(h2,h3),:root[data-style="editorial-style"] .chapter-heading h1{font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.025em}
+:root[data-style="swiss-style"] .reading-paper{font-family:"IBM Plex Sans",sans-serif;border-radius:0;background:var(--read-bg)}
+:root[data-style="swiss-style"] .chapter-content h2{border-bottom:3px solid #d52b26;letter-spacing:-.035em}
+:root[data-style="neo-swiss"] .reading-paper{font-family:"Manrope",sans-serif;border-radius:4px}
+:root[data-style="minimalism"] .reading-paper{font-family:"Manrope",sans-serif;background:var(--read-bg);box-shadow:none}
+:root[data-style="grid-horizon"] .chapter-heading h1{font-family:var(--display);text-transform:uppercase;letter-spacing:.01em}
