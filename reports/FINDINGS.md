@@ -22,6 +22,7 @@
 | P2 | Open any PDF-only resource. Extracted text discarded the original page composition and diagrams, and some titles used archive filenames. | Display the original page images with expandable text transcripts, correct the titles and chapter metadata, and retain the original PDF download. |
 | P2 | Open a PDF-only resource while page images load. Missing intrinsic dimensions caused large layout shifts. | Include the original image dimensions in the generated markup and check for shifts above 0.1 in the route sweep. |
 | P2 | Open the illustrated mathematics formula sheet at 778 pixels on the deployed site. A late-loading diagram shifted nearby equations. | Reserve dimensions for imported images and initialize the saved reading typography before the first paint. The targeted repeated check reduced the measured shift from 0.1023 to approximately 0.0002. |
+| P2 | Open a chapter and immediately activate its reader controls while the application is initializing. An early click could be lost. | Keep reader actions disabled until the saved application state is ready. A delayed-script browser regression test verifies that the controls enable and bookmarks then respond. |
 | P2 | Open imported chapter introductions. Some repeated titles or joined labels and explanations. | Remove duplicate titles that match the chapter metadata and repair the known missing word boundaries in the reading view. Preserve source downloads. |
 
 ## Verification

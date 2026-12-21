@@ -399,7 +399,7 @@
     "mathErrors": 0,
     "mathCount": 32,
     "status": 200,
-    "shifts": 0,
+    "shifts": 0.0000161140682602452,
     "csp": []
   },
   {
@@ -1023,7 +1023,7 @@
     "mathErrors": 0,
     "mathCount": 32,
     "status": 200,
-    "shifts": 0,
+    "shifts": 0.000016767136059670784,
     "csp": []
   },
   {
@@ -2271,7 +2271,7 @@
     "mathErrors": 0,
     "mathCount": 32,
     "status": 200,
-    "shifts": 0.000031866199440426294,
+    "shifts": 0,
     "csp": []
   },
   {
@@ -3805,7 +3805,7 @@
     "mathErrors": 0,
     "mathCount": 0,
     "status": 200,
-    "shifts": 0.005138888888888889,
+    "shifts": 0,
     "csp": []
   },
   {
@@ -5053,7 +5053,7 @@
     "mathErrors": 0,
     "mathCount": 0,
     "status": 200,
-    "shifts": 0,
+    "shifts": 0.0063055555555555564,
     "csp": []
   },
   {
@@ -5469,7 +5469,7 @@
     "mathErrors": 0,
     "mathCount": 0,
     "status": 200,
-    "shifts": 0.0010074074074074074,
+    "shifts": 0,
     "csp": []
   },
   {

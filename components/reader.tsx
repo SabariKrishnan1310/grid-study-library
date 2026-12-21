@@ -21,7 +21,7 @@ export function Reader({
   chapter: Chapter;
   children: React.ReactNode;
 }) {
-  const { state, update } = useGrid();
+  const { state, ready, update } = useGrid();
   const [focus, setFocus] = useState(false),
     [notice, setNotice] = useState(""),
     [busy, setBusy] = useState(false);
@@ -113,6 +113,7 @@ export function Reader({
         </Link>
         <div className="toolbar-actions">
           <button
+            disabled={!ready}
             onClick={toggleBookmark}
             aria-label="Save chapter"
             aria-pressed={state.bookmarks.includes(c.id)}
@@ -121,10 +122,15 @@ export function Reader({
             <Bookmark size={16} />{" "}
             {state.bookmarks.includes(c.id) ? "Saved" : "Save"}
           </button>
-          <button onClick={() => setFocus(!focus)} aria-pressed={focus}>
+          <button
+            disabled={!ready}
+            onClick={() => setFocus(!focus)}
+            aria-pressed={focus}
+          >
             <Maximize2 size={16} /> {focus ? "Exit focus" : "Reading mode"}
           </button>
           <button
+            disabled={!ready}
             onClick={() => {
               window.open(
                 url("/downloads/" + c.id + ".pdf"),
@@ -143,6 +149,7 @@ export function Reader({
               {["pdf", "html", "md"].map((ext) => (
                 <button
                   key={ext}
+                  disabled={!ready}
                   onClick={() =>
                     downloadChapter(c.id, ext).catch((e) =>
                       setNotice(String(e)),
@@ -202,7 +209,7 @@ export function Reader({
           <div className="reader-end no-print">
             <BookOpen size={19} />
             <span>Resource complete</span>
-            <button disabled={busy} onClick={saveOffline}>
+            <button disabled={!ready || busy} onClick={saveOffline}>
               <WifiOff size={16} />
               {busy
                 ? "Downloading…"

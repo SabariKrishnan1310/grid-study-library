@@ -43,6 +43,7 @@ try {
     ? scripts
     : [
         "tests/math-fixture.mjs",
+        "tests/hydration-qa.mjs",
         "tests/state-qa.mjs",
         "tests/interaction-qa.mjs",
         "tests/reader-matrix.mjs",

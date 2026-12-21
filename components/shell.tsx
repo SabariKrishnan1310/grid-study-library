@@ -44,9 +44,10 @@ const initial: State = {
 };
 const Context = createContext<{
   state: State;
+  ready: boolean;
   update: (fn: (s: State) => State) => void;
   search: () => void;
-}>({ state: initial, update: () => {}, search: () => {} });
+}>({ state: initial, ready: false, update: () => {}, search: () => {} });
 export const useGrid = () => useContext(Context);
 export function Mark({ size = 36 }: { size?: number }) {
   return (
@@ -224,7 +225,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         .slice(0, 12)
     : index.slice(0, 5);
   return (
-    <Context.Provider value={{ state, update, search }}>
+    <Context.Provider value={{ state, ready, update, search }}>
       <header className="topbar">
         <div className="topinner">
           <Link href="/" className="brand">
