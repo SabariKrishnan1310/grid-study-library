@@ -6,6 +6,9 @@ import sanitize from "sanitize-html";
 import { protectMath } from "./math.mjs";
 import { decodeHTML } from "entities";
 import { normalizeImportedMarkdown } from "./markdown.mjs";
+const pdfPageSizes = JSON.parse(
+  fs.readFileSync("scripts/pdf-page-sizes.json", "utf8"),
+);
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const dir = "content/chapters";
 const tags = [
@@ -147,6 +150,62 @@ for (const file of fs
   const readable = m.converted ? normalizeImportedMarkdown(content) : content;
   const math = protectMath(readable);
   let html = math.restore(clean(marked.parse(math.source)));
+  if (m.pdfOnly) {
+    html = html.replace(
+      /<h2>Page (\d+)<\/h2>([\s\S]*?)(?=<h2>Page \d+<\/h2>|$)/g,
+      (_, page, text) => {
+        const image = m.id + "-page-" + page + ".webp";
+        if (!fs.existsSync(path.join("public/media", image)))
+          throw Error(file + ": missing original page image " + page);
+        const [width, height] = pdfPageSizes[image] || [];
+        if (!width || !height)
+          throw Error(file + ": missing page dimensions " + page);
+        return (
+          "<h2>Page " +
+          page +
+          '</h2><figure class="original-page"><img loading="lazy" src="' +
+          base +
+          "/media/" +
+          image +
+          '" width="' +
+          width +
+          '" height="' +
+          height +
+          '" alt="Original page ' +
+          page +
+          ' of the PDF" /></figure>' +
+          '<details class="page-transcript"><summary>Read page text</summary>' +
+          text +
+          "</details>"
+        );
+      },
+    );
+  }
+  if (m.converted) {
+    // The reader and print edition already supply the chapter title. Imported
+    // titles can contain Markdown line breaks, which produce stray fragments
+    // when the duplicate heading is displayed.
+    const isTitle = (inner) =>
+      decodeHTML(sanitize(inner, { allowedTags: [], allowedAttributes: {} }))
+        .replace(/\s+/g, " ")
+        .trim()
+        .toLowerCase() === String(m.title).trim().toLowerCase();
+    html = html
+      .replace(
+        /^\s*<h1\b[^>]*>([\s\S]*?)<\/h1>\s*<p>([\s\S]*?)<\/p>/i,
+        (heading, first, rest) => (isTitle(first + " " + rest) ? "" : heading),
+      )
+      .replace(/^\s*<h1\b[^>]*>([\s\S]*?)<\/h1>/i, (heading, inner) => {
+        return isTitle(inner) ? "" : heading;
+      })
+      .replace(/<\/strong>(?=[\p{L}\p{N}])/gu, "</strong> ");
+  }
+  // Native disclosures retain their keyboard behavior. Give each state its
+  // own visible and accessible label, including in exported reading HTML.
+  html = html.replace(
+    /<summary([^>]*)>\s*Show answer\s*<\/summary>/gi,
+    '<summary$1><span class="answer-closed">Show answer</span><span class="answer-open">Hide answer</span></summary>',
+  );
   let headings = [];
   let n = 0;
   html = html.replace(

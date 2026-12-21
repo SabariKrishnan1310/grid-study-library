@@ -58,7 +58,11 @@ node tests/run-qa.mjs
 node tests/coverage-report.mjs
 ```
 
-The runner starts a local server, creates the local-only math fixture, and runs the state, interaction and route checks. These checks use Chromium through Playwright. Set `CHROME_PATH` if Chromium is not at `/usr/bin/chromium` and `GRID_QA_PORT` to change the runner's port. Individual checks can also target an existing server through `GRID_TEST_URL`. Results are written to `reports/`. The route sweep covers all generated chapter pages at five widths in both color schemes and can take several minutes.
+The runner starts a local server, creates the local-only math fixture, and runs the state, interaction, reader and route checks. These checks use Chromium through Playwright. Set `CHROME_PATH` if Chromium is not at `/usr/bin/chromium` and `GRID_QA_PORT` to change the runner's port. Individual checks can also target an existing server through `GRID_TEST_URL`. Results are written to `reports/`. The route sweep covers all generated chapter pages at five widths in both color schemes and can take several minutes.
+
+Run `npm run test:print` after `npm run build` to verify original PDF files and complete practice editions. When `pdftotext` is available, the check also verifies the number of printed answers. Interactive HTML archives use a complete editorial print edition.
+
+PDF-only resources retain their original page images and expandable text transcripts in the reader. After replacing an archived PDF, run `python3 scripts/render-pdf-pages.py` to refresh the images and their dimensions. This requires Poppler and Pillow. Run `node --test tests/math.test.mjs tests/imports.test.mjs tests/pdf-pages.test.mjs` after preparing the content.
 
 ## Social previews
 

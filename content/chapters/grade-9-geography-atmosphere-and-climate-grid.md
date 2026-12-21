@@ -1,10 +1,10 @@
 ---
 {
-  "title": "Grade 9 Geography atmosphere and climate GRID",
+  "title": "Atmosphere and Climate",
   "grade": 9,
   "board": "CBSE",
   "subject": "Geography",
-  "chapter": 0,
+  "chapter": 3,
   "kind": "Notes",
   "id": "grade-9-geography-atmosphere-and-climate-grid",
   "archive": "Grade 9 Geography atmosphere and climate GRID.pdf",

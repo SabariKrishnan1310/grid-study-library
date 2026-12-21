@@ -81,6 +81,29 @@ try {
       await context.close();
     },
   );
+  await check("Offline library removes orphaned caches", async () => {
+    const context = await browser.newContext();
+    const page = await context.newPage();
+    const id = "grade-9-maths-ch6-measuring-space-perimeter-area-exam-sheet";
+    await page.goto(base + "/chapter/" + id + "/");
+    await page.getByRole("button", { name: "Download offline" }).click();
+    await page.getByText("Chapter saved for offline reading").waitFor();
+    await page.evaluate(async () => {
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(
+        registrations.map((registration) => registration.unregister()),
+      );
+    });
+    await page.goto(base + "/offline/");
+    await page.getByRole("button", { name: "Remove" }).click();
+    await page.getByText(/No offline chapters yet/).waitFor();
+    assert.ok(
+      !(await page.evaluate(() => caches.keys())).includes(
+        "grid-chapter-" + id,
+      ),
+    );
+    await context.close();
+  });
   await check("Theme import validation and persisted selection", async () => {
     const context = await browser.newContext({ serviceWorkers: "block" });
     const page = await context.newPage();
@@ -204,6 +227,98 @@ try {
       await page.getByRole("heading", { name: "Study Library" }).waitFor();
       await filter.fill("   ");
       assert.ok((await page.locator(".chapter-group").count()) > 0);
+      await context.close();
+    },
+  );
+  await check(
+    "Reader bookmarks and focus mode expose their state",
+    async () => {
+      const context = await browser.newContext();
+      const page = await context.newPage();
+      await page.goto(
+        base +
+          "/chapter/grade-9-maths-ch6-measuring-space-perimeter-area-exam-sheet/",
+      );
+      const save = page.getByRole("button", { name: "Save chapter" });
+      assert.equal(await save.getAttribute("aria-pressed"), "false");
+      await save.click();
+      assert.equal(await save.getAttribute("aria-pressed"), "true");
+      await page.reload();
+      await page.waitForFunction(
+        () =>
+          document
+            .querySelector('[aria-label="Save chapter"]')
+            ?.getAttribute("aria-pressed") === "true",
+      );
+      await save.click();
+      const focus = page.getByRole("button", { name: "Reading mode" });
+      await focus.click();
+      assert.equal(
+        await page
+          .getByRole("button", { name: "Exit focus" })
+          .getAttribute("aria-pressed"),
+        "true",
+      );
+      await context.close();
+    },
+  );
+  await check("Custom theme creation and deletion confirmation", async () => {
+    const context = await browser.newContext();
+    const page = await context.newPage();
+    await page.goto(base + "/appearance/");
+    await page.getByRole("button", { name: "New theme" }).click();
+    await page.getByRole("button", { name: "Save and apply" }).click();
+    await page.getByRole("button", { name: "Delete saved" }).click();
+    await page.getByRole("button", { name: "Cancel" }).click();
+    await page.getByRole("button", { name: "Delete saved" }).click();
+    await page.getByRole("button", { name: "Confirm deletion" }).click();
+    await page.getByRole("status").getByText("Saved theme deleted").waitFor();
+    assert.equal(
+      await page
+        .getByRole("button", { name: "My theme Reading style" })
+        .count(),
+      0,
+    );
+    await context.close();
+  });
+  await check(
+    "Practice answers expose their current disclosure state",
+    async () => {
+      const context = await browser.newContext();
+      const page = await context.newPage();
+      for (const slug of [
+        "english-grammar-300-practice",
+        "reported-speech-flashcards",
+      ]) {
+        await page.goto(base + "/chapter/" + slug + "/");
+        const show = page
+          .locator("summary")
+          .filter({ hasText: "Show answer" })
+          .first();
+        await show.focus();
+        await page.keyboard.press("Enter");
+        const hide = page.getByText("Hide answer", { exact: true }).first();
+        await hide.waitFor();
+        assert.equal(
+          await hide.locator("..").evaluate((el) => el.parentElement.open),
+          true,
+        );
+        await page.keyboard.press("Space");
+        await page.getByText("Show answer", { exact: true }).first().waitFor();
+        const disclosures = page.locator(".chapter-content details");
+        const count = await disclosures.count();
+        for (let i = 0; i < count; i++) {
+          const detail = disclosures.nth(i);
+          await detail.locator("summary").click();
+          assert.equal(await detail.evaluate((el) => el.open), true);
+          assert.equal(
+            await detail.getByText("Hide answer", { exact: true }).isVisible(),
+            true,
+          );
+          await detail.locator("summary").click();
+          assert.equal(await detail.evaluate((el) => el.open), false);
+        }
+      }
       await context.close();
     },
   );

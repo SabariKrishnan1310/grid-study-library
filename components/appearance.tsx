@@ -6,10 +6,12 @@ import { useGrid } from "./shell";
 import { presets } from "../lib/themes";
 import type { Theme } from "../lib/types";
 import { saveFile } from "./actions";
+import { themeBackground, themeFont } from "../lib/apply-theme";
 export function Appearance() {
   const { state, update } = useGrid();
   const [draft, setDraft] = useState<Theme>(state.theme),
-    [message, setMessage] = useState("");
+    [message, setMessage] = useState(""),
+    [confirmDelete, setConfirmDelete] = useState(false);
   useEffect(() => setDraft(state.theme), [state.theme]);
   const patch = (p: Partial<Theme>) => setDraft((d) => ({ ...d, ...p }));
   function save() {
@@ -54,7 +56,16 @@ export function Appearance() {
         <section>
           <div className="section-head">
             <h2>Styles</h2>
-            <button onClick={() => setDraft({ ...draft, name: "My theme" })}>
+            <button
+              onClick={() => {
+                let name = "My theme";
+                for (let n = 2; all.some((t) => t.name === name); n++)
+                  name = "My theme " + n;
+                setDraft({ ...draft, name });
+                setConfirmDelete(false);
+                setMessage("New theme draft");
+              }}
+            >
               <Plus size={16} /> New theme
             </button>
           </div>
@@ -63,12 +74,16 @@ export function Appearance() {
               <button
                 key={t.name}
                 className={
-                  "theme-tile " + (draft.name === t.name ? "selected" : "")
+                  "theme-tile " +
+                  (state.theme.name === t.name ? "selected" : "")
                 }
                 onClick={() => {
                   setDraft(t);
                   update((s) => ({ ...s, theme: t }));
+                  setConfirmDelete(false);
+                  setMessage("");
                 }}
+                aria-pressed={state.theme.name === t.name}
                 style={{ background: t.bg, color: t.ink }}
               >
                 <span
@@ -170,18 +185,8 @@ export function Appearance() {
             className="theme-preview"
             style={{
               color: draft.ink,
-              background:
-                draft.gradient === "none"
-                  ? draft.bg
-                  : draft.gradient === "radial"
-                    ? `radial-gradient(ellipse,${draft.end},${draft.bg})`
-                    : `linear-gradient(${draft.angle ?? 135}deg,${draft.bg},${draft.mid || draft.end},${draft.end})`,
-              fontFamily:
-                draft.font === "serif"
-                  ? "Georgia"
-                  : draft.font === "mono"
-                    ? "monospace"
-                    : "inherit",
+              background: themeBackground(draft),
+              fontFamily: themeFont(draft),
               fontSize: draft.size,
               lineHeight: draft.space,
             }}
@@ -217,20 +222,44 @@ export function Appearance() {
               />
             </label>
             {state.themes.some((t) => t.name === draft.name) && (
-              <button
-                onClick={() => {
-                  update((s) => ({
-                    ...s,
-                    themes: s.themes.filter((t) => t.name !== draft.name),
-                    theme: presets[0],
-                  }));
-                  setDraft(presets[0]);
-                }}
-              >
+              <button onClick={() => setConfirmDelete(true)}>
                 <Trash2 size={16} /> Delete saved
               </button>
             )}
           </div>
+          {confirmDelete && (
+            <div
+              className="delete-confirm"
+              role="group"
+              aria-label="Confirm theme deletion"
+            >
+              <p>Delete the saved settings for {draft.name}?</p>
+              <button
+                onClick={() => {
+                  update((s) => {
+                    const fallback =
+                      presets.find((t) => t.name === draft.name) || presets[0];
+                    return {
+                      ...s,
+                      themes: s.themes.filter((t) => t.name !== draft.name),
+                      theme: s.theme.name === draft.name ? fallback : s.theme,
+                    };
+                  });
+                  setDraft(
+                    presets.find((t) => t.name === draft.name) ||
+                      (state.theme.name === draft.name
+                        ? presets[0]
+                        : state.theme),
+                  );
+                  setConfirmDelete(false);
+                  setMessage("Saved theme deleted");
+                }}
+              >
+                Confirm deletion
+              </button>
+              <button onClick={() => setConfirmDelete(false)}>Cancel</button>
+            </div>
+          )}
           {message && <p role="status">{message}</p>}
         </section>
       </div>

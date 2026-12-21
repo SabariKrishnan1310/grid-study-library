@@ -1,0 +1,548 @@
+[
+  {
+    "id": "data-literacy-one-page-review",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "english-grammar-300-practice",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "generative-ai-one-page-review",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-ai-unit-2-data-literacy-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-ai-unit-4-generative-ai-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-ai-unit-5-green-skills-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-english-article-writing-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-english-beehive-a-legend-of-the-northland-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-english-beehive-my-childhood-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-english-beehive-reach-for-the-top-santosh-yadav-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-english-grammar-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-english-kaveri-the-last-leaf-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-english-moments-the-last-leaf-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-english-reading-comprehension-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-geograph-shaping-of-the-earth-s-surface-grid",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-geography-atmosphere-and-climate-grid",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-geography-atmosphere-and-climate-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-geography-shaping-of-the-earths-surface-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-history-state-and-society-up-to-1000-ce-grid",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-history-state-and-society-up-to-1000-ce-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-mathematics-consolidated-formula-sheet",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-maths-ch11-surface-areas-and-volumes-old-curriculum-exam-sheet",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-maths-ch5-im-up-and-down-round-and-round-exam-sheet",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-maths-ch6-measuring-space-perimeter-area-exam-sheet",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-maths-ch7-the-mathematics-of-maybe-probability-exam-sheet",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-maths-ch8-predicting-what-comes-next-sequences-progressions-exam-sheet",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-maths-formulas-only",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-maths-formulas-with-diagrams",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-ch5-mixtures-separation-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-ch5-mixtures-separation-quick-revision",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-force-and-laws-of-motion-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-force-and-laws-of-motion-quick-revision",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-plant-kingdom-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-plant-kingdom-quick-revision",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-reproduction-how-life-continues-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-reproduction-how-life-continues-quick-revision",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-simple-machines-notes",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "grade-9-science-simple-machines-quick-revision",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "green-skills-one-page-review",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "mixtures-mindmap",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "reported-speech-flashcards",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  },
+  {
+    "id": "sst-consolidated-map-points",
+    "checks": [
+      "bookmark",
+      "focus mode",
+      "outline targets",
+      "original PDF print",
+      "PDF, HTML and Markdown export",
+      "original source download",
+      "offline save and removal"
+    ],
+    "errors": []
+  }
+]

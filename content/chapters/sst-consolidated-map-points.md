@@ -1,6 +1,6 @@
 ---
 {
-  "title": "sst consolidated map points",
+  "title": "Social Science · Consolidated Map Points",
   "grade": 9,
   "board": "CBSE",
   "subject": "Social Science",

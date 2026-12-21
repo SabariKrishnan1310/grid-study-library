@@ -16,6 +16,7 @@ export function Exams({
   const [name, setName] = useState(""),
     [active, setActive] = useState(""),
     [message, setMessage] = useState(""),
+    [busy, setBusy] = useState(false),
     [confirmDelete, setConfirmDelete] = useState(false);
   const list = [...official, ...state.lists].find((l) => l.id === active);
   function create() {
@@ -30,6 +31,7 @@ export function Exams({
     }));
     setActive(id);
     setName("");
+    setMessage("");
   }
   function setIds(ids: string[]) {
     update((s) => ({
@@ -38,7 +40,9 @@ export function Exams({
     }));
   }
   async function offline() {
-    if (!list) return;
+    if (!list || busy) return;
+    setBusy(true);
+    setMessage("");
     try {
       for (const id of list.ids) {
         await offlineDownload(
@@ -50,6 +54,21 @@ export function Exams({
       setMessage("Exam pack saved offline");
     } catch (e) {
       setMessage(String(e));
+    } finally {
+      setBusy(false);
+    }
+  }
+  async function exportPack(format: string) {
+    if (!list || busy) return;
+    setBusy(true);
+    setMessage("");
+    try {
+      await pack(list.ids, format);
+      setMessage("Exam pack downloaded");
+    } catch (e) {
+      setMessage(String(e));
+    } finally {
+      setBusy(false);
     }
   }
   return (
@@ -74,7 +93,7 @@ export function Exams({
           placeholder="Name your exam list"
           required
         />
-        <button className="primary">
+        <button className="primary" disabled={busy}>
           <Plus size={17} /> Create list
         </button>
       </form>
@@ -90,10 +109,13 @@ export function Exams({
               onClick={() => {
                 setActive(l.id);
                 setConfirmDelete(false);
+                setMessage("");
               }}
             >
               <strong>{l.name}</strong>
-              <span>{l.ids.length} chapters</span>
+              <span>
+                {l.ids.length} {l.ids.length === 1 ? "chapter" : "chapters"}
+              </span>
             </button>
           ))}
         </div>
@@ -115,6 +137,7 @@ export function Exams({
                     <div>
                       <button
                         aria-label="Move up"
+                        disabled={i === 0 || busy}
                         onClick={() => {
                           if (i) {
                             const a = [...list.ids];
@@ -127,6 +150,7 @@ export function Exams({
                       </button>
                       <button
                         aria-label="Move down"
+                        disabled={i === list.ids.length - 1 || busy}
                         onClick={() => {
                           if (i < list.ids.length - 1) {
                             const a = [...list.ids];
@@ -166,17 +190,15 @@ export function Exams({
               <div className="toolbar-actions">
                 {["pdf", "html", "md"].map((f) => (
                   <button
-                    disabled={!list.ids.length}
+                    disabled={!list.ids.length || busy}
                     key={f}
-                    onClick={() =>
-                      pack(list.ids, f).catch((e) => setMessage(String(e)))
-                    }
+                    onClick={() => exportPack(f)}
                   >
                     <Download size={15} /> {f.toUpperCase()}
                   </button>
                 ))}
-                <button disabled={!list.ids.length} onClick={offline}>
-                  Save offline
+                <button disabled={!list.ids.length || busy} onClick={offline}>
+                  {busy ? "Working…" : "Save offline"}
                 </button>
               </div>
               {!official.some((x) => x.id === active) &&

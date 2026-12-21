@@ -1,10 +1,10 @@
 ---
 {
-  "title": "Grade 9 History State and Society up to 1000 CE GRID",
+  "title": "State and Society up to 1000 CE",
   "grade": 9,
   "board": "CBSE",
   "subject": "History",
-  "chapter": 0,
+  "chapter": 5,
   "kind": "Notes",
   "id": "grade-9-history-state-and-society-up-to-1000-ce-grid",
   "archive": "Grade 9 History State and Society up to 1000 CE GRID.pdf",

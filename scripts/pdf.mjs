@@ -58,6 +58,20 @@ try {
 const page = await browser.newPage();
 for (const c of catalog) {
   const clean = c.html.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/i, "");
+  // Interactive HTML archives may show only one card at a time. Print their
+  // complete reading content with answers expanded into static sections.
+  const hasDisclosures = [
+    ...clean.matchAll(/<summary\b[^>]*>[\s\S]*?<\/summary>/gi),
+  ].some(([summary]) => /answer/i.test(summary));
+  const printContent = hasDisclosures
+    ? clean
+        .replace(/<details\b[^>]*>/gi, '<section class="print-answer">')
+        .replace(
+          /<summary\b[^>]*>[\s\S]*?<\/summary>/gi,
+          "<p><strong>Answer</strong></p>",
+        )
+        .replace(/<\/details>/gi, "</section>")
+    : clean;
   const doc =
     '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>' +
     esc(c.title) +
@@ -84,6 +98,7 @@ for (const c of catalog) {
   ) {
     fs.copyFileSync("public/archive/" + originalPdf, dest + ".pdf");
   } else if (
+    !hasDisclosures &&
     c.archive?.endsWith(".html") &&
     fs.existsSync("public/archive/" + c.archive)
   ) {
@@ -105,7 +120,12 @@ for (const c of catalog) {
       displayHeaderFooter: false,
     });
   } else {
-    await page.setContent(doc, { waitUntil: "load" });
+    await page.setContent(
+      hasDisclosures
+        ? doc.replace(embedded(clean), () => embedded(printContent))
+        : doc,
+      { waitUntil: "load" },
+    );
     await page.pdf({
       path: dest + ".pdf",
       printBackground: true,

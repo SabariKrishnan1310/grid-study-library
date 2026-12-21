@@ -26,20 +26,27 @@ const namedFonts: Record<string, string> = {
   "GRID Horizon": "var(--grid-sans), system-ui, sans-serif",
 };
 
+export function themeBackground(theme: Theme) {
+  const { bg, end, mid, angle = 135 } = theme;
+  return theme.gradient === "none"
+    ? bg
+    : theme.gradient === "radial"
+      ? `radial-gradient(ellipse at center,${mid || end},${bg})`
+      : `linear-gradient(${angle}deg,${bg},${mid || end},${end})`;
+}
+
+export function themeFont(theme: Theme) {
+  return theme.font === "serif"
+    ? '"Newsreader", Georgia, serif'
+    : theme.font === "mono"
+      ? '"IBM Plex Mono", monospace'
+      : namedFonts[theme.name] || "var(--grid-sans), system-ui, sans-serif";
+}
+
 export function applyTheme(theme: Theme, root = document.documentElement) {
-  const { bg, ink, accent, end, mid, angle = 135 } = theme;
-  const background =
-    theme.gradient === "none"
-      ? bg
-      : theme.gradient === "radial"
-        ? `radial-gradient(ellipse at center,${mid || end},${bg})`
-        : `linear-gradient(${angle}deg,${bg},${mid || end},${end})`;
-  const font =
-    theme.font === "serif"
-      ? '"Newsreader", Georgia, serif'
-      : theme.font === "mono"
-        ? '"IBM Plex Mono", monospace'
-        : namedFonts[theme.name] || "var(--grid-sans), system-ui, sans-serif";
+  const { bg, ink, accent, end } = theme;
+  const background = themeBackground(theme);
+  const font = themeFont(theme);
 
   const tokens: Record<string, string> = {
     "--bg": bg,

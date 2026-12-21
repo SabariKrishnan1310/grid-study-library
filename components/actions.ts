@@ -98,8 +98,16 @@ export async function offlineDownload(id: string, images: string[]) {
   });
 }
 export async function offlineRemove(id: string) {
-  const reg = await navigator.serviceWorker.getRegistration(url("/"));
-  if (!reg?.active) return;
+  const reg =
+    "serviceWorker" in navigator
+      ? await navigator.serviceWorker.getRegistration(url("/"))
+      : undefined;
+  if (!reg?.active) {
+    // Cached chapters can outlive a removed service worker registration.
+    // Removing the cache directly also lets readers reclaim that storage.
+    if ("caches" in window) await caches.delete("grid-chapter-" + id);
+    return;
+  }
   const worker = reg.active;
   await new Promise<void>((resolve, reject) => {
     const channel = new MessageChannel();

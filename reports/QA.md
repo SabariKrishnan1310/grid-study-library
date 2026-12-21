@@ -85,12 +85,65 @@ The following states are checked at desktop and mobile widths in both schemes. T
 
 - Pass — Search failure, retry, focus trap and keyboard dismissal
 - Pass — Offline download, disconnected reading and removal
+- Pass — Offline library removes orphaned caches
 - Pass — Theme import validation and persisted selection
 - Pass — Homepage settings invalid files, reset and export
 - Pass — Exam packs and reordering
 - Pass — Math fixture, alignment, chemistry and streamed completion
 - Pass — Subject navigation, history and adversarial filters
+- Pass — Reader bookmarks and focus mode expose their state
+- Pass — Custom theme creation and deletion confirmation
+- Pass — Practice answers expose their current disclosure state
 - Pass — Not-found page recovery
+
+## Reader action matrix
+
+The [reader action results](reader-qa.json) cover bookmarks, focus mode, outline targets, original PDF printing, PDF/HTML/Markdown downloads, and offline save and removal for every chapter.
+
+| Chapter | Checks | Errors |
+| --- | ---: | ---: |
+| `data-literacy-one-page-review` | 7 | 0 |
+| `english-grammar-300-practice` | 7 | 0 |
+| `generative-ai-one-page-review` | 7 | 0 |
+| `grade-9-ai-unit-2-data-literacy-notes` | 7 | 0 |
+| `grade-9-ai-unit-4-generative-ai-notes` | 7 | 0 |
+| `grade-9-ai-unit-5-green-skills-notes` | 7 | 0 |
+| `grade-9-english-article-writing-notes` | 7 | 0 |
+| `grade-9-english-beehive-a-legend-of-the-northland-notes` | 7 | 0 |
+| `grade-9-english-beehive-my-childhood-notes` | 7 | 0 |
+| `grade-9-english-beehive-reach-for-the-top-santosh-yadav-notes` | 7 | 0 |
+| `grade-9-english-grammar-notes` | 7 | 0 |
+| `grade-9-english-kaveri-the-last-leaf-notes` | 7 | 0 |
+| `grade-9-english-moments-the-last-leaf-notes` | 7 | 0 |
+| `grade-9-english-reading-comprehension-notes` | 7 | 0 |
+| `grade-9-geograph-shaping-of-the-earth-s-surface-grid` | 7 | 0 |
+| `grade-9-geography-atmosphere-and-climate-grid` | 7 | 0 |
+| `grade-9-geography-atmosphere-and-climate-notes` | 7 | 0 |
+| `grade-9-geography-shaping-of-the-earths-surface-notes` | 7 | 0 |
+| `grade-9-history-state-and-society-up-to-1000-ce-grid` | 7 | 0 |
+| `grade-9-history-state-and-society-up-to-1000-ce-notes` | 7 | 0 |
+| `grade-9-mathematics-consolidated-formula-sheet` | 7 | 0 |
+| `grade-9-maths-ch11-surface-areas-and-volumes-old-curriculum-exam-sheet` | 7 | 0 |
+| `grade-9-maths-ch5-im-up-and-down-round-and-round-exam-sheet` | 7 | 0 |
+| `grade-9-maths-ch6-measuring-space-perimeter-area-exam-sheet` | 7 | 0 |
+| `grade-9-maths-ch7-the-mathematics-of-maybe-probability-exam-sheet` | 7 | 0 |
+| `grade-9-maths-ch8-predicting-what-comes-next-sequences-progressions-exam-sheet` | 7 | 0 |
+| `grade-9-maths-formulas-only` | 7 | 0 |
+| `grade-9-maths-formulas-with-diagrams` | 7 | 0 |
+| `grade-9-science-ch5-mixtures-separation-notes` | 7 | 0 |
+| `grade-9-science-ch5-mixtures-separation-quick-revision` | 7 | 0 |
+| `grade-9-science-force-and-laws-of-motion-notes` | 7 | 0 |
+| `grade-9-science-force-and-laws-of-motion-quick-revision` | 7 | 0 |
+| `grade-9-science-plant-kingdom-notes` | 7 | 0 |
+| `grade-9-science-plant-kingdom-quick-revision` | 7 | 0 |
+| `grade-9-science-reproduction-how-life-continues-notes` | 7 | 0 |
+| `grade-9-science-reproduction-how-life-continues-quick-revision` | 7 | 0 |
+| `grade-9-science-simple-machines-notes` | 7 | 0 |
+| `grade-9-science-simple-machines-quick-revision` | 7 | 0 |
+| `green-skills-one-page-review` | 7 | 0 |
+| `mixtures-mindmap` | 7 | 0 |
+| `reported-speech-flashcards` | 7 | 0 |
+| `sst-consolidated-map-points` | 7 | 0 |
 
 ## Scope
 

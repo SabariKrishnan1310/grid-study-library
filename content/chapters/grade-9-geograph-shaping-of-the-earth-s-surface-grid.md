@@ -1,10 +1,10 @@
 ---
 {
-  "title": "Grade 9 geograph Shaping of the earth's surface GRID",
+  "title": "Shaping of the Earth’s Surface",
   "grade": 9,
   "board": "CBSE",
   "subject": "Geography",
-  "chapter": 0,
+  "chapter": 2,
   "kind": "Notes",
   "id": "grade-9-geograph-shaping-of-the-earth-s-surface-grid",
   "archive": "Grade 9 geograph Shaping of the earth's surface GRID.pdf",

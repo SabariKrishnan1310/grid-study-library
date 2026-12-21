@@ -114,11 +114,14 @@ export function Reader({
         <div className="toolbar-actions">
           <button
             onClick={toggleBookmark}
+            aria-label="Save chapter"
+            aria-pressed={state.bookmarks.includes(c.id)}
             className={state.bookmarks.includes(c.id) ? "selected" : ""}
           >
-            <Bookmark size={16} /> Save
+            <Bookmark size={16} />{" "}
+            {state.bookmarks.includes(c.id) ? "Saved" : "Save"}
           </button>
-          <button onClick={() => setFocus(!focus)}>
+          <button onClick={() => setFocus(!focus)} aria-pressed={focus}>
             <Maximize2 size={16} /> {focus ? "Exit focus" : "Reading mode"}
           </button>
           <button
@@ -212,9 +215,10 @@ export function Reader({
             <p className="no-print">
               <a
                 href={url("/archive/" + encodeURIComponent(c.archive))}
+                download={c.archive}
                 className="text-link"
               >
-                Original source file <Download size={15} />
+                Download original source <Download size={15} />
               </a>
             </p>
           )}

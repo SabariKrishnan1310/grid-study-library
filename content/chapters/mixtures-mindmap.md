@@ -1,10 +1,10 @@
 ---
 {
-  "title": "mixtures mindmap",
+  "title": "Mixtures · Chapter Map",
   "grade": 9,
   "board": "CBSE",
   "subject": "General",
-  "chapter": 0,
+  "chapter": 5,
   "kind": "Notes",
   "id": "mixtures-mindmap",
   "archive": "mixtures-mindmap.pdf",

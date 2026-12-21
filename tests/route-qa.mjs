@@ -126,6 +126,7 @@ const failures = rows.filter(
     r.accessibility.length ||
     r.overflow ||
     r.mathErrors ||
+    r.shifts > 0.1 ||
     r.csp?.length,
 );
 console.log(

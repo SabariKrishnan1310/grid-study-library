@@ -4,6 +4,7 @@ const states = JSON.parse(fs.readFileSync("reports/state-qa.json", "utf8"));
 const interactions = JSON.parse(
   fs.readFileSync("reports/interaction-qa.json", "utf8"),
 );
+const readers = JSON.parse(fs.readFileSync("reports/reader-qa.json", "utf8"));
 const names = [...new Set(routes.map((r) => r.route))];
 const failed = (r) =>
   r.status !== 200 ||
@@ -40,6 +41,16 @@ const lines = [
   "## Interaction tests",
   "",
   ...interactions.map((r) => `- ${r.ok ? "Pass" : "Fail"} — ${r.name}`),
+  "",
+  "## Reader action matrix",
+  "",
+  "The [reader action results](reader-qa.json) cover bookmarks, focus mode, outline targets, original PDF printing, PDF/HTML/Markdown downloads, and offline save and removal for every chapter.",
+  "",
+  "| Chapter | Checks | Errors |",
+  "| --- | ---: | ---: |",
+  ...readers.map(
+    (r) => `| \`${r.id}\` | ${r.checks.length} | ${r.errors.length} |`,
+  ),
   "",
   "## Scope",
   "",

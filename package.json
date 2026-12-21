@@ -17,7 +17,8 @@
     "qa:routes": "node tests/route-qa.mjs",
     "qa:states": "node tests/state-qa.mjs",
     "qa:interactions": "node tests/interaction-qa.mjs",
-    "qa:fixture": "node tests/math-fixture.mjs"
+    "qa:fixture": "node tests/math-fixture.mjs",
+    "test:print": "node tests/print-editions.mjs"
   },
   "keywords": [],
   "type": "module",

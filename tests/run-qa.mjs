@@ -45,6 +45,7 @@ try {
         "tests/math-fixture.mjs",
         "tests/state-qa.mjs",
         "tests/interaction-qa.mjs",
+        "tests/reader-matrix.mjs",
         "tests/route-qa.mjs",
       ]) {
     console.log("Running", script);

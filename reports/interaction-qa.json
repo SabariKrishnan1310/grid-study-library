@@ -8,6 +8,10 @@
     "ok": true
   },
   {
+    "name": "Offline library removes orphaned caches",
+    "ok": true
+  },
+  {
     "name": "Theme import validation and persisted selection",
     "ok": true
   },
@@ -25,6 +29,18 @@
   },
   {
     "name": "Subject navigation, history and adversarial filters",
+    "ok": true
+  },
+  {
+    "name": "Reader bookmarks and focus mode expose their state",
+    "ok": true
+  },
+  {
+    "name": "Custom theme creation and deletion confirmation",
+    "ok": true
+  },
+  {
+    "name": "Practice answers expose their current disclosure state",
     "ok": true
   },
   {
