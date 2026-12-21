@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>A Legend of the Northland | Beehive</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--ink:#1c1b19;--body:#34322e;--muted:#77736d;--line:#d9d6d0;--wash:#f2f1ee;--serif:"Playfair Display",Georgia,serif;--sans:Inter,Arial,sans-serif}
+*{box-sizing:border-box}html{background:#f0efed}body{width:min(210mm,100%);margin:10mm auto;padding:12mm 14mm 19mm;background:#fff;color:var(--body);font:9.1pt/1.42 var(--sans);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+@page{size:A4;margin:12mm 14mm 19mm;@bottom-left{content:"GRID";font:500 8pt Inter,Arial,sans-serif;letter-spacing:.2em;color:#77736d;border-top:.5pt solid #d9d6d0;padding-top:5pt}@bottom-right{content:counter(page,decimal-leading-zero);font:500 8pt Inter,Arial,sans-serif;letter-spacing:.16em;color:#77736d;border-top:.5pt solid #d9d6d0;padding-top:5pt}}
+header{padding:0 0 8pt;margin:0 0 8pt;border-bottom:1px solid var(--ink)}.series,.label{font-size:7pt;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}h1,h2,h3{margin:0;color:var(--ink)}h1{font:600 27pt/1.05 var(--serif);letter-spacing:-.025em;margin-top:4pt}header p{margin:4pt 0 0;color:var(--muted);font-size:8.2pt}h2{font:600 16pt/1.12 var(--serif);margin:12pt 0 5pt;padding-bottom:3pt;border-bottom:.7pt solid var(--ink);break-after:avoid}h3{font:600 10.5pt/1.2 var(--serif);margin:7pt 0 3pt;break-after:avoid}p{margin:2pt 0 4pt}ul,ol{margin:2pt 0 4pt;padding-left:14pt}li{margin:1.4pt 0;padding-left:1pt}li::marker{color:#77736d}li ul{margin:1pt 0 2pt;padding-left:13pt}strong{font-weight:650;color:var(--ink)}em{font-family:var(--serif)}
+.before{display:grid;grid-template-columns:1fr 1fr;gap:5pt 13pt;margin:3pt 0 7pt}.before>div{border-bottom:.5pt solid var(--line);padding:3pt 0}.before p{margin:2pt 0}.stanza-list{display:grid;grid-template-columns:1fr 1fr;gap:0 12pt;margin:3pt 0 6pt}.stanza{padding:4pt 0;border-bottom:.5pt solid var(--line);break-inside:avoid}.stanza-head{display:grid;grid-template-columns:19pt 1fr auto;align-items:baseline;gap:4pt}.stanza h3{margin:0;font-size:9.5pt}.stanza .num{font-size:9pt}.stanza p{margin:1pt 0}.verse{margin:2pt 0 3pt;padding-left:8pt;border-left:.7pt solid var(--line)}.verse p{font-size:8pt;line-height:1.3}.verse u{text-decoration-color:#8c877e;text-decoration-thickness:1px;text-underline-offset:2px;font-weight:600;color:var(--ink)}.stanza u{text-decoration-color:#817c73;text-decoration-thickness:1.1px;text-underline-offset:2px;font-weight:600;color:var(--ink)}.annotation{font-size:8pt;color:var(--muted)}.annotation b{color:var(--ink)}.rhyme{font-size:6.4pt;letter-spacing:.1em;color:var(--muted)}.story{list-style:none;padding:0;margin:0}.story>li{display:grid;grid-template-columns:19pt 1fr;gap:6pt;padding:4pt 0;border-bottom:.45pt solid var(--line);break-inside:avoid}.story>li:last-child{border-bottom:0}.num{font:600 10.5pt/1.2 var(--serif);color:#77736d;padding-top:1pt}.story ul{margin:1pt 0 0}.callout{margin:6pt 0;padding:6pt 8pt;background:var(--wash);border-left:1.4pt solid #aaa69f;break-inside:avoid}.label{display:block;font-size:6.7pt;margin-bottom:2pt}.pairgrid{display:grid;grid-template-columns:1fr 1fr;gap:3pt 12pt}.pair{padding:3pt 0;border-bottom:.45pt solid var(--line);break-inside:avoid}.pair p{margin:1pt 0 0}.device-table{width:100%;border-collapse:collapse;margin:4pt 0 6pt;font-size:8pt;line-height:1.35}.device-table th{text-align:left;text-transform:uppercase;letter-spacing:.08em;font-size:6.7pt;color:var(--ink);background:#efeeec;font-weight:600}.device-table th,.device-table td{padding:4pt 5pt;border-bottom:.5pt solid var(--line);vertical-align:top}.device-table td:first-child{width:21%;color:var(--ink);font-weight:600}.device-table td:nth-child(2){width:30%}.map{display:block;width:100%;height:auto;max-height:86mm;margin:4pt auto}.map text{font-family:var(--sans);fill:var(--ink)}.map .line{fill:none;stroke:#aaa69f;stroke-width:1.7}.map .branch{fill:#efeeec;stroke:#aaa69f;stroke-width:1.3}.map .leaf{fill:#fff;stroke:#d5d2cc;stroke-width:1.2}.map .root{fill:#1c1b19}.map .roottext{fill:white;font:19px var(--serif)}.map .btext{font-size:12px;font-weight:600;letter-spacing:.03em}.map .ltext{font-size:11px}.glossary{columns:2;column-gap:12mm;margin:4pt 0}.entry{break-inside:avoid;padding:0 0 3pt;margin:0 0 3pt;border-bottom:.45pt solid var(--line)}.entry dt{font-size:8pt;font-weight:650;color:var(--ink)}.entry dd{font-size:7.6pt;line-height:1.35;margin:1pt 0 0}.endmatter{border-top:1px solid var(--ink);margin-top:10pt;padding-top:1pt}.small{font-size:7.4pt;color:var(--muted)}
+@media screen{body{box-shadow:0 2px 18px #00000012}}@media print{html,body{width:auto;max-width:none;margin:0;background:white;box-shadow:none}body{padding:0}h2,h3{break-after:avoid}.callout,.pair,.entry,.stanza,svg,table{break-inside:avoid}}
+@media(max-width:650px){body{width:100%;margin:0;padding:22px 20px 40px;font-size:15px}.before,.pairgrid,.stanza-list{grid-template-columns:1fr}.glossary{columns:1}.device-table{font-size:8.5px}h1{font-size:34px}h2{font-size:23px}}
+
+/* Compact study-note bullets */
+ul.study-points{list-style:disc;margin:3pt 0 6pt;padding-left:15pt;break-inside:auto}
+ul.study-points>li{margin:1.5pt 0;padding-left:1pt;line-height:inherit}
+ul.study-points>li::marker{color:var(--ink,#333)}
+</style>
+</head>
+<body>
+<header>
+<div class="series">Beehive   /   Poetry   /   Class IX</div>
+<h1>A Legend of the Northland</h1>
+<p>Phoebe Cary <span aria-hidden="true">·</span> Beehive, 2025–26 edition</p>
+</header>
+<main>
+<section aria-label="Edition note">
+<div class="callout"><span class="label">Edition</span>This poem appears in the <em>Beehive</em> Class IX textbook, reprint 2025–26. The 2026–27 Grade 9 English textbook is <em>Kaveri</em>.</div>
+</section>
+<section aria-labelledby="poem-frame">
+<h2 id="poem-frame">Quick Read</h2>
+<ul class="study-points"><li><strong>Summary:</strong> Saint Peter asks a woman for a cake.</li><li>She refuses, even after making smaller cakes.</li><li>He turns her into a woodpecker, which must work hard to find food.</li></ul>
+<div class="before">
+<div><span class="label">What happens</span><ul class="study-points"><li>Northland setting → Peter’s request → repeated refusal → punishment → woodpecker.</li></ul></div>
+<div><span class="label">Main idea</span><ul class="study-points"><li>Selfishness has consequences; kindness means sharing what we can.</li></ul></div>
+</div>
+<div class="callout"><span class="label">Remember</span><strong>Form:</strong> narrative ballad. <strong>Structure:</strong> 16 four-line stanzas. <strong>Rhyme:</strong> mostly ABCB. The narrator says the story may not be true, but its lesson matters.</div>
+</section><div class="endmatter">
+<section aria-labelledby="chapter-map">
+<h2 id="chapter-map">Chapter Map</h2>
+<svg aria-labelledby="map-title map-desc" class="map" role="img" viewbox="0 0 1000 355">
+<title id="map-title">Story and lesson map</title><desc id="map-desc">Saint Peter asks for food, the old woman refuses despite having cakes, he punishes her through transformation into a woodpecker, and the legend leaves a lesson about generosity.</desc>
+<g class="line"><path d="M210 177 C260 177 265 40 315 40"></path><path d="M210 177 C260 177 265 108 315 108"></path><path d="M210 177 C260 177 265 177 315 177"></path><path d="M210 177 C260 177 265 246 315 246"></path><path d="M210 177 C260 177 265 315 315 315"></path><path d="M535 40 C585 40 590 40 640 40"></path><path d="M535 108 C585 108 590 108 640 108"></path><path d="M535 177 C585 177 590 177 640 177"></path><path d="M535 246 C585 246 590 246 640 246"></path><path d="M535 315 C585 315 590 315 640 315"></path></g>
+<rect class="root" height="68" rx="3" width="190" x="20" y="143"></rect><text class="roottext" text-anchor="middle" x="115" y="184">THE LEGEND</text>
+<g><rect class="branch" height="42" width="220" x="315" y="19"></rect><text class="btext" text-anchor="middle" x="425" y="45">WINTER SETTING</text><rect class="leaf" height="42" width="330" x="640" y="19"></rect><text class="ltext" text-anchor="middle" x="805" y="45">Northland · reindeer · long nights</text>
+<rect class="branch" height="42" width="220" x="315" y="87"></rect><text class="btext" text-anchor="middle" x="425" y="113">A SIMPLE REQUEST</text><rect class="leaf" height="42" width="330" x="640" y="87"></rect><text class="ltext" text-anchor="middle" x="805" y="113">Hungry, fasting Saint Peter asks for one cake</text>
+<rect class="branch" height="42" width="220" x="315" y="156"></rect><text class="btext" text-anchor="middle" x="425" y="182">REFUSAL</text><rect class="leaf" height="42" width="330" x="640" y="156"></rect><text class="ltext" text-anchor="middle" x="805" y="182">Cakes shrink · generosity never arrives</text>
+<rect class="branch" height="42" width="220" x="315" y="225"></rect><text class="btext" text-anchor="middle" x="425" y="251">TRANSFORMATION</text><rect class="leaf" height="42" width="330" x="640" y="225"></rect><text class="ltext" text-anchor="middle" x="805" y="251">Selfish woman becomes a woodpecker</text>
+<rect class="branch" height="42" width="220" x="315" y="294"></rect><text class="btext" text-anchor="middle" x="425" y="320">LASTING LESSON</text><rect class="leaf" height="42" width="330" x="640" y="294"></rect><text class="ltext" text-anchor="middle" x="805" y="320">Sharing · work · consequence</text></g>
+</svg>
+</section>
+<section aria-labelledby="stanza-study" class="stanza-study">
+<h2 id="stanza-study">Stanza-by-Stanza: Poetic Devices</h2>
+<ul class="study-points"><li>Each full stanza is shown below.</li><li>Underlined phrases mark the device examples.</li></ul>
+<div class="stanza-list">
+<article class="stanza"><div class="stanza-head"><span class="num">01</span><h3>Northland winter</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 1 from the poem" class="verse"><p><u>Away, away</u> in the Northland,</p><p>Where the hours of the day are <u>few</u>,</p><p>And the nights are <u>so long</u> in winter</p><p>That they cannot sleep them through;</p></div><p class="annotation"><b>Repetition:</b> “Away, away”. <b>Contrast:</b> short days and long nights. <b>Hyperbole:</b> the night seems too long for sleep. <b>Rhyme:</b> few / through.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">02</span><h3>Reindeer and children</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 2 from the poem" class="verse"><p>Where they harness the <u>swift reindeer</u></p><p>To the sledges, when it snows;</p><p>And the children look <u>like bear’s cubs</u></p><p>In their <u>funny, furry</u> clothes:</p></div><p class="annotation"><b>Simile:</b> children compared with bear cubs. <b>Alliteration:</b> “funny, furry”. <b>Imagery:</b> snow, sledges, and winter clothes.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">03</span><h3>The narrator’s frame</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 3 from the poem" class="verse"><p>They tell them a curious story —</p><p>I <u>don’t believe</u> ’tis true;</p><p>And yet <u>you</u> may <u>learn a lesson</u></p><p>If I tell the tale to <u>you</u>.</p></div><p class="annotation"><b>Direct address:</b> the narrator speaks to “you”. <b>Contrast:</b> doubt in the story, belief in its lesson. <b>Archaic diction:</b> ’tis.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">04</span><h3>Saint Peter’s journey</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 4 from the poem" class="verse"><p>Once, when the good <u>Saint Peter</u></p><p>Lived in the world below,</p><p>And walked about it, <u>preaching</u>,</p><p>Just as he did, you know,</p></div><p class="annotation"><b>Allusion:</b> Saint Peter, an apostle of Christ. The conversational “you know” gives the ballad an oral storytelling voice.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">05</span><h3>The cottage</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 5 from the poem" class="verse"><p>He came to the door of a cottage,</p><p>In travelling round the earth,</p><p>Where a <u>little woman</u> was making <u>cakes</u>,</p><p>And baking them on the <u>hearth</u>;</p></div><p class="annotation"><b>Imagery:</b> the cottage, cakes, and hearth create a homely scene. “Earth / hearth” are near-rhymes in some pronunciations.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">06</span><h3>Peter asks for a cake</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 6 from the poem" class="verse"><p>And being <u>faint with fasting</u>,</p><p>For the day was almost done,</p><p>He asked her, from her store of cakes,</p><p>To give him a <u>single one</u>.</p></div><p class="annotation"><b>Alliteration:</b> “faint with fasting”. <b>Contrast:</b> Peter is hungry while the woman has cakes. The request begins the conflict.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">07</span><h3>The first cake</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 7 from the poem" class="verse"><p>So she made a <u>very little cake</u>,</p><p>But as it baking lay,</p><p>She looked at it, and thought it seemed</p><p><u>Too large to give away</u>.</p></div><p class="annotation"><b>Irony:</b> even a very little cake seems too large to share. The rhyme “lay / away” gives the stanza a songlike close.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">08</span><h3>The second cake</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 8 from the poem" class="verse"><p>Therefore she kneaded another,</p><p>And still a <u>smaller one</u>;</p><p>But it looked, when she turned it over,</p><p><u>As large as the first</u> had done.</p></div><p class="annotation"><b>Repetition and gradation:</b> each cake gets smaller, but her refusal stays. “One / done” rhyme.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">09</span><h3>The wafer-thin scrap</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 9 from the poem" class="verse"><p>Then she took a tiny scrap of dough,</p><p>And <u>rolled and rolled</u> it flat;</p><p>And baked it <u>thin as a wafer</u> —</p><p>But she <u>couldn’t part</u> with that.</p></div><p class="annotation"><b>Repetition:</b> “rolled and rolled”. <b>Simile:</b> thin as a wafer. <b>Irony:</b> she still refuses to share the tiny scrap.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">10</span><h3>The woman’s excuse</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 10 from the poem" class="verse"><p>For she said, “My cakes that seem <u>too small</u></p><p>When I eat of them <u>myself</u></p><p>Are yet <u>too large</u> to give away.”</p><p>So she put them on the <u>shelf</u>.</p></div><p class="annotation"><b>Direct speech</b> reveals her selfish reasoning. <b>Irony and contrast:</b> cakes are small for herself but too large for someone else. “Myself / shelf” rhyme.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">11</span><h3>Peter grows angry</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 11 from the poem" class="verse"><p>Then good Saint Peter grew angry,</p><p>For he was <u>hungry and faint</u>;</p><p>And surely such a woman</p><p>Was enough to <u>provoke a saint</u>.</p></div><p class="annotation"><b>Repetition:</b> Peter’s hunger and faintness return. <b>Hyperbole:</b> even a saint is provoked. “Faint / saint” rhyme.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">12</span><h3>Peter’s judgement</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 12 from the poem" class="verse"><p>And he said, “You are <u>far too selfish</u></p><p>To dwell in a human form,</p><p>To have both <u>food and shelter</u>,</p><p>And fire to keep you <u>warm</u>.</p></div><p class="annotation"><b>Direct speech:</b> Peter delivers his judgement. The list of comforts stresses what she denied him. “Form / warm” rhyme.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">13</span><h3>The punishment</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 13 from the poem" class="verse"><p>Now, you shall build <u>as the birds do</u>,</p><p>And shall get your <u>scanty food</u></p><p>By <u>boring, and boring, and boring</u>,</p><p>All day in the <u>hard, dry wood</u>.”</p></div><p class="annotation"><b>Simile:</b> she must live as birds do. <b>Repetition:</b> “boring” three times stresses endless work. “Food / wood” rhyme.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">14</span><h3>The transformation</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 14 from the poem" class="verse"><p>Then up she went <u>through the chimney</u>,</p><p>Never speaking a word,</p><p>And out of the top <u>flew a woodpecker</u>,</p><p>For she was <u>changed to a bird</u>.</p></div><p class="annotation"><b>Imagery:</b> the chimney and bird’s flight. <b>Transformation:</b> the legend’s magical event. “Word / bird” rhyme.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">15</span><h3>The bird’s colours</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 15 from the poem" class="verse"><p>She had a <u>scarlet cap</u> on her head,</p><p>And that was <u>left the same</u>;</p><p>But all the rest of her clothes were burned</p><p><u>Black as a coal</u> in the flame.</p></div><p class="annotation"><b>Contrast:</b> scarlet cap and black clothes. <b>Simile:</b> black as coal. The colours make the transformation vivid.</p></article>
+<article class="stanza"><div class="stanza-head"><span class="num">16</span><h3>The legend lives on</h3><span class="rhyme">ABCB</span></div><div aria-label="Stanza 16 from the poem" class="verse"><p>And <u>every country schoolboy</u></p><p>Has seen her in the <u>wood</u>,</p><p>Where she lives in the trees till <u>this very day</u>,</p><p><u>Boring and boring</u> for <u>food</u>.</p></div><p class="annotation"><b>Hyperbole:</b> “every country schoolboy” suggests the bird is widely known. <b>Repetition:</b> “boring and boring”. “Wood / food” rhyme brings the story back to its lesson.</p></article>
+</div>
+<div class="callout"><span class="label">Across the poem</span>It has 16 four-line stanzas, mostly <strong>ABCB</strong> rhyme, and a songlike rhythm. Sentences sometimes run across line breaks (<strong>enjambment</strong>). There is no clear sound-word imitation or fixed refrain.</div>
+<h3>Central idea</h3><ul class="study-points"><li>Repeated refusal turns an ordinary request into a moral test: the woman’s unwillingness to share brings a life of difficult, scarce feeding.</li></ul>
+</section>
+<section aria-labelledby="glossary">
+<h2 id="glossary">Glossary</h2>
+<dl class="glossary">
+<div class="entry"><dt>Alliteration</dt><dd>Repetition of initial consonant sounds in nearby words.</dd></div>
+<div class="entry"><dt>Ballad</dt><dd>A songlike poem that tells a story, often in short stanzas.</dd></div>
+<div class="entry"><dt>Boring</dt><dd>Making a hole by repeatedly pecking or drilling into a surface.</dd></div>
+<div class="entry"><dt>Chimney</dt><dd>A passage that carries smoke from a fireplace through a roof.</dd></div>
+<div class="entry"><dt>Cottage</dt><dd>A small house.</dd></div>
+<div class="entry"><dt>Dwell</dt><dd>To live in a particular place.</dd></div>
+<div class="entry"><dt>Enjambment</dt><dd>When a phrase or sentence continues beyond a line break without a full pause.</dd></div>
+<div class="entry"><dt>Faint</dt><dd>Weak or close to losing consciousness.</dd></div>
+<div class="entry"><dt>Fasting</dt><dd>Going without food for a period.</dd></div>
+<div class="entry"><dt>Harness</dt><dd>Straps fitted to an animal so it can pull a vehicle.</dd></div>
+<div class="entry"><dt>Hearth</dt><dd>The floor or area in front of a fireplace.</dd></div>
+<div class="entry"><dt>Hyperbole</dt><dd>Deliberate exaggeration for emphasis or effect.</dd></div>
+<div class="entry"><dt>Imagery</dt><dd>Language that helps readers picture, hear, feel, or otherwise imagine a scene.</dd></div>
+<div class="entry"><dt>Irony</dt><dd>A contrast between what seems reasonable or expected and what actually happens.</dd></div>
+<div class="entry"><dt>Knead</dt><dd>To press and work dough by hand.</dd></div>
+<div class="entry"><dt>Legend</dt><dd>An old traditional story.</dd></div>
+<div class="entry"><dt>Northland</dt><dd>The unnamed far-northern setting of the tale.</dd></div>
+<div class="entry"><dt>Provoke</dt><dd>Make angry.</dd></div>
+<div class="entry"><dt>Quatrain</dt><dd>A stanza of four lines.</dd></div>
+<div class="entry"><dt>Reindeer</dt><dd>A northern deer used in the poem to pull sledges.</dd></div>
+<div class="entry"><dt>Rhyme scheme</dt><dd>The pattern made by matching end sounds in a stanza.</dd></div>
+<div class="entry"><dt>Saint Peter</dt><dd>An apostle of Christ, represented in the poem as a travelling preacher.</dd></div>
+<div class="entry"><dt>Scarlet</dt><dd>A bright red colour.</dd></div>
+<div class="entry"><dt>Scanty</dt><dd>Very small in amount; barely enough.</dd></div>
+<div class="entry"><dt>Scrap</dt><dd>A small leftover piece.</dd></div>
+<div class="entry"><dt>Simile</dt><dd>A comparison using “like” or “as”.</dd></div>
+<div class="entry"><dt>Sledge</dt><dd>A vehicle that slides over snow, usually pulled by animals.</dd></div>
+<div class="entry"><dt>Wafer</dt><dd>A very thin, crisp piece of baked food.</dd></div>
+<div class="entry"><dt>Woodpecker</dt><dd>A bird that pecks or bores into wood to find food.</dd></div>
+</dl>
+</section>
+</div>
+</main>
+</body>
+</html>

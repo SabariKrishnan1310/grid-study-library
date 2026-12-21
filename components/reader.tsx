@@ -1,0 +1,28 @@
+'use client';
+import {useEffect,useRef,useState} from 'react';
+import Link from 'next/link';
+import {ArrowLeft,Bookmark,Download,Printer,BookOpen,Maximize2,Palette,WifiOff} from 'lucide-react';
+import {useGrid} from './shell';
+import {downloadChapter,offlineDownload,offlineRemove} from './actions';
+import {url,type Chapter} from '../lib/types';
+export function Reader({chapter:c,children}:{chapter:Chapter;children:React.ReactNode}){
+ const {state,update}=useGrid();const [focus,setFocus]=useState(false),[notice,setNotice]=useState(''),[busy,setBusy]=useState(false);
+ const ref=useRef<HTMLElement>(null);
+ useEffect(()=>{const onScroll=()=>{const el=ref.current;if(!el)return;const top=el.getBoundingClientRect().top+window.scrollY;const pct=Math.max(0,Math.min(100,Math.round((window.scrollY-top+window.innerHeight)/Math.max(1,el.offsetHeight)*100)));update(s=>s.progress[c.id]===pct?s:{...s,progress:{...s.progress,[c.id]:pct}})};window.addEventListener('scroll',onScroll,{passive:true});return()=>window.removeEventListener('scroll',onScroll)},[c.id,update]);
+ const toggleBookmark=()=>update(s=>({...s,bookmarks:s.bookmarks.includes(c.id)?s.bookmarks.filter(x=>x!==c.id):[...s.bookmarks,c.id]}));
+ async function saveOffline(){setBusy(true);try{if(state.offline.includes(c.id)){await offlineRemove(c.id);update(s=>({...s,offline:s.offline.filter(x=>x!==c.id)}));setNotice('Offline copy removed')}else{const imgs=Array.from(ref.current?.querySelectorAll('img')||[]).map(i=>i.src);await offlineDownload(c.id,imgs);update(s=>({...s,offline:[...new Set([...s.offline,c.id])]}));setNotice('Chapter saved for offline reading')}}catch(e){setNotice(String(e))}finally{setBusy(false)}}
+ return <main className={'reader-page '+(focus?'focus-mode':'')}>
+ <div className="reader-toolbar no-print"><Link href="/library/" className="text-link"><ArrowLeft size={17}/> Library</Link><div className="toolbar-actions">
+ <button onClick={toggleBookmark} className={state.bookmarks.includes(c.id)?'selected':''}><Bookmark size={16}/> Save</button>
+ <button onClick={()=>setFocus(!focus)}><Maximize2 size={16}/> {focus?'Exit focus':'Reading mode'}</button>
+ <button onClick={()=>window.print()}><Printer size={16}/> Print</button>
+ <details className="download-menu"><summary><Download size={16}/> Export</summary><div>{['pdf','html','md'].map(ext=><button key={ext} onClick={()=>downloadChapter(c.id,ext).catch(e=>setNotice(String(e)))}>{ext==='md'?'Markdown':ext.toUpperCase()}</button>)}</div></details>
+ </div></div>
+ <div className="reader-layout"><aside className="contents no-print"><span className="eyebrow">On this page</span>{c.headings.map(h=><a key={h.id} href={'#'+h.id} className={h.level>2?'subheading':''}>{h.text}</a>)}
+ <Link href="/appearance/" className="text-link"><Palette size={16}/> Appearance Studio</Link></aside>
+ <article className="reading-paper" ref={ref}><div className="chapter-heading"><span className="eyebrow">{c.subject} · Grade {c.grade} · {c.kind||'Notes'}</span><h1>{c.title}</h1><div className="reader-rule"/></div>
+ {children}
+ <div className="reader-end no-print"><BookOpen size={19}/><span>End of resource</span><button disabled={busy} onClick={saveOffline}><WifiOff size={16}/>{busy?'Downloading…':state.offline.includes(c.id)?'Remove offline copy':'Download offline'}</button></div>
+ {c.archive&&<p className="no-print"><a href={url('/archive/'+encodeURIComponent(c.archive))} className="text-link">Original source file <Download size={15}/></a></p>}
+ </article></div>{notice&&<button className="toast no-print" onClick={()=>setNotice('')}>{notice} · Dismiss</button>}</main>
+}

@@ -1,0 +1,369 @@
+[
+  {
+    "source": "html/data-literacy-one-page-review.html",
+    "id": "data-literacy-one-page-review",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/english-grammar-300-practice.html",
+    "id": "english-grammar-300-practice",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/generative-ai-one-page-review.html",
+    "id": "generative-ai-one-page-review",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-ai-unit-2-data-literacy-notes.html",
+    "id": "grade-9-ai-unit-2-data-literacy-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-ai-unit-4-generative-ai-notes.html",
+    "id": "grade-9-ai-unit-4-generative-ai-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-ai-unit-5-green-skills-notes.html",
+    "id": "grade-9-ai-unit-5-green-skills-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-english-article-writing-notes.html",
+    "id": "grade-9-english-article-writing-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-english-beehive-a-legend-of-the-northland-notes.html",
+    "id": "grade-9-english-beehive-a-legend-of-the-northland-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-english-beehive-my-childhood-notes.html",
+    "id": "grade-9-english-beehive-my-childhood-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-english-beehive-reach-for-the-top-santosh-yadav-notes.html",
+    "id": "grade-9-english-beehive-reach-for-the-top-santosh-yadav-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-english-grammar-notes.html",
+    "id": "grade-9-english-grammar-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-english-kaveri-the-last-leaf-notes.html",
+    "id": "grade-9-english-kaveri-the-last-leaf-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-english-moments-the-last-leaf-notes.html",
+    "id": "grade-9-english-moments-the-last-leaf-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-english-reading-comprehension-notes.html",
+    "id": "grade-9-english-reading-comprehension-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-geography-atmosphere-and-climate-notes.html",
+    "id": "grade-9-geography-atmosphere-and-climate-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-geography-shaping-of-the-earths-surface-notes.html",
+    "id": "grade-9-geography-shaping-of-the-earths-surface-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-history-state-and-society-up-to-1000-ce-notes.html",
+    "id": "grade-9-history-state-and-society-up-to-1000-ce-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-mathematics-consolidated-formula-sheet.html",
+    "id": "grade-9-mathematics-consolidated-formula-sheet",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-maths-ch11-surface-areas-and-volumes-old-curriculum-exam-sheet.html",
+    "id": "grade-9-maths-ch11-surface-areas-and-volumes-old-curriculum-exam-sheet",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-maths-ch5-im-up-and-down-round-and-round-exam-sheet.html",
+    "id": "grade-9-maths-ch5-im-up-and-down-round-and-round-exam-sheet",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-maths-ch6-measuring-space-perimeter-area-exam-sheet.html",
+    "id": "grade-9-maths-ch6-measuring-space-perimeter-area-exam-sheet",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-maths-ch7-the-mathematics-of-maybe-probability-exam-sheet.html",
+    "id": "grade-9-maths-ch7-the-mathematics-of-maybe-probability-exam-sheet",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-maths-ch8-predicting-what-comes-next-sequences-progressions-exam-sheet.html",
+    "id": "grade-9-maths-ch8-predicting-what-comes-next-sequences-progressions-exam-sheet",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-maths-formulas-only.html",
+    "id": "grade-9-maths-formulas-only",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-maths-formulas-with-diagrams.html",
+    "id": "grade-9-maths-formulas-with-diagrams",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-ch5-mixtures-separation-notes.html",
+    "id": "grade-9-science-ch5-mixtures-separation-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-ch5-mixtures-separation-quick-revision.html",
+    "id": "grade-9-science-ch5-mixtures-separation-quick-revision",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-force-and-laws-of-motion-notes.html",
+    "id": "grade-9-science-force-and-laws-of-motion-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-force-and-laws-of-motion-quick-revision.html",
+    "id": "grade-9-science-force-and-laws-of-motion-quick-revision",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-plant-kingdom-notes.html",
+    "id": "grade-9-science-plant-kingdom-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-plant-kingdom-quick-revision.html",
+    "id": "grade-9-science-plant-kingdom-quick-revision",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-reproduction-how-life-continues-notes.html",
+    "id": "grade-9-science-reproduction-how-life-continues-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-reproduction-how-life-continues-quick-revision.html",
+    "id": "grade-9-science-reproduction-how-life-continues-quick-revision",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-simple-machines-notes.html",
+    "id": "grade-9-science-simple-machines-notes",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/grade-9-science-simple-machines-quick-revision.html",
+    "id": "grade-9-science-simple-machines-quick-revision",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/green-skills-one-page-review.html",
+    "id": "green-skills-one-page-review",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "html/reported-speech-flashcards.html",
+    "id": "reported-speech-flashcards",
+    "method": "HTML content import",
+    "review": "Check custom layout and diagrams"
+  },
+  {
+    "source": "pdf/Grade 9 Geography atmosphere and climate GRID.pdf",
+    "id": "grade-9-geography-atmosphere-and-climate-grid",
+    "method": "PDF text extraction",
+    "review": "Original PDF retained for figures and layout"
+  },
+  {
+    "source": "pdf/Grade 9 History State and Society up to 1000 CE GRID.pdf",
+    "id": "grade-9-history-state-and-society-up-to-1000-ce-grid",
+    "method": "PDF text extraction",
+    "review": "Original PDF retained for figures and layout"
+  },
+  {
+    "source": "pdf/Grade 9 geograph Shaping of the earth's surface GRID.pdf",
+    "id": "grade-9-geograph-shaping-of-the-earth-s-surface-grid",
+    "method": "PDF text extraction",
+    "review": "Original PDF retained for figures and layout"
+  },
+  {
+    "source": "pdf/data-literacy-one-page-review.pdf",
+    "id": "data-literacy-one-page-review",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/generative-ai-one-page-review.pdf",
+    "id": "generative-ai-one-page-review",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-ai-unit-2-data-literacy-notes.pdf",
+    "id": "grade-9-ai-unit-2-data-literacy-notes",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-ai-unit-5-green-skills-notes.pdf",
+    "id": "grade-9-ai-unit-5-green-skills-notes",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-mathematics-consolidated-formula-sheet.pdf",
+    "id": "grade-9-mathematics-consolidated-formula-sheet",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-maths-ch11-surface-areas-and-volumes-old-curriculum-exam-sheet.pdf",
+    "id": "grade-9-maths-ch11-surface-areas-and-volumes-old-curriculum-exam-sheet",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-maths-ch5-im-up-and-down-round-and-round-exam-sheet.pdf",
+    "id": "grade-9-maths-ch5-im-up-and-down-round-and-round-exam-sheet",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-maths-ch6-measuring-space-perimeter-area-exam-sheet.pdf",
+    "id": "grade-9-maths-ch6-measuring-space-perimeter-area-exam-sheet",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-maths-ch7-the-mathematics-of-maybe-probability-exam-sheet.pdf",
+    "id": "grade-9-maths-ch7-the-mathematics-of-maybe-probability-exam-sheet",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-maths-ch8-predicting-what-comes-next-sequences-progressions-exam-sheet.pdf",
+    "id": "grade-9-maths-ch8-predicting-what-comes-next-sequences-progressions-exam-sheet",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-maths-formulas-only.pdf",
+    "id": "grade-9-maths-formulas-only",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-maths-formulas-with-diagrams.pdf",
+    "id": "grade-9-maths-formulas-with-diagrams",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-ch5-mixtures-separation-notes.pdf",
+    "id": "grade-9-science-ch5-mixtures-separation-notes",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-ch5-mixtures-separation-quick-revision.pdf",
+    "id": "grade-9-science-ch5-mixtures-separation-quick-revision",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-force-and-laws-of-motion-notes.pdf",
+    "id": "grade-9-science-force-and-laws-of-motion-notes",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-force-and-laws-of-motion-quick-revision.pdf",
+    "id": "grade-9-science-force-and-laws-of-motion-quick-revision",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-plant-kingdom-notes.pdf",
+    "id": "grade-9-science-plant-kingdom-notes",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-plant-kingdom-quick-revision.pdf",
+    "id": "grade-9-science-plant-kingdom-quick-revision",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-reproduction-how-life-continues-notes.pdf",
+    "id": "grade-9-science-reproduction-how-life-continues-notes",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-reproduction-how-life-continues-quick-revision.pdf",
+    "id": "grade-9-science-reproduction-how-life-continues-quick-revision",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-simple-machines-notes.pdf",
+    "id": "grade-9-science-simple-machines-notes",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/grade-9-science-simple-machines-quick-revision.pdf",
+    "id": "grade-9-science-simple-machines-quick-revision",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/green-skills-one-page-review.pdf",
+    "id": "green-skills-one-page-review",
+    "method": "PDF archive matching HTML"
+  },
+  {
+    "source": "pdf/mixtures-mindmap.pdf",
+    "id": "mixtures-mindmap",
+    "method": "PDF text extraction",
+    "review": "Original PDF retained for figures and layout"
+  },
+  {
+    "source": "pdf/sst-consolidated-map-points.pdf",
+    "id": "sst-consolidated-map-points",
+    "method": "PDF text extraction",
+    "review": "Original PDF retained for figures and layout"
+  }
+]

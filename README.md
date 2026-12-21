@@ -1,0 +1,33 @@
+# GRID Study Library
+
+A static study library with a responsive reader, search, themes, exam collections, editorial exports and offline downloads.
+
+## Local development
+
+Use Node.js 22 or later.
+
+```sh
+npm ci
+npx playwright-core install chromium
+npm run dev
+```
+
+For a production build, install Chromium and run `npm run build`. Set `CHROME_PATH` to use an existing Chromium executable. The build writes the static site to `out/`. Serve it with a local HTTP server to exercise offline features.
+
+## Add a chapter
+
+Add a Markdown file under `content/chapters/` with front matter containing `id`, `title`, `grade`, `board`, `subject` and `chapter`. IDs must be unique lowercase slugs. Put images in `public/media/` and refer to them with `__GRID_BASE__/media/file.svg` so repository paths work on GitHub Pages. Optional HTML and SVG are sanitized during the build.
+
+Run `npm run content:check` to validate metadata. The build generates the chapter pages, search index and downloads. Official exam lists live in `content/exams/` and are currently imported through `lib/catalog.ts`. Add new lists to that module.
+
+## Customize
+
+Open Appearance Studio to save personal themes. The homepage editor at `/studio/` exports settings for `content/home.json`. Apply the exported file in the repository and publish the change.
+
+## Publish
+
+Enable GitHub Pages with GitHub Actions as its source. Push to `main` to run the build and deploy workflow. The workflow reads the Pages base path automatically. Roll back by reverting the relevant commit and pushing it.
+
+## Migration
+
+`content/migration-ledger.json` records imported source files. Original files are retained in `public/archive/`. Some PDF only resources use extracted text for reading and retain their original PDF for the original layout. Review inferred metadata and complex diagrams against the source before relying on them for an exam.

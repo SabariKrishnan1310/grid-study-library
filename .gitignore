@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+generated/
+public/search-index.json
+public/downloads/
+*.tsbuildinfo
+next-env.d.ts
