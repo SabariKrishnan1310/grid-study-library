@@ -25,3 +25,13 @@ Write a program that reads a number and prints whether it is even.
 ## Source and scope
 
 Grade IX Python Content Manual (Entrar assignment 46). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Practical recall
+
+- What type does input return?
+- What does range(3) produce?
+- Why can a while loop run forever?
+- What is the output of 7 % 2?
+
+**Check** str; 0, 1, 2; the condition may never become false; 1.

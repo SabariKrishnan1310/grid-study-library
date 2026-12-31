@@ -49,3 +49,78 @@ Read each with int(input()), store in a list and add each value in a for loop. C
 ## Source and scope
 
 Grade 9 Python Content Manual (Entrar assignment 46); supplied annual practical portion. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Practical workshop
+
+### Read and convert input
+
+```python
+name = input("Name: ")
+age = int(input("Age: "))
+print(name, "will be", age + 1, "next year")
+```
+
+With inputs Asha and 14, the last line is `Asha will be 15 next year`. The age conversion is needed because input returns text. An invalid integer raises ValueError.
+
+### Choose a branch
+
+```python
+mark = int(input("Mark: "))
+if mark < 0 or mark > 100:
+    print("Invalid mark")
+elif mark >= 80:
+    print("Distinction")
+elif mark >= 40:
+    print("Pass")
+else:
+    print("Try again")
+```
+
+Trace 39, 40, 80 and 101. Conditions are checked in order and only the first matching branch runs. The thresholds are practice examples.
+
+### Count with a loop
+
+```python
+total = 0
+for n in range(1, 6):
+    total = total + n
+print(total)
+```
+
+The output is 15. The stop value 6 is excluded. The accumulator changes from 0 to 1, 3, 6, 10 and 15.
+
+### Repeat while a condition holds
+
+```python
+count = 3
+while count > 0:
+    print(count)
+    count = count - 1
+```
+
+This prints 3, 2 and 1 on separate lines. Without the update, the condition remains true and the loop does not terminate.
+
+### Process a list
+
+```python
+scores = [12, 18, 15]
+total = 0
+for score in scores:
+    total += score
+print(total / len(scores))
+```
+
+The output is 15.0. The list contains three values. Check that a list is nonempty before dividing by its length.
+
+## Debugging checklist
+
+Read the error line and check indentation, brackets, data types and loop updates. Use a normal input, a boundary input and an invalid input where the program accepts user input. These examples assume valid integer text where conversion is used.
+
+## Practice without running
+
+Predict `7 // 2`, `7 % 2` and `len([2, 4, 6])`. Explain why `range(3)` visits 0, 1 and 2.
+
+**Check** 3, 1 and 3. The stop bound is excluded.
+
+![Control flow for the practice mark classifier](__GRID_BASE__/media/grid-guide-python-flow.svg)

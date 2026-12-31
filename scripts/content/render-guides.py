@@ -271,3 +271,15 @@ for x,title,sub in [(15,"Bryophytes","No vascular tissue"),(170,"Pteridophytes",
     text(x+72, 172, sub, 13, INK, "middle")
 text(320, 255, "Compare traits. These groups are not a direct ancestor sequence.", 15, TEAL, "middle")
 save("classification", "Plant groups compared by vascular tissue and seed characteristics")
+
+text(28, 32, "Python · trace the mark classifier", 19)
+for x,y,title,sub in [(25,100,"Read mark","Convert to int"),(230,65,"Check range","0 to 100"),(435,65,"Invalid","Outside range"),(230,175,"Check score","80 / 40 thresholds"),(435,175,"Result","Print category")]:
+    rect(x,y,180,70)
+    text(x+90,y+29,title,17,BLUE,"middle")
+    text(x+90,y+52,sub,13,INK,"middle")
+line(205,135,230,100,TEAL,3)
+line(410,100,435,100,TEAL,3)
+line(320,135,320,175,TEAL,3)
+line(410,210,435,210,TEAL,3)
+text(320,285,"Check validity first, then choose a category.",17,TEAL,"middle")
+save("python-flow", "Read a mark, check validity and choose the first matching category")

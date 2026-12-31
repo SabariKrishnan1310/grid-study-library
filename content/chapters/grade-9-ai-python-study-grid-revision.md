@@ -46,3 +46,13 @@ Write a program that reads a number and prints whether it is even.
 ## Source and scope
 
 Grade IX Python Content Manual (Entrar assignment 46). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Practical revision
+
+- `input()` returns str. Convert numeric text with int or float.
+- Use `==` to compare and `=` to assign.
+- The first true if/elif branch runs.
+- `range(1, 6)` visits 1 through 5.
+- Update the condition variable in a while loop.
+- List indices start at zero. Check length before dividing by it.
