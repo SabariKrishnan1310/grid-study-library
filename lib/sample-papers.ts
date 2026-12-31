@@ -9,10 +9,98 @@ export type SamplePaper = {
 };
 
 const ids = (numbers: number[]) => numbers.map((n) => "grid-practice-" + n);
+const extra = (numbers: number[]) => numbers.map((n) => "grid-extra-" + n);
+const written = (numbers: number[]) => numbers.map((n) => "grid-written-" + n);
 
-// Original practice sets drawn from the GRID bank. Each response is worth
-// one mark. IDs are explicit so the same paper is reproducible on every visit.
+// Original practice sets drawn from the GRID bank. Objective items carry one
+// mark and written items carry one mark per self-check criterion.
+// Explicit IDs keep each paper reproducible on every visit.
 export const samplePapers: SamplePaper[] = [
+  {
+    id: "preparatory-science",
+    title: "Preparatory · Science practice",
+    minutes: 25,
+    instructions:
+      "Answer all questions. Section A carries one mark per question. In Section B show your reasoning and use the criteria after submission to mark your work.",
+    sections: [
+      {
+        title: "Section A · Multiple choice",
+        questionIds: extra([1, 2, 3, 4, 5, 6, 7, 8]),
+      },
+      {
+        title: "Section B · Written responses",
+        questionIds: written([4, 5, 6, 7, 8, 9, 10]),
+      },
+    ],
+  },
+  {
+    id: "annual-advanced-mathematics",
+    title: "Annual · Advanced Mathematics practice",
+    minutes: 25,
+    instructions:
+      "Show working in Section B. Check domains and explain your reasoning. This is an original practice paper.",
+    sections: [
+      {
+        title: "Section A · Multiple choice",
+        questionIds: extra([11, 12, 13, 14, 15]),
+      },
+      {
+        title: "Section B · Written responses",
+        questionIds: written([12, 13, 14, 15]),
+      },
+    ],
+  },
+  {
+    id: "annual-english",
+    title: "Annual · English practice",
+    minutes: 25,
+    instructions:
+      "Choose the best option in Section A. Write complete responses in Section B and compare them with the marking criteria after submission.",
+    sections: [
+      {
+        title: "Section A · Multiple choice",
+        questionIds: extra([24, 25, 26, 27]),
+      },
+      {
+        title: "Section B · Written responses",
+        questionIds: written([1, 2, 3, 24, 25, 26, 27]),
+      },
+    ],
+  },
+  {
+    id: "annual-ai",
+    title: "Annual · AI theory and Python practice",
+    minutes: 20,
+    instructions:
+      "Answer all questions. Trace the Python expressions and explain your answers in Section B.",
+    sections: [
+      {
+        title: "Section A · Multiple choice",
+        questionIds: extra([28, 29, 30, 31]),
+      },
+      {
+        title: "Section B · Written responses",
+        questionIds: written([28, 29, 30]),
+      },
+    ],
+  },
+  {
+    id: "annual-social-science",
+    title: "Annual · Social Science practice",
+    minutes: 25,
+    instructions:
+      "Answer each question. Support explanations with relevant concepts and use the criteria to self-mark Section B.",
+    sections: [
+      {
+        title: "Section A · Multiple choice",
+        questionIds: extra([18, 19, 20, 21, 22, 23]),
+      },
+      {
+        title: "Section B · Written responses",
+        questionIds: written([19, 20, 21, 22, 23]),
+      },
+    ],
+  },
   {
     id: "science-foundations",
     title: "Science · Foundations practice",
@@ -62,6 +150,19 @@ export const samplePapers: SamplePaper[] = [
     ],
   },
 ];
+
+export function questionMarks(question: (typeof questions)[number]) {
+  return question.type === "Written response"
+    ? question.criteria?.length || 1
+    : 1;
+}
+
+export function paperMarks(paper: SamplePaper) {
+  return paperQuestions(paper).reduce(
+    (sum, question) => sum + questionMarks(question),
+    0,
+  );
+}
 
 export function paperQuestions(paper: SamplePaper) {
   const byId = new Map(questions.map((q) => [q.id, q]));

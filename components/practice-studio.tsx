@@ -1,10 +1,18 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import Link from "next/link";
 import { questions, type PracticeQuestion } from "../lib/practice-data";
 import "./practice.css";
-import { samplePapers, paperQuestions } from "../lib/sample-papers";
+import {
+  samplePapers,
+  paperQuestions,
+  questionMarks,
+  paperMarks,
+} from "../lib/sample-papers";
 import { examSchedules } from "../lib/exam-portions";
+import { paperDocument } from "../lib/paper-export";
+import { saveFile } from "./actions";
 type Attempt = { id: string; correct: boolean; at: number };
 type Review = { due: number; interval: number };
 const DAY = 86400000;
@@ -24,6 +32,9 @@ export function PracticeStudio({
   const [exam, setExam] = useState("All");
   const [questionType, setQuestionType] = useState("All");
   const [assessed, setAssessed] = useState(false);
+  const [selfMarks, setSelfMarks] = useState<Record<string, number[]>>({});
+  const [markedWritten, setMarkedWritten] = useState<string[]>([]);
+  const [printAnswers, setPrintAnswers] = useState(false);
   const [mistakeIds, setMistakeIds] = useState<string[] | null>(null);
   const selectedPaper = samplePapers.find((p) => p.id === preset);
   const [difficulty, setDifficulty] = useState("All");
@@ -187,12 +198,14 @@ export function PracticeStudio({
         setAttempts((a) =>
           [
             ...a,
-            ...snapshot.list.map((q) => ({
-              id: q.id,
-              correct:
-                normal(snapshot.answers[q.id] || "") === normal(q.answer),
-              at: t,
-            })),
+            ...snapshot.list
+              .filter((q) => q.type !== "Written response")
+              .map((q) => ({
+                id: q.id,
+                correct:
+                  normal(snapshot.answers[q.id] || "") === normal(q.answer),
+                at: t,
+              })),
           ].slice(-2000),
         );
         setFinished(true);
@@ -206,8 +219,10 @@ export function PracticeStudio({
   const base = questions.filter(
     (q) =>
       (mode !== "grammar" || q.grammar) &&
-      (mode !== "papers" || q.type !== "Written response") &&
-      (mode !== "practice" || !examIds || examIds.includes(q.chapter)),
+      (mode !== "papers" || !!selectedPaper || q.type !== "Written response") &&
+      (!["practice", "flashcards"].includes(mode) ||
+        !examIds ||
+        examIds.includes(q.chapter)),
   );
   const subjects = [...new Set(base.map((q) => q.subject))].sort();
   const topics = [
@@ -240,6 +255,8 @@ export function PracticeStudio({
   const q = list[index];
   const reset = () => {
     setAssessed(false);
+    setSelfMarks({});
+    setMarkedWritten([]);
     setIndex(0);
     setAnswer("");
     setSubmitted(false);
@@ -279,7 +296,9 @@ export function PracticeStudio({
   };
   const finish = () => {
     if (finished) return;
-    list.forEach((item) => record(item, answers[item.id] || ""));
+    list
+      .filter((item) => item.type !== "Written response")
+      .forEach((item) => record(item, answers[item.id] || ""));
     setFinished(true);
   };
   const title = {
@@ -288,9 +307,18 @@ export function PracticeStudio({
     flashcards: "Flashcards",
     grammar: "Grammar Studio",
   }[mode];
-  const score = list.filter(
-    (item) => normal(answers[item.id] || "") === normal(item.answer),
-  ).length;
+  const score = list.reduce(
+    (total, item) =>
+      total +
+      (item.type === "Written response"
+        ? selfMarks[item.id]?.length || 0
+        : Number(normal(answers[item.id] || "") === normal(item.answer))),
+    0,
+  );
+  const totalMarks = list.reduce(
+    (total, item) => total + questionMarks(item),
+    0,
+  );
   return (
     <main className="practice-page page">
       <div className="page-title">
@@ -361,7 +389,7 @@ export function PracticeStudio({
           </div>
         )}
         <div className="practice-controls">
-          {mode === "practice" && (
+          {(mode === "practice" || mode === "flashcards") && (
             <label>
               Examination
               <select
@@ -556,15 +584,22 @@ export function PracticeStudio({
                 <ul>
                   {selectedPaper.sections.map((section) => (
                     <li key={section.title}>
-                      {section.title} · {section.questionIds.length} marks
+                      {section.title} ·{" "}
+                      {list
+                        .filter((item) => section.questionIds.includes(item.id))
+                        .reduce(
+                          (sum, item) => sum + questionMarks(item),
+                          0,
+                        )}{" "}
+                      marks
                     </li>
                   ))}
                 </ul>
               </>
             )}
             <p>
-              {list.length} available questions · {minutes} minutes · 1 mark
-              each
+              {list.length} questions · {minutes} minutes ·{" "}
+              {selectedPaper ? paperMarks(selectedPaper) : totalMarks} marks
             </p>
             <button
               className="primary"
@@ -584,23 +619,106 @@ export function PracticeStudio({
             >
               Start paper
             </button>
+            {selectedPaper && (
+              <div className="practice-controls">
+                <label>
+                  <input
+                    type="checkbox"
+                    checked={printAnswers}
+                    onChange={(event) => setPrintAnswers(event.target.checked)}
+                  />
+                  Include answer key
+                </label>
+                <button onClick={() => window.print()}>
+                  Print paper / Save PDF
+                </button>
+                {(["html", "md"] as const).map((format) => (
+                  <button
+                    key={format}
+                    onClick={() => {
+                      const body = paperDocument(
+                        selectedPaper,
+                        printAnswers,
+                        format,
+                      );
+                      saveFile(
+                        new Blob([body], {
+                          type:
+                            format === "html" ? "text/html" : "text/markdown",
+                        }),
+                        selectedPaper.id + "." + format,
+                      );
+                    }}
+                  >
+                    Download {format === "md" ? "Markdown" : "HTML"}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
         )}
         {mode === "papers" && finished ? (
           <div className="practice-intro">
             <h2>
-              Result · {score}/{list.length}
+              Result · {score}/{totalMarks} marks
             </h2>
             {list.map((item) => (
-              <p key={item.id}>
+              <section className="practice-feedback" key={item.id}>
                 <strong>{item.prompt}</strong>
-                <br />
-                Your answer — {answers[item.id] || "Unanswered"}
-                <br />
-                Answer — {item.answer}
-                <br />
-                {item.explanation}
-              </p>
+                <p>Your answer — {answers[item.id] || "Unanswered"}</p>
+                <p>Answer — {item.answer}</p>
+                <p>{item.explanation}</p>
+                {item.type === "Written response" && (
+                  <div>
+                    <strong>Self-marking · {questionMarks(item)} marks</strong>
+                    {item.criteria?.map((criterion, index) => (
+                      <label className="written-criterion" key={criterion}>
+                        <input
+                          type="checkbox"
+                          disabled={
+                            !answers[item.id]?.trim() ||
+                            markedWritten.includes(item.id)
+                          }
+                          checked={(selfMarks[item.id] || []).includes(index)}
+                          onChange={(event) =>
+                            setSelfMarks((marks) => ({
+                              ...marks,
+                              [item.id]: event.target.checked
+                                ? [...(marks[item.id] || []), index]
+                                : (marks[item.id] || []).filter(
+                                    (n) => n !== index,
+                                  ),
+                            }))
+                          }
+                        />
+                        {criterion}
+                      </label>
+                    ))}
+                    <button
+                      disabled={markedWritten.includes(item.id)}
+                      onClick={() => {
+                        setAttempts((attempts) =>
+                          [
+                            ...attempts,
+                            {
+                              id: item.id,
+                              correct:
+                                (selfMarks[item.id]?.length || 0) ===
+                                questionMarks(item),
+                              at: Date.now(),
+                            },
+                          ].slice(-2000),
+                        );
+                        setMarkedWritten((ids) => [...ids, item.id]);
+                      }}
+                    >
+                      {markedWritten.includes(item.id)
+                        ? "Assessment saved"
+                        : "Save self-assessment"}
+                    </button>
+                  </div>
+                )}
+              </section>
             ))}
             <button onClick={reset}>New paper</button>
           </div>
@@ -690,10 +808,14 @@ export function PracticeStudio({
                   <textarea
                     aria-label="Your written response"
                     placeholder="Write your response before revealing the model."
-                    value={answer}
-                    disabled={submitted}
+                    value={mode === "papers" ? answers[q.id] || "" : answer}
+                    disabled={mode !== "papers" && submitted}
                     rows={5}
-                    onChange={(e) => setAnswer(e.target.value)}
+                    onChange={(e) =>
+                      mode === "papers"
+                        ? setAnswers((a) => ({ ...a, [q.id]: e.target.value }))
+                        : setAnswer(e.target.value)
+                    }
                   />
                 ) : (
                   <input
@@ -849,6 +971,70 @@ export function PracticeStudio({
         Original GRID practice material · {base.length} questions available.
         Progress is saved on this device.
       </p>
+      {ready &&
+        mode === "papers" &&
+        selectedPaper &&
+        !started &&
+        createPortal(
+          <div className="paper-print">
+            <p>GRID · Practice paper</p>
+            <h1>{selectedPaper.title}</h1>
+            <p>
+              {selectedPaper.minutes} minutes · {paperMarks(selectedPaper)}{" "}
+              marks
+            </p>
+            <p>{selectedPaper.instructions}</p>
+            {selectedPaper.sections.map((section) => (
+              <section key={section.title}>
+                <h2>{section.title}</h2>
+                {section.questionIds.map((id) => {
+                  const item = questions.find(
+                    (question) => question.id === id,
+                  )!;
+                  return (
+                    <div className="paper-print-question" key={id}>
+                      <p>
+                        <strong>{item.prompt}</strong> · {questionMarks(item)}{" "}
+                        {questionMarks(item) === 1 ? "mark" : "marks"}
+                      </p>
+                      {!!item.options.length && (
+                        <ol type="A">
+                          {item.options.map((option) => (
+                            <li key={option}>{option}</li>
+                          ))}
+                        </ol>
+                      )}
+                      {item.type === "Written response" && (
+                        <div className="paper-answer-space" />
+                      )}
+                    </div>
+                  );
+                })}
+              </section>
+            ))}
+            {printAnswers && (
+              <section className="paper-print-key">
+                <h2>Answer key and self-check criteria</h2>
+                {paperQuestions(selectedPaper).map((item) => (
+                  <div className="paper-print-question" key={item.id}>
+                    <p>
+                      <strong>{item.prompt}</strong>
+                    </p>
+                    <p>{item.answer}</p>
+                    {item.criteria && (
+                      <ul>
+                        {item.criteria.map((criterion) => (
+                          <li key={criterion}>{criterion}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                ))}
+              </section>
+            )}
+          </div>,
+          document.body,
+        )}
     </main>
   );
 }

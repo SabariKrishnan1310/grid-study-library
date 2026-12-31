@@ -92,6 +92,16 @@
 .practice-feedback ul {
   padding-inline-start: 1.4rem;
 }
+.written-criterion {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-block: 8px;
+}
+.practice-intro .practice-feedback p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
 .practice-note {
   color: var(--muted);
   margin-top: 16px;
@@ -117,4 +127,48 @@
 .practice-page button[aria-pressed="true"] {
   border-color: var(--accent);
   color: var(--accent);
+}
+
+.paper-print {
+  display: none;
+}
+@media print {
+  body:has(> .paper-print) > :not(.paper-print) {
+    display: none !important;
+  }
+  .paper-print {
+    display: block !important;
+    color: #171614;
+    background: white;
+    font:
+      10.5pt/1.45 Arial,
+      sans-serif;
+    counter-reset: question;
+  }
+  .paper-print h1,
+  .paper-print h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    break-after: avoid;
+    border-bottom: 1px solid #777;
+    padding-bottom: 4pt;
+  }
+  .paper-print-question {
+    break-inside: avoid;
+    margin-block: 10pt;
+  }
+  .paper-print-question ol {
+    padding-left: 22pt;
+  }
+  .paper-answer-space {
+    height: 55pt;
+    background: repeating-linear-gradient(
+      to bottom,
+      transparent 0 13pt,
+      #bbb 13pt 13.5pt
+    );
+    print-color-adjust: exact;
+  }
+  .paper-print-key {
+    break-before: page;
+  }
 }
