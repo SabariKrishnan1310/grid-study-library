@@ -10,6 +10,7 @@ import {
   Maximize2,
   Palette,
   WifiOff,
+  Columns3,
 } from "lucide-react";
 import { useGrid } from "./shell";
 import { downloadChapter, offlineDownload, offlineRemove } from "./actions";
@@ -130,6 +131,7 @@ export function Reader({
             <Bookmark size={16} />{" "}
             {state.bookmarks.includes(c.id) ? "Saved" : "Save"}
           </button>
+          <Link className="reader-board-link" href={"/board/?chapter=" + encodeURIComponent(c.id)}><Columns3 size={16}/> Study board</Link>
           <button
             disabled={!ready}
             onClick={() => setFocus(!focus)}

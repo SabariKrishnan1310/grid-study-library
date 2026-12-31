@@ -7,7 +7,7 @@ import {
 import { homeMetadata } from "../lib/metadata";
 export const metadata = homeMetadata;
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, BookOpen, Layers } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, Layers, Columns3, GraduationCap } from "lucide-react";
 import { Reveal } from "../components/reveal";
 import { Horizon } from "../components/horizon";
 import { HomeSearch } from "../components/widgets";
@@ -51,6 +51,11 @@ export default function Home() {
             SCROLL ↓
           </a>
         </div>
+      </section>
+      <section className="home-study-paths" aria-label="Study tools">
+        <Link href="/board/"><Columns3 size={22}/><span><strong>Personal study board</strong><small>Plan, move and track your chapters</small></span><ArrowUpRight size={18}/></Link>
+        <Link href="/practice/"><GraduationCap size={22}/><span><strong>Question bank</strong><small>Practise by subject and topic</small></span><ArrowUpRight size={18}/></Link>
+        <Link href="/library/"><BookOpen size={22}/><span><strong>Study library</strong><small>Find notes and revision editions</small></span><ArrowUpRight size={18}/></Link>
       </section>
       <div className="home-resume">
         <ResumeStrip chapters={summary} />

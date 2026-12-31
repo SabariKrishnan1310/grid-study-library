@@ -4,6 +4,7 @@ import matter from "gray-matter";
 import { marked } from "marked";
 import sanitize from "sanitize-html";
 import { protectMath } from "./math.mjs";
+import { scienceReading, scienceMarkdown } from "./science-diagrams.mjs";
 import { decodeHTML } from "entities";
 import { normalizeImportedMarkdown } from "./markdown.mjs";
 const pdfPageSizes = JSON.parse(
@@ -239,6 +240,7 @@ for (const file of fs
     /<summary([^>]*)>\s*Show answer\s*<\/summary>/gi,
     '<summary$1><span class="answer-closed">Show answer</span><span class="answer-open">Hide answer</span></summary>',
   );
+  html = sizeLocalImages(scienceReading(html, m, base));
   let headings = [];
   let n = 0;
   html = html.replace(
@@ -286,8 +288,8 @@ for (const file of fs
     text,
     headings,
     assets,
-    markdown: content,
-    source: fs.readFileSync(path.join(dir, file), "utf8"),
+    markdown: scienceMarkdown(content, m, base),
+    source: fs.readFileSync(path.join(dir, file), "utf8").replace(content, () => scienceMarkdown(content, m, base)),
   });
 }
 fs.mkdirSync("generated", { recursive: true });

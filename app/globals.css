@@ -2404,7 +2404,6 @@ a[data-study-link]:focus-visible {
 .study-feedback {
   padding: 12px 16px;
   border: 1px solid var(--line);
-  border-inline-start: 3px solid var(--accent);
   border-radius: 8px;
   background: var(--surface2);
   overflow-wrap: anywhere;
@@ -2665,3 +2664,41 @@ a[data-study-link]:focus-visible {
 @media print {
   .area-explorer { display: none !important; }
 }
+
+/* Study navigation and reading surfaces */
+.topinner { gap:clamp(12px,2vw,30px); }
+.nav { gap:3px; }
+.nav a { padding:9px 10px; white-space:nowrap; }
+.nav a.active { box-shadow:inset 0 -2px var(--accent); }
+.home-study-paths { max-width:1380px; margin:20px auto 0; padding:0 clamp(20px,5vw,72px); display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.home-study-paths a { display:flex; align-items:center; gap:13px; padding:17px 19px; border:1px solid var(--line); border-radius:14px; background:var(--surface); }
+.home-study-paths a:hover { border-color:var(--accent); background:var(--surface2); }
+.home-study-paths a > svg:first-child { color:var(--accent); flex:none; }
+.home-study-paths a > svg:last-child { margin-left:auto; color:var(--muted); flex:none; }
+.home-study-paths strong,.home-study-paths small { display:block; }
+.home-study-paths small { color:var(--muted); font-size:.85rem; margin-top:2px; }
+.library-page .page-title,.exams-page .page-title { padding:clamp(20px,3.5vw,42px); border:1px solid var(--line); border-radius:18px; background:linear-gradient(120deg,var(--surface),var(--surface2)); }
+.library-page .page-title h1 { font-size:clamp(2.3rem,5vw,4.5rem); line-height:1.06; letter-spacing:-.045em; }
+.library-page .page-title p { max-width:65ch; color:var(--muted); }
+.library-page .chapter-group { border:1px solid var(--line); border-radius:15px; background:var(--surface); }
+.library-page .variant-row { border-color:var(--line); }
+.reader-board-link { display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); border-radius:7px; padding:9px 12px; background:var(--surface); }
+.reader-board-link:hover { border-color:var(--accent); }
+.science-visuals { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); gap:14px; margin:22px 0 30px; }
+.chapter-content .sourced-science-figure { margin:0; padding:12px; background:#fff; color:#17233b; border:1px solid #d2dceb; border-radius:12px; break-inside:avoid; }
+.chapter-content .sourced-science-figure img { display:block; width:100%; height:auto; max-height:460px; object-fit:contain; margin:auto; }
+.sourced-science-figure figcaption { padding:9px 3px 0; font:inherit; font-size:.8rem; line-height:1.45; }
+.sourced-science-figure figcaption span,.sourced-science-figure figcaption strong { display:block; }
+.sourced-science-figure figcaption a { text-decoration:underline; text-underline-offset:2px; color:#245caa; }
+@media(max-width:1200px){
+ .menu-button { display:inline-flex; }
+ .nav { display:none; position:absolute; top:100%; left:0; right:0; background:var(--bg); padding:12px clamp(20px,5vw,70px); border-bottom:1px solid var(--line); flex-wrap:wrap; }
+ .nav.open { display:flex; }
+}
+@media(max-width:700px){
+ .nav { flex-direction:column; align-items:stretch; }
+ .home-study-paths { grid-template-columns:1fr; margin-top:12px; }
+ .home-study-paths a { padding:13px 15px; }
+ .reader-board-link { padding:7px; }
+}
+@media print { .science-visuals { display:block; } .sourced-science-figure { max-width:100%; } }

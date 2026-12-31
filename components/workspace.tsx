@@ -155,6 +155,7 @@ export function Workspace({ chapters }: { chapters: Chapter[] }) {
           that matters.
         </p>
       </div>
+      <Link className="board-workspace-link" href="/board/">Open your personal study board →</Link>
       <div className="study-panel-grid">
         <section className="study-panel">
           <Target size={22} />

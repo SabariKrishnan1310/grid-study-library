@@ -22,6 +22,7 @@ import {
   Layers,
   GraduationCap,
   LayoutDashboard,
+  Columns3,
 } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { presets } from "../lib/themes";
@@ -88,6 +89,7 @@ const nav = [
   ["Library", "/library/", Library],
   ["Practice", "/practice/", GraduationCap],
   ["Workspace", "/workspace/", LayoutDashboard],
+  ["Study board", "/board/", Columns3],
   ["Exam lists", "/exams/", Layers],
   ["Appearance", "/appearance/", Palette],
 ];
