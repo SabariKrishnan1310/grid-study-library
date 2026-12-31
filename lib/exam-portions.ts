@@ -468,6 +468,17 @@ const guided: [string, string[]][] = [
   ["reproduction", ["reproduction: how life continues"]],
   ["classification", ["patterns in life: diversity and classification"]],
 ];
+const reviewedSocial: [string, RegExp, string[]][] = [
+  ["history-early", /history/i, ["early humans"]],
+  ["history-state", /history/i, ["state and society"]],
+  ["geography-surface", /geography/i, ["shaping of earths surface", "shaping of the earths surface"]],
+  ["geography-climate", /geography/i, ["atmosphere and climate"]],
+  ["geography-life", /geography/i, ["life on earth"]],
+  ["civics-democracy", /civics/i, ["democracy"]],
+  ["civics-elections", /civics/i, ["electoral politics", "elections"]],
+  ["economics-choice", /economics/i, ["building blocks in economics"]],
+  ["price-puzzle", /economics/i, ["price puzzle"]],
+];
 const normalTopic = (s: string) =>
   s
     .toLowerCase()
@@ -522,6 +533,12 @@ for (const schedule of examSchedules) {
             return (" " + text + " ").includes(" " + normalized + " ");
           }))
             links.add("grade-9-" + slug + "-guided-academic");
+        }
+        for (const [slug, subject, aliases] of reviewedSocial) {
+          if (subject.test(portion.subject) && aliases.some((alias) =>
+            (" " + text + " ").includes(" " + normalTopic(alias) + " "),
+          ))
+            links.add("grade-9-" + slug + "-reviewed-grid-academic");
         }
         const matches = related
           .flatMap(([slug, aliases]) =>

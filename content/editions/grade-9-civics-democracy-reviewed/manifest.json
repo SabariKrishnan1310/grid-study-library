@@ -1,0 +1,25 @@
+{
+  "id": "grade-9-civics-democracy-reviewed",
+  "title": "Democracy",
+  "subject": "Civics",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 6,
+  "exams": [
+    "grade-9-preparatory-2027",
+    "grade-9-annual-2027"
+  ],
+  "sources": [
+    {
+      "reference": "Entrar assignment 199 · school handout",
+      "edition": "Grade 9 school handout",
+      "scope": "Chapter study and examination terminology"
+    },
+    {
+      "reference": "NCERT Understanding Society: India and Beyond, Grade 9, Part I, Chapter 6",
+      "edition": "2026–27 textbook, mirrored copy",
+      "url": "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf",
+      "scope": "Textbook chapter and exercises; compared with school handout"
+    }
+  ]
+}

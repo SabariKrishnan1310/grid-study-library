@@ -1,0 +1,24 @@
+{
+  "id": "grade-9-price-puzzle-reviewed",
+  "title": "The Price Puzzle: What Drives the Market",
+  "subject": "Economics",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 9,
+  "exams": [
+    "grade-9-annual-2027"
+  ],
+  "sources": [
+    {
+      "reference": "Entrar assignment 052 · The Price Puzzle: What Drives the Market",
+      "edition": "School handout, Grade 9",
+      "scope": "Demand, supply, market equilibrium, dynamic pricing and government intervention"
+    },
+    {
+      "reference": "NCERT Understanding Society: India and Beyond, Grade 9, Part I, Chapter 9",
+      "edition": "2026–27 textbook, mirrored copy",
+      "url": "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-9.pdf",
+      "scope": "Textbook chapter and exercises; compared with school handout"
+    }
+  ]
+}

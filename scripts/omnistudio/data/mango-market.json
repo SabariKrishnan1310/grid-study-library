@@ -1,0 +1,14 @@
+{
+  "id": "grid-guide-mango-market",
+  "title": "Mango market · quantities at each price",
+  "description": "At prices 40, 100 and 150 rupees, quantity demanded is 38, 12 and 8 kilograms and quantity supplied is 6, 12 and 43 kilograms. The curves meet at 12 kilograms and 100 rupees.",
+  "xLabel": "Quantity (kg)",
+  "yLabel": "Price (₹)",
+  "xMax": 50,
+  "yMax": 150,
+  "series": [
+    {"label": "Demand", "points": [[38,40],[12,100],[8,150]]},
+    {"label": "Supply", "points": [[6,40],[12,100],[43,150]]}
+  ],
+  "source": "Entrar assignment 052 · Price Puzzle handout, equilibrium data table"
+}

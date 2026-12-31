@@ -1,0 +1,22 @@
+{
+  "id": "grade-9-history-early-reviewed",
+  "title": "Early Humans and Beginning of Civilisation",
+  "subject": "History",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 4,
+  "exams": ["grade-9-preparatory-2027", "grade-9-annual-2027"],
+  "sources": [
+    {
+      "reference": "NCERT Understanding Society: India and Beyond, Grade 9, Part I, Chapter 4",
+      "edition": "2026–27 textbook, mirrored copy",
+      "url": "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf",
+      "scope": "Early human evidence, Stone Age communities and comparative Bronze Age civilisations"
+    },
+    {
+      "reference": "Entrar assignment 163 · Chapter 4 Early Humans and Beginning of Civilisation",
+      "edition": "Grade 9 school question handout",
+      "scope": "Case-study practice"
+    }
+  ]
+}

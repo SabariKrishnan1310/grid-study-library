@@ -1,0 +1,73 @@
+---
+id: "grade-9-history-early-reviewed-grid-academic"
+title: "Early Humans and Beginning of Civilisation"
+subject: "History"
+grade: 9
+board: "CBSE"
+chapter: 4
+kind: "Notes"
+---
+## Before and after writing
+
+Early human history is reconstructed from material remains such as tools, bones, structures and the contexts in which they are found. Writing adds records but does not make archaeology unnecessary. The Harappan script remains undeciphered, so its inscriptions cannot yet be read as ordinary historical texts.
+
+## Why study early humans
+
+The study connects biological change, learned behaviour, environment and technology. Archaeologists compare objects and sites. Fossils provide evidence about past organisms. The interpretation of a site depends on dating, context and comparison with other evidence.
+
+## Palaeolithic hunter–gatherers
+
+The Palaeolithic is associated with early stone tools and hunting and gathering. Communities moved in response to resources and seasons. Tool forms changed over long periods. Sites and rock shelters preserve traces of activities, although surviving remains show only part of daily life.
+
+## Mesolithic communities
+
+The Mesolithic is associated in many regions with small stone tools called microliths. Hunting, gathering and fishing continued. Some communities used sites repeatedly or lived more seasonally in one place. Changes did not occur at the same time everywhere.
+
+## The Neolithic transition
+
+Cultivation and domestication changed food production. People could build more permanent settlements, store produce and develop new crafts. Farming did not immediately replace all foraging. The transition occurred differently across regions and over long periods.
+
+## Neolithic sites in the subcontinent
+
+Mehrgarh in present-day Pakistan provides evidence of early farming and settlement. Burzahom in Kashmir is known for pit dwellings. Southern sites show different combinations of herding, cultivation and craft. Compare the environment and archaeological evidence at each site.
+
+## Sindhu–Sarasvatī civilisation
+
+The mature Harappan civilisation developed urban settlements, specialised crafts, long-distance exchange and systems of weights and measures. Sites such as Harappa and Mohenjo-daro show planned streets and water-management structures. The script on seals is not yet deciphered. Earlier and later settlements show regional variation and change.
+
+## Mesopotamia
+
+The Tigris and Euphrates supported farming and urban life in West Asia. Irrigation helped cultivate dry areas. Cities developed specialised work and administration. Cuneiform writing records activities including accounting. Archaeological evidence supports exchange between Mesopotamia and the Harappan region.
+
+## Egypt
+
+The Nile supported farming and settlement. Flooding and irrigation influenced agriculture. Egyptian rulers organised large building projects, and hieroglyphic writing recorded aspects of administration and religious life. Evidence does not establish extensive direct contact with the Harappans.
+
+## Early China
+
+The Huang He basin supported early settlements and farming. Bronze working, organised states and early writing became important features. Compare river environments without assuming every civilisation followed the same path or had direct contact with every other one.
+
+## Worked application
+
+A site contains stone tools, animal bones with cut marks and traces of fire. These finds can support an inference about food preparation. Dating and the context of each find are needed before assigning the site to a specific period. The absence of writing does not establish an exact date.
+
+## Visual model
+
+![Broad changes from foraging to food production and urban life, with regional variation.](__GRID_BASE__/media/grid-social-early.svg)
+
+## Glossary
+
+- **Archaeology** · Study of the past through material remains.
+- **Civilisation** · A complex society often associated with urban life and specialised work.
+- **Domestication** · Human-directed change in populations of plants or animals over generations.
+- **Irrigation** · Providing water to crops through human-managed means.
+- **Microlith** · A small stone tool or tool component.
+- **Neolithic** · A period associated with food production and new settlement patterns.
+- **Palaeolithic** · The earlier Stone Age, associated with early stone-tool traditions.
+- **Surplus** · Output remaining after immediate needs have been met.
+
+
+## Source references
+
+- [NCERT Understanding Society: India and Beyond, Grade 9, Part I, Chapter 4](https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf)
+- Entrar assignment 163 · Chapter 4 Early Humans and Beginning of Civilisation

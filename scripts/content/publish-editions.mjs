@@ -49,7 +49,13 @@ for (const dir of dirs.filter((d) => d.isDirectory())) {
       .map(([k, v]) => k + ": " + JSON.stringify(v))
       .join("\n");
     const refs = m.sources
-      .map((s) => "- " + String(s.reference || "").replace(/[\r\n]/g, " "))
+      .map((s) => {
+        const reference = String(s.reference || "").replace(/[\r\n]/g, " ");
+        if (!s.url) return "- " + reference;
+        const url = new URL(s.url);
+        if (url.protocol !== "https:") throw Error("Source URL must use HTTPS");
+        return "- [" + reference.replace(/[\[\]]/g, "") + "](" + url.href.replace(/\)/g, "%29") + ")";
+      })
       .join("\n");
     output.push({
       path: join(destination, id + ".md"),

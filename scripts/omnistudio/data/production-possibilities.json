@@ -1,0 +1,11 @@
+{
+  "id": "grid-guide-ppc",
+  "title": "Production possibilities · barley and wheat",
+  "description": "The frontier passes through barley and wheat combinations of 0 and 100, 25 and 90, 50 and 70, 75 and 40, and 100 and 0 kilograms.",
+  "xLabel": "Barley (kg)",
+  "yLabel": "Wheat (kg)",
+  "xMax": 100,
+  "yMax": 100,
+  "series": [{"label": "Frontier", "points": [[0,100],[25,90],[50,70],[75,40],[100,0]]}],
+  "source": "Entrar assignment 062 · student handout, production possibilities table"
+}

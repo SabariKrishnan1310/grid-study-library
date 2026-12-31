@@ -1,0 +1,25 @@
+{
+  "id": "grade-9-economics-choice-reviewed",
+  "title": "Building Blocks in Economics: The Problem of Choice",
+  "subject": "Economics",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 8,
+  "exams": [
+    "grade-9-preparatory-2027",
+    "grade-9-annual-2027"
+  ],
+  "sources": [
+    {
+      "reference": "Entrar assignment 062 · Building Blocks in Economics Student Handout",
+      "edition": "School handout, Grade 9",
+      "scope": "Scarcity, choice, resources, PPC, economists, economic systems, welfare and India's economic development"
+    },
+    {
+      "reference": "NCERT Understanding Society: India and Beyond, Grade 9, Part I, Chapter 8",
+      "edition": "2026–27 textbook, mirrored copy",
+      "url": "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-8.pdf",
+      "scope": "Textbook chapter and exercises; compared with school handout"
+    }
+  ]
+}

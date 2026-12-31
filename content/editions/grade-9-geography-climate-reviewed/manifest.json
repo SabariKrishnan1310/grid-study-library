@@ -1,0 +1,25 @@
+{
+  "id": "grade-9-geography-climate-reviewed",
+  "title": "Atmosphere and Climate",
+  "subject": "Geography",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 3,
+  "exams": [
+    "grade-9-preparatory-2027",
+    "grade-9-annual-2027"
+  ],
+  "sources": [
+    {
+      "reference": "Entrar assignment 087 · school handout",
+      "edition": "Grade 9 school handout",
+      "scope": "Chapter study and examination terminology"
+    },
+    {
+      "reference": "NCERT Understanding Society: India and Beyond, Grade 9, Part I, Chapter 3",
+      "edition": "2026–27 textbook, mirrored copy",
+      "url": "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf",
+      "scope": "Textbook chapter and exercises; compared with school handout"
+    }
+  ]
+}
