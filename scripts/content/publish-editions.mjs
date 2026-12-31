@@ -1,9 +1,11 @@
-import { readdir, readFile, writeFile, mkdir } from "node:fs/promises";
+import { readdir, readFile, writeFile, access, unlink } from "node:fs/promises";
+import { constants } from "node:fs";
 import { join } from "node:path";
 
 // Convert reviewed edition sources to the library's Markdown format. Existing
 // files are never overwritten. Run with --write to create files.
-const root = "content/editions";
+const root = process.env.GRID_EDITION_ROOT || "content/editions";
+const destination = process.env.GRID_EDITION_DEST || "content/chapters";
 const write = process.argv.includes("--write");
 let dirs;
 try {
@@ -50,7 +52,7 @@ for (const dir of dirs.filter((d) => d.isDirectory())) {
       .map((s) => "- " + String(s.reference || "").replace(/[\r\n]/g, " "))
       .join("\n");
     output.push({
-      path: join("content/chapters", id + ".md"),
+      path: join(destination, id + ".md"),
       body:
         "---\n" +
         front +
@@ -64,9 +66,27 @@ for (const dir of dirs.filter((d) => d.isDirectory())) {
 }
 if (!output.length) throw Error("No chapter editions found");
 if (write) {
-  // Check all targets before creating any. Exclusive writes protect existing work.
-  for (const item of output)
-    await writeFile(item.path, item.body, { flag: "wx" });
+  // Check all targets before creating any. Exclusive writes also protect
+  // against another publisher creating a file after this check.
+  for (const item of output) {
+    try {
+      await access(item.path, constants.F_OK);
+      throw new Error("Destination already exists: " + item.path);
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+    }
+  }
+  const created = [];
+  try {
+    for (const item of output) {
+      await writeFile(item.path, item.body, { flag: "wx" });
+      created.push(item.path);
+    }
+  } catch (error) {
+    // Remove only files created by this invocation.
+    await Promise.all(created.map((path) => unlink(path)));
+    throw error;
+  }
 }
 console.log(
   JSON.stringify(
