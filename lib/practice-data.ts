@@ -1,5 +1,6 @@
 import { extendedQuestions } from "./extended-questions.ts";
 import { writtenQuestions } from "./written-questions.ts";
+import { literatureQuestions } from "./literature-questions.ts";
 import { socialQuestions } from "./social-questions.ts";
 export type PracticeQuestion = {
   id: string;
@@ -638,4 +639,5 @@ export const questions: PracticeQuestion[] = [
   ...extendedQuestions,
   ...writtenQuestions,
   ...socialQuestions,
+  ...literatureQuestions,
 ];

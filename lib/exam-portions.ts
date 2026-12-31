@@ -504,6 +504,19 @@ for (const schedule of examSchedules) {
       if (portion.subject.includes("Hindi"))
         links.add("grade-9-hindi-literature-study-grid-academic");
       for (const topic of portion.topics) {
+        if (/English/.test(portion.subject)) {
+          const englishChapters: [string, string][] = [
+            ["the sound of music", "sound-of-music"], ["a truly beautiful mind", "truly-beautiful-mind"],
+            ["my childhood", "my-childhood"], ["reach for the top", "reach-for-the-top"],
+            ["wind", "wind"], ["rain on the roof", "rain-on-the-roof"],
+            ["a legend of the northland", "legend-northland"], ["on killing a tree", "on-killing-a-tree"],
+            ["the adventures of toto", "adventures-of-toto"], ["the happy prince", "happy-prince"],
+            ["the last leaf", "last-leaf"], ["the beggar", "beggar"],
+          ];
+          for (const [title, slug] of englishChapters)
+            if (topic.toLowerCase().includes(title))
+              links.add("grade-9-english-" + slug + "-reviewed-grid-academic");
+        }
         if (/Hindi/.test(portion.subject)) {
           const hindiChapters: [string, string][] = [
             ["एवरेस्ट", "everest"], ["वैज्ञानिक चेतना", "raman"],

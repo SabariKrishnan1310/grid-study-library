@@ -1,0 +1,19 @@
+{
+  "id": "grade-9-english-legend-northland-reviewed",
+  "title": "A Legend of the Northland",
+  "subject": "English",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 1,
+  "sources": [
+    {
+      "reference": "NCERT Class 9 Beehive \u00b7 A Legend of the Northland",
+      "url": "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf",
+      "scope": "Textbook narrative and exercises; school specifies this title"
+    },
+    {
+      "reference": "GRID original study explanations and practice",
+      "scope": "Original paraphrases and questions"
+    }
+  ]
+}

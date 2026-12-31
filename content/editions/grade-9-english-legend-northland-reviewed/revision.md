@@ -1,0 +1,21 @@
+## Chapter essentials
+
+- **The legend** — The poem presents a story associated with a cold northern region.
+
+- **The repeated test** — The woman repeatedly makes smaller cakes while deciding each is too large to give away.
+
+- **Transformation** — The woman is transformed into a woodpecker and must find food in trees.
+
+- **Ballad and moral** — The narrative uses simple storytelling, rhythm and a striking transformation.
+
+![A Legend of the Northland study sequence: A request for food, Repeated refusal, A lasting consequence](__GRID_BASE__/media/grid-english-legend-northland.svg)
+
+## Answer practice
+
+**Why does the woman keep making smaller cakes?**
+
+She wants to avoid giving away a cake she values. Each attempt reveals the selfishness behind her excuses.
+
+**How does the transformation support the moral?**
+
+Her new life as a woodpecker makes obtaining food difficult. The consequence illustrates the cost of refusing generosity.

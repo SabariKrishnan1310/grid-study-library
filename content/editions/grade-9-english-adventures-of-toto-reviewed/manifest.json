@@ -1,0 +1,19 @@
+{
+  "id": "grade-9-english-adventures-of-toto-reviewed",
+  "title": "The Adventures of Toto",
+  "subject": "English",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 2,
+  "sources": [
+    {
+      "reference": "NCERT Class 9 Moments \u00b7 The Adventures of Toto",
+      "url": "https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf",
+      "scope": "Textbook narrative and exercises; school specifies this title"
+    },
+    {
+      "reference": "GRID original study explanations and practice",
+      "scope": "Original paraphrases and questions"
+    }
+  ]
+}
