@@ -6,7 +6,7 @@ const browser = await chromium.launch({
   args: ["--no-sandbox"],
 });
 const base = process.env.GRID_TEST_URL || "http://127.0.0.1:18768/grid-study-library";
-const subjects = ["perimeter-area", "motion", "force", "sound", "mixtures", "probability", "sequences"];
+const subjects = ["perimeter-area", "motion", "force", "sound", "mixtures", "probability", "sequences", "english-grammar", "english-writing", "english-reading"];
 try {
   for (const width of [390, 1440]) {
     const page = await browser.newPage({ viewport: { width, height: 900 } });

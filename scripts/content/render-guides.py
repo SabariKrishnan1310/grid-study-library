@@ -112,3 +112,35 @@ text(245, 191, "5 squares", 17, BLUE, "middle")
 text(320, 236, "First square uses 4 sticks.", 17, INK, "middle")
 text(320, 264, "Each new square adds 3 → 3n + 1 = 16", 18, TEAL, "middle")
 save("sequences", "Five adjacent squares share edges and require sixteen matchsticks")
+
+text(28, 32, "Reported speech · choose the sentence type", 19)
+rect(185, 55, 270, 49)
+text(320, 85, "Identify the original utterance", 16, BLUE, "middle")
+for x, title, example in [(20, "Statement", "said that…"), (225, "Question", "asked if / why…"), (430, "Request", "asked + object + to…")]:
+    line(320, 104, x + 95, 145, TEAL)
+    rect(x, 145, 190, 90)
+    text(x + 95, 177, title, 17, BLUE, "middle")
+    text(x + 95, 208, example, 15, INK, "middle")
+text(320, 280, "Check speaker, time and statement word order.", 17, TEAL, "middle")
+save("english-grammar", "Reported speech uses different reporting patterns for statements, questions and requests")
+
+text(28, 32, "Writing · plan before drafting", 19)
+for i, (title, sub) in enumerate([("Audience", "Who reads?"), ("Purpose", "Why write?"), ("Evidence", "What details?"), ("Review", "Check format")]):
+    x = 20 + i * 155
+    rect(x, 105, 140, 90)
+    text(x + 70, 140, title, 17, BLUE, "middle")
+    text(x + 70, 170, sub, 14, INK, "middle")
+    if i < 3:
+        line(x + 140, 150, x + 155, 150, TEAL, 3)
+text(320, 253, "Match the structure to the task and school guidelines.", 16, TEAL, "middle")
+save("english-writing", "Writing preparation moves from audience and purpose to evidence and review")
+
+text(28, 32, "Reading · support an inference", 19)
+for x, title, sub in [(20, "Text detail", "Library visits rose"), (225, "Reasoning", "Compare 120 and 150"), (430, "Conclusion", "30 more visits")]:
+    rect(x, 105, 190, 90)
+    text(x + 95, 139, title, 17, BLUE, "middle")
+    text(x + 95, 169, sub, 14, INK, "middle")
+for x in [210, 415]:
+    line(x, 150, x + 15, 150, TEAL, 3)
+text(320, 252, "The figures alone do not establish the cause.", 17, TEAL, "middle")
+save("english-reading", "Evidence and reasoning support a conclusion about a change in library visits")
