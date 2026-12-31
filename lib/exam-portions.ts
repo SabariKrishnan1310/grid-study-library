@@ -453,6 +453,21 @@ const related: [string, string[]][] = [
     ],
   ],
 ];
+// Guided companions supplement the existing textbook and editorial resources.
+const guided: [string, string[]][] = [
+  ["perimeter-area", ["measuring space"]],
+  ["motion", ["motion"]],
+  ["force", ["force and laws of motion", "newton’s laws of motion"]],
+  ["sound", ["sound"]],
+  ["mixtures", ["exploration of mixtures", "exploring mixtures", "mixtures and their separation"]],
+  ["probability", ["the mathematics of maybe"]],
+  ["sequences", ["predicting what comes next"]],
+  ["english-grammar", ["modals", "reported speech", "articles"]],
+  ["english-writing", ["notice", "letter to the editor", "narrative essay", "magazine article"]],
+  ["english-reading", ["discursive passage", "case-based factual passage"]],
+  ["reproduction", ["reproduction: how life continues"]],
+  ["classification", ["patterns in life: diversity and classification"]],
+];
 const normalTopic = (s: string) =>
   s
     .toLowerCase()
@@ -494,6 +509,19 @@ for (const schedule of examSchedules) {
         for (const [title, slug] of languageLinks) {
           if (topic.includes(title))
             links.add("grade-9-" + slug + "-study-grid-academic");
+        }
+        for (const [slug, aliases] of guided) {
+          const expectedSubject = slug.startsWith("english-")
+            ? /english/i
+            : ["perimeter-area", "probability", "sequences"].includes(slug)
+              ? /mathematics/i
+              : /science|physics|chemistry|biology/i;
+          if (!expectedSubject.test(portion.subject)) continue;
+          if (aliases.some((alias) => {
+            const normalized = normalTopic(alias);
+            return (" " + text + " ").includes(" " + normalized + " ");
+          }))
+            links.add("grade-9-" + slug + "-guided-academic");
         }
         const matches = related
           .flatMap(([slug, aliases]) =>

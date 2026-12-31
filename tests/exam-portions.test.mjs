@@ -28,3 +28,15 @@ test("official exam schedules have chronological dates and valid resource links"
     }
   }
 });
+
+test("guided companions are linked to relevant exam portions", () => {
+  const portions = examSchedules.flatMap((schedule) =>
+    schedule.days.flatMap((day) => day.portions),
+  );
+  const maths = portions.find((portion) => portion.subject === "Mathematics · New book");
+  assert.ok(maths.resources.includes("grade-9-perimeter-area-guided-academic"));
+  const prose = portions.find((portion) => portion.subject === "Beehive · Prose");
+  assert.ok(!prose.resources.includes("grade-9-sound-guided-academic"));
+  const biology = portions.find((portion) => portion.subject === "Biology");
+  assert.ok(biology.resources.includes("grade-9-reproduction-guided-academic"));
+});
