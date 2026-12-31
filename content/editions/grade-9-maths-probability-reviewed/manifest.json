@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-maths-probability-reviewed",
+  "title": "The Mathematics of Maybe: Introduction to Probability",
+  "subject": "Mathematics",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "Entrar Mathematics assignment 064",
+      "scope": "School chapter worksheet or chapter material"
+    },
+    {
+      "reference": "GRID original worked examples and diagrams",
+      "scope": "Explanations and teaching models"
+    }
+  ]
+}

@@ -504,6 +504,20 @@ for (const schedule of examSchedules) {
       if (portion.subject.includes("Hindi"))
         links.add("grade-9-hindi-literature-study-grid-academic");
       for (const topic of portion.topics) {
+        if (/Mathematics/i.test(portion.subject)) {
+          const mathsChapters: [string, string[]][] = [
+            ["number-systems", ["number systems"]], ["polynomials", ["polynomials"]],
+            ["triangles", ["triangles"]], ["quadrilaterals", ["quadrilaterals"]],
+            ["surface-area-volume", ["surface areas and volumes"]],
+            ["coordinates", ["orienting yourself"]], ["circles", ["up and down"]],
+            ["perimeter-area", ["measuring space"]], ["probability", ["introduction to probability"]],
+            ["sequences", ["predicting what comes next"]], ["propositions", ["propositions and their converses"]],
+            ["data", ["how quantities combine"]], ["two-variables", ["two variables one line"]],
+          ];
+          for (const [slug, aliases] of mathsChapters)
+            if (aliases.some(a => normalTopic(topic).includes(normalTopic(a))))
+              links.add("grade-9-maths-" + slug + "-reviewed-grid-academic");
+        }
         const scienceChapters: [RegExp, string, string[]][] = [
           [/Biology/i, "biology-cell", ["fundamental unit of life"]],
           [/Biology/i, "biology-tissues", ["tissues in action"]],

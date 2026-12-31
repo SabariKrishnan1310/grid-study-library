@@ -1,0 +1,29 @@
+## Visual model
+
+![Orienting Yourself: The Use of Coordinates visual model: Origin and axes, Horizontal movement, Vertical movement](__GRID_BASE__/media/grid-maths-coordinates.svg)
+
+## Coordinate plane
+
+The horizontal x-axis and vertical y-axis meet at the origin (0, 0). A point is written (x, y). The x-coordinate gives horizontal displacement and the y-coordinate gives vertical displacement.
+
+## Quadrants
+
+Quadrant I has signs (+,+), II has (−,+), III has (−,−) and IV has (+,−). Points on an axis do not belong to a quadrant.
+
+## Plotting
+
+To plot (−3, 2), move 3 units left from the origin and 2 units up. To read a plotted point, project to the axes and write x first. Use the given scale.
+
+## Distances on axes
+
+Points with the same y-coordinate lie on a horizontal line. Their separation is the absolute difference of their x-coordinates. With the same x-coordinate, use the absolute difference of y-coordinates.
+
+## Worked example
+
+A(−2, 3) and B(4, 3) lie on the same horizontal line. The distance is |4 − (−2)| = 6 units.
+
+## Check and explain
+
+### Which quadrant contains (4, −2)?
+
+Quadrant IV because x is positive and y is negative.

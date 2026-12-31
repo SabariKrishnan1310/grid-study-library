@@ -1,0 +1,17 @@
+## Recall checklist
+
+- **Units and surfaces** — Surface area measures the exposed boundary in square units.
+
+- **Curved solids** — For a cylinder, curved area is 2πrh and volume is πr²h.
+
+- **Hemisphere** — A hemisphere has curved area 2πr².
+
+- **Combined solids** — Add volumes for non-overlapping parts.
+
+- **Worked example** — A cylinder of radius 3 cm and height 5 cm has volume π × 3² × 5 = 45π cm³.
+
+![Surface Areas and Volumes visual model: Measure dimensions, Choose exposed faces, Calculate area or volume](__GRID_BASE__/media/grid-maths-surface-area-volume.svg)
+
+## Test yourself
+
+What is the curved area of a cylinder of radius 2 cm and height 4 cm?
