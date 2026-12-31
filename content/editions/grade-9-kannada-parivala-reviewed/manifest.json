@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-kannada-parivala-reviewed",
+  "title": "ಪಾರಿವಾಳ",
+  "subject": "Kannada",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "AECS Mysore Grade IX Kannada · Parivala",
+      "url": "https://www.aecsmysore.edu.in/HH/9_II_KAN.pdf"
+    },
+    {
+      "reference": "GRID original explanations",
+      "scope": "Original study paraphrases and practice"
+    }
+  ]
+}

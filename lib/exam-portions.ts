@@ -504,6 +504,19 @@ for (const schedule of examSchedules) {
       if (portion.subject.includes("Hindi"))
         links.add("grade-9-hindi-literature-study-grid-academic");
       for (const topic of portion.topics) {
+        if (/Kannada/.test(portion.subject)) {
+          const kannadaChapters: [string, string][] = [
+            ["ಬೆಡಗಿನ ತಾಣ", "jayapura"], ["ಪ್ರಜಾನಿಷ್ಠೆ", "prajanishthe"],
+            ["ಆದರ್ಶ ಶಿಕ್ಷಕ", "teacher"], ["ಜನಪದ ಕಲೆಗಳ", "folk"], ["ಹರಿಲೀಲೆ", "haraleele"],
+            ["ಹೊಸ ಹಾಡು", "hosa-hadu"], ["ಪಾರಿವಾಳ", "parivala"], ["ಪಾರಿರಾಳ", "parivala"],
+            ["ನಿನ್ನ ಮುತ್ತಿನ", "ninna"], ["ಕನ್ನಡ ನಾಡು ನುಡಿ", "nadu-nudi"], ["ಹೇಮಂತ್", "hemanta"],
+            ["ಹೇಮಂತ", "hemanta"], ["ನನ್ನಾಸೆ", "nannase"], ["ಪುಟ್ಟ ಹಕ್ಕಿ", "putta-hakki"],
+            ["ಪುಟ್ಟಹಕ್ಕಿ", "putta-hakki"], ["ಉರಿದ ಬದುಕು", "urida-baduku"],
+            ["ಗುಣಸಾಗರಿ", "gunasagari"],
+          ];
+          for (const [title, slug] of kannadaChapters)
+            if (topic.includes(title)) links.add("grade-9-kannada-" + slug + "-reviewed-grid-academic");
+        }
         if (/^AI|Artificial Intelligence/i.test(portion.subject)) {
           const aiChapters: [string, string[]][] = [
             ["project", ["AI Reflection", "Project Cycle", "Ethics"]],

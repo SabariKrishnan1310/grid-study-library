@@ -1,0 +1,19 @@
+{
+  "id": "grade-9-kannada-gunasagari-reviewed",
+  "title": "ಗುಣಸಾಗರಿ ಪಂಢರಿಬಾಯಿ",
+  "subject": "Kannada",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "Grade IX Kannada · Gunasagari Pandaribai study questions",
+      "url": "https://www.scribd.com/document/1058147533/9th-LBA-Kannada",
+      "scope": "Study questions; verify details against the school edition"
+    },
+    {
+      "reference": "GRID original explanations",
+      "scope": "Original study paraphrases and practice"
+    }
+  ]
+}
