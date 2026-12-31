@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-biology-cell-reviewed",
+  "title": "The Fundamental Unit of Life",
+  "subject": "Biology",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "Entrar Biology assignment 220",
+      "scope": "School handout used to determine scope"
+    },
+    {
+      "reference": "GRID original worked examples and diagrams",
+      "scope": "Explanations and teaching models"
+    }
+  ]
+}

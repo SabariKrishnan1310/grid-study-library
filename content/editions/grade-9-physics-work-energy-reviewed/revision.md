@@ -1,0 +1,17 @@
+## Revision guide
+
+- **Work** — For a constant force parallel to displacement, W = Fs. More generally W = Fs cos θ. Work is zero when displacement is zero or when force is perpendicular to displacement. The SI unit is the joule.
+
+- **Energy** — Kinetic energy is ½mv². Gravitational potential energy near Earth is mgh relative to a chosen height. The work–energy theorem relates net work to change in kinetic energy. Mechanical energy can transfer to thermal energy through friction.
+
+- **Power** — Average power is work divided by time. The watt is one joule per second. Two people can do equal work in different times and therefore develop different average powers.
+
+- **Simple machines** — Levers, pulleys and inclined planes change the direction or magnitude of effort. Mechanical advantage is load divided by effort. A fixed ideal pulley changes force direction and has mechanical advantage 1. Real machines lose some energy to friction.
+
+![Work, Energy and Simple Machines teaching diagram: Effort and displacement, Work and energy, Machine trade-off](__GRID_BASE__/media/grid-science-work-energy.svg)
+
+## Check your understanding
+
+**Does a machine reduce the ideal work needed to lift a load?**
+
+An ideal machine trades force for distance. The useful work remains the increase in gravitational potential energy.

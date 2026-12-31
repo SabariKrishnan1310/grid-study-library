@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-physics-motion-reviewed",
+  "title": "Motion",
+  "subject": "Physics",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "Entrar Physics assignment 248",
+      "scope": "School handout used to determine scope"
+    },
+    {
+      "reference": "GRID original worked examples and diagrams",
+      "scope": "Explanations and teaching models"
+    }
+  ]
+}

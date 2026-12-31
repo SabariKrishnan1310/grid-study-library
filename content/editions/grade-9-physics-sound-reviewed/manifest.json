@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-physics-sound-reviewed",
+  "title": "Sound",
+  "subject": "Physics",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "Entrar Physics assignment 057",
+      "scope": "School handout used to determine scope"
+    },
+    {
+      "reference": "GRID original worked examples and diagrams",
+      "scope": "Explanations and teaching models"
+    }
+  ]
+}

@@ -354,7 +354,7 @@ export const examSchedules: ExamSchedule[] = [
 // topic in an advanced or old/new textbook portion has been covered.
 const related: [string, string[]][] = [
   ["motion", ["motion"]],
-  ["atoms-molecules", ["atoms and molecules"]],
+  ["atoms-molecules", ["atoms and molecules", "atoms & molecules"]],
   ["structure-atom", ["structure of atom"]],
   ["fundamental-cell", ["fundamental unit of life"]],
   ["tissues", ["tissues in action"]],
@@ -504,6 +504,22 @@ for (const schedule of examSchedules) {
       if (portion.subject.includes("Hindi"))
         links.add("grade-9-hindi-literature-study-grid-academic");
       for (const topic of portion.topics) {
+        const scienceChapters: [RegExp, string, string[]][] = [
+          [/Biology/i, "biology-cell", ["fundamental unit of life"]],
+          [/Biology/i, "biology-tissues", ["tissues in action"]],
+          [/Biology/i, "biology-reproduction", ["reproduction: how life continues"]],
+          [/Biology/i, "biology-classification", ["patterns in life"]],
+          [/Chemistry/i, "chemistry-atoms-molecules", ["atoms and molecules", "atoms & molecules"]],
+          [/Chemistry/i, "chemistry-atom", ["structure of atom"]],
+          [/Chemistry/i, "chemistry-mixtures", ["exploration of mixtures"]],
+          [/Physics/i, "physics-motion", ["motion"]],
+          [/Physics/i, "physics-force", ["force and laws of motion"]],
+          [/Physics/i, "physics-work-energy", ["work, energy and simple machines", "work,energy & simple machines"]],
+          [/Physics/i, "physics-sound", ["sound"]],
+        ];
+        for (const [subject, slug, aliases] of scienceChapters)
+          if (subject.test(portion.subject) && aliases.some(a => topic.toLowerCase().includes(a)))
+            links.add("grade-9-" + slug + "-reviewed-grid-academic");
         if (/English/.test(portion.subject)) {
           const englishChapters: [string, string][] = [
             ["the sound of music", "sound-of-music"], ["a truly beautiful mind", "truly-beautiful-mind"],

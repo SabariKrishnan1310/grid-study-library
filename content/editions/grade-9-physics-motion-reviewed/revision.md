@@ -1,0 +1,17 @@
+## Revision guide
+
+- **Reference and measurement** — Motion is change of position relative to a reference. Distance is path length. Displacement is the directed change in position. Average speed is distance divided by time and average velocity is displacement divided by time.
+
+- **Acceleration** — Acceleration is change in velocity divided by time. Direction matters. A negative acceleration can mean speeding up or slowing down depending on the direction of velocity. Uniform circular motion changes velocity even at constant speed.
+
+- **Graphs** — The slope of a position–time graph gives velocity. The slope of a velocity–time graph gives acceleration. Signed area under a velocity–time graph gives displacement. Label axes and units before calculating.
+
+- **Constant acceleration** — For straight-line constant acceleration, v = u + at, s = ut + ½at² and v² = u² + 2as. Choose a positive direction and use consistent signs. These formulas need the constant-acceleration assumption.
+
+![Motion teaching diagram: Position and time, Velocity and acceleration, Graphs and equations](__GRID_BASE__/media/grid-science-motion.svg)
+
+## Check your understanding
+
+**A runner goes 60 m east then 20 m west in 20 s. Find average speed and velocity.**
+
+Distance is 80 m and displacement is 40 m east. Average speed is 4 m/s and average velocity is 2 m/s east.
