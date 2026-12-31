@@ -25,3 +25,11 @@ Factor x² − 9.
 ## Source and scope
 
 Polynomials chapter-end worksheet (Entrar assignment 225). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Recall prompts
+
+Factor x² − 7x + 12. Find the remainder when x² + 3 is divided by x − 2.
+**Check** (x − 3)(x − 4); p(2) = 7.

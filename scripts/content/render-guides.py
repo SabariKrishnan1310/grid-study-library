@@ -144,3 +144,66 @@ for x in [210, 415]:
     line(x, 150, x + 15, 150, TEAL, 3)
 text(320, 252, "The figures alone do not establish the cause.", 17, TEAL, "middle")
 save("english-reading", "Evidence and reasoning support a conclusion about a change in library visits")
+
+text(28, 32, "Number sets · nested membership", 19)
+for x, y, w, h, label, fill in [(35, 55, 570, 240, "Real", "#e8f1ff"), (70, 90, 390, 180, "Rational", "#d5e8fa"), (105, 125, 285, 120, "Integers", "#c2e1e2"), (140, 160, 160, 65, "Natural", "#a9d6d1")]:
+    parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="{fill}" stroke="{BLUE}"/>')
+    text(x + 10, y + 21, label, 15)
+text(495, 150, "√7", 18, GOLD, "middle")
+text(222, 207, "1, 2, 3…", 16, TEAL, "middle")
+text(318, 207, "−2, 0", 15)
+text(407, 149, "1/2", 16)
+save("number-systems", "Natural numbers sit inside integers, rationals and reals; square root of seven is irrational")
+
+text(28, 32, "Polynomial factors · area model", 19)
+for x, y, w, h, label, color in [(100, 90, 220, 110, "x²", "#dceaff"), (320, 90, 110, 110, "3x", "#d5eee8"), (100, 200, 220, 55, "2x", "#d5eee8"), (320, 200, 110, 55, "6", "#fff4df")]:
+    rect(x, y, w, h, color)
+    text(x + w / 2, y + h / 2 + 6, label, 19, BLUE, "middle")
+text(210, 79, "x", 17, INK, "middle")
+text(375, 79, "3", 17, INK, "middle")
+text(85, 149, "x", 17, INK, "end")
+text(85, 233, "2", 17, INK, "end")
+text(457, 151, "(x + 2)", 17, TEAL)
+text(457, 180, "× (x + 3)", 17, TEAL)
+text(320, 294, "x² + 5x + 6", 18, INK, "middle")
+save("polynomials", "A rectangle partitions the product of x plus two and x plus three into four terms")
+
+text(28, 32, "Triangle · equal sides and base angles", 19)
+parts.append('<path d="M100 260L300 65L500 260Z" fill="#dceaff" stroke="#2865a0" stroke-width="3"/>')
+line(300, 65, 300, 260, TEAL, 2, "5 4")
+for x, y, label in [(300, 55, "A"), (86, 281, "B"), (509, 281, "C")]:
+    text(x, y, label, 18, BLUE, "middle")
+text(175, 153, "AB", 17, TEAL)
+text(400, 153, "AC", 17, TEAL)
+text(200, 243, "β", 19, GOLD)
+text(390, 243, "β", 19, GOLD)
+text(300, 289, "AB = AC implies ∠B = ∠C", 17, INK, "middle")
+save("triangles", "An isosceles triangle has equal sides AB and AC and equal base angles")
+
+text(28, 32, "Parallelogram · diagonals bisect each other", 19)
+parts.append('<path d="M125 255L190 75H515L450 255Z" fill="#dceaff" stroke="#2865a0" stroke-width="3"/>')
+line(125, 255, 515, 75, TEAL, 2, "6 4")
+line(190, 75, 450, 255, GOLD, 2, "6 4")
+parts.append('<circle cx="320" cy="165" r="4" fill="#162238"/>')
+for x, y, label in [(113, 277, "A"), (177, 65, "B"), (527, 68, "C"), (460, 277, "D"), (330, 163, "O")]:
+    text(x, y, label, 17, INK, "middle")
+text(320, 301, "AO = OC and BO = OD", 17, TEAL, "middle")
+save("quadrilaterals", "The diagonals of a parallelogram intersect at their common midpoint")
+
+text(28, 32, "Coordinates · move x first, then y", 19)
+for i in range(-4, 5):
+    x = 320 + i * 31
+    y = 175 - i * 25
+    line(x, 60, x, 290, "#c1d2e7", 1)
+    line(175, y, 465, y, "#c1d2e7", 1)
+line(175, 175, 465, 175, INK)
+line(320, 60, 320, 290, INK)
+line(320, 175, 227, 175, TEAL, 3, "5 4")
+line(227, 175, 227, 125, TEAL, 3, "5 4")
+parts.append('<circle cx="227" cy="125" r="5" fill="#2865a0"/>')
+text(217, 115, "(−3, 2)", 17, BLUE, "end")
+text(485, 178, "x", 16)
+text(325, 58, "y", 16)
+text(45, 185, "Origin → left 3", 15, TEAL)
+text(45, 210, "then up 2", 15, TEAL)
+save("coordinates", "Move three units left and two units up to plot negative three, two")

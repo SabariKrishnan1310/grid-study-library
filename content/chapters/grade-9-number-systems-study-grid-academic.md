@@ -49,3 +49,20 @@ Simplify radicals by extracting perfect-square factors. Rationalise a denominato
 ## Source and scope
 
 Number System chapter-end worksheet (Entrar assignment 183). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Worked study problems
+
+**Classify √49, √7 and 0.125.** √49 = 7 is natural, whole, integer, rational and real. √7 is irrational because 7 is not a perfect square. 0.125 = 125/1000 = 1/8 is rational.
+
+**Compare √5 and 2.3.** Both are positive, so compare squares. 5 < 2.3² = 5.29, hence √5 < 2.3. Also 2² < 5 < 3², placing √5 between 2 and 3.
+
+**Rationalise 1/(√3 + 1).** Multiply numerator and denominator by √3 − 1. The denominator becomes 3 − 1 = 2, giving (√3 − 1)/2.
+
+## Common mistakes
+
+A terminating decimal is rational. A nonterminating decimal may be rational if it repeats. Do not assume every square root is irrational.
+
+![Study diagram for number-systems](__GRID_BASE__/media/grid-guide-number-systems.svg)

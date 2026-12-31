@@ -41,3 +41,15 @@ Three angles of a quadrilateral are 80°, 95° and 105°. Find the fourth.
 ## Source and scope
 
 Quadrilateral chapter-end worksheet (Entrar assignment 128). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Worked revision
+
+- Interior angles sum to 360°.
+- Parallelogram diagonals bisect each other.
+- A triangle midsegment is parallel to and half the third side.
+
+A parallelogram has an angle of 72°. Find its adjacent angle.
+**Check** 108° because adjacent angles sum to 180°.

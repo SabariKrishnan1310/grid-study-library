@@ -49,3 +49,20 @@ Use a² − b² with a = x and b = 3. The factors are (x − 3)(x + 3).
 ## Source and scope
 
 Polynomials chapter-end worksheet (Entrar assignment 225). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Worked study problems
+
+**Identify the degree.** In 4x³ − 2x + 7, the highest power with a nonzero coefficient is 3. The constant term is 7. A variable in a denominator, such as 1/x, prevents an expression from being a polynomial in x.
+
+**Use the remainder theorem.** For p(x) = x² − 5x + 6, division by x − 2 leaves remainder p(2) = 4 − 10 + 6 = 0. Therefore x − 2 is a factor. Factorising gives (x − 2)(x − 3).
+
+**Expand an identity.** (a + b)² = a² + 2ab + b². For (x + 4)², the middle term is 8x. Check with x = 1 to catch a missing middle term.
+
+## Common mistakes
+
+The zero polynomial has no ordinary finite degree. The factor theorem uses p(a) for the factor x − a. A remainder of zero establishes divisibility.
+
+![Study diagram for polynomials](__GRID_BASE__/media/grid-guide-polynomials.svg)

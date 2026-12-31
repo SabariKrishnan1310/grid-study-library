@@ -44,3 +44,20 @@ The segment joining the midpoints of two sides of a triangle is parallel to the 
 ## Source and scope
 
 Quadrilateral chapter-end worksheet (Entrar assignment 128). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Worked study problems
+
+**Angle sum.** Draw a diagonal to divide a convex quadrilateral into two triangles. The interior angle sum is 360°. If three angles are 85°, 95° and 110°, the fourth is 70°.
+
+**Parallelogram.** Opposite sides and angles are equal. Adjacent angles are supplementary. If one angle is 65°, its adjacent angle is 115°. Diagonals bisect each other, so if they intersect at O and AO = 4 cm, AC = 8 cm.
+
+**Recognise special cases.** A rectangle has four right angles and equal diagonals. A rhombus has four equal sides and perpendicular diagonals. A square has both sets of properties. Equal diagonals alone do not prove that an arbitrary quadrilateral is a rectangle.
+
+## Midpoint theorem
+
+The segment joining midpoints of two sides of a triangle is parallel to the third side and half its length. If the third side is 14 cm, the segment is 7 cm. Mark both midpoints before applying the theorem.
+
+![Study diagram for quadrilaterals](__GRID_BASE__/media/grid-guide-quadrilaterals.svg)

@@ -41,3 +41,15 @@ Two sides of a triangle are 5 cm and 8 cm. Can the third be 3 cm?
 ## Source and scope
 
 Triangles chapter-end worksheet (Entrar assignment 203). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Worked revision
+
+- SSS, SAS, ASA and RHS establish congruence under their conditions.
+- Equal base angles follow from equal opposite sides.
+- Every pair of sides must sum to more than the third.
+
+An isosceles triangle has vertex angle 50°. Find each base angle.
+**Check** (180° − 50°)/2 = 65°.

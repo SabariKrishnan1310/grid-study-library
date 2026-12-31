@@ -25,3 +25,11 @@ Does 7/40 have a terminating decimal?
 ## Source and scope
 
 Number System chapter-end worksheet (Entrar assignment 183). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Recall prompts
+
+Classify √81 and √11. Rationalise 1/(√2 + 1).
+**Check** 9 is rational, √11 irrational, and the fraction equals √2 − 1.

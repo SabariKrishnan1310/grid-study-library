@@ -43,3 +43,15 @@ Where is (−3, 2)?
 ## Source and scope
 
 Orienting Yourself with Coordinates (Entrar assignment 227). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Worked revision
+
+- Read x first, then y.
+- Quadrant signs are (+,+), (−,+), (−,−), (+,−).
+- On the x-axis y = 0; on the y-axis x = 0.
+
+Which quadrant contains (−4, −2)? Where is (0, 6)?
+**Check** Quadrant III; the positive y-axis.

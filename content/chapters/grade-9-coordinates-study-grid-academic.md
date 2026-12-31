@@ -46,3 +46,20 @@ Move 3 units left and 2 units up. The point lies in quadrant II.
 ## Source and scope
 
 Orienting Yourself with Coordinates (Entrar assignment 227). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Worked study problems
+
+**Plot a point.** For (−3, 2), start at the origin, move 3 units left and 2 up. The point is in quadrant II. The order matters, since (2, −3) lies in quadrant IV.
+
+**Points on axes.** A point with y = 0 lies on the x-axis. A point with x = 0 lies on the y-axis. The origin is on both axes and is outside the four quadrants.
+
+**Read a grid.** Suppose A = (2, 1) and B = (2, 5). Both have x = 2, so AB is vertical and spans 4 units. For C = (−1, 1), AC is horizontal and spans 3 units.
+
+## Check the scale
+
+Read the tick spacing on each axis before plotting. A graph may use different scales on the two axes. Label the point and verify its ordered pair.
+
+![Study diagram for coordinates](__GRID_BASE__/media/grid-guide-coordinates.svg)

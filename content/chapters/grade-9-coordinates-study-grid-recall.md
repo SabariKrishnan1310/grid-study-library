@@ -24,3 +24,11 @@ Where is (−3, 2)?
 ## Source and scope
 
 Orienting Yourself with Coordinates (Entrar assignment 227). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Recall prompts
+
+Which quadrant contains (−4, −2)? Where is (0, 6)?
+**Check** Quadrant III; the positive y-axis.

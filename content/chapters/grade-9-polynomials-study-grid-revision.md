@@ -46,3 +46,15 @@ Factor x² − 9.
 ## Source and scope
 
 Polynomials chapter-end worksheet (Entrar assignment 225). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Worked revision
+
+- Degree is the highest nonzero exponent.
+- Remainder on division by x − a is p(a).
+- If p(a) = 0, x − a is a factor.
+
+Factor x² − 7x + 12. Find the remainder when x² + 3 is divided by x − 2.
+**Check** (x − 3)(x − 4); p(2) = 7.

@@ -27,6 +27,19 @@ try {
         assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
       }
     }
+    for (const subject of ["number-systems", "polynomials", "triangles", "quadrilaterals", "coordinates"]) {
+      for (const tier of ["academic", "revision", "recall"]) {
+        const response = await page.goto(base + "/chapter/grade-9-" + subject + "-study-grid-" + tier + "/");
+        assert.equal(response.status(), 200);
+        await page.getByRole("heading", { name: "Guided practice supplement" }).waitFor();
+        if (tier === "academic") {
+          const figure = page.locator('img[src*="grid-guide-"]');
+          await figure.evaluate((img) => img.decode());
+          assert.ok(await figure.evaluate((img) => img.naturalWidth > 0));
+        }
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+      }
+    }
     assert.deepEqual(errors, []);
     await page.close();
     console.log("Guided editions passed", width);

@@ -24,3 +24,11 @@ Two sides of a triangle are 5 cm and 8 cm. Can the third be 3 cm?
 ## Source and scope
 
 Triangles chapter-end worksheet (Entrar assignment 203). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Recall prompts
+
+An isosceles triangle has vertex angle 50°. Find each base angle.
+**Check** (180° − 50°)/2 = 65°.

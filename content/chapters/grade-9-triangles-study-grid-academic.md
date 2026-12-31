@@ -44,3 +44,20 @@ No. 5 + 3 = 8, giving a degenerate figure. The sum must be strictly greater.
 ## Source and scope
 
 Triangles chapter-end worksheet (Entrar assignment 203). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided practice supplement
+
+## Worked study problems
+
+**Congruence.** If two triangles have corresponding sides 3, 4 and 5 cm, SSS establishes congruence. Match vertices in the same order when writing the congruence statement. Equal angles alone establish similarity and do not fix size.
+
+**Isosceles reasoning.** In triangle ABC, AB = AC. The base angles at B and C are equal. If the vertex angle A is 40°, the remaining 140° is shared equally, so each base angle is 70°.
+
+**Triangle inequality.** Sides 2, 3 and 6 cannot form a triangle because 2 + 3 < 6. Equality would also produce a degenerate figure. For 4, 5 and x, the valid range is 1 < x < 9.
+
+## Proof checklist
+
+Mark known equal sides and angles, choose a valid congruence criterion and state corresponding parts. RHS requires right triangles with equal hypotenuse and one corresponding side.
+
+![Study diagram for triangles](__GRID_BASE__/media/grid-guide-triangles.svg)
