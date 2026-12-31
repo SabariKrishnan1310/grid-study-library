@@ -504,6 +504,15 @@ for (const schedule of examSchedules) {
       if (portion.subject.includes("Hindi"))
         links.add("grade-9-hindi-literature-study-grid-academic");
       for (const topic of portion.topics) {
+        const r3Guides: [RegExp, string][] = [
+          [/R3 · Hindi/i, "hindi-r3"],
+          [/R3 · Sanskrit/i, "sanskrit-r3"],
+          [/R3 · Kannada/i, "kannada-r3"],
+          [/^Art$/i, "art-portrait"],
+        ];
+        for (const [subject, slug] of r3Guides)
+          if (subject.test(portion.subject))
+            links.add("grade-9-" + slug + "-reviewed-grid-academic");
         const skillGuides: [RegExp, string, RegExp][] = [
           [/Hindi/i, "hindi-grammar", /व्याकरण|व्ययकरण|व्यय|व्य|लेखन|लेखि|संज्ञा|वर्णमाला/],
           [/Kannada/i, "kannada-grammar", /ವ್ಯಾಕರಣ|ವ್ಯಯ|ವ್ಯಾಕ|ಪತ್ರ|ಪ್ರಬಂಧ|ಅಪಠಿತ|ಅಭ್ಯಾಸ/],

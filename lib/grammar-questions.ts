@@ -85,5 +85,73 @@ export const grammarQuestions: PracticeQuestion[] = [
       "Apply the relevant rule or method."
     ],
     "grammar": false
+  },
+  {
+    "id": "grid-hindi-r3-written",
+    "subject": "Hindi",
+    "topic": "Hindi R3 · वर्णमाला और कंजूस और सोना",
+    "chapter": "grade-9-hindi-r3-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "कंजूस को धन के उपयोग के बारे में क्या समझ आया?",
+    "options": [],
+    "answer": "केवल धन जमा करने से लाभ नहीं मिलता। उसका उचित उपयोग भी आवश्यक है।",
+    "explanation": "केवल धन जमा करने से लाभ नहीं मिलता। उसका उचित उपयोग भी आवश्यक है।",
+    "type": "Written response",
+    "criteria": [
+      "केवल धन जमा करने से लाभ नहीं मिलता। उसका उचित उपयोग भी आवश्यक है।",
+      "Apply the relevant rule or method."
+    ],
+    "grammar": false
+  },
+  {
+    "id": "grid-sanskrit-r3-written",
+    "subject": "Sanskrit",
+    "topic": "Sanskrit R3 · वर्णविच्छेद और उच्चारण",
+    "chapter": "grade-9-sanskrit-r3-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "त् किस उच्चारणस्थान से जुड़ा है?",
+    "options": [],
+    "answer": "त् दन्त्य व्यंजन है। त-वर्ग का उच्चारणस्थान दन्त है।",
+    "explanation": "त् दन्त्य व्यंजन है। त-वर्ग का उच्चारणस्थान दन्त है।",
+    "type": "Written response",
+    "criteria": [
+      "त् दन्त्य व्यंजन है। त-वर्ग का उच्चारणस्थान दन्त है।",
+      "Apply the relevant rule or method."
+    ],
+    "grammar": false
+  },
+  {
+    "id": "grid-kannada-r3-written",
+    "subject": "Kannada",
+    "topic": "ಕನ್ನಡ R3 · ಆದರ್ಶ ಮಾನವ ವ್ಯಕ್ತಿತ್ವ ಮತ್ತು ಹೇಮಂತ್",
+    "chapter": "grade-9-kannada-r3-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "ಪಾತ್ರದ ಗುಣವನ್ನು ಹೇಗೆ ಸಮರ್ಥಿಸಬೇಕು?",
+    "options": [],
+    "answer": "ಪಾಠದಲ್ಲಿನ ಒಂದು ಘಟನೆಯನ್ನು ಉಲ್ಲೇಖಿಸಿ, ಆ ಘಟನೆಯು ಪಾತ್ರದ ಗುಣವನ್ನು ಹೇಗೆ ತೋರಿಸುತ್ತದೆ ಎಂದು ವಿವರಿಸಬೇಕು.",
+    "explanation": "ಪಾಠದಲ್ಲಿನ ಒಂದು ಘಟನೆಯನ್ನು ಉಲ್ಲೇಖಿಸಿ, ಆ ಘಟನೆಯು ಪಾತ್ರದ ಗುಣವನ್ನು ಹೇಗೆ ತೋರಿಸುತ್ತದೆ ಎಂದು ವಿವರಿಸಬೇಕು.",
+    "type": "Written response",
+    "criteria": [
+      "ಪಾಠದಲ್ಲಿನ ಒಂದು ಘಟನೆಯನ್ನು ಉಲ್ಲೇಖಿಸಿ, ಆ ಘಟನೆಯು ಪಾತ್ರದ ಗುಣವನ್ನು ಹೇಗೆ ತೋರಿಸುತ್ತದೆ ಎಂದು ವಿವರಿಸಬೇಕು.",
+      "Apply the relevant rule or method."
+    ],
+    "grammar": false
+  },
+  {
+    "id": "grid-art-portrait-written",
+    "subject": "Art",
+    "topic": "Portrait Drawing · Studio Guide",
+    "chapter": "grade-9-art-portrait-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "Why should you draw a centre line before adding features?",
+    "options": [],
+    "answer": "It helps align the features with the head angle. On a turned head the line curves across the form and the visible sides have different widths.",
+    "explanation": "It helps align the features with the head angle. On a turned head the line curves across the form and the visible sides have different widths.",
+    "type": "Written response",
+    "criteria": [
+      "It helps align the features with the head angle. On a turned head the line curves across the form and the visible sides have different widths.",
+      "Apply the relevant rule or method."
+    ],
+    "grammar": false
   }
 ];
