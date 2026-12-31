@@ -504,6 +504,19 @@ for (const schedule of examSchedules) {
       if (portion.subject.includes("Hindi"))
         links.add("grade-9-hindi-literature-study-grid-academic");
       for (const topic of portion.topics) {
+        if (/Hindi/.test(portion.subject)) {
+          const hindiChapters: [string, string][] = [
+            ["एवरेस्ट", "everest"], ["वैज्ञानिक चेतना", "raman"],
+            ["तुम कब जाओगे", "guest"], ["दुःख का अधिकार", "sorrow"],
+            ["नए इलाके", "new-areas"], ["खुशबू रचते हैं हाथ", "hands"],
+            ["रैदास", "raidas"], ["रहीम", "rahim"], ["अग्निपथ", "agnipath"],
+            ["गीत–अगीत", "song"], ["स्मृति", "memory"], ["निजी पुस्तकालय", "library"],
+            ["गिल्लू", "gillu"], ["उनाकोटी", "unakoti"],
+          ];
+          for (const [title, slug] of hindiChapters)
+            if (topic.includes(title))
+              links.add("grade-9-hindi-" + slug + "-reviewed-grid-academic");
+        }
         const text = normalTopic(topic);
         const languageLinks: [string, string][] = [
           ["एवरेस्ट", "hindi-everest"],

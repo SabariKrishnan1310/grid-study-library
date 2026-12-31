@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "GRID Devanagari";
+  src: url("../public/fonts/grid-devanagari.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20A8, U+20B9, U+A8E0-A8FF;
+}
 :root {
   --bg: #f4f7fc;
   --surface: #fff;
@@ -13,9 +21,9 @@
   --read-size: 18px;
   --read-line: 1.7;
   --read-width: 740px;
-  --read-font: var(--grid-sans), system-ui, sans-serif;
-  --display: var(--grid-display), "Arial Narrow", sans-serif;
-  --sans: var(--grid-sans), system-ui, sans-serif;
+  --read-font: var(--grid-sans), "GRID Devanagari", system-ui, sans-serif;
+  --display: var(--grid-display), "GRID Devanagari", "Arial Narrow", sans-serif;
+  --sans: var(--grid-sans), "GRID Devanagari", system-ui, sans-serif;
 }
 :root[data-scheme="dark"] {
   --bg: #0b111d;

@@ -1,0 +1,19 @@
+{
+  "id": "grade-9-hindi-memory-reviewed",
+  "title": "स्मृति",
+  "subject": "Hindi",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "Entrar Hindi assignment 148 · स्मृति",
+      "scope": "School worksheet and study questions"
+    },
+    {
+      "reference": "NCERT कक्षा 9 · संचयन",
+      "url": "https://ncert-class-9.github.io/Pdf/pdfs/Hindi/Sanchayan.pdf",
+      "scope": "Textbook reference; editions may vary"
+    }
+  ]
+}

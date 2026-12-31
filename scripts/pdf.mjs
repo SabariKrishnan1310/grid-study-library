@@ -5,6 +5,8 @@ import { chromium } from "playwright-core";
 import { printCSS } from "./print-style.mjs";
 import { standaloneMathCSS } from "./math-style.mjs";
 const mathCSS = standaloneMathCSS();
+const hindiFont = fs.readFileSync("public/fonts/grid-devanagari.woff2").toString("base64");
+const hindiCSS = `@font-face{font-family:GridHindi;src:url(data:font/woff2;base64,${hindiFont}) format("woff2");font-weight:400}body{font-family:Arial,GridHindi,sans-serif}h1,h2,h3,h4{font-family:Georgia,GridHindi,serif}`;
 const catalog = JSON.parse(fs.readFileSync("generated/catalog.json", "utf8"));
 fs.mkdirSync("public/downloads", { recursive: true });
 const esc = (s) =>
@@ -78,6 +80,7 @@ for (const c of catalog) {
     "</title><style>" +
     printCSS +
     (c.html.includes('class="grid-math') ? mathCSS : "") +
+    (/\p{Script=Devanagari}/u.test(c.title + c.source) ? hindiCSS : "") +
     "</style></head><body><header><p>" +
     esc(c.subject) +
     " · Grade " +
