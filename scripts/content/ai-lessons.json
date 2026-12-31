@@ -1,0 +1,374 @@
+[
+  [
+    "project",
+    "AI Reflection, Project Cycle and Ethics",
+    "260",
+    [
+      "Problem scoping",
+      "Data and modelling",
+      "Evaluation and deployment"
+    ],
+    [
+      [
+        "AI and reflection",
+        "Artificial intelligence describes systems that perform tasks such as recognising patterns, making predictions or generating content. A system’s output depends on its design and data. Identify who benefits, who might be harmed and where human judgement remains necessary."
+      ],
+      [
+        "Problem scoping",
+        "Define the problem with the 4Ws. Who is affected, what is the problem, where does it occur and why does it matter? A clear problem statement identifies stakeholders and a measurable aim."
+      ],
+      [
+        "Data and exploration",
+        "Collect relevant data with permission and check its quality. Explore patterns using tables and graphs. Missing values or unrepresentative samples can distort conclusions. Keep personal data limited to what is necessary."
+      ],
+      [
+        "Modelling and evaluation",
+        "A model uses data or rules to produce an output. Test a model on examples kept separate from training. Compare predictions with expected outcomes and examine different kinds of errors."
+      ],
+      [
+        "Ethics and deployment",
+        "Fairness, privacy, transparency and accountability guide responsible use. Deployment places a tested system in a setting where it can be monitored. Feedback can lead back to problem scoping or data collection."
+      ],
+      [
+        "Worked example",
+        "A school wants to identify classrooms wasting electricity. Define the users and objective, collect room-level usage with permission, inspect patterns and test a simple prediction. Review errors before using it to inform staff decisions."
+      ]
+    ],
+    [
+      "Why keep test data separate from training data?",
+      "A separate test set helps estimate performance on unseen examples. Testing on training examples can make a model appear more reliable than it is."
+    ]
+  ],
+  [
+    "data",
+    "Data Literacy",
+    "260",
+    [
+      "Collect data",
+      "Explore and interpret",
+      "Communicate findings"
+    ],
+    [
+      [
+        "Data literacy",
+        "Data literacy is the ability to read, interpret, evaluate and communicate data. Ask what was measured, by whom and for what purpose before using a chart."
+      ],
+      [
+        "Types and sources",
+        "Numerical data represent quantities. Categorical data describe groups. Primary data are collected for the current purpose and secondary data come from existing sources. Check reliability and permissions."
+      ],
+      [
+        "Cleaning",
+        "Look for missing entries, duplicates, inconsistent units and impossible values. Decide how to handle them and record the decision. Removing records without checking can introduce bias."
+      ],
+      [
+        "Visualisation",
+        "Bar charts compare categories. Histograms show frequencies across numerical intervals. Line graphs can show change over time. Label axes, units and the source."
+      ],
+      [
+        "Worked example",
+        "A class records daily travel times of 10, 15, 15, 20 and 40 minutes. The mean is 20 minutes and median is 15. The long journey raises the mean, so report the spread and context too."
+      ]
+    ],
+    [
+      "Why might a chart be misleading?",
+      "An inappropriate scale, missing units or a biased sample can change the impression readers get. Check the source and axes."
+    ]
+  ],
+  [
+    "math",
+    "Mathematics for AI: Statistics and Probability",
+    "140",
+    [
+      "Summarise data",
+      "Measure uncertainty",
+      "Interpret a prediction"
+    ],
+    [
+      [
+        "Statistics",
+        "The mean is the sum divided by the number of values. The median is the middle of sorted values, averaging the middle two when needed. The mode is a most frequent value. Range is maximum minus minimum."
+      ],
+      [
+        "Probability",
+        "For equally likely outcomes, probability is favourable outcomes divided by all outcomes. Values range from 0 to 1. Complementary probabilities sum to 1. A model prediction is uncertain even when expressed as a number."
+      ],
+      [
+        "Mathematics in AI",
+        "Statistics summarises observations. Probability represents uncertainty. Linear algebra represents and transforms collections of numbers. Calculus studies change and can help optimise a model during training."
+      ],
+      [
+        "Worked statistics",
+        "For 1, 2, 4, 5 the mean is 12/4 = 3. The median is (2 + 4)/2 = 3. There is no single most frequent value. The range is 5 − 1 = 4."
+      ],
+      [
+        "Worked probability",
+        "A bag has one red, one blue, one green and one yellow marble. With a fair random draw, P(red) = 1/4 = 25%. Check that the sample space matches the experiment."
+      ]
+    ],
+    [
+      "What is the median of 0, 1, 2, 4, 5?",
+      "The data are already sorted. The third value is 2, so the median is 2."
+    ]
+  ],
+  [
+    "generative",
+    "Generative Artificial Intelligence",
+    "260",
+    [
+      "Learn patterns from examples",
+      "Generate new content",
+      "Review and verify output"
+    ],
+    [
+      [
+        "Definition",
+        "Generative AI produces content such as text, images or audio from patterns learned during training. A prompt supplies input or instructions. Outputs can be plausible and still incorrect."
+      ],
+      [
+        "Training and generation",
+        "Training adjusts a model using examples. During generation, the model uses its learned parameters and the supplied context to produce an output. Different prompts or settings can produce different results."
+      ],
+      [
+        "Uses",
+        "A model can draft a study outline, suggest examples or generate a practice image. A person should verify facts, check the audience and revise the result before sharing."
+      ],
+      [
+        "Risks",
+        "Outputs may contain errors or bias. Prompts can expose private information. Generated material can raise questions about attribution and rights. Use approved tools, protect data and check claims."
+      ],
+      [
+        "Worked example",
+        "Ask for a five-question revision quiz on probability with explanations. Check every answer against the rules of probability. Replace ambiguous questions and keep the final version suitable for the class."
+      ]
+    ],
+    [
+      "Why should a student verify a generated answer?",
+      "A generative model can produce fluent but inaccurate information. Checking the answer against reliable material helps catch errors."
+    ]
+  ],
+  [
+    "python",
+    "Introduction to Python",
+    "046",
+    [
+      "Input and data types",
+      "Conditions and collections",
+      "Loops and output"
+    ],
+    [
+      [
+        "Programs and syntax",
+        "An algorithm is a sequence of steps for a task. A program expresses steps in a programming language. Python uses indentation to group statements. Comments begin with #. Identifiers cannot begin with a digit or use a keyword."
+      ],
+      [
+        "Values and input",
+        "Common types include int, float, str and bool. Assignment binds a name to a value. input() returns a string, so use int() or float() when numeric conversion is appropriate. print() displays output."
+      ],
+      [
+        "Operators",
+        "Arithmetic includes +, −, *, /, //, % and **. In Python the subtraction operator is the ASCII hyphen. Comparisons produce Boolean values. and, or and not combine conditions. = assigns while == tests equality."
+      ],
+      [
+        "Lists and tuples",
+        "A list is an ordered mutable collection. Indexing begins at 0 and negative indices count from the end. append adds one item, extend adds items from an iterable and pop removes an item by index. Slices exclude their stop index. Tuples are ordered and immutable."
+      ],
+      [
+        "Control flow",
+        "if, elif and else select a branch. A for loop iterates over items or a range. A while loop repeats while a condition is true. Update the condition when needed to avoid an infinite loop. The school excludes manual pages 73–74."
+      ],
+      [
+        "Worked trace",
+        "For values = [3, 6, 9], total = 0 followed by a loop adding each value gives totals 3, 9 and 18. A condition total > 10 becomes true at the last step. Use a trace table to track changing values."
+      ],
+      [
+        "Practice code",
+        "Read this original example and predict the output before running it. The output is 2 followed by 4.\n\n```python\nfor number in range(1, 5):\n    if number % 2 == 0:\n        print(number)\n```"
+      ]
+    ],
+    [
+      "What is the difference between = and ==?",
+      "The first assigns a value to a name. The second compares two values for equality."
+    ]
+  ],
+  [
+    "self-management",
+    "Self-Management Skills",
+    "208",
+    [
+      "Recognise strengths",
+      "Set a goal",
+      "Review progress"
+    ],
+    [
+      [
+        "Self-awareness",
+        "Identify strengths, interests and areas for improvement. Ask for constructive feedback and use specific examples to understand how you work."
+      ],
+      [
+        "Managing stress",
+        "Plan breaks, sleep adequately and seek support when pressure becomes difficult. A practical study schedule can reduce avoidable last-minute stress."
+      ],
+      [
+        "Goals",
+        "A SMART goal is specific, measurable, achievable, relevant and time-bound. Break a large goal into smaller tasks and set review points."
+      ],
+      [
+        "Independent work",
+        "Prioritise tasks by urgency and importance. Remove distractions during focused work. Review results and adjust the plan when a method is not helping."
+      ],
+      [
+        "Worked example",
+        "A student plans to solve ten algebra questions by Friday, checks errors each evening and revisits two weak topics. The goal has a clear measure and deadline."
+      ]
+    ],
+    [
+      "What makes a goal measurable?",
+      "It includes a result that can be checked, such as completing ten questions and reviewing the errors."
+    ]
+  ],
+  [
+    "ict",
+    "Information and Communication Technology Skills",
+    "208",
+    [
+      "Enter and organise data",
+      "Communicate securely",
+      "Maintain equipment"
+    ],
+    [
+      [
+        "ICT tools",
+        "ICT includes devices, software and networks used to create, store and communicate information. Input devices enter data and output devices present results."
+      ],
+      [
+        "Files and folders",
+        "Use meaningful names and organise related files into folders. Save work regularly and maintain a backup. File extensions can indicate the format and compatible software."
+      ],
+      [
+        "Communication",
+        "Email and online collaboration support communication. Check recipients, attachments and tone before sending. Share only information appropriate for the audience."
+      ],
+      [
+        "Security",
+        "Use strong unique passwords and multi-factor authentication where available. Treat unexpected links and attachments with caution. Keep software updated and lock unattended devices."
+      ],
+      [
+        "Worked example",
+        "For a group project, create a shared folder with clear filenames and appropriate permissions. Review the access list before adding personal information."
+      ]
+    ],
+    [
+      "Why check sharing permissions?",
+      "Permissions determine who can view or edit a file. Checking them reduces accidental disclosure or unwanted changes."
+    ]
+  ],
+  [
+    "entrepreneurship",
+    "Entrepreneurship Skills",
+    "208",
+    [
+      "Identify a need",
+      "Plan resources",
+      "Test and improve"
+    ],
+    [
+      [
+        "Entrepreneurship",
+        "An entrepreneur identifies a need, organises resources and takes responsibility for creating value. Ventures involve uncertainty and require planning."
+      ],
+      [
+        "Opportunity",
+        "Observe a problem and investigate who experiences it. Compare possible solutions and collect feedback. A useful idea should address a real need."
+      ],
+      [
+        "Planning",
+        "A simple plan describes the product or service, customers, resources, costs and risks. Revenue is money received from sales. Profit is revenue minus relevant costs."
+      ],
+      [
+        "Skills",
+        "Creativity, communication, persistence and decision-making support a venture. Ethical practice includes honest claims and respect for customers."
+      ],
+      [
+        "Worked example",
+        "A student sells reusable notebooks for ₹50 each. If ten sell, revenue is ₹500. With total costs of ₹350, profit is ₹150 before any additional expenses."
+      ]
+    ],
+    [
+      "How is profit calculated?",
+      "Subtract total relevant costs from revenue. A negative result indicates a loss."
+    ]
+  ],
+  [
+    "green",
+    "Green Skills",
+    "208",
+    [
+      "Identify environmental impact",
+      "Reduce resource use",
+      "Review sustainability"
+    ],
+    [
+      [
+        "Sustainability",
+        "Green skills help people reduce environmental harm and use resources responsibly. Sustainable development considers present needs and future generations."
+      ],
+      [
+        "Resources",
+        "Energy, water and materials are limited or require care. Reduce waste, reuse suitable items and recycle through appropriate systems. Efficient use can lower costs and emissions."
+      ],
+      [
+        "Green economy",
+        "A green economy seeks improved well-being alongside reduced environmental risks. Renewable energy, efficient buildings and responsible waste management can contribute."
+      ],
+      [
+        "Everyday action",
+        "Measure current use before choosing an intervention. Track changes in electricity or water use. Consider whether a change shifts the burden elsewhere."
+      ],
+      [
+        "Worked example",
+        "A classroom records electricity use for a week, switches off unused lights and measures the following week. Compare similar periods and account for differences in attendance or weather."
+      ]
+    ],
+    [
+      "Why measure use before and after a change?",
+      "A baseline makes it possible to assess whether the change reduced resource use. Comparable conditions help interpret the result."
+    ]
+  ],
+  [
+    "communication",
+    "Communication Skills",
+    "208",
+    [
+      "Sender and message",
+      "Channel and receiver",
+      "Feedback and clarification"
+    ],
+    [
+      [
+        "Communication cycle",
+        "A sender encodes a message and chooses a channel. A receiver interprets it and can send feedback. Noise or assumptions can interfere with understanding."
+      ],
+      [
+        "Forms",
+        "Verbal communication uses words in spoken or written form. Non-verbal communication includes facial expression, posture and gestures. Context affects how signals are interpreted."
+      ],
+      [
+        "Listening",
+        "Active listening involves attention, clarification and a response that checks understanding. Avoid interrupting and ask specific questions when a message is unclear."
+      ],
+      [
+        "Barriers",
+        "Language differences, noise, unclear instructions and emotional tension can create barriers. Choose accessible language and a suitable channel."
+      ],
+      [
+        "Worked example",
+        "A team receives an unclear deadline. One member asks for the exact date and time, repeats the answer and records it in the shared plan. Feedback closes the communication loop."
+      ]
+    ],
+    [
+      "Why is feedback important?",
+      "Feedback helps the sender check whether the receiver understood the message and allows clarification."
+    ]
+  ]
+]

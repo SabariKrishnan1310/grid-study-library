@@ -504,6 +504,21 @@ for (const schedule of examSchedules) {
       if (portion.subject.includes("Hindi"))
         links.add("grade-9-hindi-literature-study-grid-academic");
       for (const topic of portion.topics) {
+        if (/^AI|Artificial Intelligence/i.test(portion.subject)) {
+          const aiChapters: [string, string[]][] = [
+            ["project", ["AI Reflection", "Project Cycle", "Ethics"]],
+            ["data", ["Data Literacy"]], ["math", ["Math for AI"]],
+            ["generative", ["Generative Artificial Intelligence"]],
+            ["python", ["Python", "input and output", "Variables", "Flow of control", "Lists"]],
+            ["communication", ["Communication Skills"]],
+            ["self-management", ["Self-Management Skills"]],
+            ["ict", ["Information and Communication Technology Skills"]],
+            ["entrepreneurship", ["Entrepreneurship Skills"]], ["green", ["Green Skills"]],
+          ];
+          for (const [slug, aliases] of aiChapters)
+            if (aliases.some(a => topic.toLowerCase().includes(a.toLowerCase())))
+              links.add("grade-9-ai-" + slug + "-reviewed-grid-academic");
+        }
         if (/Mathematics/i.test(portion.subject)) {
           const mathsChapters: [string, string[]][] = [
             ["number-systems", ["number systems"]], ["polynomials", ["polynomials"]],

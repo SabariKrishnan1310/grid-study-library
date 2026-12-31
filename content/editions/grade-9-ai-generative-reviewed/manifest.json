@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-ai-generative-reviewed",
+  "title": "Generative Artificial Intelligence",
+  "subject": "Artificial Intelligence",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "Entrar AI assignment 260",
+      "scope": "School handout used to determine scope"
+    },
+    {
+      "reference": "GRID original worked examples and diagrams",
+      "scope": "Explanations and teaching models"
+    }
+  ]
+}
