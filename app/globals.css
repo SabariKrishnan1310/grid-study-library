@@ -2627,3 +2627,25 @@ a[data-study-link]:focus-visible {
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+.area-explorer {
+  margin-block: 1.5rem 2rem;
+}
+.area-explorer svg {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin-inline: auto;
+}
+.area-explorer label {
+  display: grid;
+  gap: .4rem;
+  margin-block: .8rem;
+}
+.area-explorer input {
+  width: 100%;
+  accent-color: var(--accent, #4c92e8);
+}
+@media print {
+  .area-explorer { display: none !important; }
+}

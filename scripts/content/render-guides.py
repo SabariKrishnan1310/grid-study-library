@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Render original, accessible, print-friendly GRID teaching diagrams."""
+from pathlib import Path
+from html import escape
+
+OUT = Path(__file__).resolve().parents[2] / "public/media"
+INK, BLUE, TEAL, GOLD = "#162238", "#2865a0", "#167a78", "#a85c16"
+parts = []
+
+
+def text(x, y, label, size=16, color=INK, anchor="start"):
+    parts.append(f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" text-anchor="{anchor}">{escape(label)}</text>')
+
+
+def line(x1, y1, x2, y2, color=BLUE, width=2, dash=""):
+    parts.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{color}" stroke-width="{width}" stroke-dasharray="{dash}"/>')
+
+
+def rect(x, y, w, h, fill="#dceaff", stroke=BLUE):
+    parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{stroke}" stroke-width="2"/>')
+
+
+def save(name, title):
+    global parts
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" '
+           'font-family="system-ui, sans-serif"><title>' + escape(title) + '</title>'
+           '<rect width="640" height="320" rx="12" fill="#f4f8ff"/>'
+           + ''.join(parts) + '</svg>\n')
+    (OUT / ('grid-guide-' + name + '.svg')).write_text(svg)
+    parts = []
+
+
+text(28, 32, "Composite area · subtract the missing corner", 19)
+parts.append('<path d="M55 72H335V156H223V296H55Z" fill="#dceaff" stroke="#2865a0" stroke-width="3"/>')
+rect(223, 72, 112, 84, "#fff4df", GOLD)
+text(279, 118, "4 × 3", 16, GOLD, "middle")
+text(135, 195, "L-shape", 17, BLUE, "middle")
+text(195, 59, "10 units", 15, INK, "middle")
+text(45, 190, "8", 15, INK, "end")
+text(365, 115, "Area = 10 × 8 − 4 × 3")
+text(365, 143, "= 68 square units", 17, TEAL)
+text(365, 191, "Trace only the outline")
+text(365, 218, "Perimeter = 36 units", 17, TEAL)
+save("perimeter-area", "L-shaped area is the enclosing rectangle minus the missing corner")
+
+text(28, 32, "Velocity and time · slope and area", 19)
+line(70, 260, 560, 260, INK)
+line(70, 260, 70, 55, INK)
+parts.append('<path d="M70 215L510 75V260H70Z" fill="#dceaff"/>')
+line(70, 215, 510, 75, BLUE, 3)
+line(510, 75, 510, 260, TEAL, 2, "5 4")
+text(60, 220, "4", 15, INK, "end")
+text(60, 80, "16", 15, INK, "end")
+text(510, 282, "6 s", 15, INK, "middle")
+text(80, 63, "Velocity (m/s)")
+text(565, 282, "Time", 15)
+text(210, 177, "Area = 60 m", 17, TEAL)
+text(310, 99, "Slope = 2 m/s²", 16, BLUE)
+save("motion", "Velocity rises from 4 to 16 metres per second in 6 seconds")
+
+text(28, 32, "Net force · combine signed forces", 19)
+rect(245, 108, 132, 85)
+text(311, 157, "4 kg", 20, BLUE, "middle")
+line(377, 140, 558, 140, TEAL, 5)
+parts.append('<path d="M558 140l-15 -8v16z" fill="#167a78"/>')
+line(245, 140, 145, 140, GOLD, 5)
+parts.append('<path d="M145 140l15 -8v16z" fill="#a85c16"/>')
+text(190, 122, "6 N", 17, GOLD, "middle")
+text(468, 122, "14 N", 17, TEAL, "middle")
+text(320, 248, "Net force = 14 − 6 = 8 N right", 18, INK, "middle")
+text(320, 277, "Acceleration = 8 / 4 = 2 m/s²", 17, BLUE, "middle")
+save("force", "Opposing forces of 14 and 6 newtons act on a four kilogram trolley")
+
+text(28, 32, "Longitudinal sound wave · air particles", 19)
+for i in range(4):
+    for offset in [0, 5, 10, 15, 26, 43, 62, 78]:
+        x = 54 + i * 135 + offset
+        for y in [110, 130, 150, 170]:
+            parts.append(f'<circle cx="{x}" cy="{y}" r="2.6" fill="{BLUE}"/>')
+line(59, 82, 194, 82, TEAL, 2)
+line(59, 75, 59, 89, TEAL)
+line(194, 75, 194, 89, TEAL)
+text(126, 67, "Wavelength λ", 16, TEAL, "middle")
+text(62, 204, "Compression", 15, BLUE)
+text(103, 229, "Rarefaction", 15, GOLD)
+text(320, 281, "Wave speed = frequency × wavelength", 17, INK, "middle")
+save("sound", "Compressions repeat one wavelength apart with rarefactions between")
+
+text(28, 32, "Separate sand, salt and water", 19)
+for x, label, sub in [(25, "Mixture", "Sand + salt + water"), (230, "Filter", "Sand remains"), (435, "Evaporate", "Salt remains")]:
+    rect(x, 103, 180, 88)
+    text(x + 90, 136, label, 19, BLUE, "middle")
+    text(x + 90, 164, sub, 13, INK, "middle")
+for x in [205, 410]:
+    line(x, 147, x + 25, 147, TEAL, 3)
+    parts.append(f'<path d="M{x+25} 147l-8 -5v10z" fill="#167a78"/>')
+text(320, 235, "Filtrate contains dissolved salt and water.", 17, TEAL, "middle")
+text(320, 265, "Distil the filtrate if water must also be collected.", 15, INK, "middle")
+save("mixtures", "Filtration removes sand and evaporation recovers salt")
+
+text(28, 32, "Two fair coin tosses · equally likely outcomes", 19)
+for x, y, label, selected in [(150, 86, "HH", False), (350, 86, "HT", True), (150, 174, "TH", True), (350, 174, "TT", False)]:
+    rect(x, y, 135, 63, "#d5eee8" if selected else "#e7edf5", TEAL if selected else BLUE)
+    text(x + 67, y + 39, label, 21, TEAL if selected else INK, "middle")
+text(320, 280, "Exactly one head = 2 of 4 outcomes = 1/2", 17, TEAL, "middle")
+save("probability", "Four equally likely coin outcomes with HT and TH highlighted")
+
+text(28, 32, "Growing pattern · adjacent squares", 19)
+for i in range(5):
+    rect(65 + i * 72, 90, 72, 72, "#dceaff")
+text(245, 191, "5 squares", 17, BLUE, "middle")
+text(320, 236, "First square uses 4 sticks.", 17, INK, "middle")
+text(320, 264, "Each new square adds 3 → 3n + 1 = 16", 18, TEAL, "middle")
+save("sequences", "Five adjacent squares share edges and require sixteen matchsticks")

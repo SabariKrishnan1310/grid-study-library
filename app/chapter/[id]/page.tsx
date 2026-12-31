@@ -2,6 +2,7 @@ import { gridMetadata } from "../../../lib/metadata";
 import { notFound } from "next/navigation";
 import { chapters } from "../../../lib/catalog";
 import { Reader } from "../../../components/reader";
+import { AreaExplorer } from "../../../components/area-explorer";
 export async function generateMetadata({
   params,
 }: {
@@ -29,6 +30,7 @@ export default async function ChapterPage({
   if (!c) notFound();
   return (
     <Reader chapter={c}>
+      {c.id === "grade-9-perimeter-area-guided-academic" && <AreaExplorer />}
       <div
         className="chapter-content"
         dangerouslySetInnerHTML={{ __html: c.html || "" }}
