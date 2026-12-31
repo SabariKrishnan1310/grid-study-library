@@ -18,7 +18,9 @@
     "qa:states": "node tests/state-qa.mjs",
     "qa:interactions": "node tests/interaction-qa.mjs",
     "qa:fixture": "node tests/math-fixture.mjs",
-    "test:print": "node tests/print-editions.mjs"
+    "test:print": "node tests/print-editions.mjs",
+    "test:omnistudio": "python3 scripts/omnistudio/grid_omnistudio.py --test && python3 scripts/omnistudio/test_omnistudio.py",
+    "content:coverage": "npm run content:check && node scripts/content/edition-coverage.mjs"
   },
   "keywords": [],
   "type": "module",

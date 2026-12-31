@@ -1,0 +1,8 @@
+{
+  "id": "grid-lab-quadratic-graph",
+  "mode": "graph",
+  "theme": "print-sheet",
+  "export_mode": "frozen",
+  "title": "Quadratic function · y = x²",
+  "expr": "x^2"
+}

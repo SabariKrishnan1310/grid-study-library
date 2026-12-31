@@ -2615,3 +2615,15 @@ a[data-study-link]:focus-visible {
 .production-copy :is(ul, ol) {
   padding-left: 24px;
 }
+.lab-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 16px 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.lab-figure figcaption {
+  color: var(--muted);
+  font-size: 0.9rem;
+}

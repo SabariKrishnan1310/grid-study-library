@@ -6,3 +6,5 @@ public/search-index.json
 public/downloads/
 *.tsbuildinfo
 next-env.d.ts
+__pycache__/
+*.pyc

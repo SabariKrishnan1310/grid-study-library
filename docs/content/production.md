@@ -23,3 +23,9 @@ To publish reviewed editions into the existing library, run
 create new Markdown files in `content/chapters/`. Existing files are protected
 by exclusive creation. Run `npm run content:check` and the production build
 afterward. Review source references and rendered PDFs before release.
+
+Run `npm run content:coverage` after preparing the catalog to inspect the
+available edition labels for each chapter group. This inventory measures
+resource presence. It does not certify syllabus coverage or academic quality.
+The Mixtures Recall Edition is an initial example derived from the existing
+GRID notes and revision resource.

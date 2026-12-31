@@ -28,7 +28,14 @@ export function chapterGroups(items: Chapter[]) {
     .map(([id, g]) => ({
       id,
       ...g,
-      items: g.items.sort((a, b) => variant(a).localeCompare(variant(b))),
+      items: g.items.sort((a, b) => {
+        const order = ["GRID Academic Edition", "GRID Revision Edition", "GRID Recall Edition"];
+        const rank = (c: Chapter) => {
+          const i = order.indexOf(variant(c));
+          return i < 0 ? 99 : i;
+        };
+        return rank(a) - rank(b) || variant(a).localeCompare(variant(b));
+      }),
     }))
     .sort(
       (a, b) =>
