@@ -346,6 +346,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <p>Knowledge is our foundation. Excellence is our standard.</p>
         </div>
         <div className="footerlinks">
+          <Link href="/production/">Production Briefs</Link>
           <Link href="/atlas/">Syllabus Atlas</Link>
           <Link href="/lab/">Formula Atlas</Link>
           <Link href="/papers/">Sample Papers</Link>

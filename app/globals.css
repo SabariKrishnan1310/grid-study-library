@@ -2604,3 +2604,14 @@ a[data-study-link]:focus-visible {
     display: none;
   }
 }
+.production-copy {
+  line-height: 1.7;
+  max-width: 80ch;
+  margin-top: 20px;
+}
+.production-copy :is(h1, h2, h3, p, ul, ol) {
+  margin: 12px 0;
+}
+.production-copy :is(ul, ol) {
+  padding-left: 24px;
+}
