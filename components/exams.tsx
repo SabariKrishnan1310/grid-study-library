@@ -5,6 +5,7 @@ import { Plus, Trash2, Download, ArrowUp, ArrowDown } from "lucide-react";
 import { useGrid } from "./shell";
 import { pack, offlineDownload } from "./actions";
 import type { Chapter, Exam } from "../lib/types";
+import { examSchedules } from "../lib/exam-portions";
 export function Exams({
   chapters,
   official,
@@ -19,6 +20,7 @@ export function Exams({
     [busy, setBusy] = useState(false),
     [confirmDelete, setConfirmDelete] = useState(false);
   const list = [...official, ...state.lists].find((l) => l.id === active);
+  const schedule = examSchedules.find((s) => s.id === active);
   function create() {
     if (!name.trim()) {
       setMessage("Enter a name for your exam list.");
@@ -128,6 +130,94 @@ export function Exams({
                   ? "Official GRID list"
                   : "Personal list"}
               </p>
+              {schedule && (
+                <div className="exam-schedule">
+                  {schedule.notes.map((note) => (
+                    <p key={note}>{note}</p>
+                  ))}
+                  <h3>Examination portions</h3>
+                  {schedule.days.map((day) => (
+                    <details className="study-panel" key={day.date}>
+                      <summary>
+                        {new Date(day.date + "T12:00:00Z").toLocaleDateString(
+                          "en-GB",
+                          {
+                            day: "numeric",
+                            month: "long",
+                            year: "numeric",
+                            timeZone: "UTC",
+                          },
+                        )}{" "}
+                        · {day.label}
+                      </summary>
+                      {day.portions.map((portion) => (
+                        <section key={portion.subject}>
+                          <h4>{portion.subject}</h4>
+                          <ul>
+                            {portion.topics.map((topic) => (
+                              <li key={topic}>{topic}</li>
+                            ))}
+                          </ul>
+                          {!!portion.resources?.length && (
+                            <div className="exam-related">
+                              <strong>Related library resources</strong>
+                              {portion.resources.map((id) => {
+                                const chapter = chapters.find(
+                                  (c) => c.id === id,
+                                );
+                                if (!chapter) return null;
+                                const editions = id.endsWith(
+                                  "-study-grid-academic",
+                                )
+                                  ? ["academic", "revision", "recall"]
+                                      .map((tier) => ({
+                                        tier,
+                                        id: id.replace(/academic$/, tier),
+                                      }))
+                                      .filter((edition) =>
+                                        chapters.some(
+                                          (c) => c.id === edition.id,
+                                        ),
+                                      )
+                                  : [];
+                                return (
+                                  <div key={id}>
+                                    <Link href={"/chapter/" + id + "/"}>
+                                      {chapter.title}
+                                    </Link>
+                                    {!!editions.length && (
+                                      <span>
+                                        {" · "}
+                                        {editions.map((edition, index) => (
+                                          <span key={edition.id}>
+                                            {index > 0 && " / "}
+                                            <Link
+                                              href={
+                                                "/chapter/" + edition.id + "/"
+                                              }
+                                            >
+                                              {edition.tier}
+                                            </Link>
+                                          </span>
+                                        ))}
+                                      </span>
+                                    )}
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          )}
+                        </section>
+                      ))}
+                    </details>
+                  ))}
+                  <h3>Available resources in this collection</h3>
+                  <p>
+                    Related resources may cover only part of a portion. Use the
+                    topic list above to check the full syllabus.
+                  </p>
+                </div>
+              )}
               {list.ids.map((id, i) => (
                 <div className="list-item" key={id}>
                   <Link href={"/chapter/" + id + "/"}>

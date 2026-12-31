@@ -1,0 +1,38 @@
+---
+id: "grade-9-hindi-hands-study-grid-revision"
+title: "नए इलाके में · खुशबू रचते हैं हाथ"
+grade: 9
+board: "CBSE"
+subject: "Hindi"
+chapter: 0
+kind: "Revision"
+---
+
+## GRID Revision Edition
+
+<figure><img src="__GRID_BASE__/media/grade-9-hindi-hands-study.svg" alt="नए इलाके में · खुशबू रचते हैं हाथ concept map showing related study topics" /><figcaption>Concept map · नए इलाके में · खुशबू रचते हैं हाथ</figcaption></figure>
+
+### नए इलाके में
+
+- **Rule:** परिवर्तन और स्मृति का संबंध।
+- कविता में लगातार बदलता परिवेश परिचित रास्तों और स्मृति को चुनौती देता है। नए निर्माण के बीच पहचान और याद का संबंध समझें।.
+
+### खुशबू रचते हैं हाथ
+
+- **Rule:** श्रम और जीवन-स्थितियों का अंतर।
+- कविता श्रम करने वाले हाथों और सुगंध बनाने की प्रक्रिया की ओर ध्यान दिलाती है। श्रमिकों के जीवन और उनके बनाए उत्पादों के बीच अंतर पर विचार करें।.
+
+### काव्य-विश्लेषण
+
+- **Rule:** बिंब → अर्थ → प्रभाव।
+- कविता के बिंब, भाषा और भाव को जोड़कर उत्तर लिखें। किसी बिंब का अर्थ उसके संदर्भ के आधार पर बताइए।.
+
+## Practice
+
+दोनों कविताओं के केंद्रीय भाव अलग कैसे हैं?
+
+**Answer** · पहली में बदलते स्थान और स्मृति का संबंध है। दूसरी श्रम और श्रमिक जीवन पर ध्यान दिलाती है।
+
+## Source and scope
+
+नए इलाके में और खुशबू रचते हैं हाथ notes (Entrar assignment 11); supplied examination portion. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

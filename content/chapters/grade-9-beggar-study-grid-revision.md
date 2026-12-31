@@ -1,0 +1,43 @@
+---
+id: "grade-9-beggar-study-grid-revision"
+title: "The Beggar"
+grade: 9
+board: "CBSE"
+subject: "English"
+chapter: 9
+kind: "Revision"
+---
+
+## GRID Revision Edition
+
+<figure><img src="__GRID_BASE__/media/grade-9-beggar-study.svg" alt="The Beggar concept map showing related study topics" /><figcaption>Concept map · The Beggar</figcaption></figure>
+
+### Sergei and Lushkoff
+
+- **Rule:** The encounter moves from deception toward work.
+- Sergei recognises that the beggar has given conflicting accounts of his life.
+
+### Olga’s role
+
+- **Rule:** Olga’s actions help bring about change.
+- Olga expresses concern and quietly does much of the wood chopping.
+
+### Change
+
+- **Rule:** Compassion supports lasting change.
+- Later Lushkoff has regular employment.
+
+### Answer technique
+
+- **Rule:** Use the ending to reinterpret earlier events.
+- Compare Sergei’s initial understanding with the later revelation.
+
+## Practice
+
+What was Olga’s contribution?
+
+**Answer** · Her practical help and compassionate concern gave Lushkoff a reason to change. He later acknowledges her role.
+
+## Source and scope
+
+NCERT Moments, Class IX, The Beggar; [chapter reference](https://ncert.philoid.app/book/iemo1). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
