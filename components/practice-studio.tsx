@@ -4,6 +4,7 @@ import Link from "next/link";
 import { questions, type PracticeQuestion } from "../lib/practice-data";
 import "./practice.css";
 import { samplePapers, paperQuestions } from "../lib/sample-papers";
+import { examSchedules } from "../lib/exam-portions";
 type Attempt = { id: string; correct: boolean; at: number };
 type Review = { due: number; interval: number };
 const DAY = 86400000;
@@ -20,6 +21,10 @@ export function PracticeStudio({
   examinationHall?: boolean;
 }) {
   const [preset, setPreset] = useState("custom");
+  const [exam, setExam] = useState("All");
+  const [questionType, setQuestionType] = useState("All");
+  const [assessed, setAssessed] = useState(false);
+  const [mistakeIds, setMistakeIds] = useState<string[] | null>(null);
   const selectedPaper = samplePapers.find((p) => p.id === preset);
   const [difficulty, setDifficulty] = useState("All");
   const [topic, setTopic] = useState("All");
@@ -197,7 +202,13 @@ export function PracticeStudio({
     const t = setInterval(tick, 1000);
     return () => clearInterval(t);
   }, [started, finished, deadline]);
-  const base = questions.filter((q) => mode !== "grammar" || q.grammar);
+  const examIds = examSchedules.find((s) => s.id === exam)?.ids;
+  const base = questions.filter(
+    (q) =>
+      (mode !== "grammar" || q.grammar) &&
+      (mode !== "papers" || q.type !== "Written response") &&
+      (mode !== "practice" || !examIds || examIds.includes(q.chapter)),
+  );
   const subjects = [...new Set(base.map((q) => q.subject))].sort();
   const topics = [
     ...new Set(
@@ -211,6 +222,8 @@ export function PracticeStudio({
       (subject === "All" || q.subject === subject) &&
       (difficulty === "All" || q.difficulty === difficulty) &&
       (topic === "All" || q.topic === topic) &&
+      (questionType === "All" || q.type === questionType) &&
+      (!mistakeIds || mistakeIds.includes(q.id)) &&
       (!due || !reviews[q.id] || reviews[q.id].due <= Date.now()),
   );
   if (mode === "papers" && started && shuffle.length)
@@ -226,6 +239,7 @@ export function PracticeStudio({
   paperSnapshot.current = { list, answers };
   const q = list[index];
   const reset = () => {
+    setAssessed(false);
     setIndex(0);
     setAnswer("");
     setSubmitted(false);
@@ -237,6 +251,7 @@ export function PracticeStudio({
     setShuffle([]);
   };
   const move = (n: number) => {
+    setAssessed(false);
     setIndex(Math.max(0, Math.min(list.length - 1, n)));
     setAnswer("");
     setSubmitted(false);
@@ -346,9 +361,74 @@ export function PracticeStudio({
           </div>
         )}
         <div className="practice-controls">
+          {mode === "practice" && (
+            <label>
+              Examination
+              <select
+                aria-label="Examination"
+                value={exam}
+                onChange={(e) => {
+                  setExam(e.target.value);
+                  setSubject("All");
+                  setTopic("All");
+                  setDifficulty("All");
+                  setQuestionType("All");
+                  reset();
+                }}
+              >
+                <option value="All">All resources</option>
+                {examSchedules.map((s) => (
+                  <option key={s.id} value={s.id}>
+                    {s.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+          {(mode === "practice" || mode === "grammar") && (
+            <label>
+              Question type
+              <select
+                aria-label="Question type"
+                value={questionType}
+                onChange={(e) => {
+                  setQuestionType(e.target.value);
+                  reset();
+                }}
+              >
+                {["All", "MCQ", "Fill in the blank", "Written response"].map(
+                  (type) => (
+                    <option key={type}>{type}</option>
+                  ),
+                )}
+              </select>
+            </label>
+          )}
+          {(mode === "practice" || mode === "grammar") && (
+            <button
+              aria-pressed={mistakeIds !== null}
+              onClick={() => {
+                if (mistakeIds) setMistakeIds(null);
+                else {
+                  const latest = new Map<string, boolean>();
+                  for (const attempt of attempts)
+                    latest.set(attempt.id, attempt.correct);
+                  setMistakeIds(
+                    [...latest]
+                      .filter(([, correct]) => !correct)
+                      .map(([id]) => id),
+                  );
+                }
+                reset();
+              }}
+            >
+              Review mistakes
+            </button>
+          )}
           <label>
             Subject{" "}
             <select
+              aria-label="Subject"
               value={subject}
               disabled={
                 (started && !finished) || (mode === "papers" && !!selectedPaper)
@@ -367,6 +447,7 @@ export function PracticeStudio({
           <label>
             Topic{" "}
             <select
+              aria-label="Topic"
               value={topic}
               disabled={
                 (started && !finished) || (mode === "papers" && !!selectedPaper)
@@ -384,6 +465,7 @@ export function PracticeStudio({
           <label>
             Difficulty{" "}
             <select
+              aria-label="Difficulty"
               value={difficulty}
               disabled={
                 (started && !finished) || (mode === "papers" && !!selectedPaper)
@@ -454,6 +536,7 @@ export function PracticeStudio({
                 setShuffle(
                   [...list].sort(() => Math.random() - 0.5).map((q) => q.id),
                 );
+                setAssessed(false);
                 setIndex(0);
                 setSubmitted(false);
                 setAnswer("");
@@ -603,6 +686,15 @@ export function PracticeStudio({
                       </label>
                     ))}
                   </div>
+                ) : q.type === "Written response" ? (
+                  <textarea
+                    aria-label="Your written response"
+                    placeholder="Write your response before revealing the model."
+                    value={answer}
+                    disabled={submitted}
+                    rows={5}
+                    onChange={(e) => setAnswer(e.target.value)}
+                  />
                 ) : (
                   <input
                     aria-label="Your answer"
@@ -616,7 +708,53 @@ export function PracticeStudio({
                   />
                 )}
                 {mode !== "papers" &&
-                  (submitted ? (
+                  (submitted && q.type === "Written response" ? (
+                    <div className="practice-feedback">
+                      <strong>Model response</strong>
+                      <p>{q.answer}</p>
+                      <strong>Self-check criteria</strong>
+                      <ul>
+                        {q.criteria?.map((criterion) => (
+                          <li key={criterion}>{criterion}</li>
+                        ))}
+                      </ul>
+                      <p>
+                        Compare your response with the criteria, then record
+                        your own assessment.
+                      </p>
+                      <div className="practice-controls">
+                        {[
+                          ["Needs review", false],
+                          ["Met the criteria", true],
+                        ].map(([label, correct]) => (
+                          <button
+                            key={String(label)}
+                            disabled={assessed}
+                            onClick={() => {
+                              setAttempts((a) =>
+                                [
+                                  ...a,
+                                  {
+                                    id: q.id,
+                                    correct: Boolean(correct),
+                                    at: Date.now(),
+                                  },
+                                ].slice(-2000),
+                              );
+                              setAssessed(true);
+                            }}
+                          >
+                            {label}
+                          </button>
+                        ))}
+                      </div>
+                      {assessed && (
+                        <p role="status">
+                          Self-assessment saved on this device.
+                        </p>
+                      )}
+                    </div>
+                  ) : submitted ? (
                     <div role="status" className="practice-feedback">
                       <strong>
                         {normal(answer) === normal(q.answer)
@@ -632,11 +770,13 @@ export function PracticeStudio({
                       className="primary"
                       disabled={!answer.trim()}
                       onClick={() => {
-                        record(q, answer);
+                        if (q.type !== "Written response") record(q, answer);
                         setSubmitted(true);
                       }}
                     >
-                      Check answer
+                      {q.type === "Written response"
+                        ? "Reveal model response"
+                        : "Check answer"}
                     </button>
                   ))}
               </>

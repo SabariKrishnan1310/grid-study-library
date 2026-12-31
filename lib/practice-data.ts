@@ -1,3 +1,5 @@
+import { extendedQuestions } from "./extended-questions.ts";
+import { writtenQuestions } from "./written-questions.ts";
 export type PracticeQuestion = {
   id: string;
   subject: string;
@@ -8,7 +10,8 @@ export type PracticeQuestion = {
   options: string[];
   answer: string;
   explanation: string;
-  type: "MCQ" | "Fill in the blank";
+  type: "MCQ" | "Fill in the blank" | "Written response";
+  criteria?: string[];
   grammar?: boolean;
 };
 type Row = [string, string, string, string, string[], string, boolean?];
@@ -606,7 +609,7 @@ const explanations: Record<string, string> = {
   an: "The initial sound in 'honest' is a vowel sound because h is silent.",
   has: "The subject 'each' takes a singular verb.",
 };
-export const questions: PracticeQuestion[] = rows.map(
+const objectiveQuestions: PracticeQuestion[] = rows.map(
   ([subject, topic, chapter, prompt, options, answer, grammar], i) => ({
     id: "grid-practice-" + (i + 1),
     subject,
@@ -628,3 +631,9 @@ export const questions: PracticeQuestion[] = rows.map(
       `The correct response is ${answer}. Review the ${topic.toLowerCase()} section in the linked chapter.`,
   }),
 );
+
+export const questions: PracticeQuestion[] = [
+  ...objectiveQuestions,
+  ...extendedQuestions,
+  ...writtenQuestions,
+];

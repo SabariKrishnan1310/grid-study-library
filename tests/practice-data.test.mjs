@@ -16,5 +16,7 @@ test("practice questions link to existing chapters and have valid answers", () =
       assert.equal(new Set(q.options).size, q.options.length);
       assert.ok(q.options.includes(q.answer), q.id + " missing answer");
     }
+    if (q.type === "Written response")
+      assert.ok(q.criteria?.length >= 2, q.id + " missing self-check criteria");
   }
 });

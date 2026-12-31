@@ -33,6 +33,14 @@
   display: flex;
   align-items: center;
   gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+.practice-controls select,
+.practice-controls input {
+  min-width: 0;
+  max-width: 100%;
 }
 .practice-question,
 .practice-intro {
@@ -69,6 +77,20 @@
 }
 .practice-feedback {
   background: var(--surface2);
+}
+.practice-question textarea {
+  width: 100%;
+  min-height: 8rem;
+  resize: vertical;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.practice-feedback ul {
+  padding-inline-start: 1.4rem;
 }
 .practice-note {
   color: var(--muted);
