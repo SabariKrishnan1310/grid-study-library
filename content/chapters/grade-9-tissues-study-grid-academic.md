@@ -49,3 +49,22 @@ Phloem transports sugars from a source such as a leaf to a sink such as a growin
 ## Source and scope
 
 Tissues in Action – chapter PDF (Entrar assignment 161). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided study supplement
+
+## Compare tissue functions
+
+**Meristematic tissue.** Cells divide actively in growing regions. Apical meristems contribute to length growth, while lateral meristems contribute to increased girth in plants where they occur.
+
+**Permanent plant tissues.** Xylem conducts water and minerals, while phloem transports sugars and other organic nutrients between sources and sinks. Epidermal tissue protects surfaces. Collenchyma provides flexible support and sclerenchyma provides strength through thickened walls.
+
+**Animal tissues.** Epithelial tissue covers and lines surfaces. Connective tissue supports or connects structures. Muscle tissue contracts, and nervous tissue transmits signals. Blood is a connective tissue with a fluid matrix.
+
+## Apply the distinction
+
+A stem needs both water transport and support. Identify the main transport tissue and explain why its structure suits the task.
+
+**Check** Xylem contains elongated conducting elements with strengthened walls. Water moves through the conducting pathway.
+
+![Visual study model for tissues](__GRID_BASE__/media/grid-guide-tissues.svg)

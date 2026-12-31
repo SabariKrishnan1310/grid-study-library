@@ -25,3 +25,12 @@ For chlorine-35 with Z = 17, find p, n and e in a neutral atom.
 ## Source and scope
 
 Structure of Atom – study material (Entrar assignment 158). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided study supplement
+
+## Guided recall
+
+**Check** 12 protons, 12 neutrons and 12 electrons when neutral. Mg²⁺ has 10 electrons.
+
+Review the worked examples in the Academic Edition and explain each calculation or biological process without looking.

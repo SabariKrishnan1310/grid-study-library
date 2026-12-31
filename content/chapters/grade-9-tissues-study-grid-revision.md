@@ -46,3 +46,16 @@ Which tissue carries sugars from leaves to growing roots?
 ## Source and scope
 
 Tissues in Action – chapter PDF (Entrar assignment 161). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided revision
+
+- Meristems divide.
+
+- Xylem conducts water and minerals.
+
+- Phloem transports sugars.
+
+- Muscle contracts.
+
+- Nervous tissue signals.

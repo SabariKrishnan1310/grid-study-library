@@ -48,3 +48,16 @@ For chlorine-35 with Z = 17, find p, n and e in a neutral atom.
 ## Source and scope
 
 Structure of Atom – study material (Entrar assignment 158). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided revision
+
+- Protons = Z.
+
+- Neutrons = A − Z.
+
+- Neutral electrons = Z.
+
+- Ions differ in electron count.
+
+- Isotopes share Z.

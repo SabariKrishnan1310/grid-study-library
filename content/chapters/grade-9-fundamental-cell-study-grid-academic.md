@@ -51,3 +51,22 @@ Water enters by osmosis. The expanding contents press against the cell wall, whi
 ## Source and scope
 
 The Fundamental Unit of Life – PPT (Entrar assignment 241); study handout 220. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided study supplement
+
+## Connect structure to function
+
+**Cell membrane.** The membrane regulates movement into and out of the cell. Diffusion is net movement from higher to lower concentration. Osmosis is net movement of water through a selectively permeable membrane toward lower water potential.
+
+**Plant and animal cells.** Both have a membrane, cytoplasm and genetic material. Typical plant cells also have a cell wall and a large central vacuole. Photosynthetic plant cells contain chloroplasts. Animal cells lack a cell wall and chloroplasts.
+
+**Organelles.** The nucleus contains most cellular DNA in eukaryotes. Ribosomes make proteins. Mitochondria generate much of the ATP during aerobic respiration. The Golgi apparatus modifies and packages materials for transport.
+
+## Predict a change
+
+A plant cell placed in sufficiently dilute surrounding solution gains water by osmosis. Its wall resists expansion and turgor increases. In a sufficiently concentrated solution, water leaves and the membrane may pull away from the wall.
+
+**Check** Explain why a cell wall helps a plant cell resist bursting when water enters.
+
+![Visual study model for fundamental cell](__GRID_BASE__/media/grid-guide-fundamental-cell.svg)

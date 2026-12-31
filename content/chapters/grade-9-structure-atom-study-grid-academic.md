@@ -51,3 +51,22 @@ p = 17, n = 35 − 17 = 18, e = 17.
 ## Source and scope
 
 Structure of Atom – study material (Entrar assignment 158). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided study supplement
+
+## Worked atomic structure
+
+**Read the notation.** For ²³₁₁Na, atomic number 11 means 11 protons. The neutron count is 23 − 11 = 12. A neutral atom has 11 electrons. Its shell distribution is 2, 8, 1.
+
+**Form an ion.** Sodium loses one electron to form Na⁺. It then has 11 protons and 10 electrons. Chlorine with 17 protons gains one electron to form Cl⁻ with 18 electrons. Ion formation changes electron count while the nucleus stays the same.
+
+**Compare isotopes.** Carbon-12 and carbon-14 both have 6 protons. Their neutron counts are 6 and 8. They have the same atomic number and different mass numbers.
+
+## Check your understanding
+
+An atom has atomic number 12 and mass number 24. Find its protons, neutrons and electrons when neutral. What changes when it becomes Mg²⁺?
+
+**Check** 12 protons, 12 neutrons and 12 electrons when neutral. Mg²⁺ has 10 electrons.
+
+![Visual study model for structure atom](__GRID_BASE__/media/grid-guide-structure-atom.svg)

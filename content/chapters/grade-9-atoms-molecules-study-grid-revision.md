@@ -46,3 +46,14 @@ Find the molar mass of water and the amount in 36 g.
 ## Source and scope
 
 Atoms and Molecules – study material (Entrar assignment 224). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided revision
+
+- Balance atoms using coefficients.
+
+- Molar mass of H₂O = 18 g/mol.
+
+- n = m/M.
+
+- Mg²⁺ requires two Cl⁻ ions.

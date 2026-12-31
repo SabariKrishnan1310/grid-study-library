@@ -25,3 +25,12 @@ Which tissue carries sugars from leaves to growing roots?
 ## Source and scope
 
 Tissues in Action – chapter PDF (Entrar assignment 161). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided study supplement
+
+## Guided recall
+
+**Check** Xylem contains elongated conducting elements with strengthened walls. Water moves through the conducting pathway.
+
+Review the worked examples in the Academic Edition and explain each calculation or biological process without looking.

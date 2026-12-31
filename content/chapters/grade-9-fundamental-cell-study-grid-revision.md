@@ -48,3 +48,14 @@ Why does a plant cell become turgid in dilute surroundings?
 ## Source and scope
 
 The Fundamental Unit of Life – PPT (Entrar assignment 241); study handout 220. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided revision
+
+- Membrane regulates exchange.
+
+- Osmosis moves water across a selectively permeable membrane.
+
+- Plant walls resist expansion.
+
+- Ribosomes make proteins.

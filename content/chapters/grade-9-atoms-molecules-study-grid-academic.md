@@ -49,3 +49,22 @@ M(H₂O) = 2(1) + 16 = 18 g/mol. n = 36/18 = 2 mol.
 ## Source and scope
 
 Atoms and Molecules – study material (Entrar assignment 224). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+
+## Guided study supplement
+
+## Worked chemical calculations
+
+**Balance a reaction.** Hydrogen and oxygen form water. Start with H₂ + O₂ → H₂O. Put 2 before H₂O to balance oxygen, then 2 before H₂ to balance hydrogen. The balanced equation is 2H₂ + O₂ → 2H₂O. Coefficients change amounts, while subscripts identify the substances.
+
+**Calculate molar mass.** Using H = 1 and O = 16, water has molar mass 2 × 1 + 16 = 18 g/mol. A 36 g sample contains n = m/M = 36/18 = 2 mol. Each mole contains approximately 6.022 × 10²³ entities.
+
+**Write an ionic formula.** Magnesium forms Mg²⁺ and chloride forms Cl⁻. Two chloride ions balance one magnesium ion, giving MgCl₂. Check that the total charge is zero.
+
+## Check your understanding
+
+Why does changing H₂O to H₂O₂ fail to balance the original reaction? Calculate the molar mass of CO₂ using C = 12 and O = 16.
+
+**Check** Hydrogen peroxide is a different substance. CO₂ has molar mass 44 g/mol.
+
+![Visual study model for atoms molecules](__GRID_BASE__/media/grid-guide-atoms-molecules.svg)
