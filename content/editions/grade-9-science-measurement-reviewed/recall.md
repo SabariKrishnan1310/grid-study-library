@@ -1,0 +1,11 @@
+## Recall checklist
+
+- **Worked units** — A length of 2.5 cm is 0.025 m.
+
+- **Instrument reading** — For a scale with a smallest division of 1 mm, record the reading with an appropriate uncertainty.
+
+![Study model for Measurement – Foundation of Science](__GRID_BASE__/media/grid-supplement-science-measurement.svg)
+
+## Test yourself
+
+Convert 72 km/h to m/s.

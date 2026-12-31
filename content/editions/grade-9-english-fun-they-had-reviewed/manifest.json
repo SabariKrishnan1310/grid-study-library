@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-english-fun-they-had-reviewed",
+  "title": "The Fun They Had",
+  "subject": "English",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "GRID preserved study edition · fun-they-had",
+      "scope": "Existing GRID study material"
+    },
+    {
+      "reference": "GRID annual examination supplement",
+      "scope": "Original worked examples and supplied annual topic scope"
+    }
+  ]
+}

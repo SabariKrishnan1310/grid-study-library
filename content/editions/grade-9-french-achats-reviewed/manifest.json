@@ -1,0 +1,19 @@
+{
+  "id": "grade-9-french-achats-reviewed",
+  "title": "Faire des achats",
+  "subject": "French",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "Entre Jeunes I · CBSE French contents",
+      "url": "https://cbsefrench.com/cbseResources/gradesIX_X/entreJeunes1/0B_Contents.pdf",
+      "scope": "Textbook scope and lesson objectives"
+    },
+    {
+      "reference": "GRID original explanations and practice",
+      "scope": "Study paraphrases and original exercises"
+    }
+  ]
+}

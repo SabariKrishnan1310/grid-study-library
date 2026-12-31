@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-history-french-revolution-reviewed",
+  "title": "The French Revolution",
+  "subject": "History",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "GRID preserved study edition · french-revolution",
+      "scope": "Existing GRID study material"
+    },
+    {
+      "reference": "GRID annual examination supplement",
+      "scope": "Original worked examples and supplied annual topic scope"
+    }
+  ]
+}

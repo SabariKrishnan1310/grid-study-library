@@ -1,0 +1,28 @@
+---
+id: "grade-9-english-road-not-taken-reviewed-grid-recall"
+title: "The Road Not Taken"
+subject: "English"
+grade: 9
+board: "CBSE"
+chapter: 0
+kind: "Revision"
+---
+## Recall checklist
+
+- **Situation** — A traveller faces two diverging paths in a wood.
+
+- **Ambiguity** — The speaker notices that the paths have been worn about equally.
+
+- **Technique** — The extended metaphor connects travel with decision-making.
+
+![Study model for The Road Not Taken](__GRID_BASE__/media/grid-supplement-english-road-not-taken.svg)
+
+## Test yourself
+
+Why can the traveller not return easily?
+
+
+## Source references
+
+- GRID preserved study edition · road-not-taken
+- GRID annual examination supplement

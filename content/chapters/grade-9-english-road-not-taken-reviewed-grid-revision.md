@@ -1,0 +1,30 @@
+---
+id: "grade-9-english-road-not-taken-reviewed-grid-revision"
+title: "The Road Not Taken"
+subject: "English"
+grade: 9
+board: "CBSE"
+chapter: 0
+kind: "Revision"
+---
+## Revision guide
+
+- **Situation** — A traveller faces two diverging paths in a wood. The paths represent choices whose outcomes cannot be fully known in advance.
+
+- **Ambiguity** — The speaker notices that the paths have been worn about equally. A later account of the choice may give it a stronger sense of distinction. Avoid assuming one path was objectively superior.
+
+- **Technique** — The extended metaphor connects travel with decision-making. The reflective tone invites readers to consider how people construct meaning from earlier choices.
+
+## Visual reference
+
+![Study model for The Road Not Taken](__GRID_BASE__/media/grid-supplement-english-road-not-taken.svg)
+
+**Why can the traveller not return easily?**
+
+One path leads onward to others. The speaker doubts a return, suggesting how choices shape later possibilities.
+
+
+## Source references
+
+- GRID preserved study edition · road-not-taken
+- GRID annual examination supplement

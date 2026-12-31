@@ -504,6 +504,56 @@ for (const schedule of examSchedules) {
       if (portion.subject.includes("Hindi"))
         links.add("grade-9-hindi-literature-study-grid-academic");
       for (const topic of portion.topics) {
+        const skillGuides: [RegExp, string, RegExp][] = [
+          [/Hindi/i, "hindi-grammar", /व्याकरण|व्ययकरण|व्यय|व्य|लेखन|लेखि|संज्ञा|वर्णमाला/],
+          [/Kannada/i, "kannada-grammar", /ವ್ಯಾಕರಣ|ವ್ಯಯ|ವ್ಯಾಕ|ಪತ್ರ|ಪ್ರಬಂಧ|ಅಪಠಿತ|ಅಭ್ಯಾಸ/],
+          [/Sanskrit/i, "sanskrit-grammar", /व्याकरण|व्यय|व्य|रचनात्मक|रचियत|अपठित|अठि|अनुप्रयुक्त|अिुप्रर्ुक्त/],
+          [/English/i, "english-writing", /writing|notice|descriptive|letter|invitation|email|article|essay/i],
+          [/English/i, "english-reading", /comprehension|discursive|case.based|unseen passage/i],
+        ];
+        for (const [subject, slug, pattern] of skillGuides)
+          if (subject.test(portion.subject) && pattern.test(topic))
+            links.add("grade-9-" + slug + "-reviewed-grid-academic");
+        const supplementChapters: [RegExp, string, string[]][] = [
+          [/Advanced Level.*Mathematics/i, "math-sets", ["Sets"]],
+          [/Advanced Level.*Mathematics/i, "math-logarithms", ["Logarithms"]],
+          [/Advanced Level.*Mathematics/i, "math-relations", ["Relations and Functions"]],
+          [/Advanced Level.*Mathematics/i, "math-coordinate-geometry", ["Coordinate Geometry"]],
+          [/Advanced Level.*Mathematics/i, "math-combinatorics", ["Combinatorics"]],
+          [/Advanced Level.*Mathematics/i, "math-progressions", ["Exploring some more Progressions"]],
+          [/Advanced Science/i, "science-measurement", ["Measurement"]],
+          [/Advanced Science/i, "science-bonding", ["Chemical Bonding"]],
+          [/Advanced Science/i, "science-microscopy", ["Microscope and Microscopy"]],
+          [/Advanced Science/i, "science-biotechnology", ["Engineering Life"]],
+          [/Biology/i, "science-earth-cycles", ["Biogeochemical cycles"]],
+          [/Physics/i, "science-earth-oceans", ["Earth as a System"]],
+          [/History/i, "history-french-revolution", ["French Revolution"]],
+          [/Geography/i, "geography-physical-india", ["Physical feature of India"]],
+          [/Civics/i, "civics-democracy-old", ["What is democracy"]],
+          [/English/i, "english-fun-they-had", ["The Fun They Had"]],
+          [/English/i, "english-road-not-taken", ["The Road Not Taken"]],
+          [/English/i, "english-lost-child", ["The Lost Child"]],
+        ];
+        for (const [subject, slug, aliases] of supplementChapters)
+          if (subject.test(portion.subject) && aliases.some(a => topic.toLowerCase().includes(a.toLowerCase())))
+            links.add("grade-9-" + slug + "-reviewed-grid-academic");
+        if (/French/.test(portion.subject)) {
+          const frenchChapters: [string, string][] = [
+            ["Faire des achats", "achats"], ["Un dîner en famille", "diner"],
+            ["La mode", "mode"], ["Les fêtes", "fetes"], ["La Francophonie", "francophonie"],
+          ];
+          for (const [title, slug] of frenchChapters)
+            if (topic.toLowerCase().includes(title.toLowerCase())) links.add("grade-9-french-" + slug + "-reviewed-grid-academic");
+        }
+        if (/Sanskrit/.test(portion.subject)) {
+          const sanskritChapters: [string, string][] = [
+            ["अविवेक", "aviveka"], ["पाथेयम्", "patheyam"], ["विजयतां स्वदेश", "vijayatam"],
+            ["सद्गुणाः", "vidyaya"], ["संसिद्धिम्", "karmana"], ["तत् त्वम् असि", "tat-tvam"],
+            ["तरवे नमो", "tarave"], ["न धर्मवृद्धेषु", "dharmavriddha"], ["कवरिताम", "kavayami"], ["कवयामि", "kavayami"],
+          ];
+          for (const [title, slug] of sanskritChapters)
+            if (topic.includes(title)) links.add("grade-9-sanskrit-" + slug + "-reviewed-grid-academic");
+        }
         if (/Kannada/.test(portion.subject)) {
           const kannadaChapters: [string, string][] = [
             ["ಬೆಡಗಿನ ತಾಣ", "jayapura"], ["ಪ್ರಜಾನಿಷ್ಠೆ", "prajanishthe"],

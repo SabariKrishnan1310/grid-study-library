@@ -1,5 +1,8 @@
 import { extendedQuestions } from "./extended-questions.ts";
 import { writtenQuestions } from "./written-questions.ts";
+import { supplementQuestions } from "./supplement-questions.ts";
+import { grammarQuestions } from "./grammar-questions.ts";
+import { languageQuestions } from "./language-questions.ts";
 import { kannadaQuestions } from "./kannada-questions.ts";
 import { aiQuestions } from "./ai-questions.ts";
 import { mathsQuestions } from "./maths-questions.ts";
@@ -648,4 +651,7 @@ export const questions: PracticeQuestion[] = [
   ...mathsQuestions,
   ...aiQuestions,
   ...kannadaQuestions,
+  ...languageQuestions,
+  ...grammarQuestions,
+  ...supplementQuestions,
 ];

@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-science-microscopy-reviewed",
+  "title": "Microscope and Microscopy",
+  "subject": "Advanced Science",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "GRID preserved study edition · microscopy",
+      "scope": "Existing GRID study material"
+    },
+    {
+      "reference": "GRID annual examination supplement",
+      "scope": "Original worked examples and supplied annual topic scope"
+    }
+  ]
+}

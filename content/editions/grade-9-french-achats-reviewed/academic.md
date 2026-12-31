@@ -1,0 +1,29 @@
+## Visual model
+
+![Faire des achats · Choose a shop, Ask for a quantity, Pay politely](__GRID_BASE__/media/grid-french-achats.svg)
+
+## Vocabulary
+
+La boulangerie sells bread and pastries. La boucherie sells meat. L’épicerie sells groceries. Un centre commercial contains several shops. Learn the article with each noun.
+
+## Quantities
+
+Use du, de la or de l’ for an unspecified amount. After a quantity expression use de or d’. Une bouteille d’eau and un kilo de pommes name quantities.
+
+## Polite requests
+
+Je voudrais is a polite way to ask for something. The conditional form of vouloir is useful in shops. Est-ce que vous avez… ? introduces a question.
+
+## The pronoun en
+
+En can replace a phrase introduced by de when it refers to a quantity. Keep the quantity: Vous voulez deux pommes ? Oui, j’en veux deux.
+
+## Original dialogue
+
+Client : Je voudrais un kilo de pommes, s’il vous plaît. Vendeur : Voilà. Vous désirez autre chose ? Client : Non, merci. Identify the shop, quantity and polite expressions.
+
+## Practice with answers
+
+### Complete: Je voudrais une bouteille ___ eau.
+
+Use d’ before a vowel: une bouteille d’eau.

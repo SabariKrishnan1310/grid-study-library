@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-english-lost-child-reviewed",
+  "title": "The Lost Child",
+  "subject": "English",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "GRID preserved study edition · lost-child",
+      "scope": "Existing GRID study material"
+    },
+    {
+      "reference": "GRID annual examination supplement",
+      "scope": "Original worked examples and supplied annual topic scope"
+    }
+  ]
+}

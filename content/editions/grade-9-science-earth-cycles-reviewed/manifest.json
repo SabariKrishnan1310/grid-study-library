@@ -1,0 +1,18 @@
+{
+  "id": "grade-9-science-earth-cycles-reviewed",
+  "title": "Earth as a System · Biogeochemical Cycles",
+  "subject": "Biology",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "GRID preserved study edition · earth-system",
+      "scope": "Existing GRID study material"
+    },
+    {
+      "reference": "GRID annual examination supplement",
+      "scope": "Original worked examples and supplied annual topic scope"
+    }
+  ]
+}

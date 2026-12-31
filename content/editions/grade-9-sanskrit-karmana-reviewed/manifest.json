@@ -1,0 +1,19 @@
+{
+  "id": "grade-9-sanskrit-karmana-reviewed",
+  "title": "कर्मणा याति संसिद्धिम्",
+  "subject": "Sanskrit",
+  "grade": 9,
+  "board": "CBSE",
+  "chapter": 0,
+  "sources": [
+    {
+      "reference": "CBSE Manika Class IX · 2022",
+      "url": "https://cbseacademic.nic.in/web_material/publication/Sanskrit-Manika_2022-IX.pdf",
+      "scope": "Textbook scope and lesson objectives"
+    },
+    {
+      "reference": "GRID original explanations and practice",
+      "scope": "Study paraphrases and original exercises"
+    }
+  ]
+}

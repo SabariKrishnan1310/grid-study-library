@@ -1,0 +1,13 @@
+## Recall checklist
+
+- **At the fair** — A child is attracted by toys, sweets, flowers and rides.
+
+- **Separation** — When the child loses sight of his parents, his priorities change.
+
+- **Ending** — The child no longer wants the attractions he had desired.
+
+![Study model for The Lost Child](__GRID_BASE__/media/grid-supplement-english-lost-child.svg)
+
+## Test yourself
+
+Why do the fair’s attractions lose their appeal?

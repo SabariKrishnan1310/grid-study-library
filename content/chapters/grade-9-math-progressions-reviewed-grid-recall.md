@@ -1,0 +1,26 @@
+---
+id: "grade-9-math-progressions-reviewed-grid-recall"
+title: "Exploring Some More Progressions"
+subject: "Mathematics"
+grade: 9
+board: "CBSE"
+chapter: 0
+kind: "Revision"
+---
+## Recall checklist
+
+- **Arithmetic sum** — For 3, 7, 11, …, a = 3 and d = 4.
+
+- **Geometric sum** — For 2, 6, 18, …, r = 3.
+
+![Study model for Exploring Some More Progressions](__GRID_BASE__/media/grid-supplement-math-progressions.svg)
+
+## Test yourself
+
+Find the sum of the first five terms of 2, 4, 6, …
+
+
+## Source references
+
+- GRID preserved study edition · advanced-progressions
+- GRID annual examination supplement

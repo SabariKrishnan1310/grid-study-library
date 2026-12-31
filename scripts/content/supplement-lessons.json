@@ -1,0 +1,390 @@
+[
+  [
+    "math-sets",
+    "Sets",
+    "Mathematics",
+    "sets",
+    [
+      [
+        "Worked operations",
+        "Let A = {1, 2, 3} and B = {3, 4}. Then A ∪ B = {1, 2, 3, 4}, A ∩ B = {3} and A \\ B = {1, 2}. Count the common element once when using n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+      ],
+      [
+        "Check a claim",
+        "The empty set is a subset of every set. A set with three distinct elements has 2³ = 8 subsets. The set itself is one of them."
+      ]
+    ],
+    [
+      "If n(A) = 5, n(B) = 4 and n(A ∩ B) = 2, find n(A ∪ B).",
+      "5 + 4 − 2 = 7. Subtract the overlap once."
+    ]
+  ],
+  [
+    "math-logarithms",
+    "Logarithms",
+    "Mathematics",
+    "logarithms",
+    [
+      [
+        "Solve an exponential form",
+        "log₂ 8 = 3 because 2³ = 8. To solve log₃(x − 1) = 2, first require x > 1, then x − 1 = 9, so x = 10. Check the domain."
+      ],
+      [
+        "Common error",
+        "log(a + b) does not generally equal log a + log b. For a = b = 1, the right side is zero while log 2 is nonzero for a valid base."
+      ]
+    ],
+    [
+      "Solve log₅ x = 2.",
+      "x = 5² = 25, which is positive."
+    ]
+  ],
+  [
+    "math-relations",
+    "Relations and Functions",
+    "Mathematics",
+    "relations-functions",
+    [
+      [
+        "Mapping example",
+        "Let A = {1, 2, 3} and f(x) = x² on A. The pairs are (1, 1), (2, 4), (3, 9). The range is {1, 4, 9}. Each input has exactly one output."
+      ],
+      [
+        "Composition",
+        "If f(x) = x + 1 and g(x) = 2x, then f(g(3)) = 7 while g(f(3)) = 8. The order of composition matters."
+      ]
+    ],
+    [
+      "Can a function map two inputs to the same output?",
+      "Yes. For f(x) = x² on integers, f(−2) and f(2) both equal 4. Each input still has one output."
+    ]
+  ],
+  [
+    "math-coordinate-geometry",
+    "Coordinate Geometry",
+    "Mathematics",
+    "coordinates",
+    [
+      [
+        "Distance",
+        "For A(1, 2) and B(4, 6), the horizontal and vertical changes are 3 and 4. By Pythagoras the distance is √(3² + 4²) = 5."
+      ],
+      [
+        "Midpoint",
+        "The midpoint of (x₁, y₁) and (x₂, y₂) is ((x₁ + x₂)/2, (y₁ + y₂)/2). For the same points the midpoint is (2.5, 4)."
+      ]
+    ],
+    [
+      "Find the midpoint of (−2, 4) and (6, 2).",
+      "Average the coordinates separately to obtain (2, 3)."
+    ]
+  ],
+  [
+    "math-combinatorics",
+    "Combinatorics",
+    "Mathematics",
+    "combinatorics",
+    [
+      [
+        "Choose the method",
+        "For a three-letter code using five distinct letters without repetition, there are 5 × 4 × 3 = 60 ordered codes. For an unordered committee of three from five, divide by 3! to get 10."
+      ],
+      [
+        "Restrictions",
+        "If a code must start with one of two specified letters, count the first choice separately. With five available distinct letters and no repetition, there are 2 × 4 × 3 = 24 such three-letter codes."
+      ]
+    ],
+    [
+      "How many unordered pairs can be chosen from six objects?",
+      "6!/(2!4!) = 15."
+    ]
+  ],
+  [
+    "math-progressions",
+    "Exploring Some More Progressions",
+    "Mathematics",
+    "advanced-progressions",
+    [
+      [
+        "Arithmetic sum",
+        "For 3, 7, 11, …, a = 3 and d = 4. The tenth term is 39. The sum of ten terms is 10(3 + 39)/2 = 210. Pair first and last terms to see why."
+      ],
+      [
+        "Geometric sum",
+        "For 2, 6, 18, …, r = 3. The first four terms sum to 2(1 − 3⁴)/(1 − 3) = 80. If r = 1, the sum is na."
+      ]
+    ],
+    [
+      "Find the sum of the first five terms of 2, 4, 6, …",
+      "The fifth term is 10. The sum is 5(2 + 10)/2 = 30."
+    ]
+  ],
+  [
+    "science-measurement",
+    "Measurement – Foundation of Science",
+    "Advanced Science",
+    "measurement",
+    [
+      [
+        "Worked units",
+        "A length of 2.5 cm is 0.025 m. Multiply by 10⁻² to convert centimetres to metres. For an area, square the conversion factor."
+      ],
+      [
+        "Instrument reading",
+        "For a scale with a smallest division of 1 mm, record the reading with an appropriate uncertainty. Check zero error and repeat measurements before reporting a mean."
+      ]
+    ],
+    [
+      "Convert 72 km/h to m/s.",
+      "72 × 1000/3600 = 20 m/s."
+    ]
+  ],
+  [
+    "science-bonding",
+    "Chemical Bonding",
+    "Advanced Science",
+    "chemical-bonding",
+    [
+      [
+        "Electron transfer",
+        "Magnesium loses two electrons to form Mg²⁺. Oxygen gains two to form O²⁻. The charge-balanced formula is MgO. The solid contains a lattice of ions."
+      ],
+      [
+        "Electron sharing",
+        "In H₂, two hydrogen atoms share one pair of electrons. In O₂, two pairs are shared in the simple Lewis model. Count valence electrons before drawing bonds."
+      ]
+    ],
+    [
+      "Why does molten sodium chloride conduct electricity?",
+      "Its ions can move and carry charge. In the solid lattice the ions are held in fixed positions."
+    ]
+  ],
+  [
+    "science-microscopy",
+    "Microscope and Microscopy",
+    "Advanced Science",
+    "microscopy",
+    [
+      [
+        "Magnification calculation",
+        "A 10× eyepiece and 40× objective give 400× total magnification. If an image is 12 mm long and the specimen is 0.03 mm long, image magnification is 400."
+      ],
+      [
+        "Scale bars",
+        "A 20 mm image scale bar representing 100 μm has magnification 200 after converting 100 μm to 0.1 mm. Image resizing changes a numerical magnification, while an attached scale bar scales with the image."
+      ]
+    ],
+    [
+      "What is the total magnification for 15× and 20× lenses?",
+      "15 × 20 = 300×."
+    ]
+  ],
+  [
+    "science-biotechnology",
+    "Engineering Life: Miracles in Biotechnology",
+    "Advanced Science",
+    "biotechnology",
+    [
+      [
+        "Process example",
+        "A suitable gene can be inserted into a vector and introduced into a host. Researchers select appropriate cells, grow them under controlled conditions and check the product. Each stage requires verification."
+      ],
+      [
+        "Evaluate a claim",
+        "A crop trait may improve one aspect of performance under certain conditions. Evaluate evidence for benefits, environmental effects and access. A claimed benefit needs a comparison and appropriate testing."
+      ]
+    ],
+    [
+      "Why is sterile technique important in tissue culture?",
+      "It reduces contamination by microorganisms that can compete with or damage the cultured tissue."
+    ]
+  ],
+  [
+    "science-earth-cycles",
+    "Earth as a System · Biogeochemical Cycles",
+    "Biology",
+    "earth-system",
+    [
+      [
+        "Water cycle",
+        "Evaporation and transpiration move water into the atmosphere. Condensation forms clouds, precipitation returns water to the surface and runoff or infiltration moves it onward."
+      ],
+      [
+        "Carbon and nitrogen",
+        "Photosynthesis transfers carbon into biomass. Respiration and decomposition return some carbon to the environment. Nitrogen fixation converts atmospheric nitrogen into biologically usable compounds. Other microbes transform nitrogen through the cycle."
+      ]
+    ],
+    [
+      "How does respiration affect the carbon cycle?",
+      "Respiration releases carbon dioxide as organisms break down organic molecules for energy."
+    ]
+  ],
+  [
+    "science-earth-oceans",
+    "Earth as a System · Energy and Ocean Currents",
+    "Physics",
+    "earth-system",
+    [
+      [
+        "Energy balance",
+        "Incoming solar radiation varies with latitude, season and cloud cover. Earth reflects some energy and emits infrared radiation. Unequal heating drives circulation."
+      ],
+      [
+        "Ocean circulation",
+        "Wind and rotation influence surface currents. Density differences linked to temperature and salinity influence deep circulation. Currents transport heat and affect coastal climates."
+      ],
+      [
+        "Sea breeze",
+        "During the day land often warms faster than the sea. Air rises over warmer land and cooler air moves inland near the surface. Local conditions can modify the pattern."
+      ]
+    ],
+    [
+      "Why do ocean currents influence coastal climates?",
+      "They transport heat and can warm or cool the air over nearby coasts."
+    ]
+  ],
+  [
+    "history-french-revolution",
+    "The French Revolution",
+    "History",
+    "french-revolution",
+    [
+      [
+        "Causes",
+        "France faced a fiscal crisis, unequal social privileges and rising living costs. Enlightenment ideas and political conflict challenged established authority."
+      ],
+      [
+        "Turning points",
+        "The Estates-General met in 1789. The Third Estate asserted representation and the Bastille was stormed in July. The Declaration of the Rights of Man and Citizen expressed principles of rights and citizenship."
+      ],
+      [
+        "Change and limits",
+        "The monarchy fell and the republic was proclaimed in 1792. The revolution brought political change and violence. Women and enslaved people challenged limits on the application of proclaimed rights."
+      ]
+    ],
+    [
+      "Why did the financial crisis matter?",
+      "The state struggled to fund its obligations and reform taxation. Attempts to address the crisis intensified conflict over representation and privilege."
+    ]
+  ],
+  [
+    "geography-physical-india",
+    "Physical Features of India",
+    "Geography",
+    "physical-india",
+    [
+      [
+        "Major divisions",
+        "The Himalayas, Northern Plains, Peninsular Plateau, Indian Desert, Coastal Plains and Islands are major physiographic divisions. Locate each on an outline map."
+      ],
+      [
+        "Plains and plateau",
+        "The Northern Plains contain extensive alluvial deposits from river systems. The Peninsular Plateau consists largely of ancient crystalline rocks and includes the Central Highlands and Deccan Plateau."
+      ],
+      [
+        "Coasts and islands",
+        "The western and eastern coastal plains differ in width and river mouths. Lakshadweep and the Andaman and Nicobar Islands have different geological settings."
+      ]
+    ],
+    [
+      "Why are the Northern Plains fertile?",
+      "Rivers have deposited extensive alluvium. Soil, water and relief help support agriculture."
+    ]
+  ],
+  [
+    "civics-democracy-old",
+    "What Is Democracy? Why Democracy?",
+    "Civics",
+    "democracy",
+    [
+      [
+        "Definition",
+        "A democratic government is chosen through free and fair elections. Citizens have political equality and rulers are subject to law and constitutional limits."
+      ],
+      [
+        "Arguments",
+        "Democracy permits consultation and accountability. Decisions can take time and elections do not guarantee wise policy. Institutions and active citizens help improve outcomes."
+      ],
+      [
+        "Apply the criteria",
+        "An election with only one permitted candidate offers little meaningful choice. Examine participation, competition and rights when assessing a system."
+      ]
+    ],
+    [
+      "Why is voting alone insufficient?",
+      "Meaningful democracy also requires fair competition, rights, equality and limits on power."
+    ]
+  ],
+  [
+    "english-fun-they-had",
+    "The Fun They Had",
+    "English",
+    "fun-they-had",
+    [
+      [
+        "Setting and contrast",
+        "Margie and Tommy live in a future where children study at home with mechanical teachers. A printed book surprises them because its words remain on paper."
+      ],
+      [
+        "Margie’s experience",
+        "Her geography lessons and tests frustrate her. The County Inspector adjusts the mechanical teacher. The adjustment solves a technical problem while her loneliness remains."
+      ],
+      [
+        "Interpretation",
+        "Margie imagines children gathering in an old school with a human teacher. Her curiosity suggests the social value of shared learning."
+      ]
+    ],
+    [
+      "Why does the printed book interest the children?",
+      "Their usual reading is on screens. The fixed printed words make the old book unusual to them."
+    ]
+  ],
+  [
+    "english-road-not-taken",
+    "The Road Not Taken",
+    "English",
+    "road-not-taken",
+    [
+      [
+        "Situation",
+        "A traveller faces two diverging paths in a wood. The paths represent choices whose outcomes cannot be fully known in advance."
+      ],
+      [
+        "Ambiguity",
+        "The speaker notices that the paths have been worn about equally. A later account of the choice may give it a stronger sense of distinction. Avoid assuming one path was objectively superior."
+      ],
+      [
+        "Technique",
+        "The extended metaphor connects travel with decision-making. The reflective tone invites readers to consider how people construct meaning from earlier choices."
+      ]
+    ],
+    [
+      "Why can the traveller not return easily?",
+      "One path leads onward to others. The speaker doubts a return, suggesting how choices shape later possibilities."
+    ]
+  ],
+  [
+    "english-lost-child",
+    "The Lost Child",
+    "English",
+    "lost-child",
+    [
+      [
+        "At the fair",
+        "A child is attracted by toys, sweets, flowers and rides. The child’s parents sometimes refuse requests or distract him. The fair offers a vivid setting."
+      ],
+      [
+        "Separation",
+        "When the child loses sight of his parents, his priorities change. A stranger offers help and tries to comfort him."
+      ],
+      [
+        "Ending",
+        "The child no longer wants the attractions he had desired. He wants his parents. The contrast reveals the importance of security and attachment."
+      ]
+    ],
+    [
+      "Why do the fair’s attractions lose their appeal?",
+      "The child is frightened by separation. Finding his parents becomes more important than the earlier objects of desire."
+    ]
+  ]
+]
