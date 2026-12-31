@@ -350,6 +350,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <Link href="/atlas/">Syllabus Atlas</Link>
           <Link href="/lab/">Formula Atlas</Link>
           <Link href="/papers/">Sample Papers</Link>
+          <Link href="/examination/">Examination Hall</Link>
           <Link href="/flashcards/">Flashcards</Link>
           <Link href="/grammar/">Grammar Studio</Link>
           <Link href="/poetry/">Poetry Studio</Link>

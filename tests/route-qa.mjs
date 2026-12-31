@@ -11,6 +11,16 @@ const routes = [
   "/appearance/",
   "/offline/",
   "/studio/",
+  "/practice/",
+  "/papers/",
+  "/examination/",
+  "/flashcards/",
+  "/grammar/",
+  "/poetry/",
+  "/atlas/",
+  "/lab/",
+  "/workspace/",
+  "/production/",
   ...catalog.map((chapter) => "/chapter/" + chapter.id + "/"),
 ];
 const viewports = [1440, 1024, 778, 390, 320];

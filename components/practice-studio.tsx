@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { questions, type PracticeQuestion } from "../lib/practice-data";
 import "./practice.css";
+import { samplePapers, paperQuestions } from "../lib/sample-papers";
 type Attempt = { id: string; correct: boolean; at: number };
 type Review = { due: number; interval: number };
 const DAY = 86400000;
@@ -13,9 +14,13 @@ const normal = (s: string) =>
     .replace(/[.!?]+$/, "");
 export function PracticeStudio({
   mode,
+  examinationHall = false,
 }: {
   mode: "practice" | "papers" | "flashcards" | "grammar";
+  examinationHall?: boolean;
 }) {
+  const [preset, setPreset] = useState("custom");
+  const selectedPaper = samplePapers.find((p) => p.id === preset);
   const [difficulty, setDifficulty] = useState("All");
   const [topic, setTopic] = useState("All");
   const [paperCount, setPaperCount] = useState(10);
@@ -92,6 +97,11 @@ export function PracticeStudio({
           ];
           if (ids.length) {
             setShuffle(ids);
+            setPreset(
+              samplePapers.some((paper) => paper.id === p.preset)
+                ? p.preset
+                : "custom",
+            );
             setPaperCount(ids.length);
             setSubject("All");
             setTopic("All");
@@ -133,6 +143,7 @@ export function PracticeStudio({
           "grid-active-paper-v1",
           JSON.stringify({
             ids: paperSnapshot.current.list.map((q) => q.id),
+            preset,
             answers,
             deadline,
             index,
@@ -141,7 +152,17 @@ export function PracticeStudio({
         );
       else localStorage.removeItem("grid-active-paper-v1");
     } catch {}
-  }, [ready, mode, started, finished, answers, deadline, index, marked]);
+  }, [
+    ready,
+    mode,
+    started,
+    finished,
+    answers,
+    deadline,
+    index,
+    marked,
+    preset,
+  ]);
   useEffect(() => {
     if (ready)
       try {
@@ -198,7 +219,10 @@ export function PracticeStudio({
     list = [...list].sort(
       (a, b) => shuffle.indexOf(a.id) - shuffle.indexOf(b.id),
     );
-  if (mode === "papers") list = list.slice(0, paperCount);
+  if (mode === "papers" && selectedPaper && !started)
+    list = paperQuestions(selectedPaper);
+  if (mode === "papers" && !selectedPaper && !started)
+    list = list.slice(0, paperCount);
   paperSnapshot.current = { list, answers };
   const q = list[index];
   const reset = () => {
@@ -256,7 +280,7 @@ export function PracticeStudio({
     <main className="practice-page page">
       <div className="page-title">
         <span className="eyebrow">GRID · Practice</span>
-        <h1>{title}</h1>
+        <h1>{examinationHall ? "Examination Hall" : title}</h1>
         <p>
           {
             {
@@ -275,12 +299,17 @@ export function PracticeStudio({
         {[
           ["practice", "Question Bank"],
           ["papers", "Sample Papers"],
+          ["examination", "Examination Hall"],
           ["flashcards", "Flashcards"],
           ["grammar", "Grammar Studio"],
         ].map(([p, n]) => (
           <Link
             key={p}
-            aria-current={mode === p ? "page" : undefined}
+            aria-current={
+              (examinationHall ? p === "examination" : mode === p)
+                ? "page"
+                : undefined
+            }
             href={"/" + p + "/"}
           >
             {n}
@@ -288,12 +317,42 @@ export function PracticeStudio({
         ))}
       </nav>
       <div className="practice-panel">
+        {mode === "papers" && !started && (
+          <div className="practice-controls">
+            <label>
+              Paper selection{" "}
+              <select
+                value={preset}
+                onChange={(e) => {
+                  setPreset(e.target.value);
+                  const paper = samplePapers.find(
+                    (p) => p.id === e.target.value,
+                  );
+                  setSubject("All");
+                  setTopic("All");
+                  setDifficulty("All");
+                  if (paper) setMinutes(paper.minutes);
+                  reset();
+                }}
+              >
+                <option value="custom">Build a custom paper</option>
+                {samplePapers.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {p.title}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+        )}
         <div className="practice-controls">
           <label>
             Subject{" "}
             <select
               value={subject}
-              disabled={started && !finished}
+              disabled={
+                (started && !finished) || (mode === "papers" && !!selectedPaper)
+              }
               onChange={(e) => {
                 setSubject(e.target.value);
                 setTopic("All");
@@ -309,7 +368,9 @@ export function PracticeStudio({
             Topic{" "}
             <select
               value={topic}
-              disabled={started && !finished}
+              disabled={
+                (started && !finished) || (mode === "papers" && !!selectedPaper)
+              }
               onChange={(e) => {
                 setTopic(e.target.value);
                 reset();
@@ -324,7 +385,9 @@ export function PracticeStudio({
             Difficulty{" "}
             <select
               value={difficulty}
-              disabled={started && !finished}
+              disabled={
+                (started && !finished) || (mode === "papers" && !!selectedPaper)
+              }
               onChange={(e) => {
                 setDifficulty(e.target.value);
                 reset();
@@ -335,7 +398,7 @@ export function PracticeStudio({
               ))}
             </select>
           </label>
-          {mode === "papers" && !started && (
+          {mode === "papers" && !started && !selectedPaper && (
             <>
               <label>
                 Questions{" "}
@@ -403,7 +466,19 @@ export function PracticeStudio({
         </div>
         {mode === "papers" && !started && (
           <div className="practice-intro">
-            <h2>Timed practice paper</h2>
+            <h2>{selectedPaper?.title || "Timed practice paper"}</h2>
+            {selectedPaper && (
+              <>
+                <p>{selectedPaper.instructions}</p>
+                <ul>
+                  {selectedPaper.sections.map((section) => (
+                    <li key={section.title}>
+                      {section.title} · {section.questionIds.length} marks
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
             <p>
               {list.length} available questions · {minutes} minutes · 1 mark
               each
@@ -413,7 +488,10 @@ export function PracticeStudio({
               disabled={!list.length}
               onClick={() => {
                 setShuffle(
-                  [...list].sort(() => Math.random() - 0.5).map((q) => q.id),
+                  (selectedPaper
+                    ? list
+                    : [...list].sort(() => Math.random() - 0.5)
+                  ).map((q) => q.id),
                 );
                 const t = Date.now();
                 setNow(t);
@@ -461,6 +539,15 @@ export function PracticeStudio({
                 {String(
                   Math.floor(Math.max(0, deadline - now) / 1000) % 60,
                 ).padStart(2, "0")}
+              </p>
+            )}
+            {mode === "papers" && selectedPaper && (
+              <p className="eyebrow">
+                {
+                  selectedPaper.sections.find((s) =>
+                    s.questionIds.includes(q.id),
+                  )?.title
+                }
               </p>
             )}
             <h2>{q.prompt}</h2>
