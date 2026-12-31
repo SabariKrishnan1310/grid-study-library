@@ -1879,3 +1879,728 @@ details[open] > summary .answer-open {
 .chapter-content .page-transcript {
   margin: 1rem 0 2rem;
 }
+
+/* Orbital scene. The server supplies the first frame and scrolling updates only
+   these transforms. Light mode retains its own atmospheric palette. */
+.hero .horizon-art {
+  opacity: 1;
+  filter: none;
+}
+.horizon-art .orbital-ground {
+  transform: translateY(calc(var(--descent, 0) * -18px))
+    scale(calc(1 + var(--descent, 0) * 0.06));
+  transform-origin: 75% 75%;
+}
+.horizon-art .orbital-reticle {
+  opacity: calc(1 - var(--descent, 0) * 0.88);
+  transform: translateY(calc(var(--descent, 0) * -18px));
+}
+.horizon-art .orbital-clouds {
+  transform: translateX(calc(var(--descent, 0) * -36px));
+}
+.horizon-art .orbital-stars {
+  transform: translateY(calc(var(--descent, 0) * -9px));
+}
+.horizon-art .city-lights {
+  opacity: calc(0.7 + var(--descent, 0) * 0.3);
+}
+:root:not([data-scheme="dark"]) .hero > .horizon-art {
+  opacity: 1;
+  filter: none;
+}
+:root:not([data-scheme="dark"]) .horizon-art .sky-top {
+  stop-color: #f4f8ff;
+}
+:root:not([data-scheme="dark"]) .horizon-art .sky-mid {
+  stop-color: #dceaff;
+}
+:root:not([data-scheme="dark"]) .horizon-art .sky-end {
+  stop-color: #b9d7f4;
+}
+:root:not([data-scheme="dark"]) .horizon-art .ground-top {
+  stop-color: #b9d7f4;
+}
+:root:not([data-scheme="dark"]) .horizon-art .ground-end {
+  stop-color: #e2edfc;
+}
+:root:not([data-scheme="dark"]) .horizon-art .orbital-stars {
+  opacity: 0.18;
+}
+:root:not([data-scheme="dark"]) .horizon-art .orbital-reticle {
+  opacity: calc(0.35 - var(--descent, 0) * 0.3);
+}
+:root:not([data-scheme="dark"]) .hero {
+  color: #162238;
+  background: #f4f8ff;
+}
+:root:not([data-scheme="dark"]) .hero:after {
+  background: linear-gradient(
+    90deg,
+    #f4f8ff 0%,
+    #f4f8fff5 31%,
+    #e5f0ff99 65%,
+    transparent 100%
+  );
+}
+:root[data-scheme="dark"] .hero:after {
+  background: linear-gradient(
+    90deg,
+    #080f1bfa 0%,
+    #09111fe8 32%,
+    #09111f80 62%,
+    transparent 100%
+  );
+}
+.hero-search {
+  min-width: 0;
+  max-width: 100%;
+}
+.resume-strip {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  margin-bottom: 32px;
+}
+.resume-strip > svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.resume-strip > div {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+  flex: 1;
+}
+.resume-strip small {
+  color: var(--muted);
+}
+.resume-strip a,
+.preview-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.resume-strip a {
+  font-weight: 600;
+}
+.search-facets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.search-facets label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+}
+.search-facets select,
+.search-facets button,
+.readiness-chip,
+.preview-trigger {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 6px 9px;
+  color: var(--ink);
+  background: var(--surface);
+}
+.search-facets button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.variant-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 4px 0;
+}
+.variant-row > a {
+  flex: 1 1 140px;
+}
+.readiness-chip,
+.preview-trigger {
+  font-size: 0.8rem;
+  max-width: 100%;
+}
+.study-note-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.study-note-card > a {
+  display: grid;
+  gap: 8px;
+  flex: 1;
+  width: 100%;
+}
+.study-note-card kbd {
+  font-size: 0.65rem;
+  color: var(--muted);
+}
+a[data-study-link]:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.reading-preview-dialog {
+  width: min(480px, calc(100% - 28px));
+  max-height: 90dvh;
+  overflow: auto;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+}
+.reading-preview-dialog::backdrop {
+  background: #080f1caa;
+}
+.preview-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.reading-preview-dialog label {
+  display: grid;
+  gap: 6px;
+  margin-top: 14px;
+}
+.sample-reading {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin: 16px 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  :root[data-scheme="dark"] .hero:after {
+    background: linear-gradient(90deg, #080f1bf5, #09111fc9 65%, #09111f80);
+  }
+  :root:not([data-scheme="dark"]) .hero:after {
+    background: linear-gradient(90deg, #f4f8fffa, #f4f8ffce 65%, #e5f0ff99);
+  }
+  .resume-strip {
+    flex-wrap: wrap;
+  }
+  .variant-row {
+    gap: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .horizon-art * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+:root:not([data-scheme="dark"]) .horizon-art .glow-core {
+  stop-color: #b9e6ff;
+  stop-opacity: 0.55;
+}
+:root:not([data-scheme="dark"]) .horizon-art .glow-mid {
+  stop-color: #82c9ed;
+  stop-opacity: 0.24;
+}
+:root:not([data-scheme="dark"]) .horizon-art .orbital-clouds {
+  stroke: #4588b5;
+  opacity: 0.22;
+}
+:root:not([data-scheme="dark"]) .horizon-art .city-lights {
+  opacity: 0.15;
+}
+.home-resume {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding-inline: clamp(20px, 5vw, 80px);
+}
+.home-resume .resume-strip {
+  margin: 18px 0;
+}
+.subject-readiness {
+  display: inline-block;
+  width: fit-content;
+  border: 1px solid currentColor;
+  border-radius: 20px;
+  padding: 3px 8px;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+/* Collection overview and subject archive */
+.orbital-readout {
+  position: absolute;
+  top: 22px;
+  right: clamp(20px, 5vw, 80px);
+  display: grid;
+  gap: 5px;
+  color: inherit;
+  opacity: 0.75;
+  font:
+    10px/1.5 "IBM Plex Mono",
+    monospace;
+  letter-spacing: 0.08em;
+  pointer-events: none;
+}
+.orbital-readout span {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+.orbital-readout b {
+  font-weight: 600;
+}
+.scroll-cue {
+  text-decoration: none;
+}
+.scroll-cue:hover {
+  text-decoration: underline;
+}
+.collection-stats {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 20px clamp(20px, 5vw, 80px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.collection-stats > div {
+  display: grid;
+  gap: 4px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+.collection-stats strong {
+  font: 700 clamp(1.8rem, 3vw, 2.8rem)/1 var(--display);
+}
+.collection-stats span {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.subject-card {
+  position: relative;
+}
+.subject-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    220px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--accent) 22%, transparent),
+    transparent 75%
+  );
+  transition: opacity 0.18s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .subject-card:hover::after {
+    opacity: 1;
+  }
+}
+.subject-drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  padding: 0;
+  width: min(520px, 100vw);
+  height: 100dvh;
+  max-height: 100dvh;
+  max-width: 100vw;
+  border: 0;
+  border-left: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  overflow: auto;
+  box-shadow: -20px 0 70px #0004;
+}
+.subject-drawer::backdrop {
+  background: #08101c99;
+  backdrop-filter: blur(3px);
+}
+.drawer-inner {
+  padding: clamp(18px, 4vw, 30px);
+}
+.drawer-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.drawer-heading h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.1;
+  margin: 6px 0;
+}
+.drawer-heading p {
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+.drawer-chapters {
+  display: grid;
+  gap: 12px;
+  margin-top: 22px;
+}
+.drawer-chapter {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px;
+  background: var(--surface);
+}
+.drawer-chapter h3 {
+  font-size: 1.15rem;
+  margin: 5px 0 10px;
+  overflow-wrap: anywhere;
+}
+.drawer-variant {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 0;
+  border-top: 1px solid var(--line);
+}
+.drawer-variant > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 130px;
+  color: var(--accent);
+}
+.search-key-hint {
+  color: var(--muted);
+  font-size: 0.75rem;
+  padding: 8px 0;
+}
+.results a[data-search-result]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+  background: var(--surface2);
+}
+@keyframes reveal-enter {
+  from {
+    opacity: 0.65;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-enter {
+    animation: reveal-enter 0.38s ease-out both;
+  }
+}
+@media (max-width: 700px) {
+  .orbital-readout {
+    display: none;
+  }
+  .collection-stats {
+    gap: 7px;
+  }
+  .collection-stats > div {
+    padding: 12px 9px;
+  }
+  .collection-stats span {
+    font-size: 0.7rem;
+  }
+}
+/* Pointer parallax is event driven. The star animation pauses with the scene. */
+.horizon-art .orbital-stars {
+  transform: translate(
+    var(--pointer-x, 0px),
+    calc(var(--descent, 0) * -9px + var(--pointer-y, 0px))
+  );
+}
+.horizon-art .orbital-clouds {
+  transform: translateX(
+    calc(var(--descent, 0) * -36px + var(--pointer-x, 0px))
+  );
+}
+.horizon-art .shooting-star {
+  opacity: 0;
+}
+@keyframes orbital-star {
+  0%,
+  88%,
+  96%,
+  100% {
+    opacity: 0;
+    transform: translate(970px, 45px);
+  }
+  89% {
+    opacity: 0.8;
+    transform: translate(970px, 45px);
+  }
+  95% {
+    opacity: 0;
+    transform: translate(770px, 110px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .horizon-art .shooting-star {
+    animation: orbital-star 14s linear infinite;
+  }
+  .horizon-art.motion-paused .shooting-star {
+    animation-play-state: paused;
+  }
+}
+:root:not([data-scheme="dark"]) .horizon-art .shooting-star {
+  display: none;
+}
+
+/* Shared surfaces for interactive study tools */
+.study-workspace {
+  max-width: 1500px;
+  margin-inline: auto;
+  padding: clamp(22px, 4vw, 64px) clamp(16px, 5vw, 80px);
+}
+.study-panel {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  padding: clamp(16px, 2.5vw, 32px);
+  box-shadow: 0 12px 36px color-mix(in srgb, var(--ink) 7%, transparent);
+}
+.study-panel :is(input, select, textarea) {
+  max-width: 100%;
+}
+.study-panel :is(button, a, input, select, textarea):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.study-panel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: clamp(12px, 2vw, 24px);
+}
+.study-feedback {
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 8px;
+  background: var(--surface2);
+  overflow-wrap: anywhere;
+}
+.subject-drawer .drawer-heading {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--bg);
+  padding-block: 10px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .subject-drawer *,
+  .study-panel * {
+    scroll-behavior: auto;
+  }
+}
+@media print {
+  .study-panel {
+    box-shadow: none;
+    background: white;
+    color: black;
+  }
+}
+
+/* Workspace and atlas layouts */
+.study-workspace .study-panel {
+  margin-block-end: 16px;
+}
+.study-workspace .study-panel-grid {
+  align-items: stretch;
+  gap: 16px;
+}
+.study-workspace .study-panel > h2 {
+  margin: 8px 0;
+}
+.study-workspace .study-panel > p {
+  color: var(--muted);
+  margin: 8px 0 14px;
+}
+.study-workspace .study-panel > label {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.study-workspace
+  .study-panel
+  :is(input:not([type="checkbox"]), select, textarea) {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 12px;
+  color: var(--ink);
+  background: var(--bg);
+}
+.study-workspace .study-panel input[type="range"] {
+  padding: 0;
+  accent-color: var(--accent);
+}
+.study-workspace .study-panel textarea {
+  width: 100%;
+  min-height: 150px;
+  resize: vertical;
+}
+.workspace-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 90px), 1fr));
+  gap: 8px;
+  margin: 14px 0;
+}
+.workspace-stats > div {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  background: var(--surface2);
+}
+.workspace-stats strong {
+  font-size: 1.45rem;
+  line-height: 1.2;
+}
+.workspace-stats span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.workspace-task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.workspace-task label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.workspace-task a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+}
+.atlas-subject summary {
+  cursor: pointer;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.atlas-subject summary small {
+  color: var(--muted);
+  margin-inline-start: 8px;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+.atlas-chapter {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+  margin-top: 12px;
+}
+.atlas-chapter h3 {
+  margin-bottom: 8px;
+}
+
+/* Shared study surfaces */
+.topbar {
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(18px) saturate(1.25);
+}
+:is(.study-workspace, .practice-page, .poetry-studio) .page-title {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(22px, 4vw, 44px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      color-mix(in srgb, var(--accent) 19%, transparent),
+      transparent 60%
+    ),
+    linear-gradient(130deg, var(--surface), var(--surface2));
+}
+:is(.study-workspace, .practice-page, .poetry-studio) .page-title::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 320px;
+  height: 200px;
+  right: -55px;
+  top: -75px;
+  border-radius: 50%;
+  transform: rotate(-22deg);
+  background: repeating-radial-gradient(
+    ellipse at center,
+    transparent 0 15px,
+    color-mix(in srgb, var(--accent) 20%, transparent) 16px 17px,
+    transparent 18px 24px
+  );
+  pointer-events: none;
+}
+:is(.study-workspace, .practice-page, .poetry-studio) .page-title h1 {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  margin: 6px 0 10px;
+}
+:is(.study-workspace, .practice-page, .poetry-studio) .page-title p {
+  max-width: 65ch;
+  color: var(--muted);
+}
+:is(.study-panel, .practice-panel, .poetry-paper) {
+  background: linear-gradient(
+    145deg,
+    var(--surface),
+    color-mix(in srgb, var(--surface) 85%, var(--accent) 15%)
+  );
+  box-shadow: 0 8px 28px color-mix(in srgb, var(--ink) 5%, transparent);
+}
+.practice-options label:has(input:checked) {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+}
+.practice-options label:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+@media (max-width: 600px) {
+  :is(.study-workspace, .practice-page, .poetry-studio) .page-title {
+    padding: 20px;
+  }
+  :is(.study-workspace, .practice-page, .poetry-studio) .page-title::after {
+    opacity: 0.45;
+    right: -170px;
+  }
+}
+@media print {
+  :is(.study-workspace, .practice-page, .poetry-studio) .page-title,
+  :is(.study-panel, .practice-panel, .poetry-paper) {
+    background: white;
+    color: black;
+    box-shadow: none;
+  }
+  :is(.study-workspace, .practice-page, .poetry-studio) .page-title::after {
+    display: none;
+  }
+}

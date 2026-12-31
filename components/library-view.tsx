@@ -1,4 +1,5 @@
 "use client";
+import { ReadinessChip, ReadingPreview, StudyNavigation } from "./study-tools";
 import { useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 
@@ -108,33 +109,39 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
       <p className="eyebrow">
         {groups.length} chapters · {filtered.length} resources
       </p>
-      <div className="chapter-groups">
-        {groups.map((g) => (
-          <section className="chapter-group" key={g.id}>
-            <div className="group-heading">
-              <span className="group-icon">
-                <Layers size={19} />
-              </span>
-              <div>
-                <span className="eyebrow">
-                  {g.items[0].subject} · Grade {g.items[0].grade}
-                  {g.number ? " · Chapter " + g.number : ""}
+      <StudyNavigation>
+        <div className="chapter-groups">
+          {groups.map((g) => (
+            <section className="chapter-group" key={g.id}>
+              <div className="group-heading">
+                <span className="group-icon">
+                  <Layers size={19} />
                 </span>
-                <h2>{g.title}</h2>
+                <div>
+                  <span className="eyebrow">
+                    {g.items[0].subject} · Grade {g.items[0].grade}
+                    {g.number ? " · Chapter " + g.number : ""}
+                  </span>
+                  <h2>{g.title}</h2>
+                </div>
               </div>
-            </div>
-            <div className="variant-list">
-              {g.items.map((c) => (
-                <Link href={"/chapter/" + c.id + "/"} key={c.id}>
-                  <BookOpen size={17} />
-                  <span>{variant(c)}</span>
-                  <ArrowUpRight size={16} />
-                </Link>
-              ))}
-            </div>
-          </section>
-        ))}
-      </div>
+              <div className="variant-list">
+                {g.items.map((c) => (
+                  <div className="variant-row" key={c.id}>
+                    <Link data-study-link href={"/chapter/" + c.id + "/"}>
+                      <BookOpen size={17} />
+                      <span>{variant(c)}</span>
+                      <ArrowUpRight size={16} />
+                    </Link>
+                    <ReadinessChip id={c.id} />
+                    <ReadingPreview chapter={c} />
+                  </div>
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+      </StudyNavigation>
       {!groups.length && (
         <p>
           No chapters match these filters.{" "}

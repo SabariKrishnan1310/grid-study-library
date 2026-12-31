@@ -1,0 +1,627 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
+import { questions, type PracticeQuestion } from "../lib/practice-data";
+import "./practice.css";
+type Attempt = { id: string; correct: boolean; at: number };
+type Review = { due: number; interval: number };
+const DAY = 86400000;
+const normal = (s: string) =>
+  s
+    .trim()
+    .toLowerCase()
+    .replace(/[.!?]+$/, "");
+export function PracticeStudio({
+  mode,
+}: {
+  mode: "practice" | "papers" | "flashcards" | "grammar";
+}) {
+  const [difficulty, setDifficulty] = useState("All");
+  const [topic, setTopic] = useState("All");
+  const [paperCount, setPaperCount] = useState(10);
+  const [minutes, setMinutes] = useState(20);
+  const [marked, setMarked] = useState<string[]>([]);
+  const paperSnapshot = useRef<{
+    list: PracticeQuestion[];
+    answers: Record<string, string>;
+  }>({ list: [], answers: {} });
+  const [subject, setSubject] = useState("All"),
+    [index, setIndex] = useState(0),
+    [answer, setAnswer] = useState(""),
+    [submitted, setSubmitted] = useState(false),
+    [attempts, setAttempts] = useState<Attempt[]>([]),
+    [reviews, setReviews] = useState<Record<string, Review>>({}),
+    [flipped, setFlipped] = useState(false),
+    [ready, setReady] = useState(false),
+    [due, setDue] = useState(false),
+    [started, setStarted] = useState(false),
+    [finished, setFinished] = useState(false),
+    [answers, setAnswers] = useState<Record<string, string>>({}),
+    [deadline, setDeadline] = useState(0),
+    [now, setNow] = useState(0),
+    [shuffle, setShuffle] = useState<string[]>([]);
+  useEffect(() => {
+    try {
+      const raw = JSON.parse(localStorage.getItem("grid-practice-v1") || "{}");
+      if (Array.isArray(raw.attempts))
+        setAttempts(
+          raw.attempts
+            .filter(
+              (a: Attempt) =>
+                a &&
+                typeof a.id === "string" &&
+                typeof a.correct === "boolean" &&
+                Number.isFinite(a.at),
+            )
+            .slice(-2000),
+        );
+      if (
+        raw.reviews &&
+        typeof raw.reviews === "object" &&
+        !Array.isArray(raw.reviews)
+      )
+        setReviews(
+          Object.fromEntries(
+            Object.entries(raw.reviews).filter(
+              ([, v]) =>
+                !!v &&
+                Number.isFinite((v as Review).due) &&
+                Number.isFinite((v as Review).interval),
+            ),
+          ) as Record<string, Review>,
+        );
+    } catch {}
+    if (mode === "papers") {
+      try {
+        const p = JSON.parse(
+          localStorage.getItem("grid-active-paper-v1") || "null",
+        );
+        if (
+          p &&
+          Array.isArray(p.ids) &&
+          p.ids.length &&
+          Number.isFinite(p.deadline)
+        ) {
+          const ids: string[] = [
+            ...new Set<string>(
+              p.ids.filter(
+                (id: unknown) =>
+                  typeof id === "string" && questions.some((q) => q.id === id),
+              ),
+            ),
+          ];
+          if (ids.length) {
+            setShuffle(ids);
+            setPaperCount(ids.length);
+            setSubject("All");
+            setTopic("All");
+            setDifficulty("All");
+            setAnswers(
+              Object.fromEntries(
+                Object.entries(p.answers || {}).filter(
+                  ([id, v]) =>
+                    ids.includes(id) &&
+                    typeof v === "string" &&
+                    v.length <= 1000,
+                ),
+              ) as Record<string, string>,
+            );
+            setMarked(
+              Array.isArray(p.marked)
+                ? p.marked.filter((id: string) => ids.includes(id))
+                : [],
+            );
+            setIndex(
+              Number.isInteger(p.index)
+                ? Math.max(0, Math.min(ids.length - 1, p.index))
+                : 0,
+            );
+            setDeadline(p.deadline);
+            setNow(Date.now());
+            setStarted(true);
+          }
+        }
+      } catch {}
+    }
+    setReady(true);
+  }, [mode]);
+  useEffect(() => {
+    if (!ready || mode !== "papers") return;
+    try {
+      if (started && !finished)
+        localStorage.setItem(
+          "grid-active-paper-v1",
+          JSON.stringify({
+            ids: paperSnapshot.current.list.map((q) => q.id),
+            answers,
+            deadline,
+            index,
+            marked,
+          }),
+        );
+      else localStorage.removeItem("grid-active-paper-v1");
+    } catch {}
+  }, [ready, mode, started, finished, answers, deadline, index, marked]);
+  useEffect(() => {
+    if (ready)
+      try {
+        localStorage.setItem(
+          "grid-practice-v1",
+          JSON.stringify({ attempts, reviews }),
+        );
+      } catch {}
+  }, [ready, attempts, reviews]);
+  useEffect(() => {
+    if (!started || finished || !deadline) return;
+    const tick = () => {
+      const t = Date.now();
+      setNow(t);
+      if (t >= deadline) {
+        const snapshot = paperSnapshot.current;
+        setAttempts((a) =>
+          [
+            ...a,
+            ...snapshot.list.map((q) => ({
+              id: q.id,
+              correct:
+                normal(snapshot.answers[q.id] || "") === normal(q.answer),
+              at: t,
+            })),
+          ].slice(-2000),
+        );
+        setFinished(true);
+      }
+    };
+    tick();
+    const t = setInterval(tick, 1000);
+    return () => clearInterval(t);
+  }, [started, finished, deadline]);
+  const base = questions.filter((q) => mode !== "grammar" || q.grammar);
+  const subjects = [...new Set(base.map((q) => q.subject))].sort();
+  const topics = [
+    ...new Set(
+      base
+        .filter((q) => subject === "All" || q.subject === subject)
+        .map((q) => q.topic),
+    ),
+  ].sort();
+  let list = base.filter(
+    (q) =>
+      (subject === "All" || q.subject === subject) &&
+      (difficulty === "All" || q.difficulty === difficulty) &&
+      (topic === "All" || q.topic === topic) &&
+      (!due || !reviews[q.id] || reviews[q.id].due <= Date.now()),
+  );
+  if (mode === "papers" && started && shuffle.length)
+    list = list.filter((q) => shuffle.includes(q.id));
+  if (shuffle.length)
+    list = [...list].sort(
+      (a, b) => shuffle.indexOf(a.id) - shuffle.indexOf(b.id),
+    );
+  if (mode === "papers") list = list.slice(0, paperCount);
+  paperSnapshot.current = { list, answers };
+  const q = list[index];
+  const reset = () => {
+    setIndex(0);
+    setAnswer("");
+    setSubmitted(false);
+    setFlipped(false);
+    setStarted(false);
+    setFinished(false);
+    setAnswers({});
+    setMarked([]);
+    setShuffle([]);
+  };
+  const move = (n: number) => {
+    setIndex(Math.max(0, Math.min(list.length - 1, n)));
+    setAnswer("");
+    setSubmitted(false);
+    setFlipped(false);
+  };
+  const record = (item: PracticeQuestion, value: string) =>
+    setAttempts((a) =>
+      [
+        ...a,
+        {
+          id: item.id,
+          correct: normal(value) === normal(item.answer),
+          at: Date.now(),
+        },
+      ].slice(-2000),
+    );
+  const rate = (days: number) => {
+    if (!q) return;
+    setReviews((r) => ({
+      ...r,
+      [q.id]: { due: Date.now() + days * DAY, interval: days },
+    }));
+    setFlipped(false);
+    setIndex((i) => (due ? 0 : (i + 1) % Math.max(1, list.length)));
+  };
+  const finish = () => {
+    if (finished) return;
+    list.forEach((item) => record(item, answers[item.id] || ""));
+    setFinished(true);
+  };
+  const title = {
+    practice: "Question Bank",
+    papers: "Sample Papers",
+    flashcards: "Flashcards",
+    grammar: "Grammar Studio",
+  }[mode];
+  const score = list.filter(
+    (item) => normal(answers[item.id] || "") === normal(item.answer),
+  ).length;
+  return (
+    <main className="practice-page page">
+      <div className="page-title">
+        <span className="eyebrow">GRID · Practice</span>
+        <h1>{title}</h1>
+        <p>
+          {
+            {
+              practice:
+                "Practise original questions and review the reasoning behind each answer.",
+              papers:
+                "Build a timed practice paper from the available question bank.",
+              flashcards: "Flip, recall and schedule your next review.",
+              grammar:
+                "Practise grammar rules through multiple-choice and short responses.",
+            }[mode]
+          }
+        </p>
+      </div>
+      <nav className="practice-nav" aria-label="Practice tools">
+        {[
+          ["practice", "Question Bank"],
+          ["papers", "Sample Papers"],
+          ["flashcards", "Flashcards"],
+          ["grammar", "Grammar Studio"],
+        ].map(([p, n]) => (
+          <Link
+            key={p}
+            aria-current={mode === p ? "page" : undefined}
+            href={"/" + p + "/"}
+          >
+            {n}
+          </Link>
+        ))}
+      </nav>
+      <div className="practice-panel">
+        <div className="practice-controls">
+          <label>
+            Subject{" "}
+            <select
+              value={subject}
+              disabled={started && !finished}
+              onChange={(e) => {
+                setSubject(e.target.value);
+                setTopic("All");
+                reset();
+              }}
+            >
+              {["All", ...subjects].map((s) => (
+                <option key={s}>{s}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Topic{" "}
+            <select
+              value={topic}
+              disabled={started && !finished}
+              onChange={(e) => {
+                setTopic(e.target.value);
+                reset();
+              }}
+            >
+              {["All", ...topics].map((t) => (
+                <option key={t}>{t}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Difficulty{" "}
+            <select
+              value={difficulty}
+              disabled={started && !finished}
+              onChange={(e) => {
+                setDifficulty(e.target.value);
+                reset();
+              }}
+            >
+              {["All", "Foundation", "Standard", "Challenge"].map((t) => (
+                <option key={t}>{t}</option>
+              ))}
+            </select>
+          </label>
+          {mode === "papers" && !started && (
+            <>
+              <label>
+                Questions{" "}
+                <input
+                  type="number"
+                  min="1"
+                  max={Math.max(
+                    1,
+                    base.filter(
+                      (q) => subject === "All" || q.subject === subject,
+                    ).length,
+                  )}
+                  value={paperCount}
+                  onChange={(e) =>
+                    setPaperCount(
+                      Math.max(1, Math.min(100, Number(e.target.value) || 1)),
+                    )
+                  }
+                />
+              </label>
+              <label>
+                Minutes{" "}
+                <input
+                  type="number"
+                  min="1"
+                  max="180"
+                  value={minutes}
+                  onChange={(e) =>
+                    setMinutes(
+                      Math.max(1, Math.min(180, Number(e.target.value) || 1)),
+                    )
+                  }
+                />
+              </label>
+            </>
+          )}
+          {mode === "flashcards" && (
+            <label>
+              <input
+                type="checkbox"
+                checked={due}
+                onChange={(e) => {
+                  setDue(e.target.checked);
+                  reset();
+                }}
+              />{" "}
+              Due for review
+            </label>
+          )}
+          {mode !== "papers" && (
+            <button
+              onClick={() => {
+                setShuffle(
+                  [...list].sort(() => Math.random() - 0.5).map((q) => q.id),
+                );
+                setIndex(0);
+                setSubmitted(false);
+                setAnswer("");
+                setFlipped(false);
+              }}
+            >
+              Shuffle
+            </button>
+          )}
+        </div>
+        {mode === "papers" && !started && (
+          <div className="practice-intro">
+            <h2>Timed practice paper</h2>
+            <p>
+              {list.length} available questions · {minutes} minutes · 1 mark
+              each
+            </p>
+            <button
+              className="primary"
+              disabled={!list.length}
+              onClick={() => {
+                setShuffle(
+                  [...list].sort(() => Math.random() - 0.5).map((q) => q.id),
+                );
+                const t = Date.now();
+                setNow(t);
+                setDeadline(t + minutes * 60000);
+                setStarted(true);
+              }}
+            >
+              Start paper
+            </button>
+          </div>
+        )}
+        {mode === "papers" && finished ? (
+          <div className="practice-intro">
+            <h2>
+              Result · {score}/{list.length}
+            </h2>
+            {list.map((item) => (
+              <p key={item.id}>
+                <strong>{item.prompt}</strong>
+                <br />
+                Your answer — {answers[item.id] || "Unanswered"}
+                <br />
+                Answer — {item.answer}
+                <br />
+                {item.explanation}
+              </p>
+            ))}
+            <button onClick={reset}>New paper</button>
+          </div>
+        ) : (mode !== "papers" || started) && q ? (
+          <section className="practice-question">
+            <div className="practice-meta">
+              <span>
+                {q.subject} · {q.topic}
+              </span>
+              <span>
+                {index + 1} / {list.length}
+              </span>
+            </div>
+            <progress value={index + 1} max={list.length} />
+            {mode === "papers" && (
+              <p role="timer">
+                Time remaining {Math.floor(Math.max(0, deadline - now) / 60000)}
+                :
+                {String(
+                  Math.floor(Math.max(0, deadline - now) / 1000) % 60,
+                ).padStart(2, "0")}
+              </p>
+            )}
+            <h2>{q.prompt}</h2>
+            {mode === "flashcards" ? (
+              <>
+                {flipped ? (
+                  <div className="practice-feedback">
+                    <strong>{q.answer}</strong>
+                    <p>{q.explanation}</p>
+                  </div>
+                ) : (
+                  <button className="primary" onClick={() => setFlipped(true)}>
+                    Reveal answer
+                  </button>
+                )}
+                {flipped && (
+                  <div className="practice-controls">
+                    {[
+                      ["Again", 0],
+                      ["Hard", 1],
+                      ["Good", 3],
+                      ["Easy", 7],
+                    ].map(([n, d]) => (
+                      <button key={n} onClick={() => rate(Number(d))}>
+                        {n}
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </>
+            ) : (
+              <>
+                {q.options.length ? (
+                  <div className="practice-options">
+                    {q.options.map((o) => (
+                      <label key={o}>
+                        <input
+                          type="radio"
+                          name={"answer-" + q.id}
+                          checked={
+                            (mode === "papers"
+                              ? answers[q.id] || ""
+                              : answer) === o
+                          }
+                          disabled={mode !== "papers" && submitted}
+                          onChange={() =>
+                            mode === "papers"
+                              ? setAnswers((a) => ({ ...a, [q.id]: o }))
+                              : setAnswer(o)
+                          }
+                        />
+                        {o}
+                      </label>
+                    ))}
+                  </div>
+                ) : (
+                  <input
+                    aria-label="Your answer"
+                    value={mode === "papers" ? answers[q.id] || "" : answer}
+                    disabled={mode !== "papers" && submitted}
+                    onChange={(e) =>
+                      mode === "papers"
+                        ? setAnswers((a) => ({ ...a, [q.id]: e.target.value }))
+                        : setAnswer(e.target.value)
+                    }
+                  />
+                )}
+                {mode !== "papers" &&
+                  (submitted ? (
+                    <div role="status" className="practice-feedback">
+                      <strong>
+                        {normal(answer) === normal(q.answer)
+                          ? "Correct"
+                          : "Review this answer"}
+                      </strong>
+                      <p>
+                        {q.answer} · {q.explanation}
+                      </p>
+                    </div>
+                  ) : (
+                    <button
+                      className="primary"
+                      disabled={!answer.trim()}
+                      onClick={() => {
+                        record(q, answer);
+                        setSubmitted(true);
+                      }}
+                    >
+                      Check answer
+                    </button>
+                  ))}
+              </>
+            )}
+            {mode === "papers" && (
+              <div className="paper-palette" aria-label="Question navigation">
+                {list.map((item, i) => (
+                  <button
+                    key={item.id}
+                    aria-label={
+                      "Question " +
+                      (i + 1) +
+                      (marked.includes(item.id) ? ", marked for review" : "")
+                    }
+                    aria-current={i === index ? "step" : undefined}
+                    data-answered={!!answers[item.id]}
+                    onClick={() => move(i)}
+                  >
+                    {i + 1}
+                  </button>
+                ))}
+              </div>
+            )}
+            <div className="practice-controls">
+              {mode === "papers" && (
+                <button
+                  aria-pressed={marked.includes(q.id)}
+                  onClick={() =>
+                    setMarked((m) =>
+                      m.includes(q.id)
+                        ? m.filter((id) => id !== q.id)
+                        : [...m, q.id],
+                    )
+                  }
+                >
+                  {marked.includes(q.id)
+                    ? "Marked for review"
+                    : "Mark for review"}
+                </button>
+              )}
+              <button disabled={index === 0} onClick={() => move(index - 1)}>
+                Previous
+              </button>
+              <button
+                disabled={index === list.length - 1}
+                onClick={() => move(index + 1)}
+              >
+                Next
+              </button>
+              {mode === "papers" && (
+                <button
+                  className="primary"
+                  onClick={() => {
+                    if (window.confirm("Submit this paper now?")) finish();
+                  }}
+                >
+                  Submit paper
+                </button>
+              )}
+            </div>
+            <Link href={"/chapter/" + q.chapter + "/"}>
+              Read related chapter ↗
+            </Link>
+          </section>
+        ) : mode !== "papers" ? (
+          <p>No matching cards. Change the subject or review filter.</p>
+        ) : null}
+      </div>
+      <p className="practice-note">
+        Original GRID practice material · {base.length} questions available.
+        Progress is saved on this device.
+      </p>
+    </main>
+  );
+}

@@ -36,13 +36,19 @@ export function chapterGroups(items: Chapter[]) {
     );
 }
 export function variant(c: Chapter) {
-  if (c.id.includes("quick-revision")) return "Quick revision";
-  if (c.id.includes("one-page-review")) return "One page review";
+  if (c.id.endsWith("-grid-academic")) return "GRID Academic Edition";
+  if (c.id.endsWith("-grid-revision")) return "GRID Revision Edition";
+  if (c.id.endsWith("-grid-recall")) return "GRID Recall Edition";
+  if (c.id.includes("quick-revision")) return "GRID Revision Edition";
+  if (c.id.includes("one-page-review")) return "GRID Recall Edition";
   if (c.id.includes("flashcards")) return "Flashcards";
   if (c.id.includes("exam-sheet")) return "Exam sheet";
   if (c.id.endsWith("-grid")) return "GRID print edition";
   if (c.id.includes("formulas-with-diagrams"))
     return "Formula sheet with diagrams";
   if (c.id.includes("formulas-only")) return "Formula sheet";
+  if (c.kind === "Notes" && !c.id.includes("mindmap"))
+    return "GRID Academic Edition";
+  if (c.kind === "Revision") return "GRID Revision Edition";
   return c.kind || "Notes";
 }

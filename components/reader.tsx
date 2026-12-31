@@ -27,6 +27,14 @@ export function Reader({
     [busy, setBusy] = useState(false);
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
+    if (!ready) return;
+    update((s) => ({
+      ...s,
+      resume: { id: c.id, opened: Date.now() },
+      recent: [c.id, ...s.recent.filter((id) => id !== c.id)].slice(0, 20),
+    }));
+  }, [c.id, ready, update]);
+  useEffect(() => {
     const onScroll = () => {
       const el = ref.current;
       if (!el) return;

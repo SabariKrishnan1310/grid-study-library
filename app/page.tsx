@@ -1,10 +1,17 @@
+import {
+  ResumeStrip,
+  StudyNavigation,
+  HomeNoteCard,
+  HomeSubjectCard,
+} from "../components/study-tools";
 import { homeMetadata } from "../lib/metadata";
 export const metadata = homeMetadata;
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, BookOpen, Layers } from "lucide-react";
+import { Reveal } from "../components/reveal";
 import { Horizon } from "../components/horizon";
-import { HomeSearch, SubjectArt } from "../components/widgets";
-import { chapters, homeConfig, official } from "../lib/catalog";
+import { HomeSearch } from "../components/widgets";
+import { chapters, summary, homeConfig, official } from "../lib/catalog";
 export default function Home() {
   const subjects = [...new Set(chapters.map((c) => c.subject))].sort();
   return (
@@ -16,9 +23,18 @@ export default function Home() {
         {homeConfig.hero === "horizon" && (
           <Horizon accent={homeConfig.accent} />
         )}
+        <div className="orbital-readout" aria-hidden="true">
+          <span>
+            ORBIT <b>LEO SIMULATION</b>
+          </span>
+          <span>
+            STATUS <b>ARCHIVE ONLINE</b>
+          </span>
+        </div>
         <div className="hero-content">
           <div className="hero-kicker">
-            <span className="signal" /> GRID STUDY LIBRARY
+            <span className="signal" /> GRID STUDY LIBRARY · {chapters.length}{" "}
+            RESOURCES
           </div>
           <h1>{homeConfig.headline}</h1>
           <p>{homeConfig.subtitle}</p>
@@ -31,10 +47,19 @@ export default function Home() {
         </div>
         <div className="hero-bottom">
           <span>GRID / LEARNING ARCHIVE</span>
-          <span>{chapters.length} STUDY RESOURCES</span>
+          <a className="scroll-cue" href="#principle">
+            SCROLL ↓
+          </a>
         </div>
       </section>
-      <section className="grid-pledge" aria-label="The GRID principle">
+      <div className="home-resume">
+        <ResumeStrip chapters={summary} />
+      </div>
+      <section
+        id="principle"
+        className="grid-pledge"
+        aria-label="The GRID principle"
+      >
         <div className="pledge-title">
           <span className="eyebrow">The GRID principle</span>
           <h2>Knowledge for all.</h2>
@@ -45,10 +70,26 @@ export default function Home() {
           community committed to learning together.
         </p>
       </section>
+      <Reveal>
+        <section className="collection-stats" aria-label="Library statistics">
+          <div>
+            <strong>{chapters.length}</strong>
+            <span>Study resources</span>
+          </div>
+          <div>
+            <strong>{String(subjects.length).padStart(2, "0")}</strong>
+            <span>Core subjects</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Free access</span>
+          </div>
+        </section>
+      </Reveal>
       <div className="home-body">
         {homeConfig.sections.map((section) =>
           section === "subjects" ? (
-            <section className="home-section" key={section}>
+            <section id="subjects" className="home-section" key={section}>
               <div className="section-head">
                 <div>
                   <span className="eyebrow">The collection</span>
@@ -58,31 +99,24 @@ export default function Home() {
                   View full library <ArrowRight size={17} />
                 </Link>
               </div>
-              <div className="subject-grid">
-                {[...subjects]
-                  .sort((a, b) => {
-                    const x = homeConfig.featuredSubjects.indexOf(a),
-                      y = homeConfig.featuredSubjects.indexOf(b);
-                    return (x < 0 ? 99 : x) - (y < 0 ? 99 : y);
-                  })
-                  .map((s, i) => (
-                    <Link
-                      key={s}
-                      className={"subject-card art-" + (i % 5)}
-                      href={"/library/?subject=" + encodeURIComponent(s)}
-                    >
-                      <SubjectArt index={i} />
-                      <div className="subject-info">
-                        <span className="eyebrow">
-                          {chapters.filter((c) => c.subject === s).length}{" "}
-                          resources
-                        </span>
-                        <h3>{s}</h3>
-                        <ArrowUpRight size={19} />
-                      </div>
-                    </Link>
-                  ))}
-              </div>
+              <StudyNavigation>
+                <div className="subject-grid">
+                  {[...subjects]
+                    .sort((a, b) => {
+                      const x = homeConfig.featuredSubjects.indexOf(a),
+                        y = homeConfig.featuredSubjects.indexOf(b);
+                      return (x < 0 ? 99 : x) - (y < 0 ? 99 : y);
+                    })
+                    .map((s, i) => (
+                      <HomeSubjectCard
+                        key={s}
+                        subject={s}
+                        index={i}
+                        chapters={summary.filter((c) => c.subject === s)}
+                      />
+                    ))}
+                </div>
+              </StudyNavigation>
             </section>
           ) : section === "exams" ? (
             <section className="home-section" key={section}>
@@ -112,24 +146,13 @@ export default function Home() {
                   <h2>Study resources</h2>
                 </div>
               </div>
-              <div className="note-grid">
-                {chapters.slice(0, 4).map((c) => (
-                  <Link
-                    className="note-card"
-                    href={"/chapter/" + c.id + "/"}
-                    key={c.id}
-                  >
-                    <BookOpen size={20} />
-                    <span className="eyebrow">
-                      {c.subject} · Grade {c.grade}
-                    </span>
-                    <h3>{c.title}</h3>
-                    <span className="text-link">
-                      Read chapter <ArrowRight size={15} />
-                    </span>
-                  </Link>
-                ))}
-              </div>
+              <StudyNavigation>
+                <div className="note-grid">
+                  {summary.slice(0, 4).map((c) => (
+                    <HomeNoteCard key={c.id} chapter={c} />
+                  ))}
+                </div>
+              </StudyNavigation>
             </section>
           ),
         )}

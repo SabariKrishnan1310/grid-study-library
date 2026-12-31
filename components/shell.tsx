@@ -20,11 +20,22 @@ import {
   Download,
   Library,
   Layers,
+  GraduationCap,
+  LayoutDashboard,
 } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { presets } from "../lib/themes";
 import { applyTheme, isDarkColor } from "../lib/apply-theme";
 import { isTheme } from "../lib/validation";
+import {
+  validReadiness,
+  validResume,
+  validProgress,
+  validRecent,
+  type Readiness,
+  type Resume,
+} from "../lib/study-state";
+import { variant } from "../lib/groups";
 import { url, type Theme, type Chapter, type Exam } from "../lib/types";
 type State = {
   theme: Theme;
@@ -33,6 +44,9 @@ type State = {
   bookmarks: string[];
   progress: Record<string, number>;
   offline: string[];
+  readiness: Record<string, Readiness>;
+  resume: Resume | null;
+  recent: string[];
 };
 const initial: State = {
   theme: presets[0],
@@ -41,6 +55,9 @@ const initial: State = {
   bookmarks: [],
   progress: {},
   offline: [],
+  readiness: {},
+  resume: null,
+  recent: [],
 };
 const Context = createContext<{
   state: State;
@@ -69,6 +86,8 @@ export function Mark({ size = 36 }: { size?: number }) {
 }
 const nav = [
   ["Library", "/library/", Library],
+  ["Practice", "/practice/", GraduationCap],
+  ["Workspace", "/workspace/", LayoutDashboard],
   ["Exam lists", "/exams/", Layers],
   ["Appearance", "/appearance/", Palette],
 ];
@@ -86,6 +105,9 @@ export function Shell({ children }: { children: React.ReactNode }) {
     "idle" | "loading" | "ready" | "error"
   >("idle");
   const [retry, setRetry] = useState(0);
+  const [subjectFacet, setSubjectFacet] = useState("All");
+  const [formatFacet, setFormatFacet] = useState("All");
+  const [recentOnly, setRecentOnly] = useState(false);
   useEffect(() => {
     try {
       const saved = localStorage.getItem("grid-state-v1");
@@ -125,11 +147,10 @@ export function Shell({ children }: { children: React.ReactNode }) {
               ),
             }
           : {}),
-        ...(parsed.progress &&
-        typeof parsed.progress === "object" &&
-        !Array.isArray(parsed.progress)
-          ? { progress: parsed.progress }
-          : {}),
+        progress: validProgress(parsed.progress),
+        readiness: validReadiness(parsed.readiness),
+        resume: validResume(parsed.resume),
+        recent: validRecent(parsed.recent),
       });
     } catch {}
     setReady(true);
@@ -156,6 +177,22 @@ export function Shell({ children }: { children: React.ReactNode }) {
         e.preventDefault();
         search();
       }
+      if (searchOpen && e.altKey && e.key.toLowerCase() === "r") {
+        e.preventDefault();
+        setRecentOnly((v) => !v);
+      }
+      if (searchOpen && e.altKey && e.key.toLowerCase() === "s") {
+        e.preventDefault();
+        dialogRef.current
+          ?.querySelector<HTMLSelectElement>(".search-facets select")
+          ?.focus();
+      }
+      if (searchOpen && e.altKey && e.key.toLowerCase() === "f") {
+        e.preventDefault();
+        dialogRef.current
+          ?.querySelectorAll<HTMLSelectElement>(".search-facets select")[1]
+          ?.focus();
+      }
       if (e.key === "Escape") {
         setSearchOpen(false);
         setMenu(false);
@@ -163,7 +200,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
     };
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
-  }, [search]);
+  }, [search, searchOpen]);
   useEffect(() => {
     if (!searchOpen || indexStatus === "ready") return;
     const controller = new AbortController();
@@ -190,7 +227,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
       if (event.key !== "Tab") return;
       const controls = Array.from(
         dialogRef.current?.querySelectorAll<HTMLElement>(
-          "input, button, a[href]",
+          "input, button, select, a[href]",
         ) || [],
       );
       if (!controls.length) return;
@@ -215,15 +252,32 @@ export function Shell({ children }: { children: React.ReactNode }) {
     setMenu(false);
     setSearchOpen(false);
   }, [pathname]);
-  const results = query.trim()
-    ? index
-        .filter((c) =>
-          (c.title + " " + c.subject + " " + c.text)
-            .toLowerCase()
-            .includes(query.toLowerCase().trim()),
-        )
-        .slice(0, 12)
-    : index.slice(0, 5);
+  const subjects = [...new Set(index.map((c) => c.subject))].sort();
+  const formats = [...new Set(index.map(variant))].sort();
+  const results = index
+    .filter(
+      (c) =>
+        (subjectFacet === "All" || c.subject === subjectFacet) &&
+        (formatFacet === "All" || variant(c) === formatFacet) &&
+        (!recentOnly || state.recent.includes(c.id)) &&
+        (c.title + " " + c.subject + " " + c.text)
+          .toLowerCase()
+          .includes(query.trim().toLowerCase()),
+    )
+    .sort((a, b) => {
+      const rank = (id: string) =>
+        state.recent.includes(id) ? state.recent.indexOf(id) : 999;
+      return rank(a.id) - rank(b.id);
+    })
+    .slice(
+      0,
+      query.trim() ||
+        subjectFacet !== "All" ||
+        formatFacet !== "All" ||
+        recentOnly
+        ? 20
+        : 5,
+    );
   return (
     <Context.Provider value={{ state, ready, update, search }}>
       <header className="topbar">
@@ -292,6 +346,12 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <p>Knowledge is our foundation. Excellence is our standard.</p>
         </div>
         <div className="footerlinks">
+          <Link href="/atlas/">Syllabus Atlas</Link>
+          <Link href="/lab/">Formula Atlas</Link>
+          <Link href="/papers/">Sample Papers</Link>
+          <Link href="/flashcards/">Flashcards</Link>
+          <Link href="/grammar/">Grammar Studio</Link>
+          <Link href="/poetry/">Poetry Studio</Link>
           <Link href="/offline/">
             <Download size={15} /> Offline library
           </Link>
@@ -309,6 +369,41 @@ export function Shell({ children }: { children: React.ReactNode }) {
             aria-modal="true"
             aria-label="Search library"
             onMouseDown={(e) => e.stopPropagation()}
+            onKeyDown={(e) => {
+              const target = e.target as HTMLElement;
+              const links = Array.from(
+                dialogRef.current?.querySelectorAll<HTMLAnchorElement>(
+                  "[data-search-result]",
+                ) || [],
+              );
+              if (
+                !links.length ||
+                !(
+                  target.matches("input") ||
+                  target.matches("[data-search-result], [data-search-result] *")
+                )
+              )
+                return;
+              const current = links.findIndex(
+                (link) => link === target || link.contains(target),
+              );
+              if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+                e.preventDefault();
+                const next =
+                  current < 0
+                    ? e.key === "ArrowDown"
+                      ? 0
+                      : links.length - 1
+                    : (current +
+                        (e.key === "ArrowDown" ? 1 : -1) +
+                        links.length) %
+                      links.length;
+                links[next]?.focus();
+              } else if (e.key === "Enter" && target.matches("input")) {
+                e.preventDefault();
+                links[0]?.click();
+              }
+            }}
           >
             <div className="search-input">
               <Search size={22} />
@@ -328,6 +423,49 @@ export function Shell({ children }: { children: React.ReactNode }) {
                 <X size={19} />
               </button>
             </div>
+            <div className="search-facets">
+              <label>
+                Subject{" "}
+                <select
+                  title="Focus with Alt+S"
+                  value={subjectFacet}
+                  onChange={(e) => setSubjectFacet(e.target.value)}
+                >
+                  {["All", ...subjects].map((s) => (
+                    <option key={s}>{s}</option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Format{" "}
+                <select
+                  title="Focus with Alt+F"
+                  value={formatFacet}
+                  onChange={(e) => setFormatFacet(e.target.value)}
+                >
+                  {["All", ...formats].map((s) => (
+                    <option key={s}>{s}</option>
+                  ))}
+                </select>
+              </label>
+              <button
+                aria-pressed={recentOnly}
+                onClick={() => setRecentOnly(!recentOnly)}
+                title="Toggle with Alt+R"
+              >
+                Last opened
+              </button>
+              <button
+                onClick={() => {
+                  setSubjectFacet("All");
+                  setFormatFacet("All");
+                  setRecentOnly(false);
+                  setQuery("");
+                }}
+              >
+                Clear filters
+              </button>
+            </div>
             <div className="results">
               <p className="eyebrow">
                 {query.trim() ? "Search results" : "Explore chapters"}
@@ -344,6 +482,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
               {indexStatus === "ready" &&
                 results.map((c) => (
                   <Link
+                    data-search-result
                     key={c.id}
                     href={"/chapter/" + c.id + "/"}
                     onClick={() => {
@@ -361,8 +500,17 @@ export function Shell({ children }: { children: React.ReactNode }) {
                     <ArrowUpRight size={16} />
                   </Link>
                 ))}
+              {indexStatus === "ready" && results.length > 0 && (
+                <p className="search-key-hint">
+                  ↑ ↓ Navigate · Enter Open · Esc Close
+                </p>
+              )}
               {indexStatus === "ready" && !results.length && (
-                <p>No chapters found. Try another search.</p>
+                <p>
+                  {recentOnly && !state.recent.length
+                    ? "Open a chapter to build your recent list."
+                    : "No chapters found. Try another search."}
+                </p>
               )}
             </div>
           </section>

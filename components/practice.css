@@ -1,0 +1,98 @@
+.practice-page {
+  max-width: 1080px;
+  margin: auto;
+}
+.practice-nav,
+.practice-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.practice-nav {
+  margin: 20px 0;
+}
+.practice-nav a,
+.practice-controls button,
+.practice-page button {
+  border: 1px solid var(--line);
+  padding: 9px 14px;
+  border-radius: 8px;
+}
+.practice-nav a[aria-current="page"] {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.practice-panel {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  padding: clamp(16px, 3vw, 32px);
+}
+.practice-controls label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.practice-question,
+.practice-intro {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+.practice-meta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.practice-question progress {
+  width: 100%;
+  accent-color: var(--accent);
+  height: 6px;
+}
+.practice-options {
+  display: grid;
+  gap: 8px;
+}
+.practice-options label,
+.practice-feedback {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+}
+.practice-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.practice-feedback {
+  background: var(--surface2);
+}
+.practice-note {
+  color: var(--muted);
+  margin-top: 16px;
+  font-size: 0.85rem;
+}
+.practice-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.paper-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.paper-palette button {
+  min-width: 38px;
+  padding: 7px;
+}
+.paper-palette button[data-answered="true"] {
+  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
+}
+.paper-palette button[aria-current="step"],
+.practice-page button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
