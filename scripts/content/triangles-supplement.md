@@ -13,3 +13,17 @@ Through vertex A of triangle ABC, draw a line parallel to BC. The angle between 
 ## Using the triangle inequality
 
 For sides a, b and c of a non-degenerate triangle, a + b > c and the other two analogous inequalities hold. Lengths 3, 4 and 8 cannot form a triangle because 3 + 4 < 8. Lengths 3, 4 and 7 give a straight, degenerate figure.
+
+## Correspondence in a proof
+
+Suppose AB = QR, BC = PR and CA = PQ. The vertex shared by AB and BC is B, and the vertex shared by QR and PR is R. Thus B ↔ R, A ↔ Q and C ↔ P. The correct statement is △ABC ≅ △QRP by SSS. Corresponding angles ∠A and ∠Q are equal.
+
+## Isosceles triangle theorem
+
+Let AB = AC and let AD bisect ∠BAC, meeting BC at D. In △ABD and △ACD, AB = AC, AD is common, and ∠BAD = ∠DAC. By SAS the triangles are congruent. Consequently BD = DC and ∠ADB = ∠ADC. These adjacent angles form a straight angle, so each is 90°. The angle bisector is also a median and altitude in this case.
+
+## Inequalities and limits
+
+A triangle with sides 5 cm, 8 cm and x cm requires 3 < x < 13. The sum of the two smaller sides must exceed the third, and the difference of any two sides must be smaller than the third. Values x = 3 and x = 13 produce degenerate figures.
+
+If ∠A = 35° and ∠B = 65°, then ∠C = 80°. The longest side is AB, opposite ∠C, and the shortest is BC, opposite ∠A. Use opposite angles to compare sides.

@@ -172,15 +172,15 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "Orienting Yourself: The Use of Coordinates",
     "chapter": "grade-9-maths-coordinates-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "Which quadrant contains (−3, 2)?",
+    "prompt": "What is the distance between A(−2, 1) and B(4, 9)?",
     "options": [
-      "I",
-      "III",
-      "IV",
-      "II"
+      "8 units",
+      "10 units",
+      "14 units",
+      "100 units"
     ],
-    "answer": "II",
-    "explanation": "Negative x and positive y place the point in quadrant II.",
+    "answer": "10 units",
+    "explanation": "The changes are 6 and 8. The distance is √(6² + 8²) = 10 units.",
     "type": "MCQ"
   },
   {
@@ -189,14 +189,14 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "Orienting Yourself: The Use of Coordinates",
     "chapter": "grade-9-maths-coordinates-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Which quadrant contains (4, −2)?",
+    "prompt": "Reflect P(−4, 3) in the x-axis. Explain which coordinate changes and check the distance from the origin.",
     "options": [],
-    "answer": "Quadrant IV because x is positive and y is negative.",
-    "explanation": "Quadrant IV because x is positive and y is negative.",
+    "answer": "The reflection is (−4, −3). The x-coordinate stays fixed and y changes sign. Both points are 5 units from the origin.",
+    "explanation": "The reflection is (−4, −3). The x-coordinate stays fixed and y changes sign. Both points are 5 units from the origin.",
     "type": "Written response",
     "criteria": [
-      "Quadrant IV because x is positive and y is negative.",
-      "Show the relevant rule or reasoning and check the result."
+      "Changes y to −3 while retaining x = −4.",
+      "Checks √(16 + 9) = 5 for both points."
     ]
   },
   {
@@ -272,15 +272,15 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "Predicting What Comes Next: Exploring Sequences",
     "chapter": "grade-9-maths-sequences-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "Find the tenth term of 4, 7, 10, 13, …",
+    "prompt": "An arithmetic sequence starts 5, 8, 11, 14. What is its 12th term?",
     "options": [
-      "31",
-      "30",
-      "34",
-      "27"
+      "35",
+      "38",
+      "41",
+      "36"
     ],
-    "answer": "31",
-    "explanation": "The common difference is 3. The tenth term is 4 + (10 − 1) × 3 = 31.",
+    "answer": "38",
+    "explanation": "The common difference is 3. The 12th term is 5 + 11 × 3 = 38.",
     "type": "MCQ"
   },
   {
@@ -289,14 +289,15 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "Predicting What Comes Next: Exploring Sequences",
     "chapter": "grade-9-maths-sequences-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Find the sixth term of 2, 6, 18, 54, …",
+    "prompt": "Find the seventh term of 81, 27, 9, … and explain the common ratio.",
     "options": [],
-    "answer": "The ratio is 3. The sixth term is 2 × 3⁵ = 486.",
-    "explanation": "The ratio is 3. The sixth term is 2 × 3⁵ = 486.",
+    "answer": "The ratio is 1/3. The seventh term is 81 × (1/3)⁶ = 1/9.",
+    "explanation": "The ratio is 1/3. The seventh term is 81 × (1/3)⁶ = 1/9.",
     "type": "Written response",
     "criteria": [
-      "The ratio is 3. The sixth term is 2 × 3⁵ = 486.",
-      "Show the relevant rule or reasoning and check the result."
+      "Identifies r = 1/3.",
+      "Uses aₙ = arⁿ⁻¹ with n = 7.",
+      "Simplifies 81/729 to 1/9."
     ]
   },
   {
@@ -338,15 +339,15 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "How Quantities Combine: Understanding Data",
     "chapter": "grade-9-maths-data-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "Find the mean of 2, 3, 3, 8.",
+    "prompt": "Twelve students have a mean score of 60 and eight have a mean score of 75. What is the mean for all 20?",
     "options": [
-      "6",
-      "8",
-      "4",
-      "3"
+      "67.5",
+      "66",
+      "70",
+      "135"
     ],
-    "answer": "4",
-    "explanation": "The mean is (2 + 3 + 3 + 8)/4 = 16/4 = 4.",
+    "answer": "66",
+    "explanation": "The total is 12 × 60 + 8 × 75 = 1,320. Divide by 20 to get 66.",
     "type": "MCQ"
   },
   {
@@ -355,14 +356,15 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "How Quantities Combine: Understanding Data",
     "chapter": "grade-9-maths-data-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Find the median of 2, 5, 7, 10.",
+    "prompt": "Twelve students average 60. A second group averages 75. If the combined mean is 69, how many students are in the second group?",
     "options": [],
-    "answer": "The two middle values are 5 and 7. Their average is 6.",
-    "explanation": "The two middle values are 5 and 7. Their average is 6.",
+    "answer": "Let n be the second group size. 720 + 75n = 69(12 + n), so 6n = 108 and n = 18. The total 2,070 divided by 30 is 69.",
+    "explanation": "Let n be the second group size. 720 + 75n = 69(12 + n), so 6n = 108 and n = 18. The total 2,070 divided by 30 is 69.",
     "type": "Written response",
     "criteria": [
-      "The two middle values are 5 and 7. Their average is 6.",
-      "Show the relevant rule or reasoning and check the result."
+      "Uses totals 720 and 75n.",
+      "Sets 720 + 75n = 69(12 + n).",
+      "Solves n = 18 and checks the combined mean."
     ]
   },
   {
@@ -371,15 +373,15 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "Two Variables, One Line",
     "chapter": "grade-9-maths-two-variables-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "Which point satisfies 2x + y = 6?",
+    "prompt": "What is the slope of the line 2x + y = 6?",
     "options": [
-      "(3, 2)",
-      "(1, 4)",
-      "(1, 3)",
-      "(2, 3)"
+      "2",
+      "−2",
+      "6",
+      "−6"
     ],
-    "answer": "(1, 4)",
-    "explanation": "Substitute (1, 4): 2 × 1 + 4 = 6. The other listed points do not satisfy the equation.",
+    "answer": "−2",
+    "explanation": "Rearrange to y = −2x + 6. The coefficient of x is the slope.",
     "type": "MCQ"
   },
   {
@@ -388,14 +390,15 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "Two Variables, One Line",
     "chapter": "grade-9-maths-two-variables-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Does (3, 1) satisfy x + y = 4?",
+    "prompt": "Solve x + y = 7 and 2x − y = 2. Check the solution in both equations.",
     "options": [],
-    "answer": "Yes. Substitution gives 3 + 1 = 4.",
-    "explanation": "Yes. Substitution gives 3 + 1 = 4.",
+    "answer": "Adding the equations gives 3x = 9, so x = 3. Then y = 4. The checks are 3 + 4 = 7 and 6 − 4 = 2.",
+    "explanation": "Adding the equations gives 3x = 9, so x = 3. Then y = 4. The checks are 3 + 4 = 7 and 6 − 4 = 2.",
     "type": "Written response",
     "criteria": [
-      "Yes. Substitution gives 3 + 1 = 4.",
-      "Show the relevant rule or reasoning and check the result."
+      "Eliminates y to obtain 3x = 9.",
+      "Finds x = 3 and y = 4.",
+      "Checks both original equations."
     ]
   },
   {
@@ -454,7 +457,7 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "The Mathematics of Maybe: Introduction to Probability",
     "chapter": "grade-9-maths-probability-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "A travel survey has 2,000 respondents. Of these, 180 are over 50 and prefer trains. Under 30, 250 prefer trains, 300 aeroplanes and 100 buses. Find the probabilities of selecting someone over 50 who prefers trains and someone under 30 who does not prefer a private car.",
+    "prompt": "A travel survey has 2,000 respondents. Each chose exactly one preferred mode: train, aeroplane, bus or private car. Of these, 180 are over 50 and prefer trains. Under 30, 250 prefer trains, 300 aeroplanes and 100 buses. Find the probabilities of selecting someone over 50 who prefers trains and someone under 30 who does not prefer a private car.",
     "options": [],
     "answer": "Over 50 and train is 180/2,000 = 9/100. Under 30 and not private car is (250 + 300 + 100)/2,000 = 650/2,000 = 13/40.",
     "explanation": "Over 50 and train is 180/2,000 = 9/100. Under 30 and not private car is (250 + 300 + 100)/2,000 = 650/2,000 = 13/40.",

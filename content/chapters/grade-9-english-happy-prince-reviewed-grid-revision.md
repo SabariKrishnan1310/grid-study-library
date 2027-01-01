@@ -41,6 +41,14 @@ The city values the statue’s appearance. The ending celebrates compassion and 
 - **Ending** — The swallow dies; the lead heart breaks. The angel brings both to God.
 - **Contrast** — The officials value decoration; the ending values compassion.
 
+## Close reading and evidence
+
+- Palace → sheltered life; statue → sees poverty.
+- Ruby → seamstress and sick child.
+- Sapphires → playwright and matchgirl.
+- Gold → poor residents; swallow stays and dies.
+- Ending → officials reject the appearance; divine judgement values heart and bird.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Happy Prince](https://files.supercop.in/ncert-books/2025/class9/iemo105.pdf)
@@ -54,3 +62,5 @@ The swallow takes the ruby to the poor seamstress whose son is ill. The Prince g
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
+
+- [NCERT Moments · The Happy Prince](https://www.ncert.nic.in/textbook/pdf/iemo105.pdf)

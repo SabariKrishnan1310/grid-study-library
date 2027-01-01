@@ -33,8 +33,14 @@ kind: "Revision"
 
 5 + 4 − 2 = 7. Subtract the overlap once.
 
+## Advanced mathematics review
+
+### Counting checklist
+
+For finite sets, union = first count + second count − overlap. Neither = universe − union. For n distinct elements, the number of subsets is 2ⁿ. State the universe before finding a complement.
 
 ## Source references
 
-- GRID preserved study edition · sets
-- GRID annual examination supplement
+- [OpenStax Contemporary Mathematics §1.4, Set Operations with Two Sets](https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

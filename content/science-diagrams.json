@@ -376,5 +376,53 @@
     "sha256": "411e497559d84d79e060d14a8a98eede5192896627541e937996f10aa0abd797",
     "width": 1200,
     "height": 657
+  },
+  {
+    "id": "reviewed-velocity-graph",
+    "file": "physics/velocity-graph.png",
+    "title": "Velocity-time graph",
+    "author": "Noname22124",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Displacement_formula_for_uniform_acceleration_by_Velocity-Time_Graph.png",
+    "sha256": "02e60eeedb190cdab613231e655cac224536e771a46b1c784541cc2ba24b809a",
+    "width": 777,
+    "height": 411
+  },
+  {
+    "id": "reviewed-free-body",
+    "file": "physics/free-body.png",
+    "title": "Free-body diagram",
+    "author": "SlaveOfExam",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Free_body_diagram.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Free_body_diagram.png",
+    "sha256": "1cd6676d54275dff80a04558e30bb2364250af06889ac4cb478c08a470f48e94",
+    "width": 320,
+    "height": 240
+  },
+  {
+    "id": "reviewed-lever",
+    "file": "physics/lever.png",
+    "title": "Lever classes",
+    "author": "Pearson Scott Foresman and Encik Tekateki",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lever_(PSF).png",
+    "source": "https://commons.wikimedia.org/wiki/File:Lever_(PSF).png",
+    "sha256": "e510af49468f65b03e918d2760f420a753cad8bb1e9af568f8b62c0255f91e3d",
+    "width": 1028,
+    "height": 950
+  },
+  {
+    "id": "reviewed-sound-wave",
+    "file": "physics/sound-wave.png",
+    "title": "Compressions and rarefactions",
+    "author": "School Science Shed",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Compressions_and_rarefactions_in_a_sound_wave.png",
+    "sha256": "d642b14f1c88ca715d5ddf2193ae7f5ba6e5204b3875507de3d88b86ce04281f",
+    "width": 640,
+    "height": 246
   }
 ]

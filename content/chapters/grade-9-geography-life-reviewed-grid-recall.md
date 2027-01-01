@@ -7,19 +7,25 @@ board: "CBSE"
 chapter: 2
 kind: "Revision"
 ---
-## Recall in 60 seconds
+## Retrieve without looking
 
-- Biome · broad climate and vegetation region.
+1. How does a biome differ from an ecosystem?
+2. Why can both hot and cold deserts exist?
+3. Name two factors that modify broad latitude patterns.
+4. What is a sacred grove?
+5. How can ecotourism support local livelihoods?
+6. What does a geographical indication identify?
 
-- Ecosystem · organisms plus physical surroundings.
+## Check your answers
 
-- Forest, grassland, desert and tundra differ in climate and vegetation.
+- A biome is a broad climate and life region. An ecosystem is a community interacting with its surroundings.
+- Deserts have low precipitation. Temperature can differ.
+- Altitude, relief and ocean currents can modify climate.
+- A sacred grove is a patch protected by community tradition.
+- Local guiding and other work can provide income when impacts are managed.
+- A GI links a product’s reputation or qualities to its place of origin.
 
-- Conservation links habitats, livelihoods and sustainable use.
-
-## Test yourself
-
-Explain each key idea using one example. Check the Academic Edition for the full reasoning.
+![Study model](__GRID_BASE__/media/grid-social-life.svg)
 
 
 ## Source references

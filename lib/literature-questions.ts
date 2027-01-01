@@ -409,7 +409,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "He is trained as a performer"
     ],
     "answer": "His destructive behaviour causes expense",
-    "explanation": "His destructive behaviour causes expense.",
+    "explanation": "Grandfather sells Toto back for three rupees after the damage makes keeping him too expensive. His initial delight in Toto’s cleverness cannot offset the household losses.",
     "type": "MCQ"
   },
   {
@@ -420,12 +420,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "How does the ticket collector’s treatment of the tortoise sharpen the humour of Toto’s train fare?",
     "options": [],
-    "answer": "The collector charges three rupees for Toto as a dog but nothing for the tortoise because it is not a dog. The inconsistent classification makes the exchange absurd.",
-    "explanation": "The collector charges three rupees for Toto as a dog but nothing for the tortoise because it is not a dog. The inconsistent classification makes the exchange absurd.",
+    "answer": "The collector charges three rupees for Toto, treating him as a dog. He lets the tortoise travel free because it is not a dog. The absurd distinction exposes the collector’s confidence in a mistaken classification.",
+    "explanation": "The collector charges three rupees for Toto, treating him as a dog. He lets the tortoise travel free because it is not a dog. The absurd distinction exposes the collector’s confidence in a mistaken classification.",
     "type": "Written response",
     "criteria": [
-      "Identify the charge for Toto and the free passage for the tortoise.",
-      "Explain how the collector’s classification creates humour."
+      "Identify the charge for Toto and the exemption for the tortoise.",
+      "Explain how the collector’s reasoning creates humour."
     ]
   },
   {
@@ -434,14 +434,14 @@ export const literatureQuestions: PracticeQuestion[] = [
     "topic": "The Adventures of Toto",
     "chapter": "grade-9-english-adventures-of-toto-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "How is humour created on the train?",
+    "prompt": "How does the ending echo the beginning of the story?",
     "options": [],
-    "answer": "The concealed monkey is discovered and the ticket collector treats him as a chargeable passenger. The unexpected rule-based exchange is comic.",
-    "explanation": "The concealed monkey is discovered and the ticket collector treats him as a chargeable passenger. The unexpected rule-based exchange is comic.",
+    "answer": "Grandfather buys Toto from the tonga-driver for five rupees and eventually sells him back for three. The return to the same seller gives the story a circular structure and shows how damage has changed Grandfather’s judgement.",
+    "explanation": "Grandfather buys Toto from the tonga-driver for five rupees and eventually sells him back for three. The return to the same seller gives the story a circular structure and shows how damage has changed Grandfather’s judgement.",
     "type": "Written response",
     "criteria": [
-      "The concealed monkey is discovered and the ticket collector treats him as a chargeable passenger.",
-      "The unexpected rule-based exchange is comic."
+      "Identify the original purchase and return to the same seller.",
+      "Connect the loss and household damage to Grandfather’s changed judgement."
     ]
   },
   {
@@ -458,7 +458,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "His ruby"
     ],
     "answer": "His ruby",
-    "explanation": "His ruby.",
+    "explanation": "The Prince first asks the swallow to take the ruby from his sword to the seamstress, whose child is ill.",
     "type": "MCQ"
   },
   {
@@ -469,12 +469,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "Why does the swallow stay?",
     "options": [],
-    "answer": "He grows attached to the Prince and helps deliver gifts to people in need. His decision becomes a sacrifice as winter approaches.",
-    "explanation": "He grows attached to the Prince and helps deliver gifts to people in need. His decision becomes a sacrifice as winter approaches.",
+    "answer": "The swallow postpones his journey to Egypt to carry the Prince’s gifts. As he helps the Prince and sees the needs of the poor, their friendship deepens. Staying into winter makes that choice a sacrifice.",
+    "explanation": "The swallow postpones his journey to Egypt to carry the Prince’s gifts. As he helps the Prince and sees the needs of the poor, their friendship deepens. Staying into winter makes that choice a sacrifice.",
     "type": "Written response",
     "criteria": [
-      "He grows attached to the Prince and helps deliver gifts to people in need.",
-      "His decision becomes a sacrifice as winter approaches."
+      "Identify the postponed journey and the gifts.",
+      "Explain how friendship and concern for others make staying costly."
     ]
   },
   {
@@ -485,12 +485,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "What is the story’s central contrast?",
     "options": [],
-    "answer": "The city values the statue’s appearance. The ending celebrates compassion and sacrifice, even after the beautiful decorations are gone.",
-    "explanation": "The city values the statue’s appearance. The ending celebrates compassion and sacrifice, even after the beautiful decorations are gone.",
+    "answer": "The officials value the statue’s outward beauty and reject it when its decoration is gone. The divine ending values the broken lead heart and the dead swallow, giving compassion and sacrifice a different measure of worth.",
+    "explanation": "The officials value the statue’s outward beauty and reject it when its decoration is gone. The divine ending values the broken lead heart and the dead swallow, giving compassion and sacrifice a different measure of worth.",
     "type": "Written response",
     "criteria": [
-      "The city values the statue’s appearance.",
-      "The ending celebrates compassion and sacrifice, even after the beautiful decorations are gone."
+      "Contrast the officials’ judgement with the divine judgement.",
+      "Explain what the heart and swallow represent."
     ]
   },
   {
@@ -507,7 +507,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "Sue"
     ],
     "answer": "Behrman",
-    "explanation": "Behrman.",
+    "explanation": "Behrman painted the leaf on the wall during the storm. Sue reveals his work after he dies of pneumonia.",
     "type": "MCQ"
   },
   {
@@ -518,12 +518,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "Why is the leaf Behrman’s masterpiece?",
     "options": [],
-    "answer": "The painted leaf convinces Johnsy that it has survived the storm and helps restore her will to live. Its value lies in its effect on her.",
-    "explanation": "The painted leaf convinces Johnsy that it has survived the storm and helps restore her will to live. Its value lies in its effect on her.",
+    "answer": "Behrman paints a leaf that appears to withstand the storm. Johnsy’s renewed hope shows the painting’s effect. His skill and sacrifice make it the masterpiece he had long wanted to create.",
+    "explanation": "Behrman paints a leaf that appears to withstand the storm. Johnsy’s renewed hope shows the painting’s effect. His skill and sacrifice make it the masterpiece he had long wanted to create.",
     "type": "Written response",
     "criteria": [
-      "The painted leaf convinces Johnsy that it has survived the storm and helps restore her will to live.",
-      "Its value lies in its effect on her."
+      "Explain the painting’s convincing appearance and effect on Johnsy.",
+      "Connect the work to Behrman’s long-held ambition and sacrifice."
     ]
   },
   {
@@ -534,8 +534,8 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "Which clues reveal how the last leaf was made, and why is the late revelation effective?",
     "options": [],
-    "answer": "The ladder, lantern, brushes and green and yellow paint suggest Behrman worked outside during the storm. Revealing the painting after Johnsy regains hope makes readers reconsider the leaf’s apparent endurance.",
-    "explanation": "The ladder, lantern, brushes and green and yellow paint suggest Behrman worked outside during the storm. Revealing the painting after Johnsy regains hope makes readers reconsider the leaf’s apparent endurance.",
+    "answer": "The ladder, lantern, brushes and green and yellow paint reveal Behrman’s work outside. Sue’s late explanation makes readers reconsider the apparently enduring leaf as a deliberate act of care.",
+    "explanation": "The ladder, lantern, brushes and green and yellow paint reveal Behrman’s work outside. Sue’s late explanation makes readers reconsider the apparently enduring leaf as a deliberate act of care.",
     "type": "Written response",
     "criteria": [
       "Identify the ladder, lantern, brushes and paint as clues.",
@@ -556,7 +556,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "A village teacher"
     ],
     "answer": "Olga",
-    "explanation": "Olga.",
+    "explanation": "Lushkoff gives Olga central credit because her compassion and her work chopping the wood moved him. He also acknowledges Sergei’s kindness.",
     "type": "MCQ"
   },
   {
@@ -567,12 +567,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "Why did Sergei initially doubt Lushkoff’s account?",
     "options": [],
-    "answer": "Lushkoff had already given Sergei a different account of his circumstances. Sergei remembered the inconsistency and challenged him.",
-    "explanation": "Lushkoff had already given Sergei a different account of his circumstances. Sergei remembered the inconsistency and challenged him.",
+    "answer": "Sergei remembers that Lushkoff previously claimed to be an expelled student. He now claims to be a village schoolteacher. The conflicting accounts make Sergei doubt him, and Lushkoff admits the truth about losing his choir position.",
+    "explanation": "Sergei remembers that Lushkoff previously claimed to be an expelled student. He now claims to be a village schoolteacher. The conflicting accounts make Sergei doubt him, and Lushkoff admits the truth about losing his choir position.",
     "type": "Written response",
     "criteria": [
-      "Identify the earlier inconsistent account.",
-      "Explain why it made Sergei doubt him."
+      "Identify the student and schoolteacher claims.",
+      "Explain how the inconsistency leads to Sergei’s challenge."
     ]
   },
   {
@@ -583,12 +583,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "Why is the wood-chopping episode important?",
     "options": [],
-    "answer": "It reveals Lushkoff’s condition and Olga’s care. The episode becomes the turning point that he later identifies as important to his recovery.",
-    "explanation": "It reveals Lushkoff’s condition and Olga’s care. The episode becomes the turning point that he later identifies as important to his recovery.",
+    "answer": "Olga scolds Lushkoff but also chops the wood herself. Her concern and labour move him, as he explains at the end. Sergei’s offer provides work, while Olga’s practical compassion becomes central to Lushkoff’s account of his change.",
+    "explanation": "Olga scolds Lushkoff but also chops the wood herself. Her concern and labour move him, as he explains at the end. Sergei’s offer provides work, while Olga’s practical compassion becomes central to Lushkoff’s account of his change.",
     "type": "Written response",
     "criteria": [
-      "It reveals Lushkoff’s condition and Olga’s care.",
-      "The episode becomes the turning point that he later identifies as important to his recovery."
+      "Describe Olga’s words and her actual labour.",
+      "Connect her help to Lushkoff’s later explanation."
     ]
   },
   {
@@ -605,7 +605,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "सामग्री छोड़ देने का"
     ],
     "answer": "दल के सहयोग और तैयारी का",
-    "explanation": "दल के सहयोग और तैयारी का.",
+    "explanation": "खुंभु हिमपात में बदलते मार्ग को पहचानने और सुरक्षा की तैयारी के लिए दल का सहयोग आवश्यक था।",
     "type": "MCQ"
   },
   {
@@ -616,12 +616,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "अभियान में दल का सहयोग क्यों आवश्यक था?",
     "options": [],
-    "answer": "कठिन रास्तों और मौसम में मार्ग की समझ, सुरक्षा और सामान की जिम्मेदारियाँ बाँटने के लिए सहयोग आवश्यक था। इससे दल आगे बढ़ सका।",
-    "explanation": "कठिन रास्तों और मौसम में मार्ग की समझ, सुरक्षा और सामान की जिम्मेदारियाँ बाँटने के लिए सहयोग आवश्यक था। इससे दल आगे बढ़ सका।",
+    "answer": "खुंभु में मार्ग बदल सकता था। लोपसांग ने कैंप तीन में बर्फ हटाकर लेखिका को बचाया। ऐसे प्रसंग दल के अनुभव और सहयोग की आवश्यकता दिखाते हैं।",
+    "explanation": "खुंभु में मार्ग बदल सकता था। लोपसांग ने कैंप तीन में बर्फ हटाकर लेखिका को बचाया। ऐसे प्रसंग दल के अनुभव और सहयोग की आवश्यकता दिखाते हैं।",
     "type": "Written response",
     "criteria": [
-      "कठिन रास्तों और मौसम में मार्ग की समझ, सुरक्षा और सामान की जिम्मेदारियाँ बाँटने के लिए सहयोग आवश्यक था।",
-      "इससे दल आगे बढ़ सका।"
+      "बदलते मार्ग या कठिन परिस्थिति का उल्लेख।",
+      "लोपसांग के बचाव का उदाहरण और उसका महत्व।"
     ]
   },
   {
@@ -632,12 +632,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "पाठ को यात्रा-वृत्तांत क्यों कहेंगे?",
     "options": [],
-    "answer": "लेखिका अपनी यात्रा के स्थानों, घटनाओं और निजी अनुभवों का क्रमबद्ध वर्णन करती हैं।",
-    "explanation": "लेखिका अपनी यात्रा के स्थानों, घटनाओं और निजी अनुभवों का क्रमबद्ध वर्णन करती हैं।",
+    "answer": "लेखिका बछेंद्री पाल खुंभु से साउथ कोल और शिखर तक के अनुभव प्रथम पुरुष में बताती हैं। घटनाओं और अपनी प्रतिक्रियाओं का क्रमबद्ध वर्णन इसे यात्रा-वृत्तांत बनाता है।",
+    "explanation": "लेखिका बछेंद्री पाल खुंभु से साउथ कोल और शिखर तक के अनुभव प्रथम पुरुष में बताती हैं। घटनाओं और अपनी प्रतिक्रियाओं का क्रमबद्ध वर्णन इसे यात्रा-वृत्तांत बनाता है।",
     "type": "Written response",
     "criteria": [
-      "लेखिका अपनी यात्रा के स्थानों, घटनाओं और निजी अनुभवों का क्रमबद्ध वर्णन करती हैं।",
-      "प्रश्न के मुख्य विचार से उत्तर का संबंध स्पष्ट करें।"
+      "यात्रा के स्थान और घटनाओं का क्रम।",
+      "प्रथम पुरुष और निजी अनुभवों की भूमिका।"
     ]
   },
   {
@@ -703,7 +703,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "वैज्ञानिक प्रयोग से"
     ],
     "answer": "स्वागत और बाद की असहजता के अंतर से",
-    "explanation": "स्वागत और बाद की असहजता के अंतर से.",
+    "explanation": "आरंभ के आत्मीय स्वागत और बाद में खिचड़ी पर पहुँचे भोजन का अंतर मेजबान की बदलती मनःस्थिति को व्यंग्यपूर्ण बनाता है।",
     "type": "MCQ"
   },
   {
@@ -714,12 +714,13 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "शीर्षक के प्रश्न की पुनरावृत्ति से व्यंग्य कैसे बनता है?",
     "options": [],
-    "answer": "लेखक अतिथि के आने पर प्रसन्न होता है, पर चार दिन बीतने पर उसके जाने की प्रतीक्षा करता है। शीर्षक का प्रश्न इस बदलती मनःस्थिति को व्यंग्यपूर्ण बनाता है।",
-    "explanation": "लेखक अतिथि के आने पर प्रसन्न होता है, पर चार दिन बीतने पर उसके जाने की प्रतीक्षा करता है। शीर्षक का प्रश्न इस बदलती मनःस्थिति को व्यंग्यपूर्ण बनाता है।",
+    "answer": "अतिथि का स्वागत आरंभ में उत्साह से होता है। चार दिन बाद बातचीत और भोजन का उत्साह घटता है। शीर्षक का प्रश्न लेखक की बढ़ती बेचैनी को व्यंग्य में बदलता है।",
+    "explanation": "अतिथि का स्वागत आरंभ में उत्साह से होता है। चार दिन बाद बातचीत और भोजन का उत्साह घटता है। शीर्षक का प्रश्न लेखक की बढ़ती बेचैनी को व्यंग्य में बदलता है।",
     "type": "Written response",
     "criteria": [
-      "आरंभिक स्वागत और बाद की प्रतीक्षा पहचानें।",
-      "शीर्षक के प्रश्न का व्यंग्यात्मक प्रभाव समझाएँ।"
+      "आरंभिक स्वागत का उल्लेख।",
+      "चार दिन बाद बदलते व्यवहार का उदाहरण।",
+      "शीर्षक के व्यंग्य से संबंध।"
     ]
   },
   {
@@ -730,12 +731,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "लेखक सीधे प्रश्न क्यों नहीं पूछता?",
     "options": [],
-    "answer": "वह अतिथि का अपमान नहीं करना चाहता। शिष्टाचार और अपनी असुविधा के बीच उसकी दुविधा बढ़ती जाती है।",
-    "explanation": "वह अतिथि का अपमान नहीं करना चाहता। शिष्टाचार और अपनी असुविधा के बीच उसकी दुविधा बढ़ती जाती है।",
+    "answer": "लेखक सीधे पूछने पर अतिथि के अपमान की आशंका महसूस करता है। कपड़े धोबी को देने और बाद में खिचड़ी पर आने जैसे संकेतों के बीच उसका शिष्टाचार और असुविधा टकराते हैं।",
+    "explanation": "लेखक सीधे पूछने पर अतिथि के अपमान की आशंका महसूस करता है। कपड़े धोबी को देने और बाद में खिचड़ी पर आने जैसे संकेतों के बीच उसका शिष्टाचार और असुविधा टकराते हैं।",
     "type": "Written response",
     "criteria": [
-      "वह अतिथि का अपमान नहीं करना चाहता।",
-      "शिष्टाचार और अपनी असुविधा के बीच उसकी दुविधा बढ़ती जाती है।"
+      "शिष्टाचार और अपमान की आशंका।",
+      "बदलते आतिथ्य का एक उपयुक्त उदाहरण।"
     ]
   },
   {
@@ -812,12 +813,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "कवि रास्ता क्यों भूल सकता है?",
     "options": [],
-    "answer": "नए निर्माण से परिचित निशान बदल जाते हैं। पुराने अनुभव के आधार पर वर्तमान रास्ते को पहचानना कठिन हो जाता है।",
-    "explanation": "नए निर्माण से परिचित निशान बदल जाते हैं। पुराने अनुभव के आधार पर वर्तमान रास्ते को पहचानना कठिन हो जाता है।",
+    "answer": "पीपल का पेड़ या ढहा हुआ घर जैसे पुराने निशान निर्माण के कारण बदल जाते हैं। कवि कभी एक घर पीछे और कभी दो घर आगे निकल जाता है।",
+    "explanation": "पीपल का पेड़ या ढहा हुआ घर जैसे पुराने निशान निर्माण के कारण बदल जाते हैं। कवि कभी एक घर पीछे और कभी दो घर आगे निकल जाता है।",
     "type": "Written response",
     "criteria": [
-      "नए निर्माण से परिचित निशान बदल जाते हैं।",
-      "पुराने अनुभव के आधार पर वर्तमान रास्ते को पहचानना कठिन हो जाता है।"
+      "एक पुराने पहचान-चिह्न का उदाहरण।",
+      "बदलाव से रास्ता पहचानने की कठिनाई।"
     ]
   },
   {
@@ -828,12 +829,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "कविता में स्मृति की भूमिका क्या है?",
     "options": [],
-    "answer": "स्मृति पुराने इलाके की पहचान सँभालती है। वर्तमान बदलाव उस पहचान से मेल नहीं खाते, इसलिए व्यक्ति उलझता है।",
-    "explanation": "स्मृति पुराने इलाके की पहचान सँभालती है। वर्तमान बदलाव उस पहचान से मेल नहीं खाते, इसलिए व्यक्ति उलझता है।",
+    "answer": "कवि की स्मृति पुराने पीपल, खाली जमीन और मकानों से जुड़ी है। वर्तमान में ये निशान बदल जाने पर स्मृति और दृश्य का मेल नहीं बैठता।",
+    "explanation": "कवि की स्मृति पुराने पीपल, खाली जमीन और मकानों से जुड़ी है। वर्तमान में ये निशान बदल जाने पर स्मृति और दृश्य का मेल नहीं बैठता।",
     "type": "Written response",
     "criteria": [
-      "स्मृति पुराने इलाके की पहचान सँभालती है।",
-      "वर्तमान बदलाव उस पहचान से मेल नहीं खाते, इसलिए व्यक्ति उलझता है।"
+      "स्मृति में बचे किसी निशान का उल्लेख।",
+      "वर्तमान परिवर्तन से उत्पन्न उलझन की व्याख्या।"
     ]
   },
   {
@@ -861,12 +862,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "कविता में श्रमिकों का योगदान किन बिंबों से स्पष्ट होता है?",
     "options": [],
-    "answer": "घिसे नाखूनों और कटे-फटे हाथों के बिंब श्रम की कठिनाई दिखाते हैं। इन्हीं हाथों से बनी अगरबत्तियाँ दूसरों के जीवन में सुगंध भरती हैं।",
-    "explanation": "घिसे नाखूनों और कटे-फटे हाथों के बिंब श्रम की कठिनाई दिखाते हैं। इन्हीं हाथों से बनी अगरबत्तियाँ दूसरों के जीवन में सुगंध भरती हैं।",
+    "answer": "उभरी नसें, घिसे नाखून और कटे-फटे हाथ कठिन श्रम का संकेत देते हैं। इन हाथों से बनने वाली सुगंधित वस्तुएँ दूसरों के जीवन में सुगंध भरती हैं।",
+    "explanation": "उभरी नसें, घिसे नाखून और कटे-फटे हाथ कठिन श्रम का संकेत देते हैं। इन हाथों से बनने वाली सुगंधित वस्तुएँ दूसरों के जीवन में सुगंध भरती हैं।",
     "type": "Written response",
     "criteria": [
-      "श्रम से जुड़ा एक बिंब पहचानें।",
-      "श्रम और सुगंधित वस्तुओं के संबंध को समझाएँ।"
+      "हाथों के दो सटीक बिंब।",
+      "बिंबों को श्रम की कठिनाई और योगदान से जोड़ना।"
     ]
   },
   {
@@ -877,12 +878,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "कविता में विरोध कैसे उभरता है?",
     "options": [],
-    "answer": "सुगंधित वस्तुओं और उन्हें बनाने की गंदी या कठिन परिस्थितियों के बीच अंतर से विरोध उभरता है।",
-    "explanation": "सुगंधित वस्तुओं और उन्हें बनाने की गंदी या कठिन परिस्थितियों के बीच अंतर से विरोध उभरता है।",
+    "answer": "केवड़ा, गुलाब और रातरानी की सुगंध के सामने गंदे मुहल्लों का दृश्य रखा गया है। उत्पाद की सुगंध और श्रमिकों की कठिन जीवन-स्थितियों का अंतर सामाजिक विषमता उजागर करता है।",
+    "explanation": "केवड़ा, गुलाब और रातरानी की सुगंध के सामने गंदे मुहल्लों का दृश्य रखा गया है। उत्पाद की सुगंध और श्रमिकों की कठिन जीवन-स्थितियों का अंतर सामाजिक विषमता उजागर करता है।",
     "type": "Written response",
     "criteria": [
-      "सुगंधित वस्तुओं और उन्हें बनाने की गंदी या कठिन परिस्थितियों के बीच अंतर से विरोध उभरता है।",
-      "प्रश्न के मुख्य विचार से उत्तर का संबंध स्पष्ट करें।"
+      "सुगंधित वस्तुओं का उदाहरण।",
+      "श्रमिकों के परिवेश से विरोध और उसका अर्थ।"
     ]
   },
   {
@@ -948,7 +949,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "वर्षा की मात्रा"
     ],
     "answer": "संबंधों में सावधानी का महत्व",
-    "explanation": "संबंधों में सावधानी का महत्व.",
+    "explanation": "प्रेम के धागे का रूपक बताता है कि टूटे संबंध में फिर गाँठ पड़ सकती है। संबंध की सहजता बचाने के लिए सावधानी आवश्यक है।",
     "type": "MCQ"
   },
   {
@@ -959,12 +960,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "प्रेम के धागे का उदाहरण क्या सिखाता है?",
     "options": [],
-    "answer": "संबंधों में सावधानी रखनी चाहिए। संबंध टूटने पर मेल हो भी जाए तो पहले जैसी सहजता लौटना कठिन हो सकता है।",
-    "explanation": "संबंधों में सावधानी रखनी चाहिए। संबंध टूटने पर मेल हो भी जाए तो पहले जैसी सहजता लौटना कठिन हो सकता है।",
+    "answer": "रहीम प्रेम की तुलना धागे से करते हैं। धागा टूटकर जुड़ भी जाए तो गाँठ रह सकती है। इस रूपक से संबंधों की नाजुकता और उन्हें सँभालने का महत्व स्पष्ट होता है।",
+    "explanation": "रहीम प्रेम की तुलना धागे से करते हैं। धागा टूटकर जुड़ भी जाए तो गाँठ रह सकती है। इस रूपक से संबंधों की नाजुकता और उन्हें सँभालने का महत्व स्पष्ट होता है।",
     "type": "Written response",
     "criteria": [
-      "संबंधों में सावधानी रखनी चाहिए।",
-      "संबंध टूटने पर मेल हो भी जाए तो पहले जैसी सहजता लौटना कठिन हो सकता है।"
+      "प्रेम और धागे की तुलना।",
+      "गाँठ से संबंध पर पड़े प्रभाव की व्याख्या।"
     ]
   },
   {
@@ -975,12 +976,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "रहीम दैनिक उदाहरण क्यों लेते हैं?",
     "options": [],
-    "answer": "परिचित वस्तुओं के सहारे वे जीवन की सीख को सरल और याद रखने योग्य बनाते हैं।",
-    "explanation": "परिचित वस्तुओं के सहारे वे जीवन की सीख को सरल और याद रखने योग्य बनाते हैं।",
+    "answer": "रहीम पानी जैसे परिचित शब्द के अलग संदर्भों से मान, चमक और जल का भेद समझाते हैं। दैनिक उदाहरण जीवन की सीख को ठोस और याद रखने योग्य बनाते हैं।",
+    "explanation": "रहीम पानी जैसे परिचित शब्द के अलग संदर्भों से मान, चमक और जल का भेद समझाते हैं। दैनिक उदाहरण जीवन की सीख को ठोस और याद रखने योग्य बनाते हैं।",
     "type": "Written response",
     "criteria": [
-      "परिचित वस्तुओं के सहारे वे जीवन की सीख को सरल और याद रखने योग्य बनाते हैं।",
-      "प्रश्न के मुख्य विचार से उत्तर का संबंध स्पष्ट करें।"
+      "पानी के कम से कम दो संदर्भगत अर्थ।",
+      "उदाहरण से जीवन की सीख का संबंध।"
     ]
   },
   {
@@ -997,7 +998,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "उत्सव के दीपों की ओर"
     ],
     "answer": "जीवन के संघर्षों की ओर",
-    "explanation": "जीवन के संघर्षों की ओर.",
+    "explanation": "अग्नि से जुड़ा कठिन मार्ग जीवन के संघर्षों का बिंब बनता है। कविता निरंतर आगे बढ़ने के निश्चय को उभारती है।",
     "type": "MCQ"
   },
   {
@@ -1008,12 +1009,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "अग्निपथ किसका प्रतीक है?",
     "options": [],
-    "answer": "यह कठिनाइयों से भरे जीवन-पथ का प्रतीक है। कवि इस बिंब से संघर्ष और दृढ़ निश्चय को व्यक्त करता है।",
-    "explanation": "यह कठिनाइयों से भरे जीवन-पथ का प्रतीक है। कवि इस बिंब से संघर्ष और दृढ़ निश्चय को व्यक्त करता है।",
+    "answer": "अग्निपथ कठिनाइयों से भरे जीवन-मार्ग का प्रतीक है। छाँह न माँगने और आगे बढ़ते रहने का आग्रह संघर्ष के बीच दृढ़ता को व्यक्त करता है।",
+    "explanation": "अग्निपथ कठिनाइयों से भरे जीवन-मार्ग का प्रतीक है। छाँह न माँगने और आगे बढ़ते रहने का आग्रह संघर्ष के बीच दृढ़ता को व्यक्त करता है।",
     "type": "Written response",
     "criteria": [
-      "यह कठिनाइयों से भरे जीवन-पथ का प्रतीक है।",
-      "कवि इस बिंब से संघर्ष और दृढ़ निश्चय को व्यक्त करता है।"
+      "अग्निपथ को जीवन के कठिन मार्ग से जोड़ना।",
+      "छाँह या आगे बढ़ने के बिंब का अर्थ।"
     ]
   },
   {
@@ -1024,12 +1025,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "आवृत्ति का प्रभाव क्या है?",
     "options": [],
-    "answer": "आवृत्ति से लय और दृढ़ता बढ़ती है तथा निरंतर प्रयास का भाव गहरा होता है।",
-    "explanation": "आवृत्ति से लय और दृढ़ता बढ़ती है तथा निरंतर प्रयास का भाव गहरा होता है।",
+    "answer": "शीर्षक-पद की पुनरावृत्ति कविता को लय देती है और कठिन मार्ग पर निरंतर चलते रहने के आग्रह को बल देती है।",
+    "explanation": "शीर्षक-पद की पुनरावृत्ति कविता को लय देती है और कठिन मार्ग पर निरंतर चलते रहने के आग्रह को बल देती है।",
     "type": "Written response",
     "criteria": [
-      "आवृत्ति से लय और दृढ़ता बढ़ती है तथा निरंतर प्रयास का भाव गहरा होता है।",
-      "प्रश्न के मुख्य विचार से उत्तर का संबंध स्पष्ट करें।"
+      "पुनरावृत्ति के लयात्मक प्रभाव की पहचान।",
+      "दृढ़ता और निरंतर प्रयास से संबंध।"
     ]
   },
   {
@@ -1106,12 +1107,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "घटना में सहयोग का महत्व क्या है?",
     "options": [],
-    "answer": "संकट में सहायता जुटाने और सूचना पहुँचाने के लिए साथियों का सहयोग महत्वपूर्ण है। इससे पात्रों की सूझबूझ भी सामने आती है।",
-    "explanation": "संकट में सहायता जुटाने और सूचना पहुँचाने के लिए साथियों का सहयोग महत्वपूर्ण है। इससे पात्रों की सूझबूझ भी सामने आती है।",
+    "answer": "लेखक की जरूरी चिट्ठियाँ कुएँ में गिर जाती हैं। साथियों की मदद से धोतियाँ जोड़कर वह नीचे उतरता है और चिट्ठियाँ ऊपर भेजता है। सहयोग संकट में जिम्मेदारी निभाने में मदद करता है।",
+    "explanation": "लेखक की जरूरी चिट्ठियाँ कुएँ में गिर जाती हैं। साथियों की मदद से धोतियाँ जोड़कर वह नीचे उतरता है और चिट्ठियाँ ऊपर भेजता है। सहयोग संकट में जिम्मेदारी निभाने में मदद करता है।",
     "type": "Written response",
     "criteria": [
-      "संकट में सहायता जुटाने और सूचना पहुँचाने के लिए साथियों का सहयोग महत्वपूर्ण है।",
-      "इससे पात्रों की सूझबूझ भी सामने आती है।"
+      "चिट्ठियों के संकट का उल्लेख।",
+      "सहयोग का विशिष्ट प्रसंग और उसका परिणाम।"
     ]
   },
   {
@@ -1122,12 +1123,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "शीर्षक उपयुक्त क्यों है?",
     "options": [],
-    "answer": "कथावाचक बचपन की घटना को स्मरण के रूप में प्रस्तुत करता है। घटना की भावनाएँ समय बीतने पर भी जीवित हैं।",
-    "explanation": "कथावाचक बचपन की घटना को स्मरण के रूप में प्रस्तुत करता है। घटना की भावनाएँ समय बीतने पर भी जीवित हैं।",
+    "answer": "कथावाचक बचपन की शरारत, कुएँ में गिरी चिट्ठियों और डर के बीच लिए गए निर्णय को याद करता है। बाद का स्मरण उस समय की मनःस्थिति को सामने लाता है।",
+    "explanation": "कथावाचक बचपन की शरारत, कुएँ में गिरी चिट्ठियों और डर के बीच लिए गए निर्णय को याद करता है। बाद का स्मरण उस समय की मनःस्थिति को सामने लाता है।",
     "type": "Written response",
     "criteria": [
-      "कथावाचक बचपन की घटना को स्मरण के रूप में प्रस्तुत करता है।",
-      "घटना की भावनाएँ समय बीतने पर भी जीवित हैं।"
+      "बचपन की घटना का उल्लेख।",
+      "घटना और स्मरण की शैली को शीर्षक से जोड़ना।"
     ]
   },
   {
@@ -1155,12 +1156,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "पुस्तकों ने लेखक की सहायता कैसे की?",
     "options": [],
-    "answer": "बीमारी के समय पुस्तकों ने लेखक का मन सक्रिय रखा और उसे आनंद तथा मानसिक सहारा दिया।",
-    "explanation": "बीमारी के समय पुस्तकों ने लेखक का मन सक्रिय रखा और उसे आनंद तथा मानसिक सहारा दिया।",
+    "answer": "बीमारी के समय पुस्तकें धर्मवीर भारती के लिए आनंद और मानसिक सहारा बनीं। बचपन से बने संग्रह ने उन्हें पढ़ने और कल्पना करने के अवसर दिए।",
+    "explanation": "बीमारी के समय पुस्तकें धर्मवीर भारती के लिए आनंद और मानसिक सहारा बनीं। बचपन से बने संग्रह ने उन्हें पढ़ने और कल्पना करने के अवसर दिए।",
     "type": "Written response",
     "criteria": [
-      "बीमारी के समय पुस्तकों ने लेखक का मन सक्रिय रखा और उसे आनंद तथा मानसिक सहारा दिया।",
-      "प्रश्न के मुख्य विचार से उत्तर का संबंध स्पष्ट करें।"
+      "बीमारी के प्रसंग का उल्लेख।",
+      "पठन से मिले आनंद या मानसिक सहारे की व्याख्या।"
     ]
   },
   {
@@ -1171,12 +1172,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "निजी पुस्तकालय का महत्व क्या है?",
     "options": [],
-    "answer": "संग्रह में पसंद की पुस्तकें बार-बार पढ़ी जा सकती हैं। यह लेखक की पठन रुचि और पुस्तकों से आत्मीयता को दर्शाता है।",
-    "explanation": "संग्रह में पसंद की पुस्तकें बार-बार पढ़ी जा सकती हैं। यह लेखक की पठन रुचि और पुस्तकों से आत्मीयता को दर्शाता है।",
+    "answer": "पुरस्कार में मिली पुस्तकों को सँभालने की पिता की प्रेरणा से संग्रह की आदत बनी। पत्रिकाओं और बाद में खरीदी गई देवदास जैसी पुस्तकें लेखक की पठन रुचि को दिखाती हैं।",
+    "explanation": "पुरस्कार में मिली पुस्तकों को सँभालने की पिता की प्रेरणा से संग्रह की आदत बनी। पत्रिकाओं और बाद में खरीदी गई देवदास जैसी पुस्तकें लेखक की पठन रुचि को दिखाती हैं।",
     "type": "Written response",
     "criteria": [
-      "संग्रह में पसंद की पुस्तकें बार-बार पढ़ी जा सकती हैं।",
-      "यह लेखक की पठन रुचि और पुस्तकों से आत्मीयता को दर्शाता है।"
+      "पुरस्कार की पुस्तकों और पिता की प्रेरणा।",
+      "संग्रह के विकास का एक ठोस उदाहरण।"
     ]
   },
   {

@@ -34,9 +34,17 @@ How does asexual reproduction differ from sexual reproduction?
 - Pollen arriving on a stigma? Pollination.
 - Where does an early human embryo implant? Uterine lining.
 
+## Recall prompts
+
+- What generally develops into the fruit? The ovary.
+- Where does human fertilisation usually occur? In an oviduct.
+- Why can vegetative offspring share disease susceptibility? They are often genetically similar.
+
 
 ## Source references
 
 - Entrar Biology assignment 069
 - GRID original explanations and worked examples
 - Pearson Scott Foresman, Flower Anatomy, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Flower_Anatomy_(PSF).png
+- https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf
+- Electric goat, Chromosomes in mitosis and meiosis, public domain — https://commons.wikimedia.org/wiki/File:Chromosomes_in_mitosis_and_meiosis.png

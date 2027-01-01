@@ -1,0 +1,35 @@
+[
+  {
+    "resourceId": "grade-9-english-grammar-guided-academic",
+    "sha256": "feefcb8d1e3039411567d46f2e19a84b87d8126b4c75e6e0d082e376469de0bb",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/modal-verbs",
+      "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/reported-speech",
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+    ],
+    "sourceReview": "Selected rules, 21 original answers and explanations reviewed against the cited grammar guidance. Full independent certification is pending."
+  },
+  {
+    "resourceId": "grade-9-english-grammar-guided-revision",
+    "sha256": "8723e225a5e0c87326ac3bf7851fba70000c4e7a0b8d04f93f8646f01e299b36",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/modal-verbs",
+      "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/reported-speech",
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+    ],
+    "sourceReview": "Selected rules, 21 original answers and explanations reviewed against the cited grammar guidance. Full independent certification is pending."
+  },
+  {
+    "resourceId": "grade-9-english-grammar-guided-recall",
+    "sha256": "6d039877fe798bcb1e06be253fa5834066cfe59f998b224312df216463a356eb",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/modal-verbs",
+      "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/reported-speech",
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the"
+    ],
+    "sourceReview": "Selected rules, 21 original answers and explanations reviewed against the cited grammar guidance. Full independent certification is pending."
+  }
+]

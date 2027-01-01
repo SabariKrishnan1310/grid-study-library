@@ -7,12 +7,12 @@
   "chapter": 0,
   "sources": [
     {
-      "reference": "GRID preserved study edition · combinatorics",
-      "scope": "Existing GRID study material"
+      "reference": "OpenStax Contemporary Mathematics §7.2, Permutations",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations"
     },
     {
-      "reference": "GRID annual examination supplement",
-      "scope": "Original worked examples and supplied annual topic scope"
+      "reference": "OpenStax Contemporary Mathematics §7.3, Combinations",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations"
     }
   ]
 }

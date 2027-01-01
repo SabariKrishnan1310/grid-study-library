@@ -17,7 +17,7 @@ kind: "Revision"
 
 - **Radicals** — For nonnegative a and b, √a√b = √(ab). Rationalising a denominator can use a conjugate. For example 1/(√3 + 1) = (√3 − 1)/2. Check domain restrictions before applying rules.
 
-![Number Systems visual model: Number sets, Real number line, Operations](__GRID_BASE__/media/grid-maths-number-systems.svg)
+![Number Systems mathematical figure](__GRID_BASE__/media/maths-old-reviewed/number-systems.svg)
 
 ## Worked check
 
@@ -26,7 +26,15 @@ kind: "Revision"
 No. √9 = 3, which is an integer and therefore rational.
 
 
+## Worked checks
+- A reduced fraction terminates exactly when its denominator has only factors 2 and 5.
+- To rationalise 2/(√5 − 1), multiply by (√5 + 1)/(√5 + 1) to get (√5 + 1)/2.
+- The proof that √3 is irrational uses the contradiction that both numerator and denominator would be divisible by 3.
+
+
 ## Source references
 
 - Entrar Mathematics assignment 183
-- GRID original worked examples and diagrams
+- NCERT Mathematics Textbook for Class IX, reprint 2025–26 (mirror: https://ncert-class-9.github.io/Pdf/pdfs/Maths/Maths.pdf)
+- https://ncert.nic.in/pdf/BookletClass9.pdf
+- GRID original worked examples and mathematical plots

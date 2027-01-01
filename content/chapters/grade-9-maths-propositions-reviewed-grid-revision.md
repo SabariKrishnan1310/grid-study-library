@@ -4,7 +4,7 @@ title: "Propositions and their Converses"
 subject: "Mathematics"
 grade: 9
 board: "CBSE"
-chapter: 0
+chapter: 9
 kind: "Revision"
 ---
 ## Revision guide
@@ -25,8 +25,14 @@ kind: "Revision"
 
 No. A rectangle with unequal adjacent sides is not a square.
 
+## New-book review
+
+### Direction checklist
+
+Write P ⇒ Q, then Q ⇒ P. Test each separately. For a false claim, find a case where the hypothesis holds and conclusion fails. A multiple of 8 is divisible by 4, but 4 disproves the converse. The contrapositive ¬Q ⇒ ¬P is equivalent to the original.
 
 ## Source references
 
+- Entrar Mathematics assignment 021, Ganita Manjari Grade 9 Part II Chapter 9
 - Entrar Mathematics assignment 021
 - GRID original worked examples and diagrams

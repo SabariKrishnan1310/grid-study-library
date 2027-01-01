@@ -19,14 +19,22 @@ kind: "Revision"
 
 - **Worked example** — A(−2, 3) and B(4, 3) lie on the same horizontal line.
 
-![Orienting Yourself: The Use of Coordinates visual model: Origin and axes, Horizontal movement, Vertical movement](__GRID_BASE__/media/grid-maths-coordinates.svg)
+![Orienting Yourself: The Use of Coordinates mathematical plot](__GRID_BASE__/media/maths-reviewed/coordinates.svg)
 
 ## Test yourself
 
 Which quadrant contains (4, −2)?
 
 
+## Rapid recall
+
+- Which coordinate comes first? x.
+- Distance on a vertical line? Absolute difference of y-coordinates.
+- Reflection of (−3, 2) across the x-axis? (−3, −2).
+
+
 ## Source references
 
 - Entrar Mathematics assignment 227
-- GRID original worked examples and diagrams
+- https://ncert.nic.in/textbook/pdf/iemh101.pdf
+- GRID original worked examples and mathematical plots

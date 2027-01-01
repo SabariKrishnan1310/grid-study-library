@@ -8,7 +8,7 @@
 
 - **Tests** — A quadrilateral with both pairs of opposite sides parallel is a parallelogram. If both pairs of opposite sides are equal, or its diagonals bisect each other, it is also a parallelogram.
 
-![Quadrilaterals visual model: Four vertices, Diagonal properties, Classify the shape](__GRID_BASE__/media/grid-maths-quadrilaterals.svg)
+![Quadrilaterals mathematical figure](__GRID_BASE__/media/maths-old-reviewed/quadrilaterals.svg)
 
 ## Worked check
 
@@ -16,6 +16,8 @@
 
 They bisect each other. They need not have equal lengths.
 
-## Key geometry results
 
-For triangle ABC, the segment joining midpoints of AB and AC is parallel to BC and half its length. The centroid divides each median 2:1 from the vertex. A parallelogram has half-turn symmetry about the intersection of its diagonals.
+## Worked checks
+- A parallelogram's diagonals bisect each other. Use ASA on the triangles formed with one pair of opposite sides.
+- The four side midpoints form a parallelogram. If the original diagonals are perpendicular, the midpoint figure is a rectangle.
+- Adjacent angles 2x and 3x of a parallelogram give x = 36°, hence 72° and 108°.

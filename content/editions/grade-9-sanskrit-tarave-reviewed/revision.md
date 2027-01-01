@@ -13,3 +13,14 @@
 **वृक्षों को सम्मान क्यों दिया गया है?**
 
 वृक्ष अनेक जीवों को फल, छाया और अन्य उपयोगी वस्तुएँ देते हैं।
+
+## पाठाधारित अतिरिक्त अध्ययन
+
+वृक्ष स्वयं धूप में रहकर दूसरों को छाया देते हैं। चन्दन वृक्ष पर विभिन्न जीव आश्रय लेते हैं।
+
+**तरवे** — वृक्ष के लिए। **नमः + अस्तु** — नमोऽस्तु।
+
+## Source references
+
+- [CBSE Manika Class IX · 2022](https://cbseacademic.nic.in/web_material/publication/Sanskrit-Manika_2022-IX.pdf)
+- GRID original explanations and practice

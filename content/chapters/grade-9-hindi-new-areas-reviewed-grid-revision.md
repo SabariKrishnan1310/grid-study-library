@@ -36,9 +36,18 @@ kind: "Revision"
 कवि बताता है कि एक दिन में ही नया इलाका पुराना पड़ सकता है। पल-भर में बदलते परिवेश में स्मृति पर निर्भर रहना कठिन हो जाता है।
 
 
+## पाठ के प्रमाण से अतिरिक्त अध्ययन
+
+### स्मरण और परिवर्तन
+
+- **पीपल, ढहा घर, खाली जमीन** — पुराने पहचान-चिह्न।
+- **लोहे का फाटक** — पहले का एकमंजिला मकान बदल गया।
+- **एक घर पीछे, दो घर आगे** — दिशा पहचानने की उलझन।
+- **वसंत, पतझड़** — तेजी से बदलती दुनिया का संकेत।
+
 ## Source references
 
-- [NCERT · नए इलाके में](https://ncert.nic.in/textbook/pdf/ihsp110.pdf)
+- [NCERT · नए इलाके में](https://cdn1.byjus.com/wp-content/uploads/2019/11/NCERT-Book-for-Class-9-Sparsh-Textbook-Chapter-13.pdf)
 
 - Entrar Hindi assignment 011 · नए इलाके में
 - [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)

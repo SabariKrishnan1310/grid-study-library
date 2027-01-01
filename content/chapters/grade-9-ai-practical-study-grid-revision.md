@@ -7,52 +7,44 @@ subject: "Artificial Intelligence"
 chapter: 0
 kind: "Revision"
 ---
+## Practical revision guide
 
-## GRID Revision Edition
+### Convert and total two marks
 
-<figure><img src="__GRID_BASE__/media/grade-9-ai-practical-study.svg" alt="Python Practical · Examination Workbook concept map showing related study topics" /><figcaption>Concept map · Python Practical · Examination Workbook</figcaption></figure>
+The two input strings are converted to integers before addition. Without conversion, 12 and 8 would join as 128. With conversion, their sum is 20.
 
-### Input and output
+**Trace prompt** · Why does adding two input() results differ from adding two integers?
 
-- **Rule:** n = int(input()) converts a whole number.
-- Use input() to read text and print() to display a result.
+### Classify a mark
 
-### Operators
+At 0 the else branch runs, at 50 the pass branch runs, and the range check rejects 101.
 
-- **Rule:** 7 // 2 = 3; 7 % 2 = 1.
-- Use +, -, *, /, //, %, ** for arithmetic.
+**Trace prompt** · Which branch runs at 0, 50 and 101?
 
-### Decisions
+### Sum a fixed range
 
-- **Rule:** Use == for equality and = for assignment.
-- An if block runs when its condition is true.
+The values are 1, 2, 3, 4 and 5. The running totals are 1, 3, 6, 10 and 15. The stop value 6 is excluded.
 
-### Loops
+**Trace prompt** · How would the result change if range(1, 5) were used?
 
-- **Rule:** range(1, 4) yields 1, 2, 3.
-- A for loop iterates over a sequence or range.
+### Count down to zero
 
-### Lists
+For 3, each iteration prints the current value and reduces it by one. For 0, the condition is false immediately.
 
-- **Rule:** Check index bounds before access.
-- A list stores ordered items.
+**Trace prompt** · What happens if the update is removed when n starts positive?
 
-## Practice
+### Average a nonempty list
 
-Write a program to sum a list of three integers.
+The loop adds 12, 18 and 15 to give 45. There are three items, so true division gives 15.0. An empty list needs the other branch.
 
-**Answer** · Read each with int(input()), store in a list and add each value in a for loop. Compare with sum(items) if permitted by the question.
+**Trace prompt** · Why must the program check the list length before division?
+
+### Test parity using a remainder
+
+A remainder of zero on division by 2 identifies an even integer. For 7 the remainder is 1, so it is odd. For 0 the remainder is 0, so it is even.
+
+**Trace prompt** · Predict the output for 7 and 0.
 
 ## Source and scope
 
-Grade 9 Python Content Manual (Entrar assignment 46); supplied annual practical portion. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
-
-
-## Practical revision
-
-- `input()` returns str. Convert numeric text with int or float.
-- Use `==` to compare and `=` to assign.
-- The first true if/elif branch runs.
-- `range(1, 6)` visits 1 through 5.
-- Update the condition variable in a while loop.
-- List indices start at zero. Check length before dividing by it.
+School Python Content Manual, Entrar assignment 46, pages 3–72 and 75–85. Programs and inputs are original practice examples. Python language reference: [More control flow](https://docs.python.org/3/tutorial/controlflow.html), [data structures](https://docs.python.org/3/tutorial/datastructures.html), and [built-in functions](https://docs.python.org/3/library/functions.html).

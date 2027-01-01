@@ -19,15 +19,18 @@ if (!routes.length) throw Error("The route filter selected no routes");
 const output = process.env.GRID_QA_OUTPUT || "reports/academic-excellence/browser-matrix.jsonl";
 await fs.mkdir(path.dirname(path.resolve(output)), { recursive: true });
 const hash = createHash("sha256");
-async function fingerprint(directory) {
+async function fingerprint(directory, include = /\.(?:ts|tsx|css|mjs)$/) {
   for (const entry of (await fs.readdir(directory, { withFileTypes: true })).sort((a,b) => a.name.localeCompare(b.name))) {
     const file = path.join(directory, entry.name);
-    if (entry.isDirectory()) await fingerprint(file);
-    else if (/\.(?:ts|tsx|css|mjs)$/.test(file)) hash.update(file).update(await fs.readFile(file));
+    if (entry.isDirectory()) await fingerprint(file, include);
+    else if (include.test(file)) hash.update(file).update(await fs.readFile(file));
   }
 }
 hash.update(await fs.readFile("generated/catalog.json"));
 for (const directory of ["app", "components", "lib", "scripts"]) await fingerprint(directory);
+await fingerprint("content/chapters", /\.md$/);
+await fingerprint("public/media", /./);
+await fingerprint("public/archive", /./);
 const metadata = { fingerprint: hash.digest("hex"), routes, widths, schemes,
   axe: process.env.GRID_QA_AXE !== "0" };
 const metaFile = output + ".meta.json";
@@ -53,6 +56,17 @@ try {
     const remaining = routes.filter(route => !completed.has(JSON.stringify([route, width, scheme])));
     for (let offset = 0; offset < remaining.length; offset += batchSize) {
     const batch = remaining.slice(offset, offset + batchSize);
+    // An unavailable preview server invalidates the batch. Preserve completed
+    // rows and stop so the run can be resumed after the service recovers.
+    let available = false;
+    for (let attempt = 0; attempt < 3 && !available; attempt++) {
+      try {
+        const response = await fetch(base + "/", { signal: AbortSignal.timeout(5000) });
+        available = response.ok;
+      } catch {}
+      if (!available) await new Promise(resolve => setTimeout(resolve, 1000));
+    }
+    if (!available) throw Error("Preview server unavailable; restart it and resume the audit");
     const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || "/usr/bin/chromium",
       args: ["--no-sandbox"] });
     try {

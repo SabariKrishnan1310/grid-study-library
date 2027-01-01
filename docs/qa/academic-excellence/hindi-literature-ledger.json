@@ -1,0 +1,266 @@
+[
+  {
+    "resourceId": "grade-9-hindi-everest-reviewed-grid-academic",
+    "sha256": "7b3ce4acd462eaaedd5e81d0f1b787b21cfa0004b37aba4af2b9f5f24e63f4a9",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 202",
+      "sha256": "7801772bdecb7829826d49ed63fe18070b62c4bc2c00c98f5ebe504e6fabfab9"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 202",
+        "sha256": "7801772bdecb7829826d49ed63fe18070b62c4bc2c00c98f5ebe504e6fabfab9"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-everest-reviewed-grid-revision",
+    "sha256": "2ab657ab2b46846bc0f42f37b9a7250a995ab28801e0c295c683450e781d91b4",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 202",
+      "sha256": "7801772bdecb7829826d49ed63fe18070b62c4bc2c00c98f5ebe504e6fabfab9"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 202",
+        "sha256": "7801772bdecb7829826d49ed63fe18070b62c4bc2c00c98f5ebe504e6fabfab9"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-everest-reviewed-grid-recall",
+    "sha256": "13c8eac3797b98a21dcd1c6675f0d840a587c77696964a45f86390d74de7c876",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 202",
+      "sha256": "7801772bdecb7829826d49ed63fe18070b62c4bc2c00c98f5ebe504e6fabfab9"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 202",
+        "sha256": "7801772bdecb7829826d49ed63fe18070b62c4bc2c00c98f5ebe504e6fabfab9"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-guest-reviewed-grid-academic",
+    "sha256": "74937a84f3ce481a841deb8781da7a9444ab3460c1912efe6ed95e958f1154e9",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 149",
+      "sha256": "73aa29a75dc71d9ccf22de96b370420ba548065e080ba1df3539b06bf553fe00"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 149",
+        "sha256": "73aa29a75dc71d9ccf22de96b370420ba548065e080ba1df3539b06bf553fe00"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-guest-reviewed-grid-revision",
+    "sha256": "70c03ba1611c808fc69c902525c48b26d9e7fe9b292bcad16ef5303d503f43a4",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 149",
+      "sha256": "73aa29a75dc71d9ccf22de96b370420ba548065e080ba1df3539b06bf553fe00"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 149",
+        "sha256": "73aa29a75dc71d9ccf22de96b370420ba548065e080ba1df3539b06bf553fe00"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-guest-reviewed-grid-recall",
+    "sha256": "d091b57a6d820e13ad601c1d2ad44d95391d53960c8221acaf68964747be6903",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 149",
+      "sha256": "73aa29a75dc71d9ccf22de96b370420ba548065e080ba1df3539b06bf553fe00"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 149",
+        "sha256": "73aa29a75dc71d9ccf22de96b370420ba548065e080ba1df3539b06bf553fe00"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-agnipath-reviewed-grid-academic",
+    "sha256": "6111d7c0c51afbcde5c2a5f6b742668a8965cfaf617da41713f13c4372b9b698",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 117",
+      "sha256": "73fa047270daa3734558c60b77db8ec8ef606f0605955078916ea5037222cf84"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 117",
+        "sha256": "73fa047270daa3734558c60b77db8ec8ef606f0605955078916ea5037222cf84"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-agnipath-reviewed-grid-revision",
+    "sha256": "b00596b4e653529bf7c0348a4c2d2c0b1f9bb1a034d8aa2bf3ed5879dc6b3ea7",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 117",
+      "sha256": "73fa047270daa3734558c60b77db8ec8ef606f0605955078916ea5037222cf84"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 117",
+        "sha256": "73fa047270daa3734558c60b77db8ec8ef606f0605955078916ea5037222cf84"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-agnipath-reviewed-grid-recall",
+    "sha256": "ef466c6f5e7ff41254587e9d15d98f50d16bd6f966be2b58a5c75d76c62b8ffc",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 117",
+      "sha256": "73fa047270daa3734558c60b77db8ec8ef606f0605955078916ea5037222cf84"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 117",
+        "sha256": "73fa047270daa3734558c60b77db8ec8ef606f0605955078916ea5037222cf84"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-rahim-reviewed-grid-academic",
+    "sha256": "7de8ffc3a1ce086ef7bfbf789b6ee4a3b72771c6d88da46ba500e141834570f5",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 222",
+      "sha256": "0fc62fe67911f131d02bb542167f75e1c6a89e1f5df3736f3e1d8dfa88c83b46"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 222",
+        "sha256": "0fc62fe67911f131d02bb542167f75e1c6a89e1f5df3736f3e1d8dfa88c83b46"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-rahim-reviewed-grid-revision",
+    "sha256": "c5962632cdca0d26cdf2c5b9df93c8846e301f1eaa7399417ce68f4661efca34",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 222",
+      "sha256": "0fc62fe67911f131d02bb542167f75e1c6a89e1f5df3736f3e1d8dfa88c83b46"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 222",
+        "sha256": "0fc62fe67911f131d02bb542167f75e1c6a89e1f5df3736f3e1d8dfa88c83b46"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-hindi-rahim-reviewed-grid-recall",
+    "sha256": "509628312e3344a43b5679b558931d9de1945b383c8caa275df6ce9ec5bffd57",
+    "academicReview": "partial",
+    "syllabusCoverage": "partial",
+    "source": {
+      "reference": "Entrar Hindi assignment 222",
+      "sha256": "0fc62fe67911f131d02bb542167f75e1c6a89e1f5df3736f3e1d8dfa88c83b46"
+    },
+    "textbook": "NCERT Class IX Sparsh, school-linked textbook copy",
+    "url": "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+    "scope": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected incidents, images and interpretations checked against school notes and textbook chapter. Full exercises and exact school edition remain unverified.",
+    "sourceEvidence": [
+      "https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf",
+      {
+        "reference": "Entrar Hindi assignment 222",
+        "sha256": "0fc62fe67911f131d02bb542167f75e1c6a89e1f5df3736f3e1d8dfa88c83b46"
+      }
+    ]
+  }
+]

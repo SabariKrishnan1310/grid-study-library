@@ -15,3 +15,23 @@
 **How is profit calculated?**
 
 Subtract total relevant costs from revenue. A negative result indicates a loss.
+
+
+## Source references
+
+- Entrar AI assignment 208
+- GRID original worked examples and diagrams
+
+<!-- GRID employability depth -->
+
+## Entrepreneurship review
+
+- Manufacturing makes goods. Services meet a need through an activity. Hybrid businesses combine both.
+- Revenue is sales income. Profit is revenue minus relevant costs.
+- Identify a customer need, estimate costs and consider risks.
+- Ten notebooks at ₹50 yield ₹500. With ₹350 total costs, the simplified profit is ₹150.
+
+## Review references
+
+- [CBSE Class IX employability curriculum, Unit 4](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf)
+- [NCERT Employability Skills, Class IX](https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf)

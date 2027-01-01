@@ -51,9 +51,22 @@ The extended metaphor connects travel with decision-making. The reflective tone 
 
 One path leads onward to others. The speaker doubts a return, suggesting how choices shape later possibilities.
 
+## Close reading and exam practice
+
+A traveller meets two paths in a wood and must choose one. The speaker studies the visible part of a path, but cannot see its whole course. The journey gives a concrete form to the uncertainty of making a decision.
+
+The second path initially seems to have a stronger claim because of its grass. The speaker then admits the two have been worn about equally and both lie in fresh leaves that morning. This qualification matters when interpreting the later imagined account of having taken the less travelled path.
+
+The speaker leaves the first path for another day, yet doubts returning because one route leads to another. The final stanza imagines a future retelling. Its sigh can suggest several emotional tones, and the poem does not settle whether the difference was good or bad.
+
+The roads function as an **extended metaphor** for life choices. The tension between their initial similarity and the future story suggests that people may give earlier choices a clearer meaning in retrospect.
+
+**Model answer** — The choice is difficult because the paths seem similar and their outcomes are unknown. The future retelling gives the chosen path a distinct identity, though the speaker earlier noticed little difference.
 
 ## Source references
 
 - GRID preserved study edition · road-not-taken
 - GRID annual examination supplement
 - [Poetry Foundation · The Road Not Taken](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) · Selected claims only.
+
+- [NCERT Beehive · Chapter 1](https://www.ncert.nic.in/textbook/pdf/iebe101.pdf)

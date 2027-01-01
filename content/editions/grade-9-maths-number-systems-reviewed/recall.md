@@ -10,8 +10,14 @@
 
 - **Worked example** — For 13/40, the denominator is 2³ × 5, so the decimal terminates.
 
-![Number Systems visual model: Number sets, Real number line, Operations](__GRID_BASE__/media/grid-maths-number-systems.svg)
+![Number Systems mathematical figure](__GRID_BASE__/media/maths-old-reviewed/number-systems.svg)
 
 ## Test yourself
 
 Is √9 irrational?
+
+
+## Rapid recall
+- 7/125 as a decimal? 0.056.
+- 0.272727… as a fraction? 3/11.
+- √3 rational? No.

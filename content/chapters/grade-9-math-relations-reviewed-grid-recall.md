@@ -29,8 +29,17 @@ kind: "Revision"
 
 Can a function map two inputs to the same output?
 
+## Advanced mathematics review
+
+### Recall
+
+- Relation → subset of a Cartesian product.
+- Function → exactly one output for each input.
+- Range → outputs actually attained.
+- Inverse → reverses a bijection.
 
 ## Source references
 
-- GRID preserved study edition · relations-functions
-- GRID annual examination supplement
+- [OpenStax Precalculus 2e §1.4, Composition of Functions](https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

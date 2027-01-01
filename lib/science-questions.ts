@@ -241,15 +241,15 @@ export const scienceQuestions: PracticeQuestion[] = [
     "topic": "Motion",
     "chapter": "grade-9-physics-motion-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "A body accelerates from rest at 2 m/s² for 3 s. What is its final velocity?",
+    "prompt": "A bicycle moves at 4 m/s and accelerates uniformly at 3 m/s² for 2 s in the same direction. What is its final velocity?",
     "options": [
-      "12 m/s",
       "6 m/s",
-      "1.5 m/s",
-      "9 m/s"
+      "7 m/s",
+      "10 m/s",
+      "14 m/s"
     ],
-    "answer": "6 m/s",
-    "explanation": "Using v = u + at, v = 0 + (2 m/s²)(3 s) = 6 m/s.",
+    "answer": "10 m/s",
+    "explanation": "For constant acceleration, v = u + at = 4 + 3 × 2 = 10 m/s in the original direction.",
     "type": "MCQ"
   },
   {
@@ -264,8 +264,9 @@ export const scienceQuestions: PracticeQuestion[] = [
     "explanation": "Distance is 80 m and displacement is 40 m east. Average speed is 4 m/s and average velocity is 2 m/s east.",
     "type": "Written response",
     "criteria": [
-      "Distance is 80 m and displacement is 40 m east. Average speed is 4 m/s and average velocity is 2 m/s east.",
-      "Connect the explanation to the concept asked in the question."
+      "Adds the path lengths to obtain 80 m.",
+      "Finds displacement of 40 m east.",
+      "Divides by 20 s to obtain 4 m/s and 2 m/s east respectively."
     ]
   },
   {
@@ -274,15 +275,15 @@ export const scienceQuestions: PracticeQuestion[] = [
     "topic": "Force and Laws of Motion",
     "chapter": "grade-9-physics-force-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "A net force of 12 N acts on a 4 kg trolley. Find its acceleration.",
+    "prompt": "A 3 kg trolley experiences 14 N forward and 5 N backward. What is its acceleration?",
     "options": [
-      "3 m/s²",
-      "48 m/s²",
-      "8 m/s²",
-      "0.33 m/s²"
+      "6.3 m/s² forward",
+      "3 m/s² forward",
+      "4.7 m/s² forward",
+      "3 m/s² backward"
     ],
-    "answer": "3 m/s²",
-    "explanation": "Newton’s second law gives a = F/m = 12 N / 4 kg = 3 m/s².",
+    "answer": "3 m/s² forward",
+    "explanation": "The net force is 14 − 5 = 9 N forward. Using a = Fnet/m gives 9/3 = 3 m/s² forward.",
     "type": "MCQ"
   },
   {
@@ -297,8 +298,8 @@ export const scienceQuestions: PracticeQuestion[] = [
     "explanation": "They act on different objects. A single-object force diagram includes only forces acting on that object.",
     "type": "Written response",
     "criteria": [
-      "They act on different objects. A single-object force diagram includes only forces acting on that object.",
-      "Connect the explanation to the concept asked in the question."
+      "States that the equal and opposite forces act on different objects.",
+      "Explains that a force diagram sums only the forces on the chosen object."
     ]
   },
   {
@@ -307,15 +308,15 @@ export const scienceQuestions: PracticeQuestion[] = [
     "topic": "Work, Energy and Simple Machines",
     "chapter": "grade-9-physics-work-energy-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "A machine lifts a 200 N load by 2 m. What is the useful work?",
+    "prompt": "A machine lifts a 150 N load vertically by 3 m. What useful work is done on the load against gravity?",
     "options": [
-      "100 J",
-      "202 J",
-      "80 J",
-      "400 J"
+      "50 J",
+      "150 J",
+      "450 J",
+      "600 J"
     ],
-    "answer": "400 J",
-    "explanation": "Useful work = load × vertical displacement = 200 N × 2 m = 400 J.",
+    "answer": "450 J",
+    "explanation": "The gain in gravitational potential energy is load × height = 150 N × 3 m = 450 J.",
     "type": "MCQ"
   },
   {
@@ -330,8 +331,9 @@ export const scienceQuestions: PracticeQuestion[] = [
     "explanation": "An ideal machine trades force for distance. The useful work remains the increase in gravitational potential energy.",
     "type": "Written response",
     "criteria": [
-      "An ideal machine trades force for distance. The useful work remains the increase in gravitational potential energy.",
-      "Connect the explanation to the concept asked in the question."
+      "States that ideal input work equals useful output work.",
+      "Explains the force–distance trade-off.",
+      "Relates useful work to the gain in gravitational potential energy."
     ]
   },
   {
@@ -340,15 +342,15 @@ export const scienceQuestions: PracticeQuestion[] = [
     "topic": "Sound",
     "chapter": "grade-9-physics-sound-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "A wave has frequency 200 Hz and wavelength 1.7 m. Find its speed.",
+    "prompt": "An echo returns 0.4 s after a sound is emitted. If sound travels at 340 m/s, how far away is the reflecting wall?",
     "options": [
-      "201.7 m/s",
-      "34 m/s",
-      "340 m/s",
-      "118 m/s"
+      "34 m",
+      "68 m",
+      "136 m",
+      "850 m"
     ],
-    "answer": "340 m/s",
-    "explanation": "Wave speed = frequency × wavelength = 200 Hz × 1.7 m = 340 m/s.",
+    "answer": "68 m",
+    "explanation": "The sound travels 340 × 0.4 = 136 m on the outward and return journey. The wall is half this distance away, 68 m.",
     "type": "MCQ"
   },
   {
@@ -363,8 +365,8 @@ export const scienceQuestions: PracticeQuestion[] = [
     "explanation": "Sound requires a material medium to transmit mechanical disturbances. A vacuum has no particles to carry them.",
     "type": "Written response",
     "criteria": [
-      "Sound requires a material medium to transmit mechanical disturbances. A vacuum has no particles to carry them.",
-      "Connect the explanation to the concept asked in the question."
+      "Identifies sound as a mechanical disturbance.",
+      "Explains that a vacuum lacks a material medium to transmit it."
     ]
   }
 ];

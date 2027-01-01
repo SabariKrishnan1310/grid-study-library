@@ -40,8 +40,16 @@ How do gymnosperms differ from angiosperms?
 - What encloses angiosperm seeds? Fruit.
 - Correct formatting of mango's scientific name? *Mangifera indica*.
 
+## Recall prompts
+
+- What is an endemic species? One naturally restricted to a particular region.
+- What are the three domains? Bacteria, Archaea and Eukarya.
+- Is a virus a cell? No. It depends on a host cell to reproduce.
+- How is the mango's scientific name written? *Mangifera indica*.
+
 
 ## Source references
 
 - Entrar Biology assignment 068
 - GRID original worked examples and diagrams
+- https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf

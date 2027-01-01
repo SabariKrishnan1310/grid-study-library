@@ -8,11 +8,15 @@
   "sources": [
     {
       "reference": "Entrar Mathematics assignment 227",
-      "scope": "School chapter worksheet or chapter material"
+      "scope": "School chapter material"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "https://ncert.nic.in/textbook/pdf/iemh101.pdf",
+      "scope": "NCERT Ganita Manjari chapter"
+    },
+    {
+      "reference": "GRID original worked examples and mathematical plots",
+      "scope": "Teaching explanations and figures"
     }
   ]
 }

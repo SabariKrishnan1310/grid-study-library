@@ -7,21 +7,18 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
-## Revision guide
+## Minimum criteria
 
-- **Definition** — A democratic government is chosen through free and fair elections. Citizens have political equality and rulers are subject to law and constitutional limits.
+- Elected representatives exercise final decision-making power.
+- Elections are regular, free and fair, with genuine alternatives.
+- Each adult citizen has an equal vote, subject to legal eligibility.
+- Government respects constitutional limits and citizens’ rights.
 
-- **Arguments** — Democracy permits consultation and accountability. Decisions can take time and elections do not guarantee wise policy. Institutions and active citizens help improve outcomes.
+## Why democracy?
 
-- **Apply the criteria** — An election with only one permitted candidate offers little meaningful choice. Examine participation, competition and rights when assessing a system.
+Consultation can improve decisions and allow correction. It can also take time. Electoral competition creates incentives for responsiveness and sometimes for short-term promises. Political equality and dignity matter even when a policy proves unsuccessful.
 
-## Visual reference
-
-![Study model for What Is Democracy? Why Democracy?](__GRID_BASE__/media/grid-supplement-civics-democracy-old.svg)
-
-**Why is voting alone insufficient?**
-
-Meaningful democracy also requires fair competition, rights, equality and limits on power.
+![Study model](__GRID_BASE__/media/grid-supplement-civics-democracy-old.svg)
 
 
 ## Source references

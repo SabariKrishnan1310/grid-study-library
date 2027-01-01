@@ -56,6 +56,22 @@ Behrman, a sixty-year-old painter, has long dreamed of a masterpiece. The ladder
 
 The delayed revelation makes the apparent leaf both a work of art and an act of care. Behrman’s masterpiece matters because its convincing appearance helps Johnsy regain hope. The reader can reinterpret the leaf’s endurance once its origin is known.
 
+## Close reading and evidence
+
+### Separate belief from evidence
+
+Johnsy counts falling ivy leaves and believes her life will end with the last one. Sue challenges the connection and cares for her while continuing her own work. The doctor is concerned about Johnsy’s outlook as well as her pneumonia.
+
+### Follow the change
+
+The leaf appears to survive successive storms. Johnsy begins to question her earlier wish to die and asks for food. Her renewed interest helps show a change in outlook. The story includes medical treatment, so it does not establish that hope alone cures pneumonia.
+
+### Explain the delayed revelation
+
+Sue finally explains that Behrman painted the leaf. The lantern, ladder, brushes and paint are clues to his work outside in the storm. He develops pneumonia and dies. The reader can now understand how his long-desired masterpiece helped another person.
+
+**Model response** — Behrman’s painting looks like a living leaf and changes Johnsy’s expectation. The final revelation turns an apparent natural event into evidence of an artist’s sacrifice.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Last Leaf](https://files.supercop.in/ncert-books/2025/class9/iemo107.pdf)
@@ -64,3 +80,5 @@ The delayed revelation makes the apparent leaf both a work of art and an act of 
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
+
+- [NCERT Moments · The Last Leaf](https://www.ncert.nic.in/textbook/pdf/iemo107.pdf)

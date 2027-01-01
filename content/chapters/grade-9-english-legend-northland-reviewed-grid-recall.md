@@ -21,8 +21,13 @@ kind: "Revision"
 - Why does the woman keep making smaller cakes?
 - How does the transformation support the moral?
 
+## Close reading and exam practice
+
+1. Why does the narrator mention doubt? The story is offered as a legend with a lesson.
+2. How do the smaller cakes reveal character? Each new refusal exposes the woman’s unwillingness to share.
+3. Why is the woodpecker ending significant? It makes the search for food difficult after she refuses to give food.
 
 ## Source references
 
-- [NCERT Class 9 Beehive · A Legend of the Northland](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- [NCERT Class 9 Beehive · A Legend of the Northland](https://www.ncert.nic.in/textbook/pdf/iebe105.pdf)
 - GRID original study explanations and practice

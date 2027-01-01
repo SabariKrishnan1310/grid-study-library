@@ -9,7 +9,7 @@ kind: "Notes"
 ---
 ## Visual model
 
-![Triangles visual model: Three sides, Congruence test, Equal corresponding parts](__GRID_BASE__/media/grid-maths-triangles.svg)
+![Triangles mathematical figure](__GRID_BASE__/media/maths-old-reviewed/triangles.svg)
 
 ## Congruence
 
@@ -53,13 +53,30 @@ Through vertex A of triangle ABC, draw a line parallel to BC. The angle between 
 
 For sides a, b and c of a non-degenerate triangle, a + b > c and the other two analogous inequalities hold. Lengths 3, 4 and 8 cannot form a triangle because 3 + 4 < 8. Lengths 3, 4 and 7 give a straight, degenerate figure.
 
+## Correspondence in a proof
+
+Suppose AB = QR, BC = PR and CA = PQ. The vertex shared by AB and BC is B, and the vertex shared by QR and PR is R. Thus B ↔ R, A ↔ Q and C ↔ P. The correct statement is △ABC ≅ △QRP by SSS. Corresponding angles ∠A and ∠Q are equal.
+
+## Isosceles triangle theorem
+
+Let AB = AC and let AD bisect ∠BAC, meeting BC at D. In △ABD and △ACD, AB = AC, AD is common, and ∠BAD = ∠DAC. By SAS the triangles are congruent. Consequently BD = DC and ∠ADB = ∠ADC. These adjacent angles form a straight angle, so each is 90°. The angle bisector is also a median and altitude in this case.
+
+## Inequalities and limits
+
+A triangle with sides 5 cm, 8 cm and x cm requires 3 < x < 13. The sum of the two smaller sides must exceed the third, and the difference of any two sides must be smaller than the third. Values x = 3 and x = 13 produce degenerate figures.
+
+If ∠A = 35° and ∠B = 65°, then ∠C = 80°. The longest side is AB, opposite ∠C, and the shortest is BC, opposite ∠A. Use opposite angles to compare sides.
+
 ## Diagnose a misconception
 
 Do three equal angles prove triangle congruence?
 
 **Reasoning:** No. AAA establishes similarity. Different-sized equilateral triangles provide a counterexample.
 
+
 ## Source references
 
 - Entrar Mathematics assignment 203
-- GRID original worked examples and diagrams
+- NCERT Mathematics Textbook for Class IX, reprint 2025–26 (mirror: https://ncert-class-9.github.io/Pdf/pdfs/Maths/Maths.pdf)
+- https://ncert.nic.in/pdf/BookletClass9.pdf
+- GRID original worked examples and mathematical plots

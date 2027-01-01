@@ -1,41 +1,35 @@
 # GRID academic review report
 
-## Scope and current result
+## Current evidence
 
-The generated [progress summary](../../../reports/academic-excellence/progress-summary.json)
-contains the current inventory, subject and edition counts, and the status of
-each quality dimension. The [coverage matrix](../../../reports/academic-excellence/coverage-matrix.jsonl)
-records the scope and version hash for each resource. The complete
-[inventory](../../../reports/academic-excellence/inventory.jsonl) contains
-individual dimension records and links to the review evidence.
-
-A partial source comparison establishes the selected claims recorded in its
-ledger. It does not establish complete syllabus coverage, independent
-verification or a 100/100 score. The release gate remains open until every
-applicable dimension has version-matched evidence and independent review.
-
-## Evidence and limitations
+The [progress summary](../../../reports/academic-excellence/progress-summary.json)
+and [coverage matrix](../../../reports/academic-excellence/coverage-matrix.jsonl)
+provide resource-level counts and evidence scope. The
+[inventory](../../../reports/academic-excellence/inventory.jsonl) binds each
+resource to its content hash and records individual quality dimensions.
 
 | Area | Evidence | Scope |
 | --- | --- | --- |
-| Source reliability and syllabus | [Topic candidates](../../../reports/academic-excellence/syllabus-candidates.jsonl), [Source register](../../../reports/academic-excellence/source-register.jsonl), individual review ledgers | Declared references and scoped comparisons are recorded separately. The 328 topic rows use title overlap or portion-level candidates and remain unverified. Exact school editions and unspecified portions require confirmation. |
-| Factual accuracy, depth and worked examples | [Review ledgers](./README.md), [probability review](./probability-review.md) | Selected corrections and examples are documented. Full claim-level verification remains pending. |
-| Questions, answers and flashcards | [Question review coverage](../../../reports/academic-excellence/question-review-coverage.jsonl), [question checks](../../../reports/academic-excellence/question-checks.jsonl) | Hash-matched review and structural validation cover the current bank. Flashcard eligibility does not establish retention or answer quality. |
-| Sample papers | [Paper coverage](../../../reports/academic-excellence/paper-review-coverage.json) | Question membership and marks are checked. School marking alignment remains pending. |
-| Diagrams | [Asset checks](../../../reports/academic-excellence/diagram-assets.jsonl), [resource checks](../../../reports/academic-excellence/diagram-resources.jsonl) | Asset hashes, SVG validity and alternative text are checked. Scientific and historical accuracy need subject review. |
-| LaTeX and formatting | [Rendered math](../../../reports/academic-excellence/rendered-math.jsonl) | Catalogue checks detect exposed notation and rendering errors. Visual inspection remains necessary for unusual layouts. |
-| PDF, HTML and Markdown | [Export checks](../../../reports/academic-excellence/export-checks.jsonl) | Parsing, file hashes and raster checks record tested output. Original PDF-only files are preserved. Visual fidelity requires review. |
-| Browser and offline | [Browser evidence](../../../reports/academic-excellence/), [offline checks](../../../reports/academic-excellence/offline-batch-2.json) | Results apply to their recorded build and route matrix. Historical passes do not certify the current full build. |
-| Accessibility | Browser matrix and targeted interaction tests | Automated checks cover selected issues. Manual screen-reader, zoom and device testing remain pending. |
-| Language and uncertainty | [Kannada R3 review](./kannada-r3-ledger.json) | The exact R3 title and poem scope require the original school list or a teacher confirmation. |
+| Sources and syllabus | [Source register](../../../reports/academic-excellence/source-register.jsonl), [topic candidates](../../../reports/academic-excellence/syllabus-candidates.jsonl), scoped ledgers | Title and portion matches are candidates. School-specific editions and unspecified handout tasks remain open. |
+| Accuracy and depth | [Review ledgers](./README.md), [claim coverage](../../../reports/academic-excellence/claim-coverage.jsonl) | Selected claims and worked examples were compared. Complete independent review remains pending. |
+| Questions and answers | [Question review coverage](../../../reports/academic-excellence/question-review-coverage.jsonl), [question checks](../../../reports/academic-excellence/question-checks.jsonl) | Hash matching and structural checks establish traceability. The evidence varies by question. |
+| Sample papers | [Paper coverage](../../../reports/academic-excellence/paper-review-coverage.json), [sample audit](../sample-paper-audit.md) | Eight short practice papers were checked for marks and selections. School marking validation remains open. |
+| Flashcards and exams | [Practice audit](../flashcard-practice-audit.md) | Explicit scope mapping, card choices and scheduling were corrected. The exact class map tasks remain unspecified. |
+| Diagrams | [Asset checks](../../../reports/academic-excellence/diagram-assets.jsonl), [resource checks](../../../reports/academic-excellence/diagram-resources.jsonl) | Structural checks and selected subject reviews are recorded. Every figure still needs full independent verification. |
+| LaTeX and formatting | [Rendered math](../../../reports/academic-excellence/rendered-math.jsonl) | Automated parsing and rendering checks cover the catalogue. Unusual layouts require visual inspection. |
+| PDF, HTML and Markdown | [Export checks](../../../reports/academic-excellence/export-checks.jsonl) | Hashes, parsing and raster checks record the tested output. Visual fidelity and academic accuracy require review. |
+| Browser and offline | [Verification reports](../../../reports/academic-excellence/) | Each matrix applies to its recorded build and viewport. Manual assistive-technology and physical-device testing remain open. |
 
-## Reproduction
+## Reproduction and publication
 
 Run the commands in [the review guide](./README.md) from the repository root.
-Regenerate the inventory and progress report after changing content. The
-academic gate must be run separately and is expected to fail while any
-mandatory evidence is missing.
+Regenerate the inventory after source changes. Run the academic gate separately
+from the normal build. It is expected to fail while evidence is incomplete.
 
-The review files contain pointers to private school material. The underlying
-private archive is excluded from the public repository and must be supplied
-locally by an authorised reviewer.
+Private school attachments are excluded from the public repository. An
+authorised reviewer needs the original school materials to resolve school
+edition and marking questions. The public source links support selected
+comparisons. A 100/100 score requires evidence for every applicable dimension
+and an independent review of the exact source version.
+
+See [status](./STATUS.md) for current limitations and publication readiness.

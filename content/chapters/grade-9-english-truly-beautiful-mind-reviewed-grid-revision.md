@@ -43,6 +43,14 @@ Einstein and his colleagues feared Nazi Germany might develop an atomic bomb. Th
 - **Responsibility** — 1939 warning to Roosevelt; later peace advocacy.
 - **Title** — Scientific originality joined with humanitarian concern.
 
+## Evidence-led reading practice
+
+- Munich → good marks, dislike of regimentation.
+- Bern, 1902 → patent office; 1905 → four papers.
+- 1919 → eclipse observations supporting light bending.
+- 1939 → warning to Roosevelt; later → peace advocacy.
+- Title → pair one scientific achievement with one humanitarian action.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · A Truly Beautiful Mind](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

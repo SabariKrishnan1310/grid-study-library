@@ -7,19 +7,21 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
-## Recall checklist
+## Retrieve without looking
 
-- **Definition** — A democratic government is chosen through free and fair elections.
+1. What makes an election meaningful?
+2. Why is an unelected veto a problem?
+3. Give one argument for consultation and one possible cost.
+4. Why does a democratic system need rights between elections?
 
-- **Arguments** — Democracy permits consultation and accountability.
+## Check your answers
 
-- **Apply the criteria** — An election with only one permitted candidate offers little meaningful choice.
+- **Meaningful election** · voters can choose among genuine alternatives.
+- **Unelected veto** · elected officials may lack final authority.
+- **Consultation** · can expose mistakes, but takes time.
+- **Rights** · protect expression and participation between votes.
 
-![Study model for What Is Democracy? Why Democracy?](__GRID_BASE__/media/grid-supplement-civics-democracy-old.svg)
-
-## Test yourself
-
-Why is voting alone insufficient?
+![Study model](__GRID_BASE__/media/grid-supplement-civics-democracy-old.svg)
 
 
 ## Source references

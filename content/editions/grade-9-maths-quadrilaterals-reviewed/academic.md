@@ -1,6 +1,6 @@
 ## Visual model
 
-![Quadrilaterals visual model: Four vertices, Diagonal properties, Classify the shape](__GRID_BASE__/media/grid-maths-quadrilaterals.svg)
+![Quadrilaterals mathematical figure](__GRID_BASE__/media/maths-old-reviewed/quadrilaterals.svg)
 
 ## Angle sum
 
@@ -43,6 +43,26 @@ The three medians of a triangle meet at its centroid. The centroid divides each 
 ## Tiling
 
 Any quadrilateral can tile the plane using copies arranged edge to edge. A half-turn about the midpoint of a side pairs matching copies; the angles at a meeting point can sum to 360°.
+
+## Diagonals and proof
+
+Let ABCD be a parallelogram and let AC and BD meet at O. Since AB ∥ CD, ∠ABO = ∠CDO and ∠BAO = ∠DCO. Also AB = CD. Thus △AOB ≅ △COD by ASA, giving AO = OC and BO = OD. This proves that the diagonals bisect each other.
+
+The converse is also useful. If AO = OC and BO = OD, the vertical angles at O are equal. By SAS, △AOB ≅ △COD and △AOD ≅ △COB. Corresponding angles show AB ∥ CD and AD ∥ BC, so ABCD is a parallelogram.
+
+## Midpoints of a quadrilateral
+
+Let E, F, G and H be the midpoints of AB, BC, CD and DA. In △ABC, the midpoint theorem gives EF ∥ AC and EF = AC/2. In △ADC, HG ∥ AC and HG = AC/2. Thus EF ∥ HG and EF = HG, which establishes that EFGH is a parallelogram. If AC and BD are perpendicular, the midpoint parallelogram is a rectangle because its adjacent sides are parallel to those diagonals.
+
+## Angles and special cases
+
+If adjacent angles are in the ratio 2:3, write them as 2x and 3x. Their sum is 180°, so x = 36°. The angles are 72° and 108°, each repeated at the opposite vertex.
+
+A parallelogram with equal diagonals is a rectangle. A parallelogram with perpendicular diagonals is a rhombus. The hypotheses matter because a general quadrilateral can have equal or perpendicular diagonals without belonging to either class.
+
+## Prove the midpoint theorem using congruence
+
+In △ABC let M and N be the midpoints of AB and AC. Extend MN to P so that NP = MN, and join CP. Since AN = NC, MN = NP and the angles at N are vertically opposite, △ANM ≅ △CNP by SAS. Corresponding parts give AM = CP and AM ∥ CP. Since BM = AM, BM and CP are equal and parallel. Therefore BMPC is a parallelogram. It follows that MP ∥ BC and MP = BC. As MN is half of MP, MN ∥ BC and MN = BC/2.
 
 ## Diagnose a misconception
 

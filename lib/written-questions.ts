@@ -363,6 +363,39 @@ const rows: WrittenRow[] = [
   ],
 ];
 
+const explanations = [
+  "The report changes the speaker’s I and my to she and her. In a later report, have finished commonly backshifts to had finished.",
+  "Remove the of-phrase temporarily to identify box as the singular head. The verb is agrees with box.",
+  "Must expresses strong obligation here. A modal takes the base form submit without to.",
+  "Average speed uses the total path, 160 m. Average velocity uses the signed displacement, 80 m east. Divide each by 20 s.",
+  "Atomic number counts protons. Subtract 13 from 27 to obtain 14 neutrons. A neutral atom has the same number of electrons as protons.",
+  "Diffusion is net movement down a concentration gradient. Osmosis specifically concerns water crossing a selectively permeable membrane. The examples must reflect that distinction.",
+  "Phloem transports sugars from a source to a sink. Here the leaf supplies sugars and the growing root uses or stores them.",
+  "Multiply frequency by wavelength to obtain 340 m/s. Higher frequency produces higher pitch. In the same medium, approximately constant speed means the wavelength halves.",
+  "Sand is insoluble and stays on the filter. Salt remains dissolved in the filtrate. Concentrate the solution and crystallise the salt.",
+  "Newton’s second law relates acceleration to the vector sum of forces. Multiplying 3 kg by 2 m/s² gives 6 N.",
+  "One Mg²⁺ balances two Cl⁻ ions. Molten ions can move through the liquid and carry charge.",
+  "Adding the two group sizes counts the five students in both groups twice. Subtract five once to obtain 27.",
+  "Both logarithm arguments must be positive, so x > 3. The product rule gives (x − 1)(x − 3) = 8. The root −1 fails the domain condition.",
+  "A function assigns exactly one output to each input in its domain. Two inputs may share an output, but input 1 cannot have two different outputs.",
+  "After choosing one of eight captains, seven students remain for vice-captain. The multiplication principle gives 56 ordered role assignments.",
+  "Convert each mean to a total using its group size. Divide the combined total of 2100 by the combined size of 30.",
+  "A 2 cm by 3 cm rectangle has unequal adjacent sides and is not a square. Every square satisfies the definition of a rectangle.",
+  "Adding the equations eliminates y. The resulting x = 5 gives y = 2. Substitution yields 5 + 2 = 7 and 5 − 2 = 3.",
+  "Tools and cut marks suggest tool use and animal processing. Hearths can suggest controlled fire. Dating and context are needed before linking the activities.",
+  "Regular voting is insufficient when voters lack genuine choice or rights. Accountability and the rule of law help constrain those exercising power.",
+  "Nomination and campaigning precede voting, counting and declaration. A secret ballot helps protect voters from coercion.",
+  "Opportunity cost is the value of the single next-best alternative forgone. The question does not say whether that is football or the film.",
+  "Name the demand and supply conditions of the model. A decrease in supply with unchanged downward-sloping demand raises equilibrium price and lowers quantity.",
+  "Both musicians developed skill through sustained practice. Evelyn learned to sense vibrations, while Bismillah Khan trained in the shehnai tradition and helped bring it to concert audiences.",
+  "Addressing the wind as if it could act gives the force a human role. The contrast between weak and strong fires develops the poem’s advice about resilience.",
+  "The speaker initially sees little difference between the paths. The later account can reshape that choice, making memory and interpretation important to the poem.",
+  "A notice identifies the institution, date, event, intended audience, time and venue. The sample supplies an organiser and a concise purpose.",
+  "Check data representation and label quality, then compare errors across groups. Retest after changes before deciding whether deployment is appropriate.",
+  "input() returns text. Convert each value with int() before adding, since adding strings joins them. The output should be the numeric sum.",
+  "The total is 25 across five values, so the mean is 5. The middle value is 4 and the difference between the largest and smallest is 7."
+];
+
 export const writtenQuestions: PracticeQuestion[] = rows.map(
   ([subject, topic, slug, prompt, answer, criteria, difficulty], index) => ({
     id: "grid-written-" + (index + 1),
@@ -378,7 +411,6 @@ export const writtenQuestions: PracticeQuestion[] = rows.map(
     options: [],
     type: "Written response",
     grammar: subject === "English" && topic === "Grammar",
-    explanation:
-      "Compare your response with the model and the listed criteria.",
+    explanation: explanations[index],
   }),
 );

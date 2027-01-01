@@ -19,14 +19,24 @@ kind: "Revision"
 
 - **Worked example** — A 200 N load is lifted 2 m in 5 s.
 
-![Work, Energy and Simple Machines teaching diagram: Effort and displacement, Work and energy, Machine trade-off](__GRID_BASE__/media/grid-science-work-energy.svg)
+![Three classes of levers](__GRID_BASE__/media/physics/lever.png)
+
+*[Pearson Scott Foresman and Encik Tekateki, lever classes, public domain](https://commons.wikimedia.org/wiki/File:Lever_(PSF).png).*
 
 ## Recall question
 
 Does a machine reduce the ideal work needed to lift a load?
 
 
+## Rapid recall
+
+- SI unit of power? Watt.
+- Ideal fixed pulley advantage? 1.
+- Useful 90 J from 120 J input? 75% efficiency.
+
+
 ## Source references
 
 - Entrar Physics assignment 094
-- GRID original worked examples and diagrams
+- GRID original explanations and worked examples
+- Pearson Scott Foresman and Encik Tekateki, lever classes, public domain — https://commons.wikimedia.org/wiki/File:Lever_(PSF).png

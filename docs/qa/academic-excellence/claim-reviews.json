@@ -1,0 +1,35 @@
+[
+  {
+    "resourceId": "grade-9-ai-practical-study-grid-recall",
+    "sourceHash": "4729ea2555ce0ac437af3487203c9a5dbaffba4e0d3eda3e4195eece4003b1c2",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "4d7e6c28345147aa64facc3eabe8b2dfc64ce21005eddd96f9611b4625eb654c",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/ai-practical-recall-claim-review.md#sha256=002d184cf0273e57f727e23abd49f0e9e543eb807146ff0288cd4f3fad4f979b"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "80a0c958204a60f174df655d03482ded13a9649823467fb64aa9757eee0e4a16",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/ai-practical-recall-claim-review.md#sha256=002d184cf0273e57f727e23abd49f0e9e543eb807146ff0288cd4f3fad4f979b"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "b53fac5d832a010f5374f21457b65679c6ddeea884149161624840a001756cec",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/ai-practical-recall-claim-review.md#sha256=002d184cf0273e57f727e23abd49f0e9e543eb807146ff0288cd4f3fad4f979b"
+        ]
+      }
+    ]
+  }
+]

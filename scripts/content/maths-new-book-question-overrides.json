@@ -1,0 +1,137 @@
+{
+  "grid-maths-coordinates-mcq": {
+    "id": "grid-maths-coordinates-mcq",
+    "subject": "Mathematics",
+    "topic": "Orienting Yourself: The Use of Coordinates",
+    "chapter": "grade-9-maths-coordinates-reviewed-grid-academic",
+    "difficulty": "Standard",
+    "prompt": "What is the distance between A(−2, 1) and B(4, 9)?",
+    "options": [
+      "8 units",
+      "10 units",
+      "14 units",
+      "100 units"
+    ],
+    "answer": "10 units",
+    "explanation": "The changes are 6 and 8. The distance is √(6² + 8²) = 10 units.",
+    "type": "MCQ"
+  },
+  "grid-maths-coordinates-written": {
+    "id": "grid-maths-coordinates-written",
+    "subject": "Mathematics",
+    "topic": "Orienting Yourself: The Use of Coordinates",
+    "chapter": "grade-9-maths-coordinates-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "Reflect P(−4, 3) in the x-axis. Explain which coordinate changes and check the distance from the origin.",
+    "options": [],
+    "answer": "The reflection is (−4, −3). The x-coordinate stays fixed and y changes sign. Both points are 5 units from the origin.",
+    "explanation": "The reflection is (−4, −3). The x-coordinate stays fixed and y changes sign. Both points are 5 units from the origin.",
+    "type": "Written response",
+    "criteria": [
+      "Changes y to −3 while retaining x = −4.",
+      "Checks √(16 + 9) = 5 for both points."
+    ]
+  },
+  "grid-maths-sequences-mcq": {
+    "id": "grid-maths-sequences-mcq",
+    "subject": "Mathematics",
+    "topic": "Predicting What Comes Next: Exploring Sequences",
+    "chapter": "grade-9-maths-sequences-reviewed-grid-academic",
+    "difficulty": "Standard",
+    "prompt": "An arithmetic sequence starts 5, 8, 11, 14. What is its 12th term?",
+    "options": [
+      "35",
+      "38",
+      "41",
+      "36"
+    ],
+    "answer": "38",
+    "explanation": "The common difference is 3. The 12th term is 5 + 11 × 3 = 38.",
+    "type": "MCQ"
+  },
+  "grid-maths-sequences-written": {
+    "id": "grid-maths-sequences-written",
+    "subject": "Mathematics",
+    "topic": "Predicting What Comes Next: Exploring Sequences",
+    "chapter": "grade-9-maths-sequences-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "Find the seventh term of 81, 27, 9, … and explain the common ratio.",
+    "options": [],
+    "answer": "The ratio is 1/3. The seventh term is 81 × (1/3)⁶ = 1/9.",
+    "explanation": "The ratio is 1/3. The seventh term is 81 × (1/3)⁶ = 1/9.",
+    "type": "Written response",
+    "criteria": [
+      "Identifies r = 1/3.",
+      "Uses aₙ = arⁿ⁻¹ with n = 7.",
+      "Simplifies 81/729 to 1/9."
+    ]
+  },
+  "grid-maths-data-mcq": {
+    "id": "grid-maths-data-mcq",
+    "subject": "Mathematics",
+    "topic": "How Quantities Combine: Understanding Data",
+    "chapter": "grade-9-maths-data-reviewed-grid-academic",
+    "difficulty": "Standard",
+    "prompt": "Twelve students have a mean score of 60 and eight have a mean score of 75. What is the mean for all 20?",
+    "options": [
+      "67.5",
+      "66",
+      "70",
+      "135"
+    ],
+    "answer": "66",
+    "explanation": "The total is 12 × 60 + 8 × 75 = 1,320. Divide by 20 to get 66.",
+    "type": "MCQ"
+  },
+  "grid-maths-data-written": {
+    "id": "grid-maths-data-written",
+    "subject": "Mathematics",
+    "topic": "How Quantities Combine: Understanding Data",
+    "chapter": "grade-9-maths-data-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "Twelve students average 60. A second group averages 75. If the combined mean is 69, how many students are in the second group?",
+    "options": [],
+    "answer": "Let n be the second group size. 720 + 75n = 69(12 + n), so 6n = 108 and n = 18. The total 2,070 divided by 30 is 69.",
+    "explanation": "Let n be the second group size. 720 + 75n = 69(12 + n), so 6n = 108 and n = 18. The total 2,070 divided by 30 is 69.",
+    "type": "Written response",
+    "criteria": [
+      "Uses totals 720 and 75n.",
+      "Sets 720 + 75n = 69(12 + n).",
+      "Solves n = 18 and checks the combined mean."
+    ]
+  },
+  "grid-maths-two-variables-mcq": {
+    "id": "grid-maths-two-variables-mcq",
+    "subject": "Mathematics",
+    "topic": "Two Variables, One Line",
+    "chapter": "grade-9-maths-two-variables-reviewed-grid-academic",
+    "difficulty": "Standard",
+    "prompt": "What is the slope of the line 2x + y = 6?",
+    "options": [
+      "2",
+      "−2",
+      "6",
+      "−6"
+    ],
+    "answer": "−2",
+    "explanation": "Rearrange to y = −2x + 6. The coefficient of x is the slope.",
+    "type": "MCQ"
+  },
+  "grid-maths-two-variables-written": {
+    "id": "grid-maths-two-variables-written",
+    "subject": "Mathematics",
+    "topic": "Two Variables, One Line",
+    "chapter": "grade-9-maths-two-variables-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "Solve x + y = 7 and 2x − y = 2. Check the solution in both equations.",
+    "options": [],
+    "answer": "Adding the equations gives 3x = 9, so x = 3. Then y = 4. The checks are 3 + 4 = 7 and 6 − 4 = 2.",
+    "explanation": "Adding the equations gives 3x = 9, so x = 3. Then y = 4. The checks are 3 + 4 = 7 and 6 − 4 = 2.",
+    "type": "Written response",
+    "criteria": [
+      "Eliminates y to obtain 3x = 9.",
+      "Finds x = 3 and y = 4.",
+      "Checks both original equations."
+    ]
+  }
+}

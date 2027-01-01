@@ -4,7 +4,7 @@ title: "The Mathematics of Maybe: Introduction to Probability"
 subject: "Mathematics"
 grade: 9
 board: "CBSE"
-chapter: 0
+chapter: 7
 kind: "Revision"
 ---
 ## Visual model
@@ -29,6 +29,15 @@ kind: "Revision"
 Two independent fair coins are tossed. What is P(exactly one head)?
 
 **Answer** — HT and TH are two of four equally likely outcomes, so 1/2.
+
+## New-book review
+
+### Retrieval check
+
+- Without replacement → update the remaining counts.
+- With replacement → restore the original counts.
+- Joint survey event → divide by the whole surveyed group.
+- Restricted selection → divide by the eligible group.
 
 ## Source references
 

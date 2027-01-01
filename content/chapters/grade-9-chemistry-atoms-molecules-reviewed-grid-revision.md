@@ -37,9 +37,17 @@ The lowest common multiple of 3 and 2 is 6. Two aluminium ions balance three oxi
 - n = m/M and N = nNₐ. Specify whether the entities are atoms, molecules or ions.
 - For 22 g CO₂, n = 0.50 mol and N ≈ 3.011 × 10²³ molecules.
 
+## Chemistry depth review
+
+### Bonding and units
+- Balance ionic charges with the smallest whole-number ratio.
+- Covalent bonds share electron pairs. Water has two O–H bonds and two lone pairs on oxygen.
+- For Ca(OH)₂, the formula unit mass is 74 u and the molar mass is about 74 g/mol with rounded atomic masses.
+
 
 ## Source references
 
 - Entrar Chemistry assignment 224
 - GRID original explanations and worked examples
 - Ben Mills, Water-3D-balls-A, public domain — https://commons.wikimedia.org/wiki/File:Water-3D-balls-A.png
+- https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf

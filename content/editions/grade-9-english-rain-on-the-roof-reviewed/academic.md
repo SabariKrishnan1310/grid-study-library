@@ -27,3 +27,18 @@ The sound of rain on the roof prompts the speaker to recall earlier experiences,
 ### How does auditory imagery work?
 
 The poem evokes the sound and rhythm of falling rain. This creates a soothing setting that supports the movement into memory.
+
+## Close reading and exam practice
+
+The speaker rests in a cottage room while rain falls overhead. The dark, humid sky gives way to the comfort of listening from bed. The sound of drops striking the roof becomes an **auditory image** that links the outside scene with an inward response.
+
+The second stanza connects the roof’s sounds with feelings and many recollections. The weaving image suggests memories joining into a pattern, as threads form cloth. In the final stanza one memory comes forward — the speaker’s mother looking lovingly at her sleeping children before leaving them until morning.
+
+The repeated description of rain creates a refrain-like effect. The poem recalls the mother through memory; it does not establish with certainty whether she is still alive. Distinguish that inference from the actual remembered action.
+
+**Model answer** — Rain is more than a setting because its recurring sound awakens recollections. The memory of the mother’s affectionate look gives the sound a personal emotional significance.
+
+## Source references
+
+- [NCERT Class 9 Beehive · Rain on the Roof](https://www.ncert.nic.in/textbook/pdf/iebe103.pdf)
+- GRID original study explanations and practice

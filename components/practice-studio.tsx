@@ -13,6 +13,8 @@ import {
 import { examSchedules } from "../lib/exam-portions";
 import { paperDocument } from "../lib/paper-export";
 import { saveFile } from "./actions";
+import { nextFlashcardIndex } from "../lib/flashcard-scheduling";
+import { inExamQuestionScope } from "../lib/exam-question-scope";
 type Attempt = { id: string; correct: boolean; at: number };
 type Review = { due: number; interval: number };
 const DAY = 86400000;
@@ -215,14 +217,13 @@ export function PracticeStudio({
     const t = setInterval(tick, 1000);
     return () => clearInterval(t);
   }, [started, finished, deadline]);
-  const examIds = examSchedules.find((s) => s.id === exam)?.ids;
   const base = questions.filter(
     (q) =>
       (mode !== "grammar" || q.grammar) &&
       (mode !== "papers" || !!selectedPaper || q.type !== "Written response") &&
       (!["practice", "flashcards"].includes(mode) ||
-        !examIds ||
-        examIds.includes(q.chapter)),
+        exam === "All" ||
+        inExamQuestionScope(q, exam)),
   );
   const subjects = [...new Set(base.map((q) => q.subject))].sort();
   const topics = [
@@ -292,7 +293,7 @@ export function PracticeStudio({
       [q.id]: { due: Date.now() + days * DAY, interval: days },
     }));
     setFlipped(false);
-    setIndex((i) => (due ? 0 : (i + 1) % Math.max(1, list.length)));
+    setIndex((i) => nextFlashcardIndex(i, list.length, due, days));
   };
   const finish = () => {
     if (finished) return;
@@ -754,10 +755,29 @@ export function PracticeStudio({
             <h2>{q.prompt}</h2>
             {mode === "flashcards" ? (
               <>
+                {q.type === "MCQ" && (
+                  <ol className="flashcard-options" aria-label="Answer choices">
+                    {q.options.map((option, i) => (
+                      <li key={i}>{option}</li>
+                    ))}
+                  </ol>
+                )}
                 {flipped ? (
                   <div className="practice-feedback">
+                    <p className="eyebrow">
+                      {q.type === "Written response"
+                        ? "Model response"
+                        : "Answer"}
+                    </p>
                     <strong>{q.answer}</strong>
                     <p>{q.explanation}</p>
+                    {q.type === "Written response" && !!q.criteria?.length && (
+                      <ul aria-label="Self-assessment criteria">
+                        {q.criteria.map((criterion, i) => (
+                          <li key={i}>{criterion}</li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 ) : (
                   <button className="primary" onClick={() => setFlipped(true)}>

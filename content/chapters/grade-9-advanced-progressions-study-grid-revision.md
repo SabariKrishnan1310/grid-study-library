@@ -41,3 +41,17 @@ Find the sixth term of 3, 6, 12, …
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 6; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Advanced mathematics review
+
+### Sequence checks
+
+Arithmetic uses a fixed difference and aₙ = a + (n−1)d. Geometric uses a fixed multiplier and aₙ = arⁿ⁻¹. The geometric sum formula needs a separate r = 1 case. Check the first term and the index.
+
+## Source references
+
+- [OpenStax Precalculus 2e §11.2, Arithmetic Sequences](https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences)
+- [OpenStax Precalculus 2e §11.3, Geometric Sequences](https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences)
+- Entrar Mathematics assignment 082, Grade 9 sequences and progressions
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

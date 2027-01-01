@@ -31,8 +31,15 @@ kind: "Revision"
 
 6!/(2!4!) = 15.
 
+## Advanced mathematics review
+
+### Method check
+
+Without replacement, ordered selections use n!/(n−r)!. Unordered selections divide by r!. For repeated identical objects, divide by the factorial of each multiplicity. Add disjoint cases.
 
 ## Source references
 
-- GRID preserved study edition · combinatorics
-- GRID annual examination supplement
+- [OpenStax Contemporary Mathematics §7.2, Permutations](https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations)
+- [OpenStax Contemporary Mathematics §7.3, Combinations](https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

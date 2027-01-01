@@ -37,8 +37,19 @@ She wants to avoid giving away a cake she values. Each attempt reveals the selfi
 
 Her new life as a woodpecker makes obtaining food difficult. The consequence illustrates the cost of refusing generosity.
 
+## Close reading and exam practice
+
+The narrator describes a cold northern region and introduces the story as a legend whose lesson matters even though the narrator doubts its literal truth. This framing is important when discussing the poem’s reliability.
+
+Saint Peter asks a woman baking cakes for food. She repeatedly makes a smaller cake and still judges it too large to give away. The sequence turns an ordinary decision into evidence of her unwillingness to share. Her refusal matters more than the size of any one cake.
+
+Peter changes her into a woodpecker. The transformation preserves a red cap while the rest of her appearance changes, and she must bore into trees for food. The ending links the punishment to the work of obtaining what she refused to share.
+
+The short narrative stanzas, recurring rhythm and memorable ending give the poem the character of a ballad. Its moral interpretation is supported by the repeated refusals and the consequence.
+
+**Model answer** — The woman’s repeated refusals show that she keeps finding reasons to retain the cakes. Her life as a woodpecker makes getting food laborious, reinforcing the legend’s warning against selfishness.
 
 ## Source references
 
-- [NCERT Class 9 Beehive · A Legend of the Northland](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- [NCERT Class 9 Beehive · A Legend of the Northland](https://www.ncert.nic.in/textbook/pdf/iebe105.pdf)
 - GRID original study explanations and practice

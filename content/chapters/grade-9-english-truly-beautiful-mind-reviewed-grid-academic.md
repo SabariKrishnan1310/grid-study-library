@@ -39,7 +39,7 @@ Einstein’s original scientific thinking is paired with concern about war and p
 
 ### Why did Einstein write to President Roosevelt in 1939?
 
-The chapter mentions the 1921 Nobel Prize. Einstein and his colleagues feared Nazi Germany might develop an atomic bomb. The letter warned Roosevelt of this danger.
+Einstein and his colleagues feared Nazi Germany might develop an atomic bomb. The letter warned Roosevelt of this danger.
 
 
 ## Additional source-checked study
@@ -59,6 +59,22 @@ After leaving Germany in 1933, Einstein joined a warning to President Roosevelt 
 ### Interpret the title
 
 A strong response pairs intellectual originality with a specific act of public concern. The title asks readers to consider both scientific achievement and the responsibilities of a world citizen.
+
+## Evidence-led reading practice
+
+### Distinguish character from achievement
+
+The account contrasts Einstein’s good marks with his dislike of rigid school routines. His decision to continue his education in Switzerland therefore should not be explained as a simple failure at school. At the Bern patent office, he developed ideas for theoretical physics alongside his employment.
+
+### Read the chronology carefully
+
+The chapter describes four papers in 1905 and links his later work on gravity with the 1919 eclipse observations. The Nobel Prize associated with 1921 recognised his work on the photoelectric effect. Keep this additional historical detail separate from the chapter’s discussion of relativity.
+
+### Explain the title
+
+Einstein’s scientific originality forms one part of the title’s meaning. His 1939 warning to Roosevelt about the possibility of a German atomic weapon and his later peace advocacy show concern for public consequences. The account does not establish that his letter alone caused the atomic bomb to be built.
+
+**Model answer** — The title joins intellectual originality with concern for humanity. Einstein’s work on relativity changed ideas about space and time, while his later advocacy of peace shows his concern about the destructive use of science.
 
 ## Source references
 

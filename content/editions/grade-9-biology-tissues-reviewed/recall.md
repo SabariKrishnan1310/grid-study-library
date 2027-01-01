@@ -24,3 +24,9 @@ How do xylem and phloem differ?
 - Which tissue carries sugars? Phloem.
 - Which tissue allows rapid gas exchange in air sacs? Thin epithelium.
 - Which joint allows head rotation? Pivot joint in the upper neck.
+
+## Recall prompts
+
+- Which meristem increases girth? Lateral meristem.
+- Which tissue has thick lignified walls for strength? Sclerenchyma.
+- Why is blood connective tissue? Its fluid matrix transports substances between body regions.

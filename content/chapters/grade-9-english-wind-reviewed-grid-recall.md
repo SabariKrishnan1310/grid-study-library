@@ -21,8 +21,12 @@ kind: "Revision"
 - How is the wind personified?
 - What does the flame suggest?
 
+## Close reading and exam practice
+
+1. Why does the speaker move from requests to advice? The wind does not obey, so the speaker turns to strengthening what can be strengthened.
+2. What does the flame contrast show? Different conditions can produce different responses to the same wind.
 
 ## Source references
 
-- [NCERT Class 9 Beehive · Wind](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- [NCERT Class 9 Beehive · Wind](https://www.ncert.nic.in/textbook/pdf/iebe102.pdf)
 - GRID original study explanations and practice

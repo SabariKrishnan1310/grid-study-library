@@ -1,31 +1,17 @@
-## Revision outline
+## Democratic principles
 
-- **Popular sovereignty** · Democracy gives citizens a meaningful role in choosing representatives and holding them accountable.
+- **Popular sovereignty** · authority ultimately comes from the people.
+- **Rule of law** · public officials and citizens are subject to law.
+- **Rights** · equality, expression and association support meaningful participation.
+- **Accountability** · officials must explain decisions. **Transparency** · information is accessible.
+- **Checks** · legislative scrutiny and judicial review can limit power.
 
-- **Conditions for democracy** · Elections must offer genuine choice and be free and fair.
+## Indian examples
 
-- **Rule of law** · Public authorities and citizens are subject to law.
+- Constitution adopted 26 November 1949, effective 26 January 1950.
+- The 73rd Amendment strengthened rural local government.
+- RTI Act 2005 · requests for public information, subject to exceptions.
+- Emergency 1975–77 · restrictions on freedoms. The 1977 election changed the government.
+- Direct decisions concern a proposal. Representative decisions are made by elected people.
 
-- **Institutions and checks** · The legislature makes laws, the executive implements them and the judiciary interprets them.
-
-- **Accountability and transparency** · Accountability means officials must explain decisions and face appropriate consequences.
-
-- **Parties and inclusion** · Multiple parties can offer different policies and represent varied interests.
-
-- **Indian case studies** · The Emergency of 1975–77 placed democratic freedoms under strain through restrictions, censorship and arrests.
-
-- **Worked application** · A town publishes spending records and residents question an unfinished project.
-
-## Key ideas
-
-- Popular sovereignty · authority rests with citizens.
-
-- Free elections require genuine choice.
-
-- Rule of law constrains public power.
-
-- Rights protect participation and minorities.
-
-- Checks and balances limit concentrated power.
-
-- Accountability and transparency support public oversight.
+![Study model](__GRID_BASE__/media/grid-social-democracy.svg)

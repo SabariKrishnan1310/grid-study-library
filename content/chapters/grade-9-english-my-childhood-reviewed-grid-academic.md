@@ -62,6 +62,22 @@ Kalam wanted to study at the district headquarters in Ramanathapuram. His father
 
 To explain the chapter’s idea of equality, contrast the teacher’s seating instruction with Iyer’s decision to share a meal. Include what changed in each case and avoid presenting the whole community as uniformly prejudiced.
 
+## Evidence-led reading practice
+
+### Read the home and work episodes
+
+Kalam describes a materially simple but secure childhood in Rameswaram. His father Jainulabdeen avoids unnecessary luxuries while the family has what it needs. Kalam sells collected tamarind seeds during wartime. He distinguishes this from his first wages for helping Samsuddin collect newspaper bundles when trains no longer stopped at the station.
+
+### Compare two responses to prejudice
+
+A new teacher separates Kalam from Ramanadha Sastry because the boys belong to different religious communities. Ramanadha’s father, Pakshi Lakshmana Sastry, challenges the teacher. In another episode, Sivasubramania Iyer serves Kalam food when his wife refuses. On the next visit she serves him herself. The first incident shows an explicit challenge to discrimination; the second also shows the effect of a repeated practical example.
+
+### Explain the departure
+
+Kalam wishes to study in Ramanathapuram. His father uses the image of a young seagull leaving its nest to explain why children need room to grow. The image suggests affection can coexist with independence.
+
+**Model answer** — Iyer’s decision to serve Kalam himself challenges a social barrier through action. His wife’s welcome on the next visit shows a change in her conduct.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · My Childhood](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { dimensions } from "./academic-dimensions.mjs";
 import { validEvidenceReference } from "./evidence-reference.mjs";
+import { claimCoverage } from "./claim-coverage.mjs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import matter from "gray-matter";
@@ -20,6 +21,7 @@ const manifests = fs.readdirSync("content/editions", { withFileTypes: true })
 // Reviewer records are accepted only for the exact source version reviewed.
 const reviewDir = "docs/qa/academic-excellence";
 const reviews = new Map();
+const claimReviews = JSON.parse(fs.readFileSync(path.join(reviewDir, "claim-reviews.json"), "utf8"));
 const scorecardFile = path.join(reviewDir, "verified-scorecards.json");
 const scorecards = new Map((fs.existsSync(scorecardFile)
   ? JSON.parse(fs.readFileSync(scorecardFile, "utf8")) : []).map(r => [r.resourceId, r]));
@@ -71,7 +73,8 @@ const records = catalog.map(c => {
   const completeCard = !!card && Object.values(reviewedDimensions).every(d =>
     d.status === "verified" || d.status === "not-applicable") &&
     card.independentReview?.status === "verified" && validEvidenceReference(card.independentReview.evidence) &&
-    Array.isArray(card.criticalIssues) && card.criticalIssues.length === 0;
+    Array.isArray(card.criticalIssues) && card.criticalIssues.length === 0 &&
+    claimCoverage(c.id, fs.readFileSync(c.sourceFile, "utf8"), claimReviews).complete;
   return {
     resourceId: c.id, title: c.title, subject: c.subject, grade: c.grade, board: c.board,
     chapter: c.chapter || null, chapterGroup: groupById.get(c.id), edition: c.edition,

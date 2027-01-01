@@ -7,31 +7,22 @@ board: "CBSE"
 chapter: 2
 kind: "Revision"
 ---
-## Revision outline
+## Biomes and ecosystems
 
-- **Biomes and ecosystems** · A biome is a broad region characterised by climate and characteristic life.
+- **Biome** · broad climate and life pattern. **Ecosystem** · organisms interacting with their physical environment.
+- **Forest** · tree-dominated. **Grassland** · grass-dominated. **Desert** · low precipitation. **Tundra** · cold, short growing season.
+- **Aquatic biomes** include freshwater and marine environments.
+- **Latitude** influences sunlight and climate. Altitude and relief can change local conditions.
 
-- **Forests** · Tropical rainforests occur in warm, wet conditions and support high biodiversity.
+## Biodiversity and people
 
-- **Grasslands and deserts** · Grasslands have enough seasonal moisture for grasses but often lack conditions for dense forests.
+- **Biodiversity** · variation within species, between species and among ecosystems.
+- **Sacred groves** · community-protected patches of vegetation.
+- **Ecotourism** aims to support conservation and local livelihoods. Its impact depends on management.
+- **Commons** · shared resources whose access and management need rules.
+- **GI** · a geographical indication links a product to a place.
 
-- **Tundra and distribution** · Tundra has very cold conditions and a short growing season.
-
-- **Conservation and livelihoods** · Biodiversity includes variation within species, among species and among ecosystems.
-
-- **Commons and cultural products** · Ecological commons are shared resources such as community forests and grazing land.
-
-- **Worked application** · A village depends on a forest for fuel and livelihoods.
-
-## Key ideas
-
-- Biome · broad climate and vegetation region.
-
-- Ecosystem · organisms plus physical surroundings.
-
-- Forest, grassland, desert and tundra differ in climate and vegetation.
-
-- Conservation links habitats, livelihoods and sustainable use.
+![Study model](__GRID_BASE__/media/grid-social-life.svg)
 
 
 ## Source references

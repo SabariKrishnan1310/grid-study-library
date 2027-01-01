@@ -7,7 +7,6 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
-
 ## Revision guide
 
 - **Units and surfaces** — Surface area measures the exposed boundary in square units. Volume measures occupied space in cubic units. Convert all lengths to one unit before calculating. For a cuboid, total surface area is 2(lb + bh + hl) and volume is lbh.
@@ -18,7 +17,7 @@ kind: "Revision"
 
 - **Combined solids** — Add volumes for non-overlapping parts. Subtract removed cavities. For surface area count only exposed faces. A shared internal face is not part of the outside surface.
 
-![Surface Areas and Volumes visual model: Measure dimensions, Choose exposed faces, Calculate area or volume](__GRID_BASE__/media/grid-maths-surface-area-volume.svg)
+![Surface Areas and Volumes mathematical figure](__GRID_BASE__/media/maths-old-reviewed/surface-area-volume.svg)
 
 ## Worked check
 
@@ -26,11 +25,16 @@ kind: "Revision"
 
 2πrh = 2π × 2 × 4 = 16π cm².
 
-## Solid measurement
 
-Pyramid volume = Bh/3 for base area B and perpendicular height h. Cone curved area = πrl and volume = πr²h/3. Sphere area = 4πr² and volume = 4πr³/3. Hemisphere total area = 3πr² when its base is included.
+## Worked checks
+- Cone slant height l = √(r² + h²). Curved area = πrl and volume = πr²h/3.
+- For a cylinder topped by a hemisphere of the same radius, add volumes and exclude the shared circular face from external area.
+- Multiplying lengths by k multiplies areas by k² and volumes by k³.
+
 
 ## Source references
 
 - Entrar Mathematics assignment 024
-- GRID original worked examples and diagrams
+- NCERT Mathematics Textbook for Class IX, reprint 2025–26 (mirror: https://ncert-class-9.github.io/Pdf/pdfs/Maths/Maths.pdf)
+- https://ncert.nic.in/pdf/BookletClass9.pdf
+- GRID original worked examples and mathematical plots

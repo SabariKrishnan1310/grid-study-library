@@ -17,3 +17,19 @@ A row of n joined squares made from unit sticks uses 4 sticks for the first squa
 ## Geometric growth and shrinking
 
 A repeated multiplication by 1/2 gives 16, 8, 4, 2, … . Its ratio is 1/2, and its fifth term is 1. A repeated percentage decrease of 10% uses factor 0.9, not −0.1.
+
+## Arithmetic progression from two terms
+
+If t₄ = 17 and t₉ = 37, then t₉ − t₄ = 5d. Therefore d = 20/5 = 4. Since t₄ = a + 3d, a = 17 − 12 = 5. The rule is tₙ = 5 + 4(n − 1). Check t₉ = 5 + 32 = 37.
+
+For an arithmetic progression, Sₙ = n[2a + (n − 1)d]/2. Pair the first and last terms, then the second and penultimate terms. Each pair has the same sum. For 5, 9, 13, …, the first 10 terms sum to 10(5 + 41)/2 = 230.
+
+## Geometric progression from two terms
+
+Suppose t₂ = 12 and t₄ = 108. Then t₄/t₂ = r² = 9, so r may be 3 or −3. If the terms are positive, r = 3 and a = 4. The rule is tₙ = 4 × 3ⁿ⁻¹. If negative ratios are allowed, r = −3 and a = −4 also satisfies the given terms. State the assumption.
+
+For a repeated 20% decrease, multiply by 0.8 at each step. Starting at 100, the values after one, two and three decreases are 80, 64 and 51.2. A stage numbered 1 is the starting value, so stage 4 is 100 × 0.8³.
+
+## Patterns and graphs
+
+The plotted points in the figure show the first five terms of 4, 7, 10, 13, 16. The horizontal coordinate is the integer position n. The points lie on a straight line because tₙ = 3n + 1. A sequence is defined at its indexed positions, even if a line through the points helps reveal its pattern.

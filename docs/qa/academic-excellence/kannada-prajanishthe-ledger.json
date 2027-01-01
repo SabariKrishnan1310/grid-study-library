@@ -1,0 +1,32 @@
+[
+  {
+    "resourceId": "grade-9-kannada-prajanishthe-reviewed-grid-academic",
+    "sha256": "1f0baab4218d3e2ee40c543d4bb6e816e224d1ea463ea6fd6dc7f464386b5f9d",
+    "sourceSha256": "d7669756950f3a62627a0ba8a8f1343f4a9b839616332224fa0d229a96b5dde2",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar II Language Kannada assignment 228, ಪ್ರಜಾನಿಷ್ಠೆ, pp. 1–4"
+    ],
+    "sourceReview": "Visually compared school notes on plot, names, decisions, author and contextual questions; added original tier-specific explanations. School lesson notes are a secondary source. Full textbook and independent native-speaker review remain unverified. Private attachment is not published."
+  },
+  {
+    "resourceId": "grade-9-kannada-prajanishthe-reviewed-grid-revision",
+    "sha256": "71624dfc374c2764c189ad3140d260fa0a001c1bd72522870ffc329a307992fc",
+    "sourceSha256": "d7669756950f3a62627a0ba8a8f1343f4a9b839616332224fa0d229a96b5dde2",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar II Language Kannada assignment 228, ಪ್ರಜಾನಿಷ್ಠೆ, pp. 1–4"
+    ],
+    "sourceReview": "Visually compared school notes on plot, names, decisions, author and contextual questions; added original tier-specific explanations. School lesson notes are a secondary source. Full textbook and independent native-speaker review remain unverified. Private attachment is not published."
+  },
+  {
+    "resourceId": "grade-9-kannada-prajanishthe-reviewed-grid-recall",
+    "sha256": "556dd246e0d096b903366c1fd9182a75602891110c6da96110eaf3b5c72ce227",
+    "sourceSha256": "d7669756950f3a62627a0ba8a8f1343f4a9b839616332224fa0d229a96b5dde2",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar II Language Kannada assignment 228, ಪ್ರಜಾನಿಷ್ಠೆ, pp. 1–4"
+    ],
+    "sourceReview": "Visually compared school notes on plot, names, decisions, author and contextual questions; added original tier-specific explanations. School lesson notes are a secondary source. Full textbook and independent native-speaker review remain unverified. Private attachment is not published."
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "resourceId": "grade-9-math-sets-reviewed-grid-academic",
+    "sha256": "c6fa0c6fb7f2791e895b98f8c364be22d6be8ab3c4625c9ad5b4a44ac9e57d72",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "sets-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets"
+    ],
+    "sectionsReviewed": "sets: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Inclusion-exclusion; power-set counting; complement relative to U",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-sets-study-grid-academic",
+    "sha256": "92cfbdf7490263f14088ca5546390dd1dbc2a6725acea8ad3269a577ce6006ad",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "sets-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets"
+    ],
+    "sectionsReviewed": "sets: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Inclusion-exclusion; power-set counting; complement relative to U",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-sets-reviewed-grid-revision",
+    "sha256": "11d20f2b40fc228e8fb896ec9e1725091b2a6fa3a332e7b44da34b0a7f045fdd",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "sets-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets"
+    ],
+    "sectionsReviewed": "sets: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Inclusion-exclusion; power-set counting; complement relative to U",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-sets-study-grid-revision",
+    "sha256": "9f475e13dd8d83f439489407098550431b7b50e1e6286ee3075ed06e8b00b433",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "sets-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets"
+    ],
+    "sectionsReviewed": "sets: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Inclusion-exclusion; power-set counting; complement relative to U",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-sets-reviewed-grid-recall",
+    "sha256": "00fcfd68d7fc6ac433b1eca72d8771b8bc184954eb2cb2b49824e7f3fbd4502d",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "sets-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets"
+    ],
+    "sectionsReviewed": "sets: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Inclusion-exclusion; power-set counting; complement relative to U",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-sets-study-grid-recall",
+    "sha256": "04dfb787432f923c2b309fd0910812ef4de7e72ad33ed753bce9d4dfd99b1c6e",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "sets-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets"
+    ],
+    "sectionsReviewed": "sets: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Inclusion-exclusion; power-set counting; complement relative to U",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-relations-reviewed-grid-academic",
+    "sha256": "d43dbab65bde08f8800f7649543a2b3f7ce6d8bfe72f476180bc0bd6c30d2d40",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "relations-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions"
+    ],
+    "sectionsReviewed": "relations: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Domain, codomain, range; composition domains; inverse restrictions",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-relations-functions-study-grid-academic",
+    "sha256": "aa02aad2daef7c75536289677732d47b9b96744af6beca448598bcf5c7edc508",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "relations-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions"
+    ],
+    "sectionsReviewed": "relations: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Domain, codomain, range; composition domains; inverse restrictions",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-relations-reviewed-grid-revision",
+    "sha256": "f7bba9e3d553a100e7a04918443fd5fe89b234696db8776f1dd2a6636810121e",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "relations-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions"
+    ],
+    "sectionsReviewed": "relations: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Domain, codomain, range; composition domains; inverse restrictions",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-relations-functions-study-grid-revision",
+    "sha256": "e6bc8558357a82f05361a239cd5c3ebc67414efdefc3a97c065bdf71d8e82b89",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "relations-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions"
+    ],
+    "sectionsReviewed": "relations: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Domain, codomain, range; composition domains; inverse restrictions",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-relations-reviewed-grid-recall",
+    "sha256": "002bd4a2ee7751145210523fe1e6204515888be24ac3a6da4587b0aaae7c2c55",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "relations-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions"
+    ],
+    "sectionsReviewed": "relations: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Domain, codomain, range; composition domains; inverse restrictions",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-relations-functions-study-grid-recall",
+    "sha256": "ecbcf9eaf21ab094d10ea4698aa06e8d073c9ba623ddab4b3732d3b6dd4c3e27",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "relations-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions"
+    ],
+    "sectionsReviewed": "relations: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Domain, codomain, range; composition domains; inverse restrictions",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-logarithms-reviewed-grid-academic",
+    "sha256": "6513575b52265ad243598b30150b033b7873d67077063eaac38eac1923f83801",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "logarithms-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions"
+    ],
+    "sectionsReviewed": "logarithms: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Product and quotient laws from exponents; domain filtering; change of base",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-logarithms-study-grid-academic",
+    "sha256": "9599c4213cb76e7d4e4a340b717457825a8bf19b1bc15e75e76dc2b75ede3e9c",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "logarithms-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions"
+    ],
+    "sectionsReviewed": "logarithms: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Product and quotient laws from exponents; domain filtering; change of base",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-logarithms-reviewed-grid-revision",
+    "sha256": "3d3250bbbba4e9dde050a061c8b2894fbae2ff0e05696a3eabc63900c21b6bc7",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "logarithms-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions"
+    ],
+    "sectionsReviewed": "logarithms: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Product and quotient laws from exponents; domain filtering; change of base",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-logarithms-study-grid-revision",
+    "sha256": "8ec3fd67a8b687fcb68c652f8dc901bfe9da70b1bd0619af194c628f0f90434c",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "logarithms-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions"
+    ],
+    "sectionsReviewed": "logarithms: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Product and quotient laws from exponents; domain filtering; change of base",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-logarithms-reviewed-grid-recall",
+    "sha256": "6e92f3bf217e9bdb3acfb609d777acba71dcb8ca5e9816b7150e43488c8fe4ca",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "logarithms-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions"
+    ],
+    "sectionsReviewed": "logarithms: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Product and quotient laws from exponents; domain filtering; change of base",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-logarithms-study-grid-recall",
+    "sha256": "f2dbab9595468fdc6bf00125de8fd65d077d39614f212a93b680c8359cd5d202",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "logarithms-1"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions"
+    ],
+    "sectionsReviewed": "logarithms: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Product and quotient laws from exponents; domain filtering; change of base",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-combinatorics-reviewed-grid-academic",
+    "sha256": "957ace897b5805a27be7fe06ef64620c15b1efdb9f4909d0dabae8835599f615",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "combinatorics-1",
+      "combinatorics-2"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+      "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations"
+    ],
+    "sectionsReviewed": "combinatorics: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Permutation and combination derivation; disjoint cases; repeated letters",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-combinatorics-study-grid-academic",
+    "sha256": "ecd8b3a0efcb4fad41f347a5c80736426d8956664e215f3523279786f595ee16",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "combinatorics-1",
+      "combinatorics-2"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+      "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations"
+    ],
+    "sectionsReviewed": "combinatorics: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Permutation and combination derivation; disjoint cases; repeated letters",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-combinatorics-reviewed-grid-revision",
+    "sha256": "727152c6a7bebc1c107bf5b1397c0811aa3993840cca98c7dc1ebb119552de0e",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "combinatorics-1",
+      "combinatorics-2"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+      "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations"
+    ],
+    "sectionsReviewed": "combinatorics: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Permutation and combination derivation; disjoint cases; repeated letters",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-combinatorics-study-grid-revision",
+    "sha256": "5ecda27ba8e51b01cdfb74b0462fb8d0db5688ac74da49c1273e1bf24f1c13c8",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "combinatorics-1",
+      "combinatorics-2"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+      "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations"
+    ],
+    "sectionsReviewed": "combinatorics: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Permutation and combination derivation; disjoint cases; repeated letters",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-combinatorics-reviewed-grid-recall",
+    "sha256": "74fd5b087a90ba460f56b03f5275390c3434494a13c76a674da15c337a2d5896",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "combinatorics-1",
+      "combinatorics-2"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+      "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations"
+    ],
+    "sectionsReviewed": "combinatorics: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Permutation and combination derivation; disjoint cases; repeated letters",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-combinatorics-study-grid-recall",
+    "sha256": "d86fbdab904caf9b1fda1b4c1d7b50d2814a44270a74127df0dcf85aa412116d",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "combinatorics-1",
+      "combinatorics-2"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+      "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations"
+    ],
+    "sectionsReviewed": "combinatorics: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Permutation and combination derivation; disjoint cases; repeated letters",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-progressions-reviewed-grid-academic",
+    "sha256": "234dfcb006e4bc308164a4869352d53c6e3b9952ed1947ae4454130e8af7be2c",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "progressions-1",
+      "progressions-2",
+      "progressions-3"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences",
+      "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences",
+      "Entrar Mathematics assignment 082, Grade 9 sequences and progressions"
+    ],
+    "sectionsReviewed": "progressions: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Arithmetic and geometric sum derivations; r=1; nonunique finite patterns",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-advanced-progressions-study-grid-academic",
+    "sha256": "6f56f209819fbc9f88cf47167db756db80ca6fb1ed78a6a492eb91b9a5a315cb",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "progressions-1",
+      "progressions-2",
+      "progressions-3"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences",
+      "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences",
+      "Entrar Mathematics assignment 082, Grade 9 sequences and progressions"
+    ],
+    "sectionsReviewed": "progressions: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Arithmetic and geometric sum derivations; r=1; nonunique finite patterns",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-progressions-reviewed-grid-revision",
+    "sha256": "c527df2f6c553f9e53961903252c56a0d0885038a77ff08ceadf0498a1700076",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "progressions-1",
+      "progressions-2",
+      "progressions-3"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences",
+      "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences",
+      "Entrar Mathematics assignment 082, Grade 9 sequences and progressions"
+    ],
+    "sectionsReviewed": "progressions: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Arithmetic and geometric sum derivations; r=1; nonunique finite patterns",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-advanced-progressions-study-grid-revision",
+    "sha256": "4645694e1dcd0f8b3c76d76df4994a27181600250565089375f1404a3e49c889",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "progressions-1",
+      "progressions-2",
+      "progressions-3"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences",
+      "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences",
+      "Entrar Mathematics assignment 082, Grade 9 sequences and progressions"
+    ],
+    "sectionsReviewed": "progressions: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Arithmetic and geometric sum derivations; r=1; nonunique finite patterns",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-math-progressions-reviewed-grid-recall",
+    "sha256": "cc1f1cd8ec44db72b351c592622ef60418e3fe664240e7bbf25f283b09016780",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "progressions-1",
+      "progressions-2",
+      "progressions-3"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences",
+      "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences",
+      "Entrar Mathematics assignment 082, Grade 9 sequences and progressions"
+    ],
+    "sectionsReviewed": "progressions: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Arithmetic and geometric sum derivations; r=1; nonunique finite patterns",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  },
+  {
+    "resourceId": "grade-9-advanced-progressions-study-grid-recall",
+    "sha256": "1f1838b8a3a187a9c1bfd3075650eee710735a0c7fd2ed19ee899c894e2d98e3",
+    "score": null,
+    "academicStatus": "partial-source-review",
+    "sourceIds": [
+      "progressions-1",
+      "progressions-2",
+      "progressions-3"
+    ],
+    "sourceEvidence": [
+      "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences",
+      "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences",
+      "Entrar Mathematics assignment 082, Grade 9 sequences and progressions"
+    ],
+    "sectionsReviewed": "progressions: targeted definitions, worked examples and tier summary",
+    "claimsReviewed": "Arithmetic and geometric sum derivations; r=1; nonunique finite patterns",
+    "limitations": "Conceptual review against the listed references. The school advanced-course syllabus and full question-bank coverage remain unverified."
+  }
+]

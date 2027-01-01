@@ -11,3 +11,20 @@
 
 - प्रेम के धागे का उदाहरण क्या सिखाता है?
 - रहीम दैनिक उदाहरण क्यों लेते हैं?
+
+
+## स्रोत पर आधारित अतिरिक्त अध्ययन
+
+### स्मरण संकेत
+
+- धागा · संबंध की गाँठ।
+- पंक · उपयोगिता।
+- जड़ · मूल पर ध्यान।
+- सुई · उचित साधन।
+- पानी · चमक, मान, जल।
+
+## Source references
+
+- Entrar Hindi assignment 222 · रहीम के दोहे
+- [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+- [NCERT Sparsh · Dohe](https://ncert.waala.in/uploads/ncert-class-9/hindi-sparsh/chapter-7-1764778127.pdf) · Selected claims only.

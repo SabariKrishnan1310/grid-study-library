@@ -48,3 +48,25 @@ Solve log₃(x − 1) + log₃(x + 1) = 2. The original domain requires x > 1. C
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 2; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Advanced mathematics review
+
+### Derive the product law
+
+For b > 0, b ≠ 1 and M,N > 0, write M = bᵘ and N = bᵛ. Then MN = bᵘ⁺ᵛ, so logᵦ(MN) = u + v = logᵦ M + logᵦ N. Division follows from bᵘ/bᵛ = bᵘ⁻ᵛ. These laws do not distribute over addition.
+
+### Solve with the original domain
+
+Solve log₂(x − 2) + log₂(x + 1) = 3. The original domain is x > 2. Combine to obtain (x − 2)(x + 1) = 8, or x² − x − 10 = 0. The candidates are (1 ± √41)/2. Only (1 + √41)/2 > 2 is valid. Substitution into the product gives 8.
+
+### Change of base and direction
+
+If y = logᵦ x, then bʸ = x. Taking logarithms in any valid common base gives y log b = log x and y = log x / log b. A base between 0 and 1 gives a decreasing logarithm. For example log₁/₂(1/8) = 3 since (1/2)³ = 1/8.
+
+![Logarithms worked mathematical model](__GRID_BASE__/media/advanced-maths-review/logarithms.svg)
+
+## Source references
+
+- [OpenStax Precalculus 2e §4.3, Logarithmic Functions](https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

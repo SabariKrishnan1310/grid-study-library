@@ -4,8 +4,12 @@
   "subject": "Mathematics",
   "grade": 9,
   "board": "CBSE",
-  "chapter": 0,
+  "chapter": 9,
   "sources": [
+    {
+      "reference": "Entrar Mathematics assignment 021, Ganita Manjari Grade 9 Part II Chapter 9",
+      "scope": "Textbook chapter pages 1–7, converse, counterexamples and proof"
+    },
     {
       "reference": "Entrar Mathematics assignment 021",
       "scope": "School chapter worksheet or chapter material"

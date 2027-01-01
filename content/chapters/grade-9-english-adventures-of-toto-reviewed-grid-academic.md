@@ -56,6 +56,22 @@ Toto copies the narrator’s bathing habits and nearly boils himself in a kettle
 
 The narrator balances affection with criticism. Toto’s lively intelligence makes him entertaining, yet the torn clothes and broken dishes make him unsuitable as a long-term pet for this household. The return to the same seller gives the story a circular ending.
 
+## Close reading and evidence
+
+### Follow the narrator’s viewpoint
+
+Grandfather buys Toto for five rupees because he wants to add the monkey to his collection. When Toto tears the wallpaper and the narrator’s blazer, Grandfather admires his cleverness. The narrator’s worry about Grandmother makes the contrast between the adults’ expectations comic.
+
+### Explain the train episode
+
+The narrator cannot go on the journey and hears about it from Grandfather. At Saharanpur the collector treats Toto as a dog and charges three rupees. When Grandfather offers the tortoise for inspection, the collector charges nothing because it is not a dog. The reversal exposes the absurdity of the classification.
+
+### Connect the ending to the opening
+
+Toto’s imitation of bathing and his theft of the pulao show curiosity with costly consequences. Grandfather sells him back to the same driver for three rupees. The circular ending makes the family’s practical limit clear.
+
+**Model response** — Grandfather first delights in Toto’s cleverness, but the damaged clothes and broken dish make keeping him expensive. The return to the seller for less than the purchase price shows how enthusiasm gives way to a practical decision.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Adventures of Toto](https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf)
@@ -66,3 +82,5 @@ The narrator balances affection with criticism. Toto’s lively intelligence mak
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
+
+- [NCERT Moments · The Adventures of Toto](https://www.ncert.nic.in/textbook/pdf/iemo102.pdf)

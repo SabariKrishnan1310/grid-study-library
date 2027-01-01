@@ -19,14 +19,24 @@ kind: "Revision"
 
 - **Worked example** — A bicycle starts from rest and accelerates at 2 m/s² for 3 s.
 
-![Motion teaching diagram: Position and time, Velocity and acceleration, Graphs and equations](__GRID_BASE__/media/grid-science-motion.svg)
+![Velocity–time graph and displacement derivation](__GRID_BASE__/media/physics/velocity-graph.png)
+
+*[Noname22124, displacement for uniform acceleration, CC0 1.0](https://commons.wikimedia.org/wiki/File:Displacement_formula_for_uniform_acceleration_by_Velocity-Time_Graph.png).* The rectangle and triangle together give displacement for constant acceleration.
 
 ## Recall question
 
 A runner goes 60 m east then 20 m west in 20 s. Find average speed and velocity.
 
 
+## Rapid recall
+
+- Round trip to the starting point? Zero displacement.
+- Velocity–time slope? Acceleration.
+- Negative area under a velocity–time graph? Negative displacement.
+
+
 ## Source references
 
 - Entrar Physics assignment 248
-- GRID original worked examples and diagrams
+- GRID original explanations and worked examples
+- Noname22124, displacement for uniform acceleration, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Displacement_formula_for_uniform_acceleration_by_Velocity-Time_Graph.png

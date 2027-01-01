@@ -75,7 +75,7 @@ export const grammarQuestions: PracticeQuestion[] = [
     "topic": "English Reading Comprehension · Examination Guide",
     "chapter": "grade-9-english-reading-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "What percentage preferred the afternoon in the example?",
+    "prompt": "A survey of 100 visitors found that 35 preferred the afternoon. What percentage preferred the afternoon?",
     "options": [],
     "answer": "35 out of 100 visitors preferred the afternoon, so the percentage is 35%.",
     "explanation": "35 out of 100 visitors preferred the afternoon, so the percentage is 35%.",

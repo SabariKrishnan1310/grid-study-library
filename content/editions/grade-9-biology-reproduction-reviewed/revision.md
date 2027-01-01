@@ -26,3 +26,9 @@ Asexual reproduction involves no fusion of gametes and often produces geneticall
 - Pollination transfers pollen to a stigma; fertilisation fuses gametes.
 - After fertilisation, the zygote develops into an embryo, the ovule generally becomes a seed and the ovary becomes a fruit.
 - External fertilisation occurs outside the body. Human fertilisation usually occurs in an oviduct, and implantation occurs in the uterus.
+
+## Reproduction checks
+
+- Binary fission divides one cell. Budding forms an outgrowth. Vegetative propagation uses plant parts.
+- Pollination transfers pollen to a stigma. Fertilisation fuses gametes. An ovule generally becomes a seed.
+- Meiosis reduces chromosome number in the sexual life cycle. Fertilisation restores the diploid number.

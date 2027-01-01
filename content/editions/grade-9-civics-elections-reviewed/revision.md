@@ -1,31 +1,15 @@
-## Revision outline
+## Election sequence
 
-- **Why elections matter** · Elections allow citizens to choose representatives and influence policy.
+- **Constituency** · electoral area. **Delimitation** · drawing its boundaries.
+- **Roll** · registered voters. Candidates nominate, campaign and face voting and counting.
+- **FPTP** · highest vote total wins. With 40, 35 and 25 votes, the winner has a 40% plurality.
+- **Proportional representation** · allocates seats using a different method to reflect vote shares more closely.
 
-- **Franchise and constituencies** · Eligible Indian citizens aged 18 or older may register to vote, subject to legal requirements.
+## Rules and access
 
-- **Constitutional framework** · Article 324 concerns the Election Commission’s supervision of specified elections.
+- **Article 324** · Election Commission. **Article 326** · adult suffrage for Lok Sabha and assembly elections, subject to qualifications.
+- **RPA 1950** · rolls and seat allocation. **RPA 1951** · conduct, qualifications and disputes.
+- **VVPAT** · visible paper verification. **ETPBS** · postal voting support for eligible service voters.
+- **Reserved seats** · all eligible voters in the constituency can vote.
 
-- **Election laws and institutions** · The Representation of the People Act, 1950 deals with matters including electoral rolls and allocation and delimitation provisions.
-
-- **Voting systems** · In a first-past-the-post constituency, the candidate with the most votes wins, even without an absolute majority.
-
-- **Parties and coalitions** · Parties present candidates and programmes, mobilise voters and organise legislative work.
-
-- **Technology and access** · Electronic voting machines support voting and counting.
-
-- **Worked application** · Three candidates receive 40, 35 and 25 votes.
-
-## Key ideas
-
-- Elections enable choice and accountability.
-
-- Constituencies elect representatives.
-
-- FPTP · highest vote total wins.
-
-- ECI · supervises specified elections.
-
-- 1950 Act · rolls and related framework. 1951 Act · conduct and qualifications.
-
-- Coalitions involve cooperation between parties.
+![Study model](__GRID_BASE__/media/grid-social-elections.svg)

@@ -11,3 +11,19 @@
 
 - अभियान में दल का सहयोग क्यों आवश्यक था?
 - पाठ को यात्रा-वृत्तांत क्यों कहेंगे?
+
+
+## स्रोत पर आधारित अतिरिक्त अध्ययन
+
+### स्मरण संकेत
+
+- मीनू मेहता · सीढ़ियाँ और रस्सियाँ।
+- खुंभु · बदलता रास्ता।
+- लोपसांग · तंबू से बचाव।
+- साउथ कोल · अगली चढ़ाई की तैयारी।
+
+## Source references
+
+- Entrar Hindi assignment 202 · एवरेस्ट : मेरी शिखर यात्रा
+- [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+- [NCERT Sparsh · Everest: Meri Shikhar Yatra](https://ncert.waala.in/uploads/ncert-class-9/hindi-sparsh/chapter-2-1764777908.pdf) · Selected claims only.

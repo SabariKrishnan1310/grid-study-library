@@ -11,3 +11,17 @@
 ## Test yourself
 
 Why can the traveller not return easily?
+
+## Close reading and exam practice
+
+1. Were the paths clearly different? The speaker briefly favours one, then says both were worn about equally.
+2. Why is returning doubtful? One route leads to further routes.
+3. Does the final sigh prove regret? No. Its emotional meaning is open to interpretation.
+
+## Source references
+
+- GRID preserved study edition · road-not-taken
+- GRID annual examination supplement
+- [Poetry Foundation · The Road Not Taken](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) · Selected claims only.
+
+- [NCERT Beehive · Chapter 1](https://www.ncert.nic.in/textbook/pdf/iebe101.pdf)

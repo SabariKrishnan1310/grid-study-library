@@ -1,3 +1,5 @@
-## Solid measurement
 
-Pyramid volume = Bh/3 for base area B and perpendicular height h. Cone curved area = πrl and volume = πr²h/3. Sphere area = 4πr² and volume = 4πr³/3. Hemisphere total area = 3πr² when its base is included.
+## Worked checks
+- Cone slant height l = √(r² + h²). Curved area = πrl and volume = πr²h/3.
+- For a cylinder topped by a hemisphere of the same radius, add volumes and exclude the shared circular face from external area.
+- Multiplying lengths by k multiplies areas by k² and volumes by k³.

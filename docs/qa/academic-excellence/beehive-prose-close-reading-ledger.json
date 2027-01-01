@@ -1,0 +1,122 @@
+[
+  {
+    "resourceId": "grade-9-english-sound-of-music-reviewed-grid-academic",
+    "sha256": "310ad34fc5dfb6d80d01b41ef7603e0de089848ae8fdeb939bc1da258120349b",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=49",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, The Sound of Music, Parts I–II; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-sound-of-music-reviewed-grid-revision",
+    "sha256": "5e805557295084008a866576f7771202ed1c63892c3420aff2b5f0e7620e945c",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=49",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, The Sound of Music, Parts I–II; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-sound-of-music-reviewed-grid-recall",
+    "sha256": "8c2f69d3b84a1978ff53bbb938ad6a14a08120da1df653ce49707bf7098f64cc",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=49",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, The Sound of Music, Parts I–II; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-truly-beautiful-mind-reviewed-grid-academic",
+    "sha256": "8695d392fdf34c4949ec2e01d433d0d5a9078b19f977372df41de6d1bd76fb7e",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe104.pdf",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, A Truly Beautiful Mind; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-truly-beautiful-mind-reviewed-grid-revision",
+    "sha256": "e7a95354f334fe8810b70099a8bc99fd9c40963a5cf5a990ecb21f3434f68313",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe104.pdf",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, A Truly Beautiful Mind; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-truly-beautiful-mind-reviewed-grid-recall",
+    "sha256": "2b1d71d9939e35bc8014789c4b6018e530625fe3fa9bc824df576c84ddcf2dd5",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe104.pdf",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, A Truly Beautiful Mind; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-my-childhood-reviewed-grid-academic",
+    "sha256": "94e5301c208d5778dd074086724e639926ffb86538d983117ed01c73a10b449d",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=50",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, My Childhood, A.P.J. Abdul Kalam; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-my-childhood-reviewed-grid-revision",
+    "sha256": "af56553a8ce9978e8c9ff5b622491f727f010ca8f3ba8330799661931ae2deab",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=50",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, My Childhood, A.P.J. Abdul Kalam; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-my-childhood-reviewed-grid-recall",
+    "sha256": "64eeaaf0f7bc0aae93e67e757a34af5d34bac2d3fc509405cbbb404b367bcfbe",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=50",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, My Childhood, A.P.J. Abdul Kalam; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-reach-for-the-top-reviewed-grid-academic",
+    "sha256": "b85b7cf04e720c38d768a6ad0eaa819f84cfacd07140d4a59216c7b5a366dee6",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe107.pdf",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, Reach for the Top, Parts I–II; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-reach-for-the-top-reviewed-grid-revision",
+    "sha256": "92b55737537f84bb8df356cd691cb28694e75d35893397a52d7e67f6f2e65720",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe107.pdf",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, Reach for the Top, Parts I–II; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  },
+  {
+    "resourceId": "grade-9-english-reach-for-the-top-reviewed-grid-recall",
+    "sha256": "b86b2bbb1556cc72dda0f50a68d16090c5571d9a3b0b51da536537d59e2114a4",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe107.pdf",
+      "https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf"
+    ],
+    "sourceReview": "NCERT Beehive, Reach for the Top, Parts I–II; Selected narrative details, chronology and evidence-based interpretation; original practice added. Selected claims only. School-specific edition and all textbook exercises not independently verified."
+  }
+]

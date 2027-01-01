@@ -26,3 +26,9 @@ Xylem conducts water and minerals mainly from roots. Phloem transports organic n
 - Epidermis protects, xylem carries water and minerals, and phloem carries sugars between sources and sinks.
 - Apical meristems increase length, lateral meristems increase girth, and intercalary meristems support regrowth in some plants.
 - Tendons join muscle to bone; ligaments join bone to bone. Pivot, hinge and ball-and-socket joints allow different movements.
+
+## Structure and function checks
+
+- Root hairs increase surface area for absorption. Guard cells regulate stomata.
+- Xylem conducts water and minerals and supports the plant. Phloem carries organic nutrients between sources and sinks.
+- Thin squamous cells allow exchange. Tendons join muscle to bone; ligaments join bone to bone.

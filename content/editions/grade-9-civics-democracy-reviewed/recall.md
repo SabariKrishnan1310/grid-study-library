@@ -1,17 +1,17 @@
-## Recall in 60 seconds
+## Retrieve without looking
 
-- Popular sovereignty · authority rests with citizens.
+1. Who is the source of democratic authority?
+2. What distinguishes transparency from accountability?
+3. How does judicial review limit power?
+4. What changed through the 73rd Amendment?
+5. Why is the 1977 election significant?
 
-- Free elections require genuine choice.
+## Check your answers
 
-- Rule of law constrains public power.
+- **Popular sovereignty** · authority rests with the people.
+- **Transparency** · access to information. **Accountability** · answerability for decisions.
+- **Judicial review** · courts examine whether actions comply with law.
+- **73rd Amendment** · strengthened rural local self-government.
+- **1977** · voters changed the government after the Emergency.
 
-- Rights protect participation and minorities.
-
-- Checks and balances limit concentrated power.
-
-- Accountability and transparency support public oversight.
-
-## Test yourself
-
-Explain each key idea using one example. Check the Academic Edition for the full reasoning.
+![Study model](__GRID_BASE__/media/grid-social-democracy.svg)

@@ -28,5 +28,7 @@ for i,(slug,title,source,kind,labels,sections,qa) in enumerate(rows):
  out.append(dict(id='grid-maths-'+slug+'-written',subject='Mathematics',topic=title,chapter=chapter,difficulty='Challenge',prompt=qa[0],options=[],answer=qa[1],explanation=qa[1],type='Written response',criteria=[qa[1],'Show the relevant rule or reasoning and check the result.']))
 reviewed=json.loads((ROOT/'scripts/content/maths-probability-questions.json').read_text())
 out=[reviewed.get(q['id'],q) for q in out]
+new_book=json.loads((ROOT/'scripts/content/maths-new-book-question-overrides.json').read_text())
+out=[new_book.get(q['id'],q) for q in out]
 out.extend(q for ident,q in reviewed.items() if ident not in {item['id'] for item in out})
 (ROOT/'lib/maths-questions.ts').write_text('import type { PracticeQuestion } from "./practice-data";\n\nexport const mathsQuestions: PracticeQuestion[] = '+json.dumps(out,ensure_ascii=False,indent=2)+';\n')

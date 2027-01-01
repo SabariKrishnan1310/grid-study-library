@@ -76,8 +76,8 @@ export const mathScienceMarking: Record<string, string[]> = {
     "Obtains 16π cm²"
   ],
   "grid-maths-coordinates-written": [
-    "Identifies positive x and negative y",
-    "Places the point in quadrant IV"
+    "Changes y to −3 while retaining x = −4.",
+    "Checks √(16 + 9) = 5 for both points."
   ],
   "grid-maths-circles-written": [
     "Identifies the common intercepted arc",
@@ -90,9 +90,9 @@ export const mathScienceMarking: Record<string, string[]> = {
     "Add the disjoint probabilities to obtain 4/9."
   ],
   "grid-maths-sequences-written": [
-    "Identifies first term 2 and ratio 3",
-    "Uses aₙ = arⁿ⁻¹",
-    "Calculates 2 × 3⁵ = 486"
+    "Identifies r = 1/3.",
+    "Uses aₙ = arⁿ⁻¹ with n = 7.",
+    "Simplifies 81/729 to 1/9."
   ],
   "grid-maths-propositions-written": [
     "States the converse: every rectangle is a square",
@@ -100,14 +100,14 @@ export const mathScienceMarking: Record<string, string[]> = {
     "Concludes the converse is false"
   ],
   "grid-maths-data-written": [
-    "Orders or recognises the ordered data",
-    "Identifies middle values 5 and 7",
-    "Calculates median 6"
+    "Uses totals 720 and 75n.",
+    "Sets 720 + 75n = 69(12 + n).",
+    "Solves n = 18 and checks the combined mean."
   ],
   "grid-maths-two-variables-written": [
-    "Substitutes x = 3 and y = 1",
-    "Checks 3 + 1 = 4",
-    "Concludes the point satisfies the equation"
+    "Eliminates y to obtain 3x = 9.",
+    "Finds x = 3 and y = 4.",
+    "Checks both original equations."
   ],
   "grid-maths-perimeter-area-written": [
     "Uses sector area (θ/360°)πr²",

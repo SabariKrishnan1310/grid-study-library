@@ -41,6 +41,14 @@ The leaf appears to endure the storm. She reconsiders her fatalistic belief and 
 - **Masterpiece** — Behrman dies of pneumonia after painting the leaf; his art helps restore hope.
 - **Technique** — The final revelation changes the meaning of earlier scenes.
 
+## Close reading and evidence
+
+- Johnsy → pneumonia and a belief tied to falling leaves.
+- Sue → care, conversation and medical help.
+- Persistent leaf → renewed interest in living.
+- Ladder, lantern, brushes and paint → Behrman’s work.
+- Ending → masterpiece as a practical act of care.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Last Leaf](https://files.supercop.in/ncert-books/2025/class9/iemo107.pdf)
@@ -54,3 +62,5 @@ Sue reveals the truth after Behrman dies of pneumonia. The ladder, lantern, brus
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
+
+- [NCERT Moments · The Last Leaf](https://www.ncert.nic.in/textbook/pdf/iemo107.pdf)

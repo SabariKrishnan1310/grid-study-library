@@ -35,7 +35,7 @@ export const samplePapers: SamplePaper[] = [
   },
   {
     id: "annual-advanced-mathematics",
-    title: "Annual · Advanced Mathematics practice",
+    title: "Annual · Mathematics extension practice",
     minutes: 25,
     instructions:
       "Show working in Section B. Check domains and explain your reasoning. This is an original practice paper.",
@@ -63,7 +63,7 @@ export const samplePapers: SamplePaper[] = [
       },
       {
         title: "Section B · Written responses",
-        questionIds: written([1, 2, 3, 24, 25, 26, 27]),
+        questionIds: [...written([1, 2, 3, 24, 25]), "grid-literature-english-my-childhood-written-1", ...written([27])],
       },
     ],
   },
@@ -89,15 +89,15 @@ export const samplePapers: SamplePaper[] = [
     title: "Annual · Social Science practice",
     minutes: 25,
     instructions:
-      "Answer each question. Support explanations with relevant concepts and use the criteria to self-mark Section B.",
+      "Answer each question. This practice set samples history, geography, civics and economics. Use the criteria to self-mark Section B.",
     sections: [
       {
         title: "Section A · Multiple choice",
-        questionIds: extra([18, 19, 20, 21, 22, 23]),
+        questionIds: ["grid-social-1-mcq-1", "grid-social-2-mcq-2", "grid-social-3-mcq-3", "grid-social-4-mcq-1", "grid-social-6-mcq-1", "grid-social-8-mcq-3"],
       },
       {
         title: "Section B · Written responses",
-        questionIds: written([19, 20, 21, 22, 23]),
+        questionIds: ["grid-social-2-written", "grid-social-3-written", "grid-social-4-written", "grid-social-6-written", "grid-social-8-written"],
       },
     ],
   },

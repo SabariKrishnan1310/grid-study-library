@@ -26,9 +26,17 @@ kind: "Revision"
 अरुण कमल सुगंध बनाने वाले हाथों के साथ गंदे और कठिन परिवेश को रखते हैं।
 
 
+## पाठ के प्रमाण से अतिरिक्त अध्ययन
+
+### स्मरण संकेत
+
+- हाथ · नसें · नाखून · चोट।
+- केवड़ा, गुलाब, खस, रातरानी · सुगंध।
+- गंदगी और खुशबू का विरोध · विषमता।
+
 ## Source references
 
-- [NCERT · खुशबू रचते हैं हाथ](https://ncert.nic.in/textbook/pdf/ihsp110.pdf)
+- [NCERT · खुशबू रचते हैं हाथ](https://cdn1.byjus.com/wp-content/uploads/2019/11/NCERT-Book-for-Class-9-Sparsh-Textbook-Chapter-13.pdf)
 
 - Entrar Hindi assignment 011 · खुशबू रचते हैं हाथ
 - [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)

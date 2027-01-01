@@ -30,3 +30,18 @@ Why measure use before and after a change?
 
 - Entrar AI assignment 208
 - GRID original worked examples and diagrams
+
+<!-- GRID employability depth -->
+
+## Retrieve without looking
+
+- How does reuse differ from recycling?
+- What is a baseline in a conservation investigation?
+- Why compare similar conditions?
+
+**Check** · Reuse extends an item's use. A baseline is the initial measurement. Other changes can affect the result.
+
+## Review references
+
+- [CBSE Class IX employability curriculum, Unit 5](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf)
+- [NCERT Employability Skills, Class IX](https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf)

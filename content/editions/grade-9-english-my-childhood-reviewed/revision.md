@@ -21,3 +21,29 @@ The teacher separates Kalam from his friend because of religious difference. Lak
 **What does Kalam’s father teach about education?**
 
 His support for further study encourages independence. He accepts the difficulty of separation so that Kalam can pursue learning.
+
+
+## Additional source-checked study
+
+### Evidence to recall
+
+- **Family** — Father’s honesty and discipline; mother’s kindness.
+- **Work** — Tamarind seeds, then newspaper bundles with Samsuddin.
+- **Classroom** — New teacher separates Kalam and Ramanadha; Lakshmana Sastry intervenes.
+- **Meal** — Iyer serves Kalam; his wife serves him on the next visit.
+- **Departure** — Father supports study in Ramanathapuram and uses the seagull image.
+
+## Evidence-led reading practice
+
+- Rameswaram → secure home, modest comforts.
+- Seeds sold → earlier earnings; newspaper bundles → first wages.
+- Classroom → teacher separates friends; Lakshmana Sastry challenges him.
+- Meal → Iyer serves Kalam; his wife serves him on the next visit.
+- Seagull → father’s image for independence through study.
+
+## Source references
+
+- [NCERT Class 9 Beehive · My Childhood](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- GRID original study explanations and practice
+
+- [NCERT excerpt · My Childhood](https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=50)

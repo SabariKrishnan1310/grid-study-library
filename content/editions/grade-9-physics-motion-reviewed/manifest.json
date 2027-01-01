@@ -11,8 +11,12 @@
       "scope": "School handout used to determine scope"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "GRID original explanations and worked examples",
+      "scope": "Teaching explanations"
+    },
+    {
+      "reference": "Noname22124, displacement for uniform acceleration, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Displacement_formula_for_uniform_acceleration_by_Velocity-Time_Graph.png",
+      "scope": "Illustration"
     }
   ]
 }

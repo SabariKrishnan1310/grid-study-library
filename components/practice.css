@@ -63,6 +63,18 @@
   display: grid;
   gap: 8px;
 }
+.flashcard-options {
+  display: grid;
+  gap: 0.5rem;
+  padding-inline-start: 2rem;
+  overflow-wrap: anywhere;
+}
+.flashcard-options li {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface2);
+}
 .practice-options label,
 .practice-feedback {
   border: 1px solid var(--line);

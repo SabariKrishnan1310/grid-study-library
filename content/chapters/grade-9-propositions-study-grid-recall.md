@@ -24,3 +24,18 @@ Is the converse of “a square is a rectangle” true?
 ## Source and scope
 
 Propositions and their Converses (Entrar assignment 21). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## New-book review
+
+### Retrieve the distinction
+
+- Converse → swap hypothesis and conclusion.
+- Counterexample → true hypothesis, false conclusion.
+- Square ⇔ odd number of positive factors → pair divisors.
+- Pythagoras converse → construct a right triangle and use SSS.
+
+## Source references
+
+- Entrar Mathematics assignment 021, Ganita Manjari Grade 9 Part II Chapter 9
+- Entrar Mathematics assignment 021
+- GRID original worked examples and diagrams

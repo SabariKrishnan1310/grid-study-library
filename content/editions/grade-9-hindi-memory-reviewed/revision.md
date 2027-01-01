@@ -21,3 +21,20 @@
 **शीर्षक उपयुक्त क्यों है?**
 
 कथावाचक बचपन की घटना को स्मरण के रूप में प्रस्तुत करता है। घटना की भावनाएँ समय बीतने पर भी जीवित हैं।
+
+
+## पाठ के प्रमाण से अतिरिक्त अध्ययन
+
+### घटनाक्रम
+
+- **कुआँ** — बच्चों की शरारत और साँप की फुफकार सुनने की इच्छा।
+- **चिट्ठियाँ** — टोपी से कुएँ में गिरना।
+- **निर्णय** — जिम्मेदारी और डाँट का भय।
+- **सहयोग** — धोतियाँ जोड़ना, चिट्ठियाँ ऊपर भेजना।
+- **शीर्षक** — बचपन के संकट का बाद में स्मरण।
+
+## Source references
+
+- Entrar Hindi assignment 148 · स्मृति
+- [NCERT कक्षा 9 · संचयन](https://ncert-class-9.github.io/Pdf/pdfs/Hindi/Sanchayan.pdf)
+- [NCERT Sanchayan · Smriti](https://cdn1.byjus.com/wp-content/uploads/2019/09/CBSE-Class-9-NCERT-Book-Hindi-Sanchayan-chapter-2.pdf) · Selected claims only.

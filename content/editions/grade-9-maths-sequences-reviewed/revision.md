@@ -8,7 +8,7 @@
 
 - **Representations** — Tables, diagrams and formulas can describe the same pattern. Look for how the figure grows and connect the change to the difference or ratio. A finite list can have multiple possible rules.
 
-![Predicting What Comes Next: Exploring Sequences visual model: List terms, Find a rule, Predict a term](__GRID_BASE__/media/grid-maths-sequences.svg)
+![Predicting What Comes Next: Exploring Sequences mathematical plot](__GRID_BASE__/media/maths-reviewed/sequences.svg)
 
 ## Worked check
 
@@ -16,6 +16,9 @@
 
 The ratio is 3. The sixth term is 2 × 3⁵ = 486.
 
-## Sequence rules
 
-For first term a and common difference d, aₙ = a + (n − 1)d. For common ratio r, aₙ = arⁿ⁻¹. The sum 1 + 2 + … + n = n(n + 1)/2. A recursive rule needs an initial term.
+## Progression checks
+
+- AP nth term = a + (n − 1)d. Sum Sₙ = n[2a + (n − 1)d]/2.
+- If t₄ = 17 and t₉ = 37, d = (37 − 17)/5 = 4 and a = 5.
+- GP nth term = arⁿ⁻¹. For t₂ = 12 and t₄ = 108, r² = 9; both signs of r are possible unless a condition excludes one.

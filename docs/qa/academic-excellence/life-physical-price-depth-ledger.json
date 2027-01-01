@@ -1,0 +1,110 @@
+[
+  {
+    "resourceId": "grade-9-geography-life-reviewed-grid-academic",
+    "subject": "Geography",
+    "sha256": "a7f48e82bb88bef4fbd9b774dc28bf91e7e88c015ac4582b8888440b25015363",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Biomes, ecosystems, biodiversity, conservation, shared resources and map interpretation with NCERT textbook and supplied school handout 018. Checked worked examples and schematic diagram applicability. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-2/class-9-social-science-chapter-2.pdf",
+      "Entrar Grade 9 Social Studies assignment 018"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-life-reviewed-grid-revision",
+    "subject": "Geography",
+    "sha256": "b0e8bf722d6cec55a37803b70397076a8d78e3f7c33ee95e4017837ba86f5c77",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Biomes, ecosystems, biodiversity, conservation, shared resources and map interpretation with NCERT textbook and supplied school handout 018. Checked worked examples and schematic diagram applicability. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-2/class-9-social-science-chapter-2.pdf",
+      "Entrar Grade 9 Social Studies assignment 018"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-life-reviewed-grid-recall",
+    "subject": "Geography",
+    "sha256": "bec3496984337bd1e1e7a0623f2282e6b1aef75acd70c7c7ec659c213b3f455b",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Biomes, ecosystems, biodiversity, conservation, shared resources and map interpretation with NCERT textbook and supplied school handout 018. Checked worked examples and schematic diagram applicability. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-2/class-9-social-science-chapter-2.pdf",
+      "Entrar Grade 9 Social Studies assignment 018"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-physical-india-reviewed-grid-academic",
+    "subject": "Geography",
+    "sha256": "3e058715bf0c5e49095c923a517e14f616052c18b5529da7617197177311591b",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Physiographic divisions, map locations, river plains and coastal comparisons with NCERT textbook and supplied school handout 231. Checked worked examples and schematic diagram applicability. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://files.supercop.in/ncert-books/2025/class9/iess102.pdf",
+      "Entrar Grade 9 Social Studies assignment 231"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-physical-india-reviewed-grid-revision",
+    "subject": "Geography",
+    "sha256": "90f62f72fc1cce6b302b6da3750f2c081fee7942b3e185384bdf2cef20f70950",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Physiographic divisions, map locations, river plains and coastal comparisons with NCERT textbook and supplied school handout 231. Checked worked examples and schematic diagram applicability. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://files.supercop.in/ncert-books/2025/class9/iess102.pdf",
+      "Entrar Grade 9 Social Studies assignment 231"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-physical-india-reviewed-grid-recall",
+    "subject": "Geography",
+    "sha256": "2733399e7520c7744e5bbfa726c8199b3f7a721909f90a62dbba52ffe46fe16e",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Physiographic divisions, map locations, river plains and coastal comparisons with NCERT textbook and supplied school handout 231. Checked worked examples and schematic diagram applicability. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://files.supercop.in/ncert-books/2025/class9/iess102.pdf",
+      "Entrar Grade 9 Social Studies assignment 231"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-price-puzzle-reviewed-grid-academic",
+    "subject": "Economics",
+    "sha256": "835c97bc5e75dab52d8d03ea50f43f24fcf26decaedf36a110d4b1168b87e7a0",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Demand and supply schedules, equilibrium, shifts and price controls with NCERT textbook and supplied school handout 052. Checked worked examples and schematic diagram applicability. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-9.pdf",
+      "Entrar Grade 9 Social Studies assignment 052"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-price-puzzle-reviewed-grid-revision",
+    "subject": "Economics",
+    "sha256": "317d1444259580a196a6fcf14d4af9b198f16adc5b03a0662f07428aa952dcfd",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Demand and supply schedules, equilibrium, shifts and price controls with NCERT textbook and supplied school handout 052. Checked worked examples and schematic diagram applicability. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-9.pdf",
+      "Entrar Grade 9 Social Studies assignment 052"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-price-puzzle-reviewed-grid-recall",
+    "subject": "Economics",
+    "sha256": "d67b90f86e037859079bcce18b21939b662ed4c883e101004a1da18269e1a824",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Demand and supply schedules, equilibrium, shifts and price controls with NCERT textbook and supplied school handout 052. Checked worked examples and schematic diagram applicability. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-9.pdf",
+      "Entrar Grade 9 Social Studies assignment 052"
+    ],
+    "score": null
+  }
+]

@@ -15,3 +15,23 @@
 ## स्मरण संकेत
 
 कवि बताता है कि एक दिन में ही नया इलाका पुराना पड़ सकता है।
+
+
+## पाठ के प्रमाण से अतिरिक्त अध्ययन
+
+### स्मरण संकेत
+
+- पीपल · ढहा घर · खाली जमीन · फाटक।
+- बदलते निशान → रास्ता भूलना।
+- ऋतुओं का अंतर → बदलाव की तीव्रता।
+
+## Source references
+
+- [NCERT · नए इलाके में](https://cdn1.byjus.com/wp-content/uploads/2019/11/NCERT-Book-for-Class-9-Sparsh-Textbook-Chapter-13.pdf)
+
+- Entrar Hindi assignment 011 · नए इलाके में
+- [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+
+## स्मरण संकेत
+
+कवि बताता है कि एक दिन में ही नया इलाका पुराना पड़ सकता है।

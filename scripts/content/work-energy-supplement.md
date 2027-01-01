@@ -35,3 +35,17 @@ For constant net force parallel to motion, W = Fs = mas. Using v² − u² = 2as
 ## Gravitational potential energy
 
 Near Earth's surface, lifting an object slowly through vertical height h requires work mgh against gravity, neglecting losses. This is the increase in gravitational potential energy. Choosing a different zero height changes the stated energy, not the energy difference.
+
+## Energy and power calculation
+
+A 2 kg object speeds up from 2 m/s to 4 m/s. Its initial kinetic energy is ½ × 2 × 2² = 4 J and its final kinetic energy is ½ × 2 × 4² = 16 J. The net work is 16 − 4 = 12 J. Doubling speed multiplies kinetic energy by four at constant mass.
+
+Lifting a 5 kg object through 2 m near Earth's surface increases its gravitational potential energy by approximately 5 × 9.8 × 2 = 98 J. If this takes 4 s, the average useful power is 98/4 = 24.5 W. The choice of zero height does not change the energy increase.
+
+## Machines and efficiency
+
+The lever figure compares the positions of load, effort and fulcrum. In class I the fulcrum is between load and effort, in class II the load is between the other two, and in class III the effort is between the other two. A class III lever can increase the speed or distance of the load even when its mechanical advantage is less than one.
+
+For an ideal lever with a 0.8 m effort arm and a 0.2 m load arm, the mechanical advantage is 0.8/0.2 = 4. A 200 N load requires 50 N effort in balance. If a real machine takes 120 J input to deliver 90 J useful output, efficiency = 90/120 × 100 = 75%. The remaining energy is transferred to other forms, including thermal energy.
+
+An ideal fixed pulley changes the direction of effort. A movable pulley supported by two vertical rope segments has ideal mechanical advantage 2 when pulley weight and friction are neglected. An inclined plane reduces the force required by increasing the distance moved.

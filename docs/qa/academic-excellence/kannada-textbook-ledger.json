@@ -1,0 +1,62 @@
+[
+  {
+    "resourceId": "grade-9-kannada-jayapura-reviewed-grid-academic",
+    "sha256": "34c06cd7eed8f64092e1b22a174e4277149b41153085b8eb5f568db11b0b1428",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "KSEEB Grade IX Kannada First Language scan, PDF pp. 24–29, printed pp. 12–17",
+      "https://cdn1.byjus.com/wp-content/uploads/2022/09/KSEEB-Class-9-Kannada-1st-Language-Textbook.pdf"
+    ],
+    "sourceReview": "Visually compared matching-title lesson; reviewed narrative sequence, named persons and contextual examples; original tier-specific practice. Publisher-marked scan hosted by a third party. Official server timed out. School edition and native-speaker review remain unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-kannada-jayapura-reviewed-grid-revision",
+    "sha256": "a8cd79d00d060e73bb0d0d91323fe32863d260fc6df77212b293c320116cf2b2",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "KSEEB Grade IX Kannada First Language scan, PDF pp. 24–29, printed pp. 12–17",
+      "https://cdn1.byjus.com/wp-content/uploads/2022/09/KSEEB-Class-9-Kannada-1st-Language-Textbook.pdf"
+    ],
+    "sourceReview": "Visually compared matching-title lesson; reviewed narrative sequence, named persons and contextual examples; original tier-specific practice. Publisher-marked scan hosted by a third party. Official server timed out. School edition and native-speaker review remain unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-kannada-jayapura-reviewed-grid-recall",
+    "sha256": "2619bee7a598d2957a8afa4cba66def2946901655e8ee3e07a9f81596b8acb69",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "KSEEB Grade IX Kannada First Language scan, PDF pp. 24–29, printed pp. 12–17",
+      "https://cdn1.byjus.com/wp-content/uploads/2022/09/KSEEB-Class-9-Kannada-1st-Language-Textbook.pdf"
+    ],
+    "sourceReview": "Visually compared matching-title lesson; reviewed narrative sequence, named persons and contextual examples; original tier-specific practice. Publisher-marked scan hosted by a third party. Official server timed out. School edition and native-speaker review remain unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-kannada-teacher-reviewed-grid-academic",
+    "sha256": "b83a333ac672476e61bbedfe6083fc1df0ef47ffbd4e6a285348a1f815e33731",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "KSEEB Grade IX Kannada First Language scan, PDF pp. 47–53, printed pp. 35–41",
+      "https://cdn1.byjus.com/wp-content/uploads/2022/09/KSEEB-Class-9-Kannada-1st-Language-Textbook.pdf"
+    ],
+    "sourceReview": "Visually compared matching-title lesson; reviewed narrative sequence, named persons and contextual examples; original tier-specific practice. Publisher-marked scan hosted by a third party. Official server timed out. School edition and native-speaker review remain unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-kannada-teacher-reviewed-grid-revision",
+    "sha256": "fdd870e5484388907d927f9a9e295835a22ac947e103e68894953c939b909129",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "KSEEB Grade IX Kannada First Language scan, PDF pp. 47–53, printed pp. 35–41",
+      "https://cdn1.byjus.com/wp-content/uploads/2022/09/KSEEB-Class-9-Kannada-1st-Language-Textbook.pdf"
+    ],
+    "sourceReview": "Visually compared matching-title lesson; reviewed narrative sequence, named persons and contextual examples; original tier-specific practice. Publisher-marked scan hosted by a third party. Official server timed out. School edition and native-speaker review remain unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-kannada-teacher-reviewed-grid-recall",
+    "sha256": "51bc6bbcdd07f5befb4cbfbb9610273d9806318d54f1724451b554450adfebb9",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "KSEEB Grade IX Kannada First Language scan, PDF pp. 47–53, printed pp. 35–41",
+      "https://cdn1.byjus.com/wp-content/uploads/2022/09/KSEEB-Class-9-Kannada-1st-Language-Textbook.pdf"
+    ],
+    "sourceReview": "Visually compared matching-title lesson; reviewed narrative sequence, named persons and contextual examples; original tier-specific practice. Publisher-marked scan hosted by a third party. Official server timed out. School edition and native-speaker review remain unconfirmed."
+  }
+]

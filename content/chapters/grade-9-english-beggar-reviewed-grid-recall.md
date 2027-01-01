@@ -32,6 +32,12 @@ kind: "Revision"
 - Olga does the chopping and shows compassion.
 - Two years later, notary, thirty-five roubles monthly.
 
+## Close reading and evidence
+
+1. Why did Sergei recognise a lie? Lushkoff had told him a different story before.
+2. Who actually chopped the wood? Olga.
+3. What did Lushkoff become? A notary earning thirty-five roubles a month.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Beggar](https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf)
@@ -45,3 +51,5 @@ Two years later, Sergei meets Lushkoff at a theatre. Lushkoff is now a notary ea
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
+
+- [NCERT Moments · The Beggar](https://www.ncert.nic.in/textbook/pdf/iemo109.pdf)

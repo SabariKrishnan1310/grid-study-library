@@ -1,0 +1,146 @@
+[
+  {
+    "resourceId": "grade-9-civics-democracy-reviewed-grid-academic",
+    "subject": "Civics",
+    "sha256": "cc61350a39433584da9c17f6312ab58674bac7576e714adce11bb402154d543b",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Constitutional authority, historical comparisons, participation, rights and accountability with NCERT textbook and supplied school handouts 199 and 198. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf",
+      "Entrar Grade 9 Social Studies assignments 199 and 198"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-reviewed-grid-revision",
+    "subject": "Civics",
+    "sha256": "de2e7ea1903d4d863a4fe7106de289619b34275d55c804c6f2dd60f82d955019",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Constitutional authority, historical comparisons, participation, rights and accountability with NCERT textbook and supplied school handouts 199 and 198. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf",
+      "Entrar Grade 9 Social Studies assignments 199 and 198"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-reviewed-grid-recall",
+    "subject": "Civics",
+    "sha256": "6653c15ad8dec524f33b6da6ab377c55c5fced02761b7e0cb2d33d15e85e2c00",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Constitutional authority, historical comparisons, participation, rights and accountability with NCERT textbook and supplied school handouts 199 and 198. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf",
+      "Entrar Grade 9 Social Studies assignments 199 and 198"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-old-reviewed-grid-academic",
+    "subject": "Civics",
+    "sha256": "217fbe5c1065b316246c01596404824ccede6529936a86b256fe2f8be2d4c93d",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Minimum democratic criteria, consultation, rights and arguments for and against democracy with NCERT textbook and supplied school handouts 256. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://files.supercop.in/ncert-books/2025/class9/iess401.pdf",
+      "Entrar Grade 9 Social Studies assignments 256"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-old-reviewed-grid-revision",
+    "subject": "Civics",
+    "sha256": "147ef2890518a888248d4f7f40f2da10f98a45cfd56cb4a524104bd1c05a26eb",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Minimum democratic criteria, consultation, rights and arguments for and against democracy with NCERT textbook and supplied school handouts 256. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://files.supercop.in/ncert-books/2025/class9/iess401.pdf",
+      "Entrar Grade 9 Social Studies assignments 256"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-old-reviewed-grid-recall",
+    "subject": "Civics",
+    "sha256": "73bc800de7f2d65303141b6dd95ff55285d9140d595f6a72f6e2c00277d831ce",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Minimum democratic criteria, consultation, rights and arguments for and against democracy with NCERT textbook and supplied school handouts 256. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://files.supercop.in/ncert-books/2025/class9/iess401.pdf",
+      "Entrar Grade 9 Social Studies assignments 256"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-civics-elections-reviewed-grid-academic",
+    "subject": "Civics",
+    "sha256": "08aac236309974c5867d710b46a501e5fb1a3396de7c343a2527f29fe096974d",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Electoral sequence, representation, legal institutions, access and FPTP with NCERT textbook and supplied school handouts 197, 182 and 175. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-7.pdf",
+      "Entrar Grade 9 Social Studies assignments 197, 182 and 175"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-civics-elections-reviewed-grid-revision",
+    "subject": "Civics",
+    "sha256": "e7e0bfa9543ab3c19a2248d3e0d862930f620288300a0d557992d2f2bfbf5ad6",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Electoral sequence, representation, legal institutions, access and FPTP with NCERT textbook and supplied school handouts 197, 182 and 175. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-7.pdf",
+      "Entrar Grade 9 Social Studies assignments 197, 182 and 175"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-civics-elections-reviewed-grid-recall",
+    "subject": "Civics",
+    "sha256": "648622e09af358a8321c0c60f4f32e16d7e59342d87f691912bf6b0d27db47d5",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Electoral sequence, representation, legal institutions, access and FPTP with NCERT textbook and supplied school handouts 197, 182 and 175. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-7.pdf",
+      "Entrar Grade 9 Social Studies assignments 197, 182 and 175"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-economics-choice-reviewed-grid-academic",
+    "subject": "Economics",
+    "sha256": "b58c1124b80451ef2671121192f1e65615f77255cc1238427119b05f9bcbe659",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Scarcity, opportunity cost, factors, PPC, economic systems and welfare with NCERT textbook and supplied school handouts 062 and 061. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-8.pdf",
+      "Entrar Grade 9 Social Studies assignments 062 and 061"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-economics-choice-reviewed-grid-revision",
+    "subject": "Economics",
+    "sha256": "4a67023c3b899ca4e941373804655529611c6d597081cf3c0caa01f776f5f9ec",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Scarcity, opportunity cost, factors, PPC, economic systems and welfare with NCERT textbook and supplied school handouts 062 and 061. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-8.pdf",
+      "Entrar Grade 9 Social Studies assignments 062 and 061"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-economics-choice-reviewed-grid-recall",
+    "subject": "Economics",
+    "sha256": "52aba0d54964d21ae6540fab46205fa8f8f1caf86ec159117ee378c70eb5e9f3",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Scarcity, opportunity cost, factors, PPC, economic systems and welfare with NCERT textbook and supplied school handouts 062 and 061. Checked the worked examples and differentiated revision and recall. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-8.pdf",
+      "Entrar Grade 9 Social Studies assignments 062 and 061"
+    ],
+    "score": null
+  }
+]

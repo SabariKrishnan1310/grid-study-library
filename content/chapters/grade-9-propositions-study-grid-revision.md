@@ -41,3 +41,15 @@ Is the converse of “a square is a rectangle” true?
 ## Source and scope
 
 Propositions and their Converses (Entrar assignment 21). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## New-book review
+
+### Direction checklist
+
+Write P ⇒ Q, then Q ⇒ P. Test each separately. For a false claim, find a case where the hypothesis holds and conclusion fails. A multiple of 8 is divisible by 4, but 4 disproves the converse. The contrapositive ¬Q ⇒ ¬P is equivalent to the original.
+
+## Source references
+
+- Entrar Mathematics assignment 021, Ganita Manjari Grade 9 Part II Chapter 9
+- Entrar Mathematics assignment 021
+- GRID original worked examples and diagrams

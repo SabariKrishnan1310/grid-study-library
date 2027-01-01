@@ -26,3 +26,10 @@ It has 17 protons, 17 electrons if neutral, and 35 − 17 = 18 neutrons.
 - Protons = Z, neutrons = A − Z. Neutral atoms have Z electrons.
 - For a positive ion subtract the charge magnitude from Z. For a negative ion add it.
 - ²⁷₁₃Al³⁺ has 13 protons, 14 neutrons and 10 electrons.
+
+## Chemistry depth review
+
+### Model and isotope checks
+- Rutherford's scattering supports a small positive nucleus. Bohr introduced permitted energy levels.
+- Chlorine-35 and chlorine-37 each have 17 protons, with 18 and 20 neutrons respectively.
+- Cl⁻ has 18 electrons. Ion formation does not change the proton count.

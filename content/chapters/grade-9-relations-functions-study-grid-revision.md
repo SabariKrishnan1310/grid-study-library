@@ -41,3 +41,15 @@ For f(x)=2x+1 and g(x)=x², find g(f(2)).
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 3; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Advanced mathematics review
+
+### Function checks
+
+One output per input is required. Range is contained in the codomain. For composition, evaluate the inner function first and check its output is allowed. An inverse on the entire codomain requires a bijection.
+
+## Source references
+
+- [OpenStax Precalculus 2e §1.4, Composition of Functions](https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

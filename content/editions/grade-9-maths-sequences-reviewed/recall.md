@@ -10,12 +10,15 @@
 
 - **Worked example** — For 4, 7, 10, 13, the common difference is 3.
 
-![Predicting What Comes Next: Exploring Sequences visual model: List terms, Find a rule, Predict a term](__GRID_BASE__/media/grid-maths-sequences.svg)
+![Predicting What Comes Next: Exploring Sequences mathematical plot](__GRID_BASE__/media/maths-reviewed/sequences.svg)
 
 ## Test yourself
 
 Find the sixth term of 2, 6, 18, 54, …
 
-## Sequence rules
 
-For first term a and common difference d, aₙ = a + (n − 1)d. For common ratio r, aₙ = arⁿ⁻¹. The sum 1 + 2 + … + n = n(n + 1)/2. A recursive rule needs an initial term.
+## Rapid recall
+
+- Constant difference? AP.
+- Constant multiplier? GP.
+- First term 5 and difference 4, tenth term? 41.

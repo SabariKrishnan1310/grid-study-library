@@ -1,6 +1,6 @@
 ## Visual model
 
-![Surface Areas and Volumes visual model: Measure dimensions, Choose exposed faces, Calculate area or volume](__GRID_BASE__/media/grid-maths-surface-area-volume.svg)
+![Surface Areas and Volumes mathematical figure](__GRID_BASE__/media/maths-old-reviewed/surface-area-volume.svg)
 
 ## Units and surfaces
 
@@ -47,6 +47,20 @@ A right square pyramid with base side a, perpendicular height h and face slant h
 ## Why cylinder volume is πr²h
 
 A cylinder has the same circular cross-sectional area πr² at every height. Multiplying that area by height h gives volume πr²h. Unrolling its curved surface gives a rectangle of dimensions 2πr and h, so the curved area is 2πrh.
+
+## Cone from a sector
+
+A semicircular sheet of radius 14 cm is rolled into a conical cup without overlap. Its radius becomes the slant height l = 14 cm. The semicircle's arc length is 14π cm, equal to the cone's base circumference 2πr, giving r = 7 cm. The vertical height is h = √(14² − 7²) = 7√3 cm. The cup's capacity is πr²h/3 = 343√3π/3 cm³. The open rim has no circular base.
+
+## Combined surfaces
+
+A solid consists of a cylinder of radius 3 cm and height 5 cm topped by a hemisphere of the same radius. Its volume is 45π + 18π = 63π cm³. Its external area is the cylinder's curved area 30π, the hemisphere's curved area 18π, and the bottom circle 9π, totalling 57π cm². The common circular face is internal and is excluded.
+
+## Ratios and scaling
+
+If two spheres have volumes in the ratio 343:125, their radii are in the ratio 7:5 because volume scales as r³. Their areas are in the ratio 49:25 because area scales as r². If a sphere's diameter decreases by 25%, its area becomes 0.75² = 0.5625 of the original, a decrease of 43.75%.
+
+A cone has base area 51 cm² and volume 85 cm³. From V = Bh/3, h = 3V/B = 255/51 = 5 cm. The units confirm that cm³/cm² gives cm.
 
 ## Diagnose a misconception
 

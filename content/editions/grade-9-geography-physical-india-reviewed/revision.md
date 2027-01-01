@@ -1,15 +1,16 @@
-## Revision guide
+## Six divisions
 
-- **Major divisions** — The Himalayas, Northern Plains, Peninsular Plateau, Indian Desert, Coastal Plains and Islands are major physiographic divisions. Locate each on an outline map.
+- **Himalayas** · northern mountain system. Himadri, Himachal and Shiwalik run broadly north to south.
+- **Northern Plains** · alluvium from the Indus, Ganga and Brahmaputra systems.
+- **Peninsular Plateau** · ancient rocks, including Central Highlands and Deccan Plateau.
+- **Indian Desert** · arid northwest, especially western Rajasthan.
+- **Coastal Plains** · west generally narrower than east. Major east-flowing rivers build deltas.
+- **Islands** · Lakshadweep in the Arabian Sea, Andaman and Nicobar in the Bay of Bengal region.
 
-- **Plains and plateau** — The Northern Plains contain extensive alluvial deposits from river systems. The Peninsular Plateau consists largely of ancient crystalline rocks and includes the Central Highlands and Deccan Plateau.
+## Plains vocabulary
 
-- **Coasts and islands** — The western and eastern coastal plains differ in width and river mouths. Lakshadweep and the Andaman and Nicobar Islands have different geological settings.
+- **Bhabar** · coarse foothill deposits where streams may sink.
+- **Terai** · wetter belt where streams may reappear.
+- **Bhangar** · older alluvium. **Khadar** · newer alluvium.
 
-## Visual reference
-
-![Study model for Physical Features of India](__GRID_BASE__/media/grid-supplement-geography-physical-india.svg)
-
-**Why are the Northern Plains fertile?**
-
-Rivers have deposited extensive alluvium. Soil, water and relief help support agriculture.
+![Study model](__GRID_BASE__/media/grid-supplement-geography-physical-india.svg)

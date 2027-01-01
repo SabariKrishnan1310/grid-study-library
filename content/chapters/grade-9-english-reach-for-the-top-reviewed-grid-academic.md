@@ -58,6 +58,22 @@ Maria went to the United States with her father for tennis training before she t
 
 Santosh’s choices about education and mountaineering show independence. Her oxygen-sharing illustrates responsibility for teammates. Maria’s account highlights separation and the pressures of training. Compare their actions without implying that hardship alone guarantees success.
 
+## Evidence-led reading practice
+
+### Trace Santosh’s decisions
+
+Santosh challenges expectations about girls’ schooling. In Delhi she watches climbers in the Aravalli Hills, joins them and later saves for training at the Nehru Institute of Mountaineering. The sequence connects curiosity with a deliberate training decision.
+
+### Use the complete teamwork evidence
+
+During the 1992 Everest mission, Santosh cared for a climber at the South Col but could not save him. She shared oxygen with Mohan Singh and helped save him. The two outcomes distinguish her effort from the result. Within twelve months she joined an Indo-Nepalese women’s expedition and climbed Everest again.
+
+### Scope and comparison
+
+The school’s preparatory portion specifies Santosh Yadav. Maria Sharapova’s account is additional reading. Maria trained in the United States while separated from her mother and faced mistreatment from older trainees. Compare the athletes through specific choices and support rather than treating suffering as a prerequisite for success.
+
+**Model answer** — Santosh shows concern for teammates by caring for a dying climber and sharing oxygen with Mohan Singh. One attempt was unsuccessful, while the other helped save a life.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · Reach for the Top](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

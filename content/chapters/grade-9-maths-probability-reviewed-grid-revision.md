@@ -4,7 +4,7 @@ title: "The Mathematics of Maybe: Introduction to Probability"
 subject: "Mathematics"
 grade: 9
 board: "CBSE"
-chapter: 0
+chapter: 7
 kind: "Revision"
 ---
 ## Visual model
@@ -26,6 +26,12 @@ kind: "Revision"
 A bag has two blue counters and one red counter. With replacement, P(blue then red) = (2/3)(1/3) = 2/9. One of each can occur in either order, so P = 4/9.
 
 **Try it** — A survey finds 18 cyclists among 60 students. The observed proportion is 0.3. An estimate for 400 students is 120, provided the sample is representative.
+
+## New-book review
+
+### Replacement and denominators
+
+With two blue and one red, P(blue then red) without replacement = (2/3)(1/2) = 1/3. With replacement it is (2/3)(1/3) = 2/9. For a restricted selection, count only the eligible group in the denominator.
 
 ## Source references
 

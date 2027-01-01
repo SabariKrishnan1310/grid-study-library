@@ -1,3 +1,5 @@
-## Key geometry results
 
-For triangle ABC, the segment joining midpoints of AB and AC is parallel to BC and half its length. The centroid divides each median 2:1 from the vertex. A parallelogram has half-turn symmetry about the intersection of its diagonals.
+## Worked checks
+- A parallelogram's diagonals bisect each other. Use ASA on the triangles formed with one pair of opposite sides.
+- The four side midpoints form a parallelogram. If the original diagonals are perpendicular, the midpoint figure is a rectangle.
+- Adjacent angles 2x and 3x of a parallelogram give x = 36°, hence 72° and 108°.

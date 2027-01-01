@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "grid-science-atoms-molecules-mcq",
+    "status": "reviewed-selected-claim",
+    "sha256": "b69be81db1f9c2a0be0505954c99b39bb0b4842c1985315a57d3a008b0625d64",
+    "effectiveCriteria": null,
+    "evidence": "36 g ÷ 18 g/mol = 2 mol. Only one option has the correct numerical value and unit."
+  },
+  {
+    "questionId": "grid-science-atoms-molecules-written",
+    "status": "reviewed-selected-claim",
+    "sha256": "b24f5df5126eb23a4c875c8d9ca9d4f659e00c4213e3dbc42328ef6e6c58d60f",
+    "effectiveCriteria": [
+      "Identifies charges Al³⁺ and O²⁻",
+      "Balances two aluminium ions with three oxide ions",
+      "Writes Al₂O₃"
+    ],
+    "evidence": "2 Al³⁺ and 3 O²⁻ give +6 and −6, yielding Al₂O₃. Effective criteria require charge balance and the formula."
+  },
+  {
+    "questionId": "grid-science-atom-mcq",
+    "status": "reviewed-selected-claim",
+    "sha256": "336ae8ff542a95cf20d6d84b28ae16295d0eadbe6156c8fc9e655b60e76666af",
+    "effectiveCriteria": null,
+    "evidence": "Neutral chlorine has 17 electrons. Cl⁻ has gained one, so it has 18; its proton number is unchanged."
+  },
+  {
+    "questionId": "grid-science-atom-written",
+    "status": "reviewed-selected-claim",
+    "sha256": "bd2c6ae6a0a01866415a3bfc5e90b04fd3d4e90ff7bc67cd1d02f3375752389f",
+    "effectiveCriteria": [
+      "Identifies 17 protons",
+      "Identifies 17 electrons for a neutral atom",
+      "Calculates 35 − 17 = 18 neutrons"
+    ],
+    "evidence": "Z = 17 gives 17 protons and 17 electrons for a neutral atom. A − Z = 35 − 17 = 18 neutrons."
+  }
+]

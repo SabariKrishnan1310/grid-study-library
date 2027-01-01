@@ -24,3 +24,18 @@ Solve log₂(x − 1) = 3.
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 2; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Advanced mathematics review
+
+### Recall
+
+- logᵦ 1 = 0 and logᵦ b = 1.
+- logᵦ(MN) = logᵦ M + logᵦ N for positive M,N.
+- logᵦ x = y means bʸ = x.
+- A logarithm of a sum has no general sum law.
+
+## Source references
+
+- [OpenStax Precalculus 2e §4.3, Logarithmic Functions](https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

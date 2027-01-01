@@ -30,3 +30,7 @@
 {"id": "reviewed-bohr", "file": "chemistry/bohr-hydrogen.jpg", "errors": [], "scientificAccuracy": "unverified"}
 {"id": "reviewed-distillation", "file": "chemistry/distillation.png", "errors": [], "scientificAccuracy": "unverified"}
 {"id": "reviewed-rain-shadow", "file": "grid-geography-rain-shadow.png", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-velocity-graph", "file": "physics/velocity-graph.png", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-free-body", "file": "physics/free-body.png", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-lever", "file": "physics/lever.png", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-sound-wave", "file": "physics/sound-wave.png", "errors": [], "scientificAccuracy": "unverified"}

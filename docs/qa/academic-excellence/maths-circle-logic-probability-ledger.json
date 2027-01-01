@@ -1,0 +1,245 @@
+[
+  {
+    "resourceId": "grade-9-maths-circles-reviewed-grid-academic",
+    "sha256": "5d2666ac11b4cc82e82d820dbe9fbe09748f13efe3942782c0b9449e2b30b5f6",
+    "score": null,
+    "sourceIds": [
+      "ncert-5",
+      "school-051"
+    ],
+    "sectionsReviewed": "5.1–5.8; school Q1, 6–10, 13",
+    "claimsReviewed": "RHS chord bisection; distance formula; parallel chords radius 13; same and opposite segment angles",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iemh105.pdf",
+      "Entrar Mathematics assignment 051"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-circles-reviewed-grid-recall",
+    "sha256": "f694ec29045a4252a21b3334b1ccec9478f54e5e17a1a92106ad8d6404508fa2",
+    "score": null,
+    "sourceIds": [
+      "ncert-5",
+      "school-051"
+    ],
+    "sectionsReviewed": "5.1–5.8; school Q1, 6–10, 13",
+    "claimsReviewed": "RHS chord bisection; distance formula; parallel chords radius 13; same and opposite segment angles",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iemh105.pdf",
+      "Entrar Mathematics assignment 051"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-circles-reviewed-grid-revision",
+    "sha256": "187da491676fe72d946ad51baf3643028a98e5ee4f455d3668797885f9b0464b",
+    "score": null,
+    "sourceIds": [
+      "ncert-5",
+      "school-051"
+    ],
+    "sectionsReviewed": "5.1–5.8; school Q1, 6–10, 13",
+    "claimsReviewed": "RHS chord bisection; distance formula; parallel chords radius 13; same and opposite segment angles",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iemh105.pdf",
+      "Entrar Mathematics assignment 051"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-propositions-reviewed-grid-academic",
+    "sha256": "f56be0c1b6117250d37ea1e5b6d1d70ad325d790c4b5652ce27585384c04b263",
+    "score": null,
+    "sourceIds": [
+      "school-021"
+    ],
+    "sectionsReviewed": "Chapter 9 pp 1–7, Exercise 9.1",
+    "claimsReviewed": "Converse versus contrapositive; square-factor pairing; Pythagorean converse by SSS; divisibility counterexample",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Mathematics assignment 021"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-propositions-reviewed-grid-recall",
+    "sha256": "069991851a6f74601f4fdb6b1e1c6e48d942b1ac69248673ca8fef6f400936b9",
+    "score": null,
+    "sourceIds": [
+      "school-021"
+    ],
+    "sectionsReviewed": "Chapter 9 pp 1–7, Exercise 9.1",
+    "claimsReviewed": "Converse versus contrapositive; square-factor pairing; Pythagorean converse by SSS; divisibility counterexample",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Mathematics assignment 021"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-propositions-reviewed-grid-revision",
+    "sha256": "20af2356ed1c78f6a6658259b2810608dec1782cfb9d82a368952c73a94ebd94",
+    "score": null,
+    "sourceIds": [
+      "school-021"
+    ],
+    "sectionsReviewed": "Chapter 9 pp 1–7, Exercise 9.1",
+    "claimsReviewed": "Converse versus contrapositive; square-factor pairing; Pythagorean converse by SSS; divisibility counterexample",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Mathematics assignment 021"
+    ]
+  },
+  {
+    "resourceId": "grade-9-propositions-study-grid-academic",
+    "sha256": "9f8d332e0733b48cf35813254e59f55f0a5b62daf45723682132d6171d6f7878",
+    "score": null,
+    "sourceIds": [
+      "school-021"
+    ],
+    "sectionsReviewed": "Chapter 9 pp 1–7, Exercise 9.1",
+    "claimsReviewed": "Converse versus contrapositive; square-factor pairing; Pythagorean converse by SSS; divisibility counterexample",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Mathematics assignment 021"
+    ]
+  },
+  {
+    "resourceId": "grade-9-propositions-study-grid-recall",
+    "sha256": "25bea92f5446727b12ba94bf4806082394892a812a41d1277a549eecb30ca180",
+    "score": null,
+    "sourceIds": [
+      "school-021"
+    ],
+    "sectionsReviewed": "Chapter 9 pp 1–7, Exercise 9.1",
+    "claimsReviewed": "Converse versus contrapositive; square-factor pairing; Pythagorean converse by SSS; divisibility counterexample",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Mathematics assignment 021"
+    ]
+  },
+  {
+    "resourceId": "grade-9-propositions-study-grid-revision",
+    "sha256": "e3664e67d56a1c1a3e3c0dd8be1dfb0da76e4cde6d00c55e16730ce8d8744f5b",
+    "score": null,
+    "sourceIds": [
+      "school-021"
+    ],
+    "sectionsReviewed": "Chapter 9 pp 1–7, Exercise 9.1",
+    "claimsReviewed": "Converse versus contrapositive; square-factor pairing; Pythagorean converse by SSS; divisibility counterexample",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Mathematics assignment 021"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-probability-reviewed-grid-academic",
+    "sha256": "65966b065f1438d68f2c2fd4ccf977f9e35caa8dc5e29e55d5c73fcd34df1920",
+    "score": null,
+    "sourceIds": [
+      "ncert-7",
+      "school-064"
+    ],
+    "sectionsReviewed": "7.1–7.4; school Q1–10",
+    "claimsReviewed": "Finite equally likely outcomes; replacement and nonreplacement; joint versus restricted denominator; observed frequency",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-probability-reviewed-grid-recall",
+    "sha256": "1d9388e69643715a5226c5ff7ae33efa1b325dcfee88788f3fecaeeb2cb82203",
+    "score": null,
+    "sourceIds": [
+      "ncert-7",
+      "school-064"
+    ],
+    "sectionsReviewed": "7.1–7.4; school Q1–10",
+    "claimsReviewed": "Finite equally likely outcomes; replacement and nonreplacement; joint versus restricted denominator; observed frequency",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-probability-reviewed-grid-revision",
+    "sha256": "4393b6e429e0cc5ebfad39f6a81fc0740a7c75f0a439f6ed5a418a910c855261",
+    "score": null,
+    "sourceIds": [
+      "ncert-7",
+      "school-064"
+    ],
+    "sectionsReviewed": "7.1–7.4; school Q1–10",
+    "claimsReviewed": "Finite equally likely outcomes; replacement and nonreplacement; joint versus restricted denominator; observed frequency",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064"
+    ]
+  },
+  {
+    "resourceId": "grade-9-probability-guided-academic",
+    "sha256": "e0189ee1d69e0499aa7b2a2a898a81cee31255fb495b4b2211165700bb0b7c20",
+    "score": null,
+    "sourceIds": [
+      "ncert-7",
+      "school-064"
+    ],
+    "sectionsReviewed": "7.1–7.4; school Q1–10",
+    "claimsReviewed": "Finite equally likely outcomes; replacement and nonreplacement; joint versus restricted denominator; observed frequency",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064"
+    ]
+  },
+  {
+    "resourceId": "grade-9-probability-guided-recall",
+    "sha256": "290fa4c47e91f9badb64c83adefa8054e8cbf8639a484ebded7ba0f203b8226f",
+    "score": null,
+    "sourceIds": [
+      "ncert-7",
+      "school-064"
+    ],
+    "sectionsReviewed": "7.1–7.4; school Q1–10",
+    "claimsReviewed": "Finite equally likely outcomes; replacement and nonreplacement; joint versus restricted denominator; observed frequency",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064"
+    ]
+  },
+  {
+    "resourceId": "grade-9-probability-guided-revision",
+    "sha256": "42332b0590eb8f206d27e69af1e4deeb4000519da3e47d2b9e2391a64cde3a80",
+    "score": null,
+    "sourceIds": [
+      "ncert-7",
+      "school-064"
+    ],
+    "sectionsReviewed": "7.1–7.4; school Q1–10",
+    "claimsReviewed": "Finite equally likely outcomes; replacement and nonreplacement; joint versus restricted denominator; observed frequency",
+    "limitations": "Targeted claim and example review. The full exercise set, associated question bank and independent classroom validation remain outside this pass.",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064"
+    ]
+  }
+]

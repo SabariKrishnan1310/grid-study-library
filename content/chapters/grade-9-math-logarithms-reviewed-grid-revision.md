@@ -33,8 +33,14 @@ kind: "Revision"
 
 x = 5² = 25, which is positive.
 
+## Advanced mathematics review
+
+### Domain checklist
+
+Require b > 0, b ≠ 1 and each argument > 0. Products become sums and quotients become differences. Solve the resulting equation, then reject candidates outside the original domain.
 
 ## Source references
 
-- GRID preserved study edition · logarithms
-- GRID annual examination supplement
+- [OpenStax Precalculus 2e §4.3, Logarithmic Functions](https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

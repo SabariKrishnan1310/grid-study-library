@@ -30,3 +30,17 @@ A baseline makes it possible to assess whether the change reduced resource use. 
 
 - Entrar AI assignment 208
 - GRID original worked examples and diagrams
+
+<!-- GRID employability depth -->
+
+## Green skills review
+
+- Ecosystems connect organisms and their physical surroundings.
+- Conservation protects resources and habitats through responsible use.
+- Reduce, reuse and recycle describe different ways to manage materials.
+- A change from 100 kWh to 85 kWh is a 15 kWh decrease. Check other conditions before explaining its cause.
+
+## Review references
+
+- [CBSE Class IX employability curriculum, Unit 5](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf)
+- [NCERT Employability Skills, Class IX](https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf)

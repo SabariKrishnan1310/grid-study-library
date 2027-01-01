@@ -1,0 +1,137 @@
+[
+  {
+    "resourceId": "grade-9-english-wind-reviewed-grid-academic",
+    "sha256": "797964a5259790d7721294c9d54ae78b0d1a8438c5fa5fe4b37bd7dd6b0d3c7f",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe102.pdf"
+    ],
+    "sourceReview": "Wind, opening and Thinking about the Poem; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-wind-reviewed-grid-revision",
+    "sha256": "6695ddd8a3e90ae0cb19779fd09e0299bfe735290a8c5d12b7d4a1fd625256ed",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe102.pdf"
+    ],
+    "sourceReview": "Wind, opening and Thinking about the Poem; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-wind-reviewed-grid-recall",
+    "sha256": "393bed1f02f3d389be457f54f7d49c417d0615733dddc157777cec626a9c93d1",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe102.pdf"
+    ],
+    "sourceReview": "Wind, opening and Thinking about the Poem; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-rain-on-the-roof-reviewed-grid-academic",
+    "sha256": "861f1b7a8aeaddbb7dc785f9d9f2deaa95860a409b3960dc64b0364309335fac",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe103.pdf"
+    ],
+    "sourceReview": "Rain on the Roof, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-rain-on-the-roof-reviewed-grid-revision",
+    "sha256": "f4e3ad4f984d613d962dc0a6210990845b49d44da0e0c6d957db59da6e99966e",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe103.pdf"
+    ],
+    "sourceReview": "Rain on the Roof, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-rain-on-the-roof-reviewed-grid-recall",
+    "sha256": "2641246205677aa238fbc1da9113ae7433c1fd1386cfb86c0e072ef2759f5fd5",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe103.pdf"
+    ],
+    "sourceReview": "Rain on the Roof, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-legend-northland-reviewed-grid-academic",
+    "sha256": "b161a1312ef538ac669ffc6df4086289905f2c9bfb2d6c91408393b4131a8922",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe105.pdf"
+    ],
+    "sourceReview": "A Legend of the Northland, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-legend-northland-reviewed-grid-revision",
+    "sha256": "907dc469c5c5fde0a459a2237cb0f61acb79bad3cdb0e8874073f85843e712da",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe105.pdf"
+    ],
+    "sourceReview": "A Legend of the Northland, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-legend-northland-reviewed-grid-recall",
+    "sha256": "03e56d448e6ab943f83d09e59efa9b6c55ff77d39a6f6ed07cc03a8a3bc02ee3",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe105.pdf"
+    ],
+    "sourceReview": "A Legend of the Northland, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-on-killing-a-tree-reviewed-grid-academic",
+    "sha256": "8e31f9d687fd56fcb051c77c335ac8e2640e762096f3a31e43d40707e7df3010",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe107.pdf"
+    ],
+    "sourceReview": "On Killing a Tree, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-on-killing-a-tree-reviewed-grid-revision",
+    "sha256": "b342e307e07664efe5e1f138108034adf9c5f5a175672c8a5cd6a1ad5040b7f4",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe107.pdf"
+    ],
+    "sourceReview": "On Killing a Tree, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-on-killing-a-tree-reviewed-grid-recall",
+    "sha256": "f5c46843caf6eb2db5651f6ab3012be51481d9e44cad0702b573a07c69ba0f90",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe107.pdf"
+    ],
+    "sourceReview": "On Killing a Tree, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification."
+  },
+  {
+    "resourceId": "grade-9-english-road-not-taken-reviewed-grid-academic",
+    "sha256": "c1f20f50f174b2b9add0c87db8affce172fe7fae143c1c2c4371d092b5202376",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe101.pdf"
+    ],
+    "sourceReview": "The Road Not Taken, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification. The Road Not Taken appears in the supplied annual portions, and is absent from the preparatory poetry list."
+  },
+  {
+    "resourceId": "grade-9-english-road-not-taken-reviewed-grid-revision",
+    "sha256": "b68c835cc66be27d6b07d1362bda1ea746731bc945a6b2f61555928e30bc40d0",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe101.pdf"
+    ],
+    "sourceReview": "The Road Not Taken, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification. The Road Not Taken appears in the supplied annual portions, and is absent from the preparatory poetry list."
+  },
+  {
+    "resourceId": "grade-9-english-road-not-taken-reviewed-grid-recall",
+    "sha256": "f5aa309871d54a123835a681d60c40d082dab6ed8d00ac95505f6d5bf0083208",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iebe101.pdf"
+    ],
+    "sourceReview": "The Road Not Taken, poem and discussion; Selected close-reading claims and interpretations checked; no independent full-edition certification. The Road Not Taken appears in the supplied annual portions, and is absent from the preparatory poetry list."
+  }
+]

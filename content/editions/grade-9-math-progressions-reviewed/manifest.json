@@ -7,12 +7,15 @@
   "chapter": 0,
   "sources": [
     {
-      "reference": "GRID preserved study edition · advanced-progressions",
-      "scope": "Existing GRID study material"
+      "reference": "OpenStax Precalculus 2e §11.2, Arithmetic Sequences",
+      "url": "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences"
     },
     {
-      "reference": "GRID annual examination supplement",
-      "scope": "Original worked examples and supplied annual topic scope"
+      "reference": "OpenStax Precalculus 2e §11.3, Geometric Sequences",
+      "url": "https://openstax.org/books/precalculus-2e/pages/11-3-geometric-sequences"
+    },
+    {
+      "reference": "Entrar Mathematics assignment 082, Grade 9 sequences and progressions"
     }
   ]
 }

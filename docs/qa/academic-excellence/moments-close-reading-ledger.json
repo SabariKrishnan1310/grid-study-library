@@ -1,0 +1,290 @@
+[
+  {
+    "resourceId": "grade-9-english-adventures-of-toto-reviewed-grid-academic",
+    "sha256": "eee37d4fcbb0bad297e2c348091322bac98fec625a3bda7e78b9bc1cbf24df14",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-adventures-of-toto-mcq",
+        "sha256": "978edc2382710adb6085dc9be8196eb78a7ee0b39db741777b7dc2100e6ebeee"
+      },
+      {
+        "id": "grid-literature-english-adventures-of-toto-written-1",
+        "sha256": "67c0f486f5ee729ef14637c15da264b06f4d415dd0bfa8376863e8f732247f4f"
+      },
+      {
+        "id": "grid-literature-english-adventures-of-toto-written-2",
+        "sha256": "57b123f676452a84575c81ebd3a4b2631e1288e03f63648156ae98b041c0a826"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo102.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Adventures of Toto; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-adventures-of-toto-reviewed-grid-revision",
+    "sha256": "f7a5a7bc38a305affd189ac02cc288787592cfe18b79c80a937ab3d4a348d290",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-adventures-of-toto-mcq",
+        "sha256": "978edc2382710adb6085dc9be8196eb78a7ee0b39db741777b7dc2100e6ebeee"
+      },
+      {
+        "id": "grid-literature-english-adventures-of-toto-written-1",
+        "sha256": "67c0f486f5ee729ef14637c15da264b06f4d415dd0bfa8376863e8f732247f4f"
+      },
+      {
+        "id": "grid-literature-english-adventures-of-toto-written-2",
+        "sha256": "57b123f676452a84575c81ebd3a4b2631e1288e03f63648156ae98b041c0a826"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo102.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Adventures of Toto; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-adventures-of-toto-reviewed-grid-recall",
+    "sha256": "9710c23bfc3948a3f2d7abe90adee22ea7e2bc7848e3ac4cdb260b073a227093",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-adventures-of-toto-mcq",
+        "sha256": "978edc2382710adb6085dc9be8196eb78a7ee0b39db741777b7dc2100e6ebeee"
+      },
+      {
+        "id": "grid-literature-english-adventures-of-toto-written-1",
+        "sha256": "67c0f486f5ee729ef14637c15da264b06f4d415dd0bfa8376863e8f732247f4f"
+      },
+      {
+        "id": "grid-literature-english-adventures-of-toto-written-2",
+        "sha256": "57b123f676452a84575c81ebd3a4b2631e1288e03f63648156ae98b041c0a826"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo102.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Adventures of Toto; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-happy-prince-reviewed-grid-academic",
+    "sha256": "fa7ce20c581539e0de9af910fb9ed2e07bda0ae042a5c20f0ceac8f9fb7b9f95",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-happy-prince-mcq",
+        "sha256": "f4547e5105281a14d1fa2ba2f33f2f53fa6c0e465abb485ef31880cbde29899c"
+      },
+      {
+        "id": "grid-literature-english-happy-prince-written-1",
+        "sha256": "b019c786359be99769dc8ae3d6824e59825b53b414ed08b376815429a01f81db"
+      },
+      {
+        "id": "grid-literature-english-happy-prince-written-2",
+        "sha256": "f14c3793e49427724885133c8eb962ea902d554a8026285b59d749a8735114b1"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo105.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo105.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Happy Prince; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-happy-prince-reviewed-grid-revision",
+    "sha256": "253b99ab954617df7e5f883d896916830e4a36a1607999546c295e821c1107b6",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-happy-prince-mcq",
+        "sha256": "f4547e5105281a14d1fa2ba2f33f2f53fa6c0e465abb485ef31880cbde29899c"
+      },
+      {
+        "id": "grid-literature-english-happy-prince-written-1",
+        "sha256": "b019c786359be99769dc8ae3d6824e59825b53b414ed08b376815429a01f81db"
+      },
+      {
+        "id": "grid-literature-english-happy-prince-written-2",
+        "sha256": "f14c3793e49427724885133c8eb962ea902d554a8026285b59d749a8735114b1"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo105.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo105.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Happy Prince; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-happy-prince-reviewed-grid-recall",
+    "sha256": "a9261ab2a6809c2dfd10d25f94f859a4d86a6197f92dc2589ea4eaecaf1cedb5",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-happy-prince-mcq",
+        "sha256": "f4547e5105281a14d1fa2ba2f33f2f53fa6c0e465abb485ef31880cbde29899c"
+      },
+      {
+        "id": "grid-literature-english-happy-prince-written-1",
+        "sha256": "b019c786359be99769dc8ae3d6824e59825b53b414ed08b376815429a01f81db"
+      },
+      {
+        "id": "grid-literature-english-happy-prince-written-2",
+        "sha256": "f14c3793e49427724885133c8eb962ea902d554a8026285b59d749a8735114b1"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo105.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo105.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Happy Prince; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-last-leaf-reviewed-grid-academic",
+    "sha256": "2a1fb4e272bd5075decc7f3bc905e38a051672ba367dee826dcabaef193a8a22",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-last-leaf-mcq",
+        "sha256": "0608916594dede1b2c8d085d8e5f3ba8211f4681eeaf05ad048f1f1dfe95c294"
+      },
+      {
+        "id": "grid-literature-english-last-leaf-written-1",
+        "sha256": "edb958a8d3e06d34440621141f2b76a640774a9e16201e1898b329037d767e7a"
+      },
+      {
+        "id": "grid-literature-english-last-leaf-written-2",
+        "sha256": "0d32f772b235a11a93423d2ebc6a72444b25444c37c6cb46e763c241e7ba854e"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo107.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo107.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Last Leaf; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-last-leaf-reviewed-grid-revision",
+    "sha256": "66ed93255f952e1c67a108c07c73d0e16c9f9e2a27d26b36b134ecbaf6e7a09b",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-last-leaf-mcq",
+        "sha256": "0608916594dede1b2c8d085d8e5f3ba8211f4681eeaf05ad048f1f1dfe95c294"
+      },
+      {
+        "id": "grid-literature-english-last-leaf-written-1",
+        "sha256": "edb958a8d3e06d34440621141f2b76a640774a9e16201e1898b329037d767e7a"
+      },
+      {
+        "id": "grid-literature-english-last-leaf-written-2",
+        "sha256": "0d32f772b235a11a93423d2ebc6a72444b25444c37c6cb46e763c241e7ba854e"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo107.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo107.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Last Leaf; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-last-leaf-reviewed-grid-recall",
+    "sha256": "d37bb91b313f60448e849f150bfd17a0f2a24dc27b5857791a8f97feef7e4ea1",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-last-leaf-mcq",
+        "sha256": "0608916594dede1b2c8d085d8e5f3ba8211f4681eeaf05ad048f1f1dfe95c294"
+      },
+      {
+        "id": "grid-literature-english-last-leaf-written-1",
+        "sha256": "edb958a8d3e06d34440621141f2b76a640774a9e16201e1898b329037d767e7a"
+      },
+      {
+        "id": "grid-literature-english-last-leaf-written-2",
+        "sha256": "0d32f772b235a11a93423d2ebc6a72444b25444c37c6cb46e763c241e7ba854e"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo107.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo107.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Last Leaf; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-beggar-reviewed-grid-academic",
+    "sha256": "371cd074749b540c2a8ea6e1e1f58344f25e0028d0660bed39d5765c58bbc7ec",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-beggar-mcq",
+        "sha256": "052f1227857f486c82a0334d47e962e6ecaa2d4727de45df17cba6fcd940aa78"
+      },
+      {
+        "id": "grid-literature-english-beggar-written-1",
+        "sha256": "104df02a08d3c4b31544bab266d8aad726bde53e92cf305390c38ff2b95a71ff"
+      },
+      {
+        "id": "grid-literature-english-beggar-written-2",
+        "sha256": "ff35d40227b51a80e372165eeac781cd9e84d6185e0a36cc51d5d86f6e4e5e6c"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo109.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Beggar; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-beggar-reviewed-grid-revision",
+    "sha256": "713929ff1120fe5a03618e4a5425c57c63fc23cdff79ef7057fa3e554628716f",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-beggar-mcq",
+        "sha256": "052f1227857f486c82a0334d47e962e6ecaa2d4727de45df17cba6fcd940aa78"
+      },
+      {
+        "id": "grid-literature-english-beggar-written-1",
+        "sha256": "104df02a08d3c4b31544bab266d8aad726bde53e92cf305390c38ff2b95a71ff"
+      },
+      {
+        "id": "grid-literature-english-beggar-written-2",
+        "sha256": "ff35d40227b51a80e372165eeac781cd9e84d6185e0a36cc51d5d86f6e4e5e6c"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo109.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Beggar; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  },
+  {
+    "resourceId": "grade-9-english-beggar-reviewed-grid-recall",
+    "sha256": "ff6801943095863bc8f20af254bb4b1606ec521540e39b17bd6481927edfa3d8",
+    "linkedQuestionEvidence": [
+      {
+        "id": "grid-literature-english-beggar-mcq",
+        "sha256": "052f1227857f486c82a0334d47e962e6ecaa2d4727de45df17cba6fcd940aa78"
+      },
+      {
+        "id": "grid-literature-english-beggar-written-1",
+        "sha256": "104df02a08d3c4b31544bab266d8aad726bde53e92cf305390c38ff2b95a71ff"
+      },
+      {
+        "id": "grid-literature-english-beggar-written-2",
+        "sha256": "ff35d40227b51a80e372165eeac781cd9e84d6185e0a36cc51d5d86f6e4e5e6c"
+      }
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://www.ncert.nic.in/textbook/pdf/iemo109.pdf",
+      "https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf"
+    ],
+    "sourceReview": "NCERT Moments, Class IX, The Beggar; Selected narrative events, character motivations, ending and evidence-based interpretation; linked questions inspected. School edition and complete exercise coverage unconfirmed."
+  }
+]

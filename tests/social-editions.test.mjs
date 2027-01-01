@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { socialQuestions } from "../lib/social-questions.ts";
 
 test("social practice covers every reviewed chapter with distinct response types", () => {
-  assert.equal(socialQuestions.length, 45);
+  assert.equal(socialQuestions.length, 50);
   for (const chapter of new Set(socialQuestions.map((q) => q.chapter))) {
     const items = socialQuestions.filter((q) => q.chapter === chapter);
     assert.equal(items.filter((q) => q.type === "MCQ").length, 3);
@@ -16,7 +16,7 @@ test("social practice covers every reviewed chapter with distinct response types
 });
 
 test("reviewed edition source files and published bodies stay in sync", () => {
-  const slugs = ["history-early","history-state","geography-surface","geography-climate","geography-life","civics-democracy","civics-elections","economics-choice","price-puzzle"];
+  const slugs = ["history-early","history-state","geography-surface","geography-climate","geography-life","civics-democracy","civics-democracy-old","civics-elections","economics-choice","price-puzzle"];
   for (const slug of slugs) {
     for (const tier of ["academic","revision","recall"]) {
       const source = readFileSync(`content/editions/grade-9-${slug}-reviewed/${tier}.md`, "utf8").trim();

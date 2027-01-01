@@ -10,8 +10,14 @@
 
 - **Worked example** — For p(x) = x² − 5x + 6, p(2) = 4 − 10 + 6 = 0.
 
-![Polynomials visual model: Expression, Substitute x, Evaluate or factor](__GRID_BASE__/media/grid-maths-polynomials.svg)
+![Polynomials mathematical figure](__GRID_BASE__/media/maths-old-reviewed/polynomials.svg)
 
 ## Test yourself
 
 Find the remainder when x² + 2x + 3 is divided by x − 1.
+
+
+## Rapid recall
+- Degree of a nonzero constant? 0.
+- Factor criterion for x − a? p(a) = 0.
+- x² − 5x + 6 factors? (x − 2)(x − 3).

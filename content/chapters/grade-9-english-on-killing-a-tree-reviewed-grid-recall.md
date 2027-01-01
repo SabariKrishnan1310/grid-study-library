@@ -21,8 +21,13 @@ kind: "Revision"
 - Why is cutting the trunk insufficient?
 - How does the poem create an uneasy tone?
 
+## Close reading and exam practice
+
+1. Why may chopping fail? Living roots can support regrowth.
+2. What does the bodily imagery do? It makes damage to the tree feel like injury to a living body.
+3. Is the tone merely factual? Explain how the detached wording can also create discomfort.
 
 ## Source references
 
-- [NCERT Class 9 Beehive · On Killing a Tree](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- [NCERT Class 9 Beehive · On Killing a Tree](https://www.ncert.nic.in/textbook/pdf/iebe107.pdf)
 - GRID original study explanations and practice

@@ -19,14 +19,22 @@ kind: "Revision"
 
 - **Worked example** — For 13/40, the denominator is 2³ × 5, so the decimal terminates.
 
-![Number Systems visual model: Number sets, Real number line, Operations](__GRID_BASE__/media/grid-maths-number-systems.svg)
+![Number Systems mathematical figure](__GRID_BASE__/media/maths-old-reviewed/number-systems.svg)
 
 ## Test yourself
 
 Is √9 irrational?
 
 
+## Rapid recall
+- 7/125 as a decimal? 0.056.
+- 0.272727… as a fraction? 3/11.
+- √3 rational? No.
+
+
 ## Source references
 
 - Entrar Mathematics assignment 183
-- GRID original worked examples and diagrams
+- NCERT Mathematics Textbook for Class IX, reprint 2025–26 (mirror: https://ncert-class-9.github.io/Pdf/pdfs/Maths/Maths.pdf)
+- https://ncert.nic.in/pdf/BookletClass9.pdf
+- GRID original worked examples and mathematical plots

@@ -40,6 +40,14 @@ It reveals Lushkoff’s condition and Olga’s care. The episode becomes the tur
 - **Meeting** — Two years later, Lushkoff is a notary earning thirty-five roubles monthly.
 - **Contrast** — Sergei expects credit for advice; Lushkoff identifies Olga’s deeds as decisive.
 
+## Close reading and evidence
+
+- Claims → teacher, then earlier student; truth → former choir singer.
+- Sergei → offers work and later copying.
+- Olga → scolds, helps and chops the wood.
+- Two years later → notary, thirty-five roubles monthly.
+- Ending → Lushkoff credits Olga’s compassion.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Beggar](https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf)
@@ -53,3 +61,5 @@ Two years later, Sergei meets Lushkoff at a theatre. Lushkoff is now a notary ea
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
+
+- [NCERT Moments · The Beggar](https://www.ncert.nic.in/textbook/pdf/iemo109.pdf)

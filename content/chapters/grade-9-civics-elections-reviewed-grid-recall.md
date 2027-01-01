@@ -7,23 +7,23 @@ board: "CBSE"
 chapter: 7
 kind: "Revision"
 ---
-## Recall in 60 seconds
+## Retrieve without looking
 
-- Elections enable choice and accountability.
+1. What is a constituency?
+2. Does an identity card alone establish a name on the roll?
+3. Who wins with 40, 35 and 25 votes under FPTP?
+4. What do the 1950 and 1951 Acts cover?
+5. What does VVPAT let a voter verify?
 
-- Constituencies elect representatives.
+## Check your answers
 
-- FPTP · highest vote total wins.
+- **Constituency** · electoral area.
+- **Roll** · registration is necessary; the card alone does not add a name.
+- **FPTP** · the candidate with 40 votes wins by plurality.
+- **1950** · rolls and allocation. **1951** · conduct and disputes.
+- **VVPAT** · a printed record of the vote.
 
-- ECI · supervises specified elections.
-
-- 1950 Act · rolls and related framework. 1951 Act · conduct and qualifications.
-
-- Coalitions involve cooperation between parties.
-
-## Test yourself
-
-Explain each key idea using one example. Check the Academic Edition for the full reasoning.
+![Study model](__GRID_BASE__/media/grid-social-elections.svg)
 
 
 ## Source references

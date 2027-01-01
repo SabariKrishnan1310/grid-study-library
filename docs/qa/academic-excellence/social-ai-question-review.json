@@ -226,7 +226,7 @@
   },
   {
     "id": "grid-written-19",
-    "sha256": "6cb089d0e15590112f1e7bb15737e24e6a7eba40b7852368b8050fd284c810b1",
+    "sha256": "8f803ef4cabec9b0aa955f08065371e4c7b14c023751f2cacdf7b31a5f35b367",
     "subject": "History",
     "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
     "source": "",
@@ -237,7 +237,7 @@
   },
   {
     "id": "grid-written-20",
-    "sha256": "7a953c7efc4e2e286c40c8797405af29c3eb7d3e328a7873a87f3bd74a294f69",
+    "sha256": "90224ff1117e7f21d51f1884a373c254c03b65b0ba0c6d734ab5f29f8e3e5c38",
     "subject": "Civics",
     "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
     "source": "",
@@ -248,7 +248,7 @@
   },
   {
     "id": "grid-written-21",
-    "sha256": "fca3cb9e0df9cc827691d47ba142e2cfc02ebf25d78be6cb49ec694127610f53",
+    "sha256": "2cae2c26de24900710f4e2a2c861c15a046eb834151525441e87e061ede85956",
     "subject": "Civics",
     "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
     "source": "",
@@ -259,7 +259,7 @@
   },
   {
     "id": "grid-written-22",
-    "sha256": "ba6d86cc63104fab5a58cb27aafa6a0acf9b4638c1cdb18ea6080c393cc286b2",
+    "sha256": "409b2eed5fccfb0c99c69f0e730db697f21fe146562c1a796252908941027b3d",
     "subject": "Economics",
     "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
     "source": "",
@@ -270,7 +270,7 @@
   },
   {
     "id": "grid-written-23",
-    "sha256": "9a89358068c389c598018b4ed59a505ed55e38b89760696279162e3f57dc072c",
+    "sha256": "f2e496d6e2c066797bdaafefe1f949efd622161bc8f657f4736301b869eed20d",
     "subject": "Economics",
     "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
     "source": "",
@@ -281,7 +281,7 @@
   },
   {
     "id": "grid-written-28",
-    "sha256": "11ad16f90795324704dcb740ff9d1927e4a9a6529b717db955c9ab863a756c79",
+    "sha256": "c5a32d045d8c03f11108b47333ad1b97cc0314b421b4fe91171954f5cf091a7e",
     "subject": "Artificial Intelligence",
     "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
@@ -292,7 +292,7 @@
   },
   {
     "id": "grid-written-29",
-    "sha256": "a75d4f2d11ffb86b035c21d0bfe2aae640d595ec44ea7a5eaf18a6bb87e0e5ef",
+    "sha256": "2e6141d07d6e6060d58de479f92935988dd02ba280b2ac9d2980f4191a84127d",
     "subject": "Artificial Intelligence",
     "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
@@ -303,7 +303,7 @@
   },
   {
     "id": "grid-written-30",
-    "sha256": "ceeca44e01b2b5241714e9734e7e6282da41880a98d48e06a489e7b77bf6c6db",
+    "sha256": "f37ed240c6bbcff820c591a6174abd34f7f4315ebb8dfc82e2615f5b9232fba2",
     "subject": "Artificial Intelligence",
     "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
@@ -581,136 +581,196 @@
     "id": "grid-social-6-mcq-1",
     "sha256": "fd35929b4e231d8cf063337ce5b68139cd4d3eef19547b814a8f1014ed8d1d94",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "8d8f9fe4e0c9c08de591e3ea3e4f02ca30ede00806199bd5a68faacbf7ff25d2",
+    "evidence": "Accountability",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-6-mcq-2",
     "sha256": "333877fb6e3cc20313b1d28d6420318cc2db99607de468588d2f2ca8180dbc17",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "dae74e2a1f9ad1ae614eb26a71abfca55697e2add477fc09b1a7617fab576bfc",
+    "evidence": "A referendum on a proposal",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-6-mcq-3",
     "sha256": "3ab6fe79301bbc443bab34aa1f656d08a271d19f48e643eb36f8f043036297fd",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "0b682147af905b6e7f4909517add529eef287425017d5afaa538bfe1f66a8a39",
+    "evidence": "Members question ministers during Question Hour",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-6-blank",
     "sha256": "d71751230bfd9889024b2bb1c6bdb0fce34f5957bbd7fe05b824dbfb8dbd6e8c",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "7e46f2e6e5ee82ca343bd32b835dafc41a8a0f7dff3cbf23cd8f4af896e592d8",
+    "evidence": "Right to Information",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-6-written",
     "sha256": "2f1cd3b73b9f99efce556829c93d3cbe3bedd638068cad36c92a39cbfdb477f4",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "7c90dcc05222f0951a53330692ea3dabf8d39c6a215efa375ab141bb1f89c204",
+    "evidence": "Regular elections offer a chance to choose representatives, but a ban on criticism prevents citizens from challenging decisions. Freedom of expression and independent judicial review can protect participation and constrain unlawful action.",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-7-mcq-1",
     "sha256": "66f785dbd0c8dd8c95cdd4e39724bcd61c06def64a66329c0b81075236e99184",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "8201c4f78ced724de930a147a4c9a2ca3404d1a1e5a6ca0516e90181ab98965d",
+    "evidence": "The candidate with 40 wins by plurality",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-7-mcq-2",
     "sha256": "c8ac25be16a2206de8776f6678f0105924cdbd1bae59264be1a3d142c0180573",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "6008923bc923556170ed37b61e0467873c02e27b546c6d08acb515fbcfa4499d",
+    "evidence": "The card alone does not establish registration for that constituency",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-7-mcq-3",
     "sha256": "52c2cf7741b2aca284948b680d290b06954348c3d5a18ab8c14e6a87b9e83af2",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "bf7ac9aa0c19229fea29f14996335064f1ca05fdb0c6ce3137294fe2ddb7a4f6",
+    "evidence": "The printed record of the selected candidate",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-7-blank",
     "sha256": "f255e56cf6d7016d935b6257112029c7523c483cdaeb3d2b211ce60bc2030e34",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "f255e56cf6d7016d935b6257112029c7523c483cdaeb3d2b211ce60bc2030e34",
+    "evidence": "delimitation",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-7-written",
     "sha256": "eaafa1a8663e7412895d861ac206edcecec3fce0b5130877b319d727c3688cca",
     "subject": "Civics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "c252ac9ef12a4636ab0cb0683347e08d1f11ba333a5f58d0af790a299d59c97e",
+    "evidence": "Using public vehicles for a party campaign gives incumbents an advantage unavailable to opponents. Election rules and the Model Code of Conduct restrict misuse of official resources. Impartial monitoring and complaint procedures can help identify and address violations.",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-8-mcq-1",
     "sha256": "96b4b83324bf0550e796f49cb8ed8dd255dcf2c480b3714ac2abd84798f783d9",
     "subject": "Economics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "4382fda5aefd3d56d5b71f163075d1675e602e401e78583944135f2bcd8e54c1",
+    "evidence": "The value of the game forgone",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-8-mcq-2",
     "sha256": "633eb225c6499af7b2abc2aa7b7b6643984d7ca3b5c736bd019f80384eb0211b",
     "subject": "Economics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "eb52f7a4ca88ab29e63c95c8daaf98a8a11cfbb0be93d6dcc9ae863bf95fba6d",
+    "evidence": "Capital",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-8-mcq-3",
     "sha256": "ed575d29213c129c16db702d89b3018731b87f749403de3b4e2cbd5c4e23949e",
     "subject": "Economics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "2b64b0e52ce76330cd2c63a7eaf78148f29254de1816190ee961fb7586c4a5fb",
+    "evidence": "40 kg of wheat",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-8-blank",
     "sha256": "4b5d99cbec13d598ac4bb3bce3022a3167202e0f35ae6a34ac57962be9292019",
     "subject": "Economics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "4b5d99cbec13d598ac4bb3bce3022a3167202e0f35ae6a34ac57962be9292019",
+    "evidence": "scarcity",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-8-written",
     "sha256": "185c93025c18bcea9031fa143febd3f7d2c0a4559331d51574452fe1c3765729",
     "subject": "Economics",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Manual source and answer-rubric review",
     "source": "",
     "papers": [],
-    "score": null
+    "score": null,
+    "hash": "68ddbf87468f2d4c8d8149ef3a4257f2955cf97bdfa54718821f0b0988e2a8e6",
+    "evidence": "A market system relies mainly on private provision and prices, which may limit access for low-income patients. A planned system can direct resources to the clinic through public decisions. A mixed system can combine private provision with public funding or regulation. Access and affordability are welfare considerations.",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   },
   {
     "id": "grid-social-9-mcq-1",
@@ -963,5 +1023,50 @@
     "source": "",
     "papers": [],
     "score": null
+  },
+  {
+    "id": "grid-social-10-mcq-1",
+    "chapter": "grade-9-civics-democracy-old-reviewed-grid-academic",
+    "hash": "6a6f2e8974cc844d68788227d6e4860ece0e944b380a51f73f52242c2d63ba9c",
+    "review": "Manual source and answer-rubric review",
+    "evidence": "Elected representatives hold final decision-making power",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
+  },
+  {
+    "id": "grid-social-10-mcq-2",
+    "chapter": "grade-9-civics-democracy-old-reviewed-grid-academic",
+    "hash": "670e79eb543595ede66253a1a489b1caa1d634493e77dff89bbb70cea3f95687",
+    "review": "Manual source and answer-rubric review",
+    "evidence": "Voters lack a fair opportunity to hear competing choices",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
+  },
+  {
+    "id": "grid-social-10-mcq-3",
+    "chapter": "grade-9-civics-democracy-old-reviewed-grid-academic",
+    "hash": "2d0fd0860e6da12b7792eab17a1d4062432e37e4920d57e8688039329ee83ed3",
+    "review": "Manual source and answer-rubric review",
+    "evidence": "It can reveal mistakes and local needs",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
+  },
+  {
+    "id": "grid-social-10-blank",
+    "chapter": "grade-9-civics-democracy-old-reviewed-grid-academic",
+    "hash": "ee61d710103702b130120534dd087e361c4397e47a28c0393ee05f81bf0b7a2c",
+    "review": "Manual source and answer-rubric review",
+    "evidence": "equality",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
+  },
+  {
+    "id": "grid-social-10-written",
+    "chapter": "grade-9-civics-democracy-old-reviewed-grid-academic",
+    "hash": "89157bbdbacfdf8bc99fed2bd08752d7aab3a93d639067601ff1537bf5f88b7e",
+    "review": "Manual source and answer-rubric review",
+    "evidence": "Consultation can reveal mistakes and make decisions more responsive. It may delay decisions. Clear procedures and opportunities for review can help institutions reach timely decisions while preserving participation.",
+    "reference": "NCERT Grade 9 civics/economics textbook and school handouts 199, 198, 256, 197, 182, 175, 062, 061",
+    "limits": "Scoped comparison of the question and model answer. Independent marking validation remains pending."
   }
 ]

@@ -6,8 +6,8 @@
   "atoms-molecules": "Number of moles = mass / molar mass = 36 g / (18 g/mol) = 2 mol.",
   "atom": "A neutral atom has 17 electrons. The −1 ion has gained one electron, so it has 18; its proton number remains 17.",
   "mixtures": "Mass/volume percentage is grams of solute per 100 mL of solution. (5/200) × 100 = 2.5 g per 100 mL, or 2.5% (m/v).",
-  "motion": "Using v = u + at, v = 0 + (2 m/s²)(3 s) = 6 m/s.",
-  "force": "Newton’s second law gives a = F/m = 12 N / 4 kg = 3 m/s².",
-  "work-energy": "Useful work = load × vertical displacement = 200 N × 2 m = 400 J.",
-  "sound": "Wave speed = frequency × wavelength = 200 Hz × 1.7 m = 340 m/s."
+  "motion": "For constant acceleration, v = u + at = 4 + 3 × 2 = 10 m/s in the original direction.",
+  "force": "The net force is 14 − 5 = 9 N forward. Using a = Fnet/m gives 9/3 = 3 m/s² forward.",
+  "work-energy": "The gain in gravitational potential energy is load × height = 150 N × 3 m = 450 J.",
+  "sound": "The sound travels 340 × 0.4 = 136 m on the outward and return journey. The wall is half this distance away, 68 m."
 }

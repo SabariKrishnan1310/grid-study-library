@@ -19,3 +19,15 @@ The speaker addresses it as a being capable of hearing and acting. Its destructi
 **What does the flame suggest?**
 
 A weak flame goes out while a strong one grows. The contrast suggests that preparation can change how people meet difficulty.
+
+## Close reading and exam practice
+
+- Opening — direct address makes the wind seem capable of listening.
+- Turning point — the speaker accepts its power and advises preparation.
+- Flame contrast — the same wind extinguishes a weak flame and feeds a strong one.
+- Exam link — connect personification to the metaphor of adversity with one concrete example.
+
+## Source references
+
+- [NCERT Class 9 Beehive · Wind](https://www.ncert.nic.in/textbook/pdf/iebe102.pdf)
+- GRID original study explanations and practice

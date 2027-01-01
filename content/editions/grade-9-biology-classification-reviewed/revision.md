@@ -32,3 +32,10 @@ Gymnosperm seeds are not enclosed within a fruit. Angiosperms produce flowers an
 - Bryophytes lack well-developed vascular tissue; pteridophytes have it and produce spores.
 - Gymnosperms have seeds not enclosed in fruit; angiosperms have flowers and enclosed seeds.
 - Scientific names combine the capitalised genus and lower-case specific epithet.
+
+## Classification checks
+
+- Compare organisms by cell type, organisation, nutrition and shared features.
+- Monera in the five-kingdom model includes organisms now placed in Bacteria and Archaea.
+- Ferns have vascular tissue and reproduce by spores. Pine seeds are not enclosed in fruits; mango seeds are.
+- Write a binomial with a capitalised genus and lower-case specific epithet, both italicised in print.

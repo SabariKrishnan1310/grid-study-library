@@ -12,3 +12,26 @@
 
 - Why is the title appropriate?
 - Why did Einstein write to President Roosevelt in 1939?
+
+
+## Additional source-checked study
+
+### Retrieval cues
+
+- Munich → strict school → Switzerland.
+- Zurich → Mileva → Bern patent office.
+- 1905 → special relativity and mass–energy.
+- Nobel → photoelectric effect.
+- 1939 warning → later peace advocacy.
+- Title → intellect and public responsibility.
+
+## Evidence-led reading practice
+
+1. Why did Einstein leave the Munich school? He disliked its rigid routines despite doing well academically.
+2. What was the purpose of the Roosevelt letter? To warn of the danger of Nazi Germany developing atomic weapons.
+3. Why is the title broader than scientific genius? It also values his concern for peace and humanity.
+
+## Source references
+
+- [NCERT Class 9 Beehive · A Truly Beautiful Mind](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- GRID original study explanations and practice

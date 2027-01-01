@@ -7,64 +7,82 @@ subject: "English"
 chapter: 0
 kind: "Revision"
 ---
+## Guided grammar review
 
-## Revision outline
+## Modals
 
-### Modals
+Choose the modal from the intended meaning. Must not prohibits an action, while need not says it is unnecessary.
 
-Use can or could for ability and requests, may or might for possibility, must for strong obligation, and should for advice.
+- **The laboratory rules prohibit eating. Complete: You ___ eat here.** must not The rule prohibits eating. Need not would make it optional.
 
-### Tenses
+- **The bus is possibly late. Rewrite using might.** The bus might be late. Might expresses possibility and is followed by the base form be.
 
-Present simple describes habits, present continuous an activity in progress, and present perfect a past event connected to now.
+- **Correct: She can solves the puzzle.** She can solve the puzzle. A modal is followed by the base form solve.
 
-### Subject–verb concord
+## Tenses
 
-Find the grammatical subject before choosing the verb.
+Identify the time relationship before choosing the verb form. A past perfect can place one event before another past event.
 
-### Determiners and articles
+- **When we arrived, the film already ___ (begin). Use the past perfect.** had begun The beginning preceded our arrival. The past participle of begin is begun.
 
-Use a or an with a nonspecific singular countable noun, choosing by sound.
+- **She usually ___ (walk) to school.** walks Usually signals a routine, and the third-person singular present adds -s to walk.
 
-### Reported statements
+- **Look! The children ___ (play) outside.** are playing The activity is in progress now, so use the present continuous.
 
-Identify the speaker, listener and time.
+## Editing
 
-### Reported questions and commands
+Read the entire sentence, identify the error and preserve the intended meaning. Check agreement, tense, articles and spelling.
 
-For a yes/no question use asked if or whether.
+- **Correct: The list of names are on the desk.** The list of names is on the desk. The subject head is list, which is singular.
 
-### Editing
+- **Correct: He has wrote the answer.** He has written the answer. The present perfect uses has plus the past participle written.
 
-Read once for meaning, then check one feature at a time.
+- **Correct: We waited for a hour.** We waited for an hour. Hour begins with a vowel sound because h is silent.
 
-## Checklist
+## Subject–verb concord
 
-- Find the subject before choosing the verb.
+The verb agrees with the grammatical subject. Phrases following the subject can contain distracting nouns.
 
-- Use the base verb after a modal.
+- **Choose is or are: The boxes of chalk ___ empty.** are Boxes is the plural subject head. Chalk does not control agreement.
 
-- Report questions with statement word order.
+- **Choose is or are: Each of the players ___ ready.** is Each is singular in this construction.
 
-- Choose a/an by sound.
+- **Choose is or are: Either the teachers or the principal ___ coming.** is In this either–or construction the nearer subject, principal, is singular.
 
-<!-- English grammar depth -->
+## Determiners
 
-## Grammar revision by decision
+Use many with plural countable nouns and much with uncountable quantities. A few and a little usually convey a positive amount.
 
-| Check | Example | Reason |
-| --- | --- | --- |
-| Prohibition | You must not enter. | Entry is forbidden. |
-| No obligation | You need not enter. | Entry is optional. |
-| Earlier past event | The train had left before we arrived. | Departure came first. |
-| Subject head | The box of books is heavy. | Box is singular. |
-| Countability | Many books; much water | Books are countable and water is uncountable. |
-| Sound | An hour; a university | The initial sounds differ. |
-| Reported question | She asked where I lived. | Use statement order. |
+- **Choose much or many: How ___ time remains?** much Time is uncountable in this use.
 
-### Quick corrections
+- **Choose much or many: How ___ notebooks are missing?** many Notebooks is a plural countable noun.
 
-- “He musts leave” → “He must leave.” Use the base verb after must.
-- “The keys on the table is mine” → “The keys on the table are mine.” Keys is plural.
-- “She asked if was I ready” → “She asked if I was ready.” Place the subject before the verb.
-- “I saw her yesterday” is appropriate for a finished past time.
+- **Explain the difference between a few books and few books.** A few means some books; few suggests fewer than expected. The article changes the usual implication about the quantity.
+
+## Reported speech
+
+Identify the speaker, listener and reporting time. Change pronouns and time expressions only when the context requires it. Reported questions use statement word order.
+
+- **A later report by the listener: Ria said to me, ‘I am ready.’** Ria told me that she was ready. She refers to Ria. Was is a conventional backshift in a later report.
+
+- **Report a question to you: He asked, ‘Where do you live?’** He asked where I lived. The embedded question uses statement order and drops do-support.
+
+- **Report a request: She said to me, ‘Please wait here.’ Assume the place has changed.** She asked me to wait there. Asked plus object and to-infinitive reports the request. There reflects the changed place.
+
+## Articles
+
+Choose a or an by the next spoken sound. Use the for an identifiable referent and consider whether a general plural or uncountable noun needs an article.
+
+- **Choose a or an: ___ university.** a University starts with the consonant sound /j/.
+
+- **Choose a or an: ___ honest answer.** an The h in honest is silent.
+
+- **Complete: Water is essential to life. Does water need an article here?** No article is needed. Water is an uncountable noun used in a general sense.
+
+## Scope and references
+
+Original exercises aligned to the supplied Grade IX preparatory grammar list.
+
+- https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/modal-verbs
+- https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/reported-speech
+- https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the

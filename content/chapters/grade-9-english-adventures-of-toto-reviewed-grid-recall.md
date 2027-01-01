@@ -31,6 +31,12 @@ kind: "Revision"
 - Bath imitation, kettle danger, stolen pulao.
 - Circular ending, affection mixed with practical limits.
 
+## Close reading and evidence
+
+1. Did the narrator witness the train journey? No. Grandfather later tells him about it.
+2. Why is the tortoise exchange funny? The collector’s rule charges for the supposed dog but exempts the tortoise.
+3. How much did Grandfather lose on the purchase and resale alone? Two rupees.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Adventures of Toto](https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf)
@@ -46,3 +52,5 @@ Grandfather buys Toto for five rupees. At the end, repeated damage to household 
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
+
+- [NCERT Moments · The Adventures of Toto](https://www.ncert.nic.in/textbook/pdf/iemo102.pdf)

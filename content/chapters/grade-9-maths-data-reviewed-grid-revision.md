@@ -17,7 +17,7 @@ kind: "Revision"
 
 - **Displays** — Bar charts compare categories. Histograms group numerical values into intervals. Label axes, units and scales. A misleading scale can distort a visual comparison.
 
-![How Quantities Combine: Understanding Data visual model: Collect values, Summarise distribution, Interpret in context](__GRID_BASE__/media/grid-maths-data.svg)
+![How Quantities Combine: Understanding Data mathematical plot](__GRID_BASE__/media/maths-reviewed/data.svg)
 
 ## Worked check
 
@@ -26,7 +26,15 @@ kind: "Revision"
 The two middle values are 5 and 7. Their average is 6.
 
 
+## Weighted means and displays
+
+- Weighted mean = sum of value × weight divided by sum of weights.
+- Groups of 4 and 6 with means 70 and 80 have combined mean 76.
+- For proportions in a stacked bar, divide the component by its group total. A 100% stack hides the difference in totals.
+
+
 ## Source references
 
 - Entrar Mathematics assignment 017
-- GRID original worked examples and diagrams
+- https://ncert.nic.in/textbook/pdf/iemh202.pdf
+- GRID original worked examples and mathematical plots

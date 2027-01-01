@@ -15,3 +15,24 @@
 ## Recall question
 
 Why check sharing permissions?
+
+
+## Source references
+
+- Entrar AI assignment 208
+- GRID original worked examples and diagrams
+
+<!-- GRID employability depth -->
+
+## Retrieve without looking
+
+- How does RAM differ from long-term storage?
+- Is a keyboard hardware or software?
+- What should you check before sharing a file?
+
+**Check** · RAM holds working data; storage retains files. A keyboard is hardware. Check recipients and access permissions.
+
+## Review references
+
+- [CBSE Class IX employability curriculum, Unit 3](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf)
+- [NCERT Employability Skills, Class IX](https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf)

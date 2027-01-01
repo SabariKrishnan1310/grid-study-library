@@ -23,9 +23,17 @@ kind: "Revision"
 
 One path leads onward to others. The speaker doubts a return, suggesting how choices shape later possibilities.
 
+## Close reading and exam practice
+
+- Situation — two paths, one traveller, incomplete knowledge.
+- Qualification — the paths are described as worn about equally.
+- Consequence — one choice leads to another, making return doubtful.
+- Interpretation — the imagined future story may reshape the choice’s meaning.
 
 ## Source references
 
 - GRID preserved study edition · road-not-taken
 - GRID annual examination supplement
 - [Poetry Foundation · The Road Not Taken](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) · Selected claims only.
+
+- [NCERT Beehive · Chapter 1](https://www.ncert.nic.in/textbook/pdf/iebe101.pdf)

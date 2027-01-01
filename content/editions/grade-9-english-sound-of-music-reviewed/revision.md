@@ -21,3 +21,27 @@ He encouraged her to experience pitch and sound through bodily vibrations. She p
 **How did Bismillah broaden the shehnai’s audience?**
 
 His disciplined training and performances brought the shehnai to concert stages in India and abroad while preserving its connection with Benares.
+
+
+## Additional source-checked study
+
+### Evidence to recall
+
+- **Evelyn** — Hearing difficulty noticed at eight; Forbes uses two differently tuned drums. At seventeen she enters the Royal Academy.
+- **Practice** — Vibrations reach her fingertips through sticks and her legs through a wooden platform.
+- **Bismillah** — Learns from Ali Bux, practises in Benares, performs on All India Radio from 1938.
+- **Recognition** — Red Fort performance in 1947; Bharat Ratna in 2001.
+- **Compare** — Distinct instruments and challenges, sustained practice in both lives.
+
+## Evidence-led reading practice
+
+- Forbes → two tuned drums → different bodily vibrations.
+- Wooden platform → bare feet → a way to sense vibrations.
+- Ali Bux → lessons in Benares → shehnai practice.
+- Radio in 1938 and Red Fort in 1947 → wider public performance.
+- Exam answer → name the challenge, action and result for each musician.
+
+## Source references
+
+- [NCERT Class 9 Beehive · The Sound of Music](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- GRID original study explanations and practice

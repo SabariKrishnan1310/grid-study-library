@@ -31,8 +31,17 @@ kind: "Revision"
 
 Solve log₅ x = 2.
 
+## Advanced mathematics review
+
+### Recall
+
+- logᵦ 1 = 0 and logᵦ b = 1.
+- logᵦ(MN) = logᵦ M + logᵦ N for positive M,N.
+- logᵦ x = y means bʸ = x.
+- A logarithm of a sum has no general sum law.
 
 ## Source references
 
-- GRID preserved study edition · logarithms
-- GRID annual examination supplement
+- [OpenStax Precalculus 2e §4.3, Logarithmic Functions](https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

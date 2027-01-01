@@ -5,7 +5,7 @@ import { createHash } from "node:crypto";
 
 const read = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
 const slugs = ["adventures-of-toto", "happy-prince", "last-leaf", "beggar"];
-const ledger = JSON.parse(read("docs/qa/academic-excellence/languages-ledger.json"));
+const ledger = JSON.parse(read("docs/qa/academic-excellence/moments-close-reading-ledger.json"));
 const questions = JSON.parse(read("lib/literature-questions.ts").split("export const literatureQuestions: PracticeQuestion[] = ")[1].trim().replace(/;$/, ""));
 for (const slug of slugs) {
   test(`Moments ${slug} has reviewed editions and linked questions`, () => {
@@ -16,7 +16,7 @@ for (const slug of slugs) {
       const row = ledger.find(item => item.resourceId === id);
       assert.ok(row);
       assert.equal(row.sha256, createHash("sha256").update(source).digest("hex"));
-      assert.equal(row.academicReview, "partial");
+      assert.equal(row.academicStatus, "partial-source-review");
     }
     const chapter = `grade-9-english-${slug}-reviewed-grid-academic`;
     const linked = questions.filter(q => q.chapter === chapter);

@@ -10,8 +10,15 @@
 
 - **Worked example** — For 2x + y = 6, x = 1 gives y = 4.
 
-![Two Variables, One Line visual model: Linear equation, Ordered pairs, Straight-line graph](__GRID_BASE__/media/grid-maths-two-variables.svg)
+![Two Variables, One Line mathematical plot](__GRID_BASE__/media/maths-reviewed/two-variables.svg)
 
 ## Test yourself
 
 Does (3, 1) satisfy x + y = 4?
+
+
+## Rapid recall
+
+- Slope of y = −2x + 6? −2.
+- x-intercept of y = −2x + 6? (3, 0).
+- Solution of x + y = 7 and x − y = 1? (4, 3).

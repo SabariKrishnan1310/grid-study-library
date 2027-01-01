@@ -27,3 +27,10 @@ The lowest common multiple of 3 and 2 is 6. Two aluminium ions balance three oxi
 - A coefficient multiplies the entire formula. Brackets group polyatomic ions.
 - n = m/M and N = nNₐ. Specify whether the entities are atoms, molecules or ions.
 - For 22 g CO₂, n = 0.50 mol and N ≈ 3.011 × 10²³ molecules.
+
+## Chemistry depth review
+
+### Bonding and units
+- Balance ionic charges with the smallest whole-number ratio.
+- Covalent bonds share electron pairs. Water has two O–H bonds and two lone pairs on oxygen.
+- For Ca(OH)₂, the formula unit mass is 74 u and the molar mass is about 74 g/mol with rounded atomic masses.

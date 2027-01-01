@@ -17,7 +17,7 @@ kind: "Revision"
 
 - **Distances on axes** — Points with the same y-coordinate lie on a horizontal line. Their separation is the absolute difference of their x-coordinates. With the same x-coordinate, use the absolute difference of y-coordinates.
 
-![Orienting Yourself: The Use of Coordinates visual model: Origin and axes, Horizontal movement, Vertical movement](__GRID_BASE__/media/grid-maths-coordinates.svg)
+![Orienting Yourself: The Use of Coordinates mathematical plot](__GRID_BASE__/media/maths-reviewed/coordinates.svg)
 
 ## Worked check
 
@@ -26,7 +26,15 @@ kind: "Revision"
 Quadrant IV because x is positive and y is negative.
 
 
+## Distance and signs
+
+- For A(x₁, y₁) and B(x₂, y₂), d = √((x₂ − x₁)² + (y₂ − y₁)²).
+- A(−3, 2), B(1, −1) give differences 4 and −3, so d = 5 units.
+- Axis points are outside the quadrants. Reflection across the x-axis reverses y; reflection across the y-axis reverses x.
+
+
 ## Source references
 
 - Entrar Mathematics assignment 227
-- GRID original worked examples and diagrams
+- https://ncert.nic.in/textbook/pdf/iemh101.pdf
+- GRID original worked examples and mathematical plots

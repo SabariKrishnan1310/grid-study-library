@@ -8,11 +8,19 @@
   "sources": [
     {
       "reference": "Entrar Mathematics assignment 183",
-      "scope": "School chapter worksheet or chapter material"
+      "scope": "School worksheet"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "NCERT Mathematics Textbook for Class IX, reprint 2025–26 (mirror: https://ncert-class-9.github.io/Pdf/pdfs/Maths/Maths.pdf)",
+      "scope": "Chapter comparison"
+    },
+    {
+      "reference": "https://ncert.nic.in/pdf/BookletClass9.pdf",
+      "scope": "NCERT Class IX content scope"
+    },
+    {
+      "reference": "GRID original worked examples and mathematical plots",
+      "scope": "Teaching explanations and figures"
     }
   ]
 }

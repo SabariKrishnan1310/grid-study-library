@@ -1,0 +1,122 @@
+[
+  {
+    "resourceId": "grade-9-ai-self-management-reviewed-grid-academic",
+    "sha256": "05d57355e53e8c3eb4835f22687eeb00b0ced8f27b94fc5bcb9b711462a87246",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 2 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-self-management-reviewed-grid-revision",
+    "sha256": "0a1918ba25a8356ca2b1741ff643a929305a77259958256cfcf144799a50404e",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 2 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-self-management-reviewed-grid-recall",
+    "sha256": "3fe449dc5fc54d4f0de71cf044eba6b21cf2e5f7417f630679fefe92cb9febb3",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 2 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-ict-reviewed-grid-academic",
+    "sha256": "18ecec977e5aeabab9e8c0141d044134ba7c4e8fcd099856cb1f5445792ba549",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 3 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-ict-reviewed-grid-revision",
+    "sha256": "fa806ef9d86a04bdfaac07941f2161c1e59120cb7f3bd7835b0c0472edca2ec4",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 3 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-ict-reviewed-grid-recall",
+    "sha256": "3f11c27fe0ca13eae65d86bab4819eeaab61587a71b6fb196ea2dcd961f729cd",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 3 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-entrepreneurship-reviewed-grid-academic",
+    "sha256": "bc4a4efb25c672271f27c00bb548cdde95c24bb8eeb6fa9a06f1f164411734ad",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 4 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-entrepreneurship-reviewed-grid-revision",
+    "sha256": "aac1ebf1a8a40a0575363c09cd522163598e0e827b540292d9f4369eeeaea7fb",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 4 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-entrepreneurship-reviewed-grid-recall",
+    "sha256": "9e393536f62643129a845afe7c024844e4395cc7929f9ce9ee26a85d5c0be5f5",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 4 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-green-reviewed-grid-academic",
+    "sha256": "eeafbde4f8d2d95c0d780e0cc2e8286dc7fe3aa74c6fda1d4a7184c4be9ac5e4",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 5 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-green-reviewed-grid-revision",
+    "sha256": "38894cfbe7d4d4b733b0571e63e33c9ef43e27218e1b06293e1c2de4b1a6f70b",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 5 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  },
+  {
+    "resourceId": "grade-9-ai-green-reviewed-grid-recall",
+    "sha256": "669fc5e46c782d7803bde89730e1447fc8368fe83895df9c6b9b711fc22cfbdb",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf",
+      "https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf"
+    ],
+    "sourceReview": "Selected Unit 5 outcomes, worked examples and tier consistency checked. School-specific exercises and all pre-existing claims remain unverified."
+  }
+]

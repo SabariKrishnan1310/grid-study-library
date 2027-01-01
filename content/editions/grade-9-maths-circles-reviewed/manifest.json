@@ -4,8 +4,13 @@
   "subject": "Mathematics",
   "grade": 9,
   "board": "CBSE",
-  "chapter": 0,
+  "chapter": 5,
   "sources": [
+    {
+      "reference": "NCERT Ganita Manjari Grade 9 Part I Chapter 5, sections 5.1–5.8",
+      "url": "https://ncert.nic.in/textbook/pdf/iemh105.pdf",
+      "scope": "Circle definitions, chords, central and inscribed angles, concyclicity"
+    },
     {
       "reference": "Entrar Mathematics assignment 051",
       "scope": "School chapter worksheet or chapter material"

@@ -1,0 +1,170 @@
+[
+  {
+    "resourceId": "grade-9-chemistry-atoms-molecules-reviewed-grid-academic",
+    "sha256": "e058061de2194d5e22e7f6c8e4080a952cca271326f7ab5d8ae90f1ae5f11044",
+    "score": null,
+    "sourceIds": [
+      "ncert-grade9-part2",
+      "entrar-224"
+    ],
+    "sourceSections": [
+      "Learning outcomes and Dalton's theory",
+      "Valency and formulas",
+      "Molecular and formula unit mass",
+      "Mole concept"
+    ],
+    "claimsReviewed": [
+      "Conservation and fixed proportions",
+      "Dalton's theory and limitations",
+      "Ionic and covalent bonding",
+      "Formula unit and mole accounting"
+    ],
+    "tier": "academic",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "Entrar Chemistry assignment 224, Atoms and Molecules"
+    ]
+  },
+  {
+    "resourceId": "grade-9-chemistry-atoms-molecules-reviewed-grid-revision",
+    "sha256": "300d2287fff67b613a9b0f4e4f945612f8fcb328f90cdd0a75e30449f1898771",
+    "score": null,
+    "sourceIds": [
+      "ncert-grade9-part2",
+      "entrar-224"
+    ],
+    "sourceSections": [
+      "Learning outcomes and Dalton's theory",
+      "Valency and formulas",
+      "Molecular and formula unit mass",
+      "Mole concept"
+    ],
+    "claimsReviewed": [
+      "Conservation and fixed proportions",
+      "Dalton's theory and limitations",
+      "Ionic and covalent bonding",
+      "Formula unit and mole accounting"
+    ],
+    "tier": "revision",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "Entrar Chemistry assignment 224, Atoms and Molecules"
+    ]
+  },
+  {
+    "resourceId": "grade-9-chemistry-atoms-molecules-reviewed-grid-recall",
+    "sha256": "0df79ae72dd24a046463a41b0eabdf5431cee64bdd7ee7da91621dd4b2651a05",
+    "score": null,
+    "sourceIds": [
+      "ncert-grade9-part2",
+      "entrar-224"
+    ],
+    "sourceSections": [
+      "Learning outcomes and Dalton's theory",
+      "Valency and formulas",
+      "Molecular and formula unit mass",
+      "Mole concept"
+    ],
+    "claimsReviewed": [
+      "Conservation and fixed proportions",
+      "Dalton's theory and limitations",
+      "Ionic and covalent bonding",
+      "Formula unit and mole accounting"
+    ],
+    "tier": "recall",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "Entrar Chemistry assignment 224, Atoms and Molecules"
+    ]
+  },
+  {
+    "resourceId": "grade-9-chemistry-atom-reviewed-grid-academic",
+    "sha256": "6f9efbc20b9f23bc6bbc3e953d004e2bba7aba26714b0272fafd8ed18ecfc7fd",
+    "score": null,
+    "sourceIds": [
+      "ncert-grade9-part2",
+      "entrar-158",
+      "takanen-models"
+    ],
+    "sourceSections": [
+      "Discovery of subatomic particles",
+      "Thomson, Rutherford and Bohr models",
+      "Atomic number and mass number",
+      "Ions and electronic configuration"
+    ],
+    "claimsReviewed": [
+      "Evidence for atomic models",
+      "Shells and valency",
+      "Isotopes, isobars and ions",
+      "Mass number versus weighted mean"
+    ],
+    "tier": "academic",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "Entrar Chemistry assignment 158, Structure of Atom",
+      "https://commons.wikimedia.org/wiki/File:Evolution_of_atomic_models_infographic.svg"
+    ]
+  },
+  {
+    "resourceId": "grade-9-chemistry-atom-reviewed-grid-revision",
+    "sha256": "1576629ff48ecd1e132cda12a86734b2fb6727d21198dd2253d628497e57a54f",
+    "score": null,
+    "sourceIds": [
+      "ncert-grade9-part2",
+      "entrar-158",
+      "takanen-models"
+    ],
+    "sourceSections": [
+      "Discovery of subatomic particles",
+      "Thomson, Rutherford and Bohr models",
+      "Atomic number and mass number",
+      "Ions and electronic configuration"
+    ],
+    "claimsReviewed": [
+      "Evidence for atomic models",
+      "Shells and valency",
+      "Isotopes, isobars and ions",
+      "Mass number versus weighted mean"
+    ],
+    "tier": "revision",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "Entrar Chemistry assignment 158, Structure of Atom",
+      "https://commons.wikimedia.org/wiki/File:Evolution_of_atomic_models_infographic.svg"
+    ]
+  },
+  {
+    "resourceId": "grade-9-chemistry-atom-reviewed-grid-recall",
+    "sha256": "f5fcb6ad49eb860725aa4effa2d206ee61cf466f57a30fe49bb3d4b3d7caf58c",
+    "score": null,
+    "sourceIds": [
+      "ncert-grade9-part2",
+      "entrar-158",
+      "takanen-models"
+    ],
+    "sourceSections": [
+      "Discovery of subatomic particles",
+      "Thomson, Rutherford and Bohr models",
+      "Atomic number and mass number",
+      "Ions and electronic configuration"
+    ],
+    "claimsReviewed": [
+      "Evidence for atomic models",
+      "Shells and valency",
+      "Isotopes, isobars and ions",
+      "Mass number versus weighted mean"
+    ],
+    "tier": "recall",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "Entrar Chemistry assignment 158, Structure of Atom",
+      "https://commons.wikimedia.org/wiki/File:Evolution_of_atomic_models_infographic.svg"
+    ]
+  }
+]

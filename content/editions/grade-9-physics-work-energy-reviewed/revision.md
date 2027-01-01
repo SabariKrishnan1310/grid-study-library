@@ -8,10 +8,19 @@
 
 - **Simple machines** — Levers, pulleys and inclined planes change the direction or magnitude of effort. Mechanical advantage is load divided by effort. A fixed ideal pulley changes force direction and has mechanical advantage 1. Real machines lose some energy to friction.
 
-![Work, Energy and Simple Machines teaching diagram: Effort and displacement, Work and energy, Machine trade-off](__GRID_BASE__/media/grid-science-work-energy.svg)
+![Three classes of levers](__GRID_BASE__/media/physics/lever.png)
+
+*[Pearson Scott Foresman and Encik Tekateki, lever classes, public domain](https://commons.wikimedia.org/wiki/File:Lever_(PSF).png).*
 
 ## Check your understanding
 
 **Does a machine reduce the ideal work needed to lift a load?**
 
 An ideal machine trades force for distance. The useful work remains the increase in gravitational potential energy.
+
+
+## Energy and machine checks
+
+- Net work equals change in kinetic energy. KE = ½mv² and near Earth ΔPE = mgΔh.
+- Average power = work/time. Efficiency = useful output/input × 100%.
+- A lever balances when opposing moments are equal.

@@ -34,9 +34,17 @@ How do xylem and phloem differ?
 - Which tissue allows rapid gas exchange in air sacs? Thin epithelium.
 - Which joint allows head rotation? Pivot joint in the upper neck.
 
+## Recall prompts
+
+- Which meristem increases girth? Lateral meristem.
+- Which tissue has thick lignified walls for strength? Sclerenchyma.
+- Why is blood connective tissue? Its fluid matrix transports substances between body regions.
+
 
 ## Source references
 
 - Entrar Biology assignment 161
 - GRID original explanations and worked examples
 - Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg
+- https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf
+- Nefronus, Xylem and phloem diagram, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Xylem_and_phloem_diagram.svg

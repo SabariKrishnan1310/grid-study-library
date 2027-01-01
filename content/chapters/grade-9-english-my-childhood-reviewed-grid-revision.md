@@ -42,6 +42,14 @@ His support for further study encourages independence. He accepts the difficulty
 - **Meal** — Iyer serves Kalam; his wife serves him on the next visit.
 - **Departure** — Father supports study in Ramanathapuram and uses the seagull image.
 
+## Evidence-led reading practice
+
+- Rameswaram → secure home, modest comforts.
+- Seeds sold → earlier earnings; newspaper bundles → first wages.
+- Classroom → teacher separates friends; Lakshmana Sastry challenges him.
+- Meal → Iyer serves Kalam; his wife serves him on the next visit.
+- Seagull → father’s image for independence through study.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · My Childhood](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

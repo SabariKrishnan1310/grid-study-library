@@ -12,6 +12,10 @@ npm run content:check
 npm run qa:academic:inventory
 node scripts/content/report-academic-progress.mjs
 node scripts/content/report-syllabus-candidates.mjs
+node scripts/content/report-claim-coverage.mjs
+node scripts/content/review-packet.mjs --summary
+# Inspect one resource’s unverified review units
+node scripts/content/review-packet.mjs grade-9-maths-probability-reviewed-grid-academic
 npm run qa:academic:questions
 python3 scripts/content/audit-diagrams.py
 npm run qa:academic:gate
@@ -56,3 +60,11 @@ technical defects and still require human visual review of diagrams and pages.
 
 Private source archives remain outside this repository. The public source
 register contains declared references only.
+
+Review packets divide Markdown into sections, paragraphs, lists, tables, code and HTML units. Each unit has a content hash and starts unverified. A unit may contain multiple factual claims, so packet generation alone does not establish claim accuracy.
+
+Claim certification is recorded in `claim-reviews.json`. Each resource record
+contains its source hash and a list of units with index, unit hash, verified
+status, `allClaimsChecked: true`, and versioned evidence references. The release
+gate requires all units to be reviewed against their sources. A unit may contain
+multiple claims, and the reviewer must check each one.

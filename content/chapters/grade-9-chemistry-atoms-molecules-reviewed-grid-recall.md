@@ -34,9 +34,17 @@ Find the formula for aluminium oxide using Al³⁺ and O²⁻.
 - Formula of calcium phosphate? Ca₃(PO₄)₂.
 - Atoms in 3H₂O? Six H and three O.
 
+## Chemistry depth review
+
+### Recall checks
+- Does a gas leaving an open container violate mass conservation? No. Include the escaped gas in the system.
+- Formula of sodium oxide? Na₂O.
+- Moles in 37 g of Ca(OH)₂ using 74 g/mol? 0.5 mol.
+
 
 ## Source references
 
 - Entrar Chemistry assignment 224
 - GRID original explanations and worked examples
 - Ben Mills, Water-3D-balls-A, public domain — https://commons.wikimedia.org/wiki/File:Water-3D-balls-A.png
+- https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf

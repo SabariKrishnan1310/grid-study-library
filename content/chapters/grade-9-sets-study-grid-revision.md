@@ -41,3 +41,15 @@ If n(A)=18, n(B)=14 and n(A ∩ B)=5, find n(A ∪ B).
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 1; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Advanced mathematics review
+
+### Counting checklist
+
+For finite sets, union = first count + second count − overlap. Neither = universe − union. For n distinct elements, the number of subsets is 2ⁿ. State the universe before finding a complement.
+
+## Source references
+
+- [OpenStax Contemporary Mathematics §1.4, Set Operations with Two Sets](https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

@@ -1,0 +1,182 @@
+[
+  {
+    "resourceId": "grade-9-maths-number-systems-reviewed-grid-academic",
+    "sha256": "6226083273b9db983fd8a7685f6d965de486b3836fe6b8f8c71c3f45201808e3",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Class IX reprint 2025–26 §§1.2–1.5 and school worksheet 183. Added irrationality proof, decimal conversion and rationalisation. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Class IX reprint 2025–26 §§1.2–1.5 and school worksheet 183. Added irrationality proof, decimal conversion and rationalisation. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-number-systems-reviewed-grid-revision",
+    "sha256": "212855024424a0383a653455d7bea724a1914542942648b8bb8a7b43fb13d2c8",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Class IX reprint 2025–26 §§1.2–1.5 and school worksheet 183. Added irrationality proof, decimal conversion and rationalisation. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Class IX reprint 2025–26 §§1.2–1.5 and school worksheet 183. Added irrationality proof, decimal conversion and rationalisation. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-number-systems-reviewed-grid-recall",
+    "sha256": "4fea939ed90e66ea9cd77a6053efa79369965bf0f0fa210ec1407e6603f509c6",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Class IX reprint 2025–26 §§1.2–1.5 and school worksheet 183. Added irrationality proof, decimal conversion and rationalisation. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Class IX reprint 2025–26 §§1.2–1.5 and school worksheet 183. Added irrationality proof, decimal conversion and rationalisation. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-polynomials-reviewed-grid-academic",
+    "sha256": "98aa4bea83d456482d9a5a36cea81e70f62a8820946ab2f6d1c4f910118f528a",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§2.2–2.5 and school worksheet 225. Added factorisation, remainders, cubic identities and a symmetric-identity calculation. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§2.2–2.5 and school worksheet 225. Added factorisation, remainders, cubic identities and a symmetric-identity calculation. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-polynomials-reviewed-grid-revision",
+    "sha256": "cdd377942b103e94a08cef7255a7b0aff49900876826e449ae71a7b45536bba2",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§2.2–2.5 and school worksheet 225. Added factorisation, remainders, cubic identities and a symmetric-identity calculation. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§2.2–2.5 and school worksheet 225. Added factorisation, remainders, cubic identities and a symmetric-identity calculation. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-polynomials-reviewed-grid-recall",
+    "sha256": "1f786a0f4c079098fb2c2b604304cda516e83e5b65b07fceaf5c5b96e426fd4c",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§2.2–2.5 and school worksheet 225. Added factorisation, remainders, cubic identities and a symmetric-identity calculation. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§2.2–2.5 and school worksheet 225. Added factorisation, remainders, cubic identities and a symmetric-identity calculation. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-triangles-reviewed-grid-academic",
+    "sha256": "31ad8797dedada9cc0b855967284341df165f50b190c838782c527ad7ec784ad",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§7.2–7.5 and school worksheet 203. Added correspondence, SAS proof for an isosceles triangle and strict triangle inequalities. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§7.2–7.5 and school worksheet 203. Added correspondence, SAS proof for an isosceles triangle and strict triangle inequalities. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-triangles-reviewed-grid-revision",
+    "sha256": "cd379e989d952a5571a6798ce3128eb44f221e746e077e605e830fcc8a9fb5b1",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§7.2–7.5 and school worksheet 203. Added correspondence, SAS proof for an isosceles triangle and strict triangle inequalities. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§7.2–7.5 and school worksheet 203. Added correspondence, SAS proof for an isosceles triangle and strict triangle inequalities. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-triangles-reviewed-grid-recall",
+    "sha256": "8e0e15d5286719659aee54b4a7f1106b1c61af94a91586bdc1a5a68387a720b0",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§7.2–7.5 and school worksheet 203. Added correspondence, SAS proof for an isosceles triangle and strict triangle inequalities. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§7.2–7.5 and school worksheet 203. Added correspondence, SAS proof for an isosceles triangle and strict triangle inequalities. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-quadrilaterals-reviewed-grid-academic",
+    "sha256": "3db77735c397501f715df94712248677c87356f3f9560ce2c50733a7a886e4b2",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§8.1–8.2 and school worksheet 128. Added diagonal bisection proof and converse, midpoint quadrilaterals and angle reasoning. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§8.1–8.2 and school worksheet 128. Added diagonal bisection proof and converse, midpoint quadrilaterals and angle reasoning. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-quadrilaterals-reviewed-grid-revision",
+    "sha256": "52f0555f4fb2b65f642df487ab887642f025e90936c19af56964cbc4b0345ff5",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§8.1–8.2 and school worksheet 128. Added diagonal bisection proof and converse, midpoint quadrilaterals and angle reasoning. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§8.1–8.2 and school worksheet 128. Added diagonal bisection proof and converse, midpoint quadrilaterals and angle reasoning. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-quadrilaterals-reviewed-grid-recall",
+    "sha256": "450b7be93c65f6f6d52ca15c4cb35de51df467d8e618ea35f2e31efa197c0905",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§8.1–8.2 and school worksheet 128. Added diagonal bisection proof and converse, midpoint quadrilaterals and angle reasoning. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§8.1–8.2 and school worksheet 128. Added diagonal bisection proof and converse, midpoint quadrilaterals and angle reasoning. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-surface-area-volume-reviewed-grid-academic",
+    "sha256": "67b6f92df85b4e7c23b6079246a9a128749338e38db767d07c7e1bb0cfa249f2",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§11.1–11.4 and school worksheet 024. Added cone-sector, composite solid and scaling calculations. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§11.1–11.4 and school worksheet 024. Added cone-sector, composite solid and scaling calculations. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-surface-area-volume-reviewed-grid-revision",
+    "sha256": "42e89835ec656875f9c0332e1e7f1b8501a169a81928a8328a2dae622bc311f2",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§11.1–11.4 and school worksheet 024. Added cone-sector, composite solid and scaling calculations. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§11.1–11.4 and school worksheet 024. Added cone-sector, composite solid and scaling calculations. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-surface-area-volume-reviewed-grid-recall",
+    "sha256": "7391f5369c572d4a42d24ef36e2a8c0b7a93823fbb7eafee1ce03913e258a9e1",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT §§11.1–11.4 and school worksheet 024. Added cone-sector, composite solid and scaling calculations. Checked examples, plot and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT §§11.1–11.4 and school worksheet 024. Added cone-sector, composite solid and scaling calculations. Checked examples, plot and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Class IX 2025–26 reprint",
+      "Entrar school worksheets 183, 225, 203, 128, 024"
+    ]
+  }
+]

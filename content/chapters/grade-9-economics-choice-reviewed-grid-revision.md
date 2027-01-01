@@ -7,32 +7,25 @@ board: "CBSE"
 chapter: 8
 kind: "Revision"
 ---
-## Core relationships
+## Scarcity and choice
 
-Scarcity requires choice. The next best forgone alternative is the opportunity cost. A production possibility curve shows feasible combinations with given resources and technology.
+- **Scarcity** · resources are limited relative to wants.
+- **Opportunity cost** · value of the next best alternative forgone.
+- **Factors** · land, labour, capital and technology in the textbook’s grouping.
+- **What** · which outputs. **How** · which methods. **For whom** · who receives output.
 
-## Resources and decisions
+## Read the frontier
 
-- Land · natural inputs
-- Labour · human effort
-- Capital · produced tools and equipment
-- Entrepreneurship · organisation and risk
+Barley rises from 25 to 50 kg while wheat falls from 90 to 70 kg. The cost is 20 kg of wheat. From 75 to 100 kg barley, wheat falls from 40 to 0 kg. The cost is 40 kg.
 
-Every economy asks what to produce, how to produce and for whom to produce.
+## Systems and welfare
 
-## Systems
+- **Market** · private decisions and prices. **Planned** · central allocation. **Mixed** · markets and public action.
+- **Welfare** · living standards and access to services.
+- **Sustainability** · meet present needs while considering future generations.
+- **1991 reforms** · reduced many controls and increased market opening in India.
 
-- Market · private decisions and prices play the main role.
-- Planned · a central authority directs major decisions.
-- Mixed · public and private decisions both matter.
-
-## Welfare and India
-
-Public services, taxes and transfers can support welfare. Sustainable development considers future needs. India's 1991 reforms reduced many controls and expanded the role of markets within a mixed economy.
-
-## Check
-
-Moving from (25,90) to (50,70) on the barley–wheat frontier gains 25 kg barley and gives up 20 kg wheat. Name the opportunity cost and explain why the units matter.
+![Study model](__GRID_BASE__/media/grid-guide-ppc.svg)
 
 
 ## Source references

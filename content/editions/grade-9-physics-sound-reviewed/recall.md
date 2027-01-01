@@ -12,8 +12,17 @@
 
 - **Worked example** — A sound wave has frequency 200 Hz and wavelength 1.7 m.
 
-![Sound teaching diagram: Vibrating source, Pressure disturbance, Receiver](__GRID_BASE__/media/grid-science-sound.svg)
+![Air particles between a loudspeaker and an ear](__GRID_BASE__/media/physics/sound-wave.png)
+
+*[School Science Shed, compressions and rarefactions, CC BY 4.0; white background added](https://commons.wikimedia.org/wiki/File:Compressions_and_rarefactions_in_a_sound_wave.png).* [License](https://creativecommons.org/licenses/by/4.0/).
 
 ## Recall question
 
 Why can sound not travel through a vacuum?
+
+
+## Rapid recall
+
+- Frequency 50 Hz gives what period? 0.02 s.
+- Sound in a vacuum? Cannot propagate.
+- Repeated reflections causing persistence? Reverberation.

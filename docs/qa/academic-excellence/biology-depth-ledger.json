@@ -1,0 +1,272 @@
+[
+  {
+    "resourceId": "grade-9-biology-tissues-reviewed-grid-academic",
+    "sha256": "a58dd3c00e46abcf3ba9e5cf322a38bd5cff6b2aba1ae0b5c77fb71bd555c053",
+    "score": null,
+    "sourceIds": [
+      "entrar-161",
+      "ncert-grade9-part2-syllabus",
+      "nefronus-vascular"
+    ],
+    "sectionsReviewed": [
+      "3.1–3.2.4 plant growth and permanent tissues",
+      "3.3–3.6 animal tissues and movement"
+    ],
+    "claimsReviewed": [
+      "Meristem positions and growth",
+      "Simple and complex tissues",
+      "Epithelial, connective, muscular and nervous functions",
+      "Joint movement"
+    ],
+    "tierCheck": "Compared added revision and recall points with academic explanation",
+    "limitations": [
+      "Selected claims and figures reviewed; no independent certification of every sentence"
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Biology assignment 161, Tissues in Action",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "https://commons.wikimedia.org/wiki/File:Xylem_and_phloem_diagram.svg"
+    ]
+  },
+  {
+    "resourceId": "grade-9-biology-tissues-reviewed-grid-revision",
+    "sha256": "f502309a9f6222f46ef1034dec99755337f3a46134787cdac75f487aaafb272f",
+    "score": null,
+    "sourceIds": [
+      "entrar-161",
+      "ncert-grade9-part2-syllabus",
+      "nefronus-vascular"
+    ],
+    "sectionsReviewed": [
+      "3.1–3.2.4 plant growth and permanent tissues",
+      "3.3–3.6 animal tissues and movement"
+    ],
+    "claimsReviewed": [
+      "Meristem positions and growth",
+      "Simple and complex tissues",
+      "Epithelial, connective, muscular and nervous functions",
+      "Joint movement"
+    ],
+    "tierCheck": "Compared added revision and recall points with academic explanation",
+    "limitations": [
+      "Selected claims and figures reviewed; no independent certification of every sentence"
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Biology assignment 161, Tissues in Action",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "https://commons.wikimedia.org/wiki/File:Xylem_and_phloem_diagram.svg"
+    ]
+  },
+  {
+    "resourceId": "grade-9-biology-tissues-reviewed-grid-recall",
+    "sha256": "8937e2bb1b7369d81433a44a1ed42a253b77eab5533239f521c8120a650aae15",
+    "score": null,
+    "sourceIds": [
+      "entrar-161",
+      "ncert-grade9-part2-syllabus",
+      "nefronus-vascular"
+    ],
+    "sectionsReviewed": [
+      "3.1–3.2.4 plant growth and permanent tissues",
+      "3.3–3.6 animal tissues and movement"
+    ],
+    "claimsReviewed": [
+      "Meristem positions and growth",
+      "Simple and complex tissues",
+      "Epithelial, connective, muscular and nervous functions",
+      "Joint movement"
+    ],
+    "tierCheck": "Compared added revision and recall points with academic explanation",
+    "limitations": [
+      "Selected claims and figures reviewed; no independent certification of every sentence"
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Biology assignment 161, Tissues in Action",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "https://commons.wikimedia.org/wiki/File:Xylem_and_phloem_diagram.svg"
+    ]
+  },
+  {
+    "resourceId": "grade-9-biology-reproduction-reviewed-grid-academic",
+    "sha256": "43914a4592f5917702569055e21af4d49cd70a3cc602e4a52fb6fa56611c54da",
+    "score": null,
+    "sourceIds": [
+      "entrar-069",
+      "ncert-grade9-part2-syllabus",
+      "electric-goat-division"
+    ],
+    "sectionsReviewed": [
+      "11.1 asexual reproduction",
+      "11.2 flowering plants",
+      "11.3–11.5 variation and human reproduction"
+    ],
+    "claimsReviewed": [
+      "Asexual modes",
+      "Gamete fusion and chromosome number",
+      "Pollination versus fertilisation",
+      "Human reproductive structures and development"
+    ],
+    "tierCheck": "Compared added revision and recall points with academic explanation",
+    "limitations": [
+      "Selected claims and figures reviewed; no independent certification of every sentence"
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Biology assignment 069, Reproduction: How Life Continues",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "https://commons.wikimedia.org/wiki/File:Chromosomes_in_mitosis_and_meiosis.png"
+    ]
+  },
+  {
+    "resourceId": "grade-9-biology-reproduction-reviewed-grid-revision",
+    "sha256": "aeda6134e1c48edfb3fcea273a2c760ca5c1516c309f0a1b3eb6408a6cd7d990",
+    "score": null,
+    "sourceIds": [
+      "entrar-069",
+      "ncert-grade9-part2-syllabus",
+      "electric-goat-division"
+    ],
+    "sectionsReviewed": [
+      "11.1 asexual reproduction",
+      "11.2 flowering plants",
+      "11.3–11.5 variation and human reproduction"
+    ],
+    "claimsReviewed": [
+      "Asexual modes",
+      "Gamete fusion and chromosome number",
+      "Pollination versus fertilisation",
+      "Human reproductive structures and development"
+    ],
+    "tierCheck": "Compared added revision and recall points with academic explanation",
+    "limitations": [
+      "Selected claims and figures reviewed; no independent certification of every sentence"
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Biology assignment 069, Reproduction: How Life Continues",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "https://commons.wikimedia.org/wiki/File:Chromosomes_in_mitosis_and_meiosis.png"
+    ]
+  },
+  {
+    "resourceId": "grade-9-biology-reproduction-reviewed-grid-recall",
+    "sha256": "fd196853170274835c124fbff144c867008b7a69f1b6702b7278a88f0e4b2139",
+    "score": null,
+    "sourceIds": [
+      "entrar-069",
+      "ncert-grade9-part2-syllabus",
+      "electric-goat-division"
+    ],
+    "sectionsReviewed": [
+      "11.1 asexual reproduction",
+      "11.2 flowering plants",
+      "11.3–11.5 variation and human reproduction"
+    ],
+    "claimsReviewed": [
+      "Asexual modes",
+      "Gamete fusion and chromosome number",
+      "Pollination versus fertilisation",
+      "Human reproductive structures and development"
+    ],
+    "tierCheck": "Compared added revision and recall points with academic explanation",
+    "limitations": [
+      "Selected claims and figures reviewed; no independent certification of every sentence"
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Biology assignment 069, Reproduction: How Life Continues",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "https://commons.wikimedia.org/wiki/File:Chromosomes_in_mitosis_and_meiosis.png"
+    ]
+  },
+  {
+    "resourceId": "grade-9-biology-classification-reviewed-grid-academic",
+    "sha256": "3e11e198277dc92be5512d91f78511c57fe094264b0c82a6f651f67b7034679f",
+    "score": null,
+    "sourceIds": [
+      "entrar-068",
+      "ncert-grade9-part2-syllabus"
+    ],
+    "sectionsReviewed": [
+      "12.1–12.3 diversity and classification criteria",
+      "12.5–12.8 kingdoms, plant groups and naming",
+      "12.9–12.10 fossils and conservation"
+    ],
+    "claimsReviewed": [
+      "Five kingdoms and three domains",
+      "Plant group distinctions",
+      "Taxonomic hierarchy and naming",
+      "Adaptation, fossils and conservation"
+    ],
+    "tierCheck": "Compared added revision and recall points with academic explanation",
+    "limitations": [
+      "Selected claims and figures reviewed; no independent certification of every sentence"
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Biology assignment 068, Patterns in Life",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-biology-classification-reviewed-grid-revision",
+    "sha256": "609969c6925804cd593c9f6c393804c08aede51c52e28ea584133db755a70c98",
+    "score": null,
+    "sourceIds": [
+      "entrar-068",
+      "ncert-grade9-part2-syllabus"
+    ],
+    "sectionsReviewed": [
+      "12.1–12.3 diversity and classification criteria",
+      "12.5–12.8 kingdoms, plant groups and naming",
+      "12.9–12.10 fossils and conservation"
+    ],
+    "claimsReviewed": [
+      "Five kingdoms and three domains",
+      "Plant group distinctions",
+      "Taxonomic hierarchy and naming",
+      "Adaptation, fossils and conservation"
+    ],
+    "tierCheck": "Compared added revision and recall points with academic explanation",
+    "limitations": [
+      "Selected claims and figures reviewed; no independent certification of every sentence"
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Biology assignment 068, Patterns in Life",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-biology-classification-reviewed-grid-recall",
+    "sha256": "2149342c910c71ddf7cb73bf4423ef99e36aa86ec03ec6d9c4c654fdd7403521",
+    "score": null,
+    "sourceIds": [
+      "entrar-068",
+      "ncert-grade9-part2-syllabus"
+    ],
+    "sectionsReviewed": [
+      "12.1–12.3 diversity and classification criteria",
+      "12.5–12.8 kingdoms, plant groups and naming",
+      "12.9–12.10 fossils and conservation"
+    ],
+    "claimsReviewed": [
+      "Five kingdoms and three domains",
+      "Plant group distinctions",
+      "Taxonomic hierarchy and naming",
+      "Adaptation, fossils and conservation"
+    ],
+    "tierCheck": "Compared added revision and recall points with academic explanation",
+    "limitations": [
+      "Selected claims and figures reviewed; no independent certification of every sentence"
+    ],
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar Biology assignment 068, Patterns in Life",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
+    ]
+  }
+]

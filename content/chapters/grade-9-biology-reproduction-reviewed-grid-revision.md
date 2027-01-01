@@ -36,9 +36,17 @@ Asexual reproduction involves no fusion of gametes and often produces geneticall
 - After fertilisation, the zygote develops into an embryo, the ovule generally becomes a seed and the ovary becomes a fruit.
 - External fertilisation occurs outside the body. Human fertilisation usually occurs in an oviduct, and implantation occurs in the uterus.
 
+## Reproduction checks
+
+- Binary fission divides one cell. Budding forms an outgrowth. Vegetative propagation uses plant parts.
+- Pollination transfers pollen to a stigma. Fertilisation fuses gametes. An ovule generally becomes a seed.
+- Meiosis reduces chromosome number in the sexual life cycle. Fertilisation restores the diploid number.
+
 
 ## Source references
 
 - Entrar Biology assignment 069
 - GRID original explanations and worked examples
 - Pearson Scott Foresman, Flower Anatomy, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Flower_Anatomy_(PSF).png
+- https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf
+- Electric goat, Chromosomes in mitosis and meiosis, public domain — https://commons.wikimedia.org/wiki/File:Chromosomes_in_mitosis_and_meiosis.png

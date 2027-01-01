@@ -33,6 +33,12 @@ kind: "Revision"
 - Maria, additional → visa separation → tennis training.
 - Wimbledon 2004 → number one 2005.
 
+## Evidence-led reading practice
+
+1. How did Santosh begin climbing? She encountered climbers in the Aravalli Hills and joined them.
+2. What shows concern for teammates? She cared for one climber and shared oxygen with Mohan Singh.
+3. Was every rescue successful? No. The climber she cared for at the South Col died.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · Reach for the Top](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

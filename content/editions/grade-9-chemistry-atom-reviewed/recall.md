@@ -24,3 +24,10 @@ An atom has Z = 17 and A = 35. Find its particles.
 - What changes when an atom forms an ion? Electron count.
 - Same Z, different A? Isotopes.
 - Maximum capacity of shell n? 2n².
+
+## Chemistry depth review
+
+### Recall checks
+- What did Chadwick identify? The neutron.
+- Is mass number a weighted average? No. It counts protons and neutrons in one nucleus.
+- Average of 75% at 35 u and 25% at 37 u? Approximately 35.5 u.

@@ -29,8 +29,14 @@ The roots may remain alive and support new growth. The poem stresses the resilie
 
 A clinical description of damage contrasts with the long, living process of growth. The contrast invites reflection on destruction.
 
+## Close reading and exam practice
+
+- Growth — the tree develops slowly with resources from its surroundings.
+- Regrowth — a cut can heal and new twigs may rise.
+- Root — the poem turns to the underground support for renewed growth.
+- Tone — bodily imagery and a detached account make destruction unsettling.
 
 ## Source references
 
-- [NCERT Class 9 Beehive · On Killing a Tree](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- [NCERT Class 9 Beehive · On Killing a Tree](https://www.ncert.nic.in/textbook/pdf/iebe107.pdf)
 - GRID original study explanations and practice

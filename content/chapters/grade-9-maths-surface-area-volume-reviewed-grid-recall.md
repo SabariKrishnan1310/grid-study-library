@@ -7,7 +7,6 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
-
 ## Recall checklist
 
 - **Units and surfaces** — Surface area measures the exposed boundary in square units.
@@ -20,17 +19,22 @@ kind: "Revision"
 
 - **Worked example** — A cylinder of radius 3 cm and height 5 cm has volume π × 3² × 5 = 45π cm³.
 
-![Surface Areas and Volumes visual model: Measure dimensions, Choose exposed faces, Calculate area or volume](__GRID_BASE__/media/grid-maths-surface-area-volume.svg)
+![Surface Areas and Volumes mathematical figure](__GRID_BASE__/media/maths-old-reviewed/surface-area-volume.svg)
 
 ## Test yourself
 
 What is the curved area of a cylinder of radius 2 cm and height 4 cm?
 
-## Solid measurement
 
-Pyramid volume = Bh/3 for base area B and perpendicular height h. Cone curved area = πrl and volume = πr²h/3. Sphere area = 4πr² and volume = 4πr³/3. Hemisphere total area = 3πr² when its base is included.
+## Rapid recall
+- Hemisphere curved area? 2πr².
+- Sphere volume ratio 343:125 gives area ratio? 49:25.
+- Radius 7, slant height 14, cone capacity? First find h = 7√3, then V = 343√3π/3.
+
 
 ## Source references
 
 - Entrar Mathematics assignment 024
-- GRID original worked examples and diagrams
+- NCERT Mathematics Textbook for Class IX, reprint 2025–26 (mirror: https://ncert-class-9.github.io/Pdf/pdfs/Maths/Maths.pdf)
+- https://ncert.nic.in/pdf/BookletClass9.pdf
+- GRID original worked examples and mathematical plots

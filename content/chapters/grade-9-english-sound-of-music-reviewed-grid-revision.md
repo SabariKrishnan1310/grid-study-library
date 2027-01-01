@@ -42,6 +42,14 @@ His disciplined training and performances brought the shehnai to concert stages 
 - **Recognition** — Red Fort performance in 1947; Bharat Ratna in 2001.
 - **Compare** — Distinct instruments and challenges, sustained practice in both lives.
 
+## Evidence-led reading practice
+
+- Forbes → two tuned drums → different bodily vibrations.
+- Wooden platform → bare feet → a way to sense vibrations.
+- Ali Bux → lessons in Benares → shehnai practice.
+- Radio in 1938 and Red Fort in 1947 → wider public performance.
+- Exam answer → name the challenge, action and result for each musician.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · The Sound of Music](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

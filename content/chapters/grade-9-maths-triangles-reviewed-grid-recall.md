@@ -19,14 +19,22 @@ kind: "Revision"
 
 - **Proof structure** — State the given information, identify corresponding parts, apply a valid congruence test and then use corresponding parts.
 
-![Triangles visual model: Three sides, Congruence test, Equal corresponding parts](__GRID_BASE__/media/grid-maths-triangles.svg)
+![Triangles mathematical figure](__GRID_BASE__/media/maths-old-reviewed/triangles.svg)
 
 ## Test yourself
 
 Two sides and their included angle are equal in two triangles. Which test applies?
 
 
+## Rapid recall
+- Included angle between two equal corresponding sides? SAS.
+- Angle sum? 180°.
+- Can sides 3, 4, 7 form a non-degenerate triangle? No.
+
+
 ## Source references
 
 - Entrar Mathematics assignment 203
-- GRID original worked examples and diagrams
+- NCERT Mathematics Textbook for Class IX, reprint 2025–26 (mirror: https://ncert-class-9.github.io/Pdf/pdfs/Maths/Maths.pdf)
+- https://ncert.nic.in/pdf/BookletClass9.pdf
+- GRID original worked examples and mathematical plots

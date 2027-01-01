@@ -41,6 +41,13 @@ The concealed monkey is discovered and the ticket collector treats him as a char
 - **Ending** — Sold back for three rupees. Repeated damage is unaffordable for the family.
 - **Technique** — The rule about dogs and the reversal of the purchase create humour.
 
+## Close reading and evidence
+
+- Purchase → five rupees, from the tonga-driver.
+- Damage → wallpaper and blazer; Grandfather admires Toto’s cleverness.
+- Train → monkey charged as a dog; tortoise free because it is not a dog.
+- Ending → broken dish, return for three rupees, circular structure.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Adventures of Toto](https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf)
@@ -56,3 +63,5 @@ Grandfather buys Toto for five rupees. At the end, repeated damage to household 
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
+
+- [NCERT Moments · The Adventures of Toto](https://www.ncert.nic.in/textbook/pdf/iemo102.pdf)

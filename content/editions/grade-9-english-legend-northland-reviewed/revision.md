@@ -19,3 +19,15 @@ She wants to avoid giving away a cake she values. Each attempt reveals the selfi
 **How does the transformation support the moral?**
 
 Her new life as a woodpecker makes obtaining food difficult. The consequence illustrates the cost of refusing generosity.
+
+## Close reading and exam practice
+
+- Frame — the narrator presents a doubtful legend with a possible lesson.
+- Test — Peter asks for food and the woman refuses even the smallest cake.
+- Consequence — she becomes a woodpecker and must bore for food.
+- Form — a ballad tells a story in short, rhythmic stanzas.
+
+## Source references
+
+- [NCERT Class 9 Beehive · A Legend of the Northland](https://www.ncert.nic.in/textbook/pdf/iebe105.pdf)
+- GRID original study explanations and practice

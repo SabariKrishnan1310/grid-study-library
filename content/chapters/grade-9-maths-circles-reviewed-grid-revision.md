@@ -4,7 +4,7 @@ title: "I’m Up and Down, and Round and Round"
 subject: "Mathematics"
 grade: 9
 board: "CBSE"
-chapter: 0
+chapter: 5
 kind: "Revision"
 ---
 ## Revision guide
@@ -25,8 +25,16 @@ kind: "Revision"
 
 The inscribed angle is half of 120°, or 60°.
 
+## New-book review
+
+### Chord and arc checks
+
+For a chord at distance d in a circle of radius r, length = 2√(r² − d²). The perpendicular from the centre bisects the chord. Equal chords in the same circle are equally distant from the centre.
+
+A central angle of 120° gives a 60° inscribed angle on the major arc. The opposite angle on the minor arc is 120°. Always identify the arc not containing the vertex.
 
 ## Source references
 
+- [NCERT Ganita Manjari Grade 9 Part I Chapter 5, sections 5.1–5.8](https://ncert.nic.in/textbook/pdf/iemh105.pdf)
 - Entrar Mathematics assignment 051
 - GRID original worked examples and diagrams

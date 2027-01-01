@@ -1,0 +1,32 @@
+[
+  {
+    "resourceId": "grade-9-ai-practical-study-grid-academic",
+    "sha256": "d7b656f9e3bf50749f5aa027f295f524bb32da28fef89644c9117e7266725662",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar assignment 46, Python Content Manual",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "sourceReview": "Original practical examples executed against the listed inputs and outputs. Selected programming claims reviewed. Full independent edition certification remains pending."
+  },
+  {
+    "resourceId": "grade-9-ai-practical-study-grid-revision",
+    "sha256": "a94c43bb7660fc66b6b7482ea51c6ffcfd8b5489ef540b113cb011dde63e5761",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar assignment 46, Python Content Manual",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "sourceReview": "Original practical examples executed against the listed inputs and outputs. Selected programming claims reviewed. Full independent edition certification remains pending."
+  },
+  {
+    "resourceId": "grade-9-ai-practical-study-grid-recall",
+    "sha256": "4729ea2555ce0ac437af3487203c9a5dbaffba4e0d3eda3e4195eece4003b1c2",
+    "academicStatus": "partial-source-review",
+    "sourceEvidence": [
+      "Entrar assignment 46, Python Content Manual",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "sourceReview": "Original practical examples executed against the listed inputs and outputs. Selected programming claims reviewed. Full independent edition certification remains pending."
+  }
+]

@@ -17,7 +17,9 @@ kind: "Revision"
 
 - **Conservation of momentum** — For an isolated system with negligible external impulse, total momentum remains constant. In a collision, one object’s momentum change is balanced by another’s. Set a positive direction before adding signed momenta.
 
-![Force and Laws of Motion teaching diagram: Net force, Change in momentum, Acceleration](__GRID_BASE__/media/grid-science-force.svg)
+![Forces on a block on an inclined plane](__GRID_BASE__/media/physics/free-body.png)
+
+*[SlaveOfExam, free-body diagram, public domain](https://commons.wikimedia.org/wiki/File:Free_body_diagram.png).* W is weight, N is the normal force and F is friction.
 
 ## Check your understanding
 
@@ -26,7 +28,15 @@ kind: "Revision"
 They act on different objects. A single-object force diagram includes only forces acting on that object.
 
 
+## Momentum and force checks
+
+- p = mv. Average net force = Δp/Δt.
+- Action and reaction act on different objects.
+- Total momentum is constant when external impulse is negligible.
+
+
 ## Source references
 
 - Entrar Physics assignment 177
-- GRID original worked examples and diagrams
+- GRID original explanations and worked examples
+- SlaveOfExam, free-body diagram, public domain — https://commons.wikimedia.org/wiki/File:Free_body_diagram.png

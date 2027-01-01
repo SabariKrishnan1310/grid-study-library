@@ -4,7 +4,7 @@ title: "I’m Up and Down, and Round and Round"
 subject: "Mathematics"
 grade: 9
 board: "CBSE"
-chapter: 0
+chapter: 5
 kind: "Notes"
 ---
 ## Visual model
@@ -59,7 +59,26 @@ An angle at the circumference intercepts an arc with central angle 80°. Find th
 
 **Reasoning:** The angle at the circumference is half the central angle subtending the same arc, so it is 40°.
 
+## New-book review
+
+### Why chord length depends on distance
+
+Let O be the centre, AB a chord and M the foot of the perpendicular from O to AB. The right triangles OMA and OMB have equal hypotenuses OA = OB and the common side OM. By RHS congruence, AM = MB. With radius r and distance d, Pythagoras gives AM = √(r² − d²), hence AB = 2√(r² − d²). A diameter occurs at d = 0. At d = r the chord degenerates to a point.
+
+For a fixed radius, a greater d gives a smaller chord. Conversely, equal chord lengths give equal values of d because d is nonnegative. These comparisons require the same circle or equal radii.
+
+### Two parallel chords
+
+Parallel chords of lengths 10 cm and 24 cm lie on opposite sides of the centre, 17 cm apart. Let their distances from the centre be x and y. Then x + y = 17, x² = r² − 25 and y² = r² − 144. Subtraction gives (x − y)(x + y) = 119, so x − y = 7. Thus x = 12 and y = 5, giving r = 13 cm. Check that the distances add to 17 and the half-chords are 5 and 12.
+
+### Follow the intercepted arc
+
+An inscribed angle intercepts the arc between its endpoints that does not contain its vertex. A 120° minor arc gives an inscribed angle of 60° at a point on the major arc. At a point on the minor arc the intercepted major arc measures 240°, so the inscribed angle is 120°. The opposite angles of the resulting cyclic quadrilateral add to 180°.
+
+![Circles teaching model](__GRID_BASE__/media/maths-circle-logic-reviewed/circles.svg)
+
 ## Source references
 
+- [NCERT Ganita Manjari Grade 9 Part I Chapter 5, sections 5.1–5.8](https://ncert.nic.in/textbook/pdf/iemh105.pdf)
 - Entrar Mathematics assignment 051
 - GRID original worked examples and diagrams

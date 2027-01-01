@@ -30,3 +30,17 @@ Permissions determine who can view or edit a file. Checking them reduces acciden
 
 - Entrar AI assignment 208
 - GRID original worked examples and diagrams
+
+<!-- GRID employability depth -->
+
+## ICT review
+
+- Input devices collect data. Output devices present results.
+- CPU executes instructions, RAM holds working data, and storage retains files.
+- Hardware is equipment. Software is a program or set of programs.
+- Check recipients, permissions and backups when sharing a report.
+
+## Review references
+
+- [CBSE Class IX employability curriculum, Unit 3](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf)
+- [NCERT Employability Skills, Class IX](https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf)

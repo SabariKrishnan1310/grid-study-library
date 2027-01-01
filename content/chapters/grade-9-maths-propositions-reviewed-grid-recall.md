@@ -4,7 +4,7 @@ title: "Propositions and their Converses"
 subject: "Mathematics"
 grade: 9
 board: "CBSE"
-chapter: 0
+chapter: 9
 kind: "Revision"
 ---
 ## Recall checklist
@@ -25,8 +25,17 @@ kind: "Revision"
 
 Is the converse of “every square is a rectangle” true?
 
+## New-book review
+
+### Retrieve the distinction
+
+- Converse → swap hypothesis and conclusion.
+- Counterexample → true hypothesis, false conclusion.
+- Square ⇔ odd number of positive factors → pair divisors.
+- Pythagoras converse → construct a right triangle and use SSS.
 
 ## Source references
 
+- Entrar Mathematics assignment 021, Ganita Manjari Grade 9 Part II Chapter 9
 - Entrar Mathematics assignment 021
 - GRID original worked examples and diagrams

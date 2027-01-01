@@ -7,17 +7,23 @@ board: "CBSE"
 chapter: 9
 kind: "Revision"
 ---
-## Recall in 60 seconds
+## Retrieve without looking
 
-- Demand · willingness and ability to buy.
-- Supply · willingness and ability to sell.
-- Equilibrium · Qd = Qs.
-- Shortage · Qd > Qs.
-- Surplus · Qs > Qd.
-- Ceiling · maximum price.
-- Floor · minimum price.
-- Own price · movement along a curve.
-- Other determinants · possible curve shifts.
+1. What makes a desire effective demand?
+2. What is the difference between a movement and a shift?
+3. At ₹40, what is the shortage if demand is 38 kg and supply is 6 kg?
+4. What is the equilibrium in the mango example?
+5. When can a ceiling cause a shortage?
+
+## Check your answers
+
+- A buyer must be willing and able to buy.
+- A change in own price moves quantity along a fixed curve. Another determinant can shift the curve.
+- 38 − 6 = 32 kg.
+- ₹100 and 12 kg.
+- A ceiling below equilibrium can create excess demand in the simple model.
+
+![Study model](__GRID_BASE__/media/grid-guide-mango-market.svg)
 
 
 ## Source references

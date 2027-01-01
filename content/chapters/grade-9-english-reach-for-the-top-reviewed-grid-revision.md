@@ -42,6 +42,14 @@ She trained far from home, separated from her mother and faced pressure from oth
 - **Recognition** — Padma Shri; environmental work.
 - **Additional reading** — Maria trains in the USA, separated from her mother; Wimbledon 2004, number one in 2005.
 
+## Evidence-led reading practice
+
+- Santosh → challenges schooling restrictions.
+- Aravalli → joins climbers; Uttarkashi → formal training.
+- 1992 → cares for a climber; shares oxygen with Mohan Singh.
+- Within twelve months → second Everest ascent.
+- Preparatory scope → Santosh; Maria is additional textbook reading.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · Reach for the Top](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

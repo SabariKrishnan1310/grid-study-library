@@ -27,6 +27,15 @@ What is P(not even) on a fair die?
 
 **Answer** — The odd outcomes are 1, 3 and 5, giving 3/6 = 1/2.
 
+## New-book review
+
+### Retrieval check
+
+- Without replacement → update the remaining counts.
+- With replacement → restore the original counts.
+- Joint survey event → divide by the whole surveyed group.
+- Restricted selection → divide by the eligible group.
+
 ## Source references
 
 - [NCERT Ganita Manjari, Grade 9 Part I, Chapter 7, sections 7.1–7.4](https://ncert.nic.in/textbook/pdf/iemh107.pdf)

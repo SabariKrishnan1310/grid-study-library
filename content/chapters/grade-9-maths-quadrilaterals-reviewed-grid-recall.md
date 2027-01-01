@@ -7,7 +7,6 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
-
 ## Recall checklist
 
 - **Angle sum** — A diagonal splits a convex quadrilateral into two triangles.
@@ -20,17 +19,22 @@ kind: "Revision"
 
 - **Worked example** — If adjacent angles of a parallelogram are x and 2x, then x + 2x = 180°.
 
-![Quadrilaterals visual model: Four vertices, Diagonal properties, Classify the shape](__GRID_BASE__/media/grid-maths-quadrilaterals.svg)
+![Quadrilaterals mathematical figure](__GRID_BASE__/media/maths-old-reviewed/quadrilaterals.svg)
 
 ## Test yourself
 
 What is always true of the diagonals of a parallelogram?
 
-## Key geometry results
 
-For triangle ABC, the segment joining midpoints of AB and AC is parallel to BC and half its length. The centroid divides each median 2:1 from the vertex. A parallelogram has half-turn symmetry about the intersection of its diagonals.
+## Rapid recall
+- Sum of quadrilateral interior angles? 360°.
+- Equal diagonals in a parallelogram imply? Rectangle.
+- Perpendicular diagonals in a parallelogram imply? Rhombus.
+
 
 ## Source references
 
 - Entrar Mathematics assignment 128
-- GRID original worked examples and diagrams
+- NCERT Mathematics Textbook for Class IX, reprint 2025–26 (mirror: https://ncert-class-9.github.io/Pdf/pdfs/Maths/Maths.pdf)
+- https://ncert.nic.in/pdf/BookletClass9.pdf
+- GRID original worked examples and mathematical plots

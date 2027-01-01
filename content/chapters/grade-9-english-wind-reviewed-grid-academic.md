@@ -37,8 +37,17 @@ The speaker addresses it as a being capable of hearing and acting. Its destructi
 
 A weak flame goes out while a strong one grows. The contrast suggests that preparation can change how people meet difficulty.
 
+## Close reading and exam practice
+
+The speaker begins by asking the wind to come gently and leave vulnerable things intact. The list of shutters, papers and books makes the wind’s effects concrete. Addressing the wind as if it could listen is **personification**.
+
+The speaker then recognises that the wind cannot be controlled by asking. The movement from fragile objects to weak people and structures extends the wind into an image of adversity. The advice to strengthen homes, bodies and hearts makes preparation the practical response.
+
+The contrast between a weak flame extinguished by wind and a strong flame fed by it gives the argument its clearest image. The wind is powerful in both cases, while the flame’s condition changes the result. Read this as an invitation to resilience. It need not imply that people who suffer hardship deserve it.
+
+**Model answer** — The wind is personified when the speaker asks it to behave gently. Its destructive action is also a metaphor for difficulty, and the contrasting flames suggest that preparation can help a person withstand it.
 
 ## Source references
 
-- [NCERT Class 9 Beehive · Wind](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- [NCERT Class 9 Beehive · Wind](https://www.ncert.nic.in/textbook/pdf/iebe102.pdf)
 - GRID original study explanations and practice

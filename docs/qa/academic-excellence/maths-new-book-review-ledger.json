@@ -1,0 +1,146 @@
+[
+  {
+    "resourceId": "grade-9-maths-coordinates-reviewed-grid-academic",
+    "sha256": "5539e5106abb1f2f942ffea18efbe6850e5570eab9dec2d8130e694cb82a84e1",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Ganita Manjari Part I chapter 1 §§1.3–1.4 and school assignment 227. Added general distance, axis cases and reflection checks. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Ganita Manjari Part I chapter 1 §§1.3–1.4 and school assignment 227. Added general distance, axis cases and reflection checks. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-coordinates-reviewed-grid-revision",
+    "sha256": "159c764366ea441f124681fbfc072d019bc4853f05848ebf8ed4b993edc18606",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Ganita Manjari Part I chapter 1 §§1.3–1.4 and school assignment 227. Added general distance, axis cases and reflection checks. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Ganita Manjari Part I chapter 1 §§1.3–1.4 and school assignment 227. Added general distance, axis cases and reflection checks. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-coordinates-reviewed-grid-recall",
+    "sha256": "81f8867184bfe0bc8666db11974f7c489fb47c0e5e833427e35fe19e6bfce67f",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Ganita Manjari Part I chapter 1 §§1.3–1.4 and school assignment 227. Added general distance, axis cases and reflection checks. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Ganita Manjari Part I chapter 1 §§1.3–1.4 and school assignment 227. Added general distance, axis cases and reflection checks. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-sequences-reviewed-grid-academic",
+    "sha256": "b1946cae181f9fbd047972cd4a6ded192c50b734aaad5cd3a233d1d7f3faf98c",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Part I chapter 8 §§8.2–8.6 and school worksheet 058. Added AP sums, two-term inference, GP sign ambiguity and exponential change. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Part I chapter 8 §§8.2–8.6 and school worksheet 058. Added AP sums, two-term inference, GP sign ambiguity and exponential change. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-sequences-reviewed-grid-revision",
+    "sha256": "a0cb04819eea67aabd20fecf4eb7f32b3d4fd1e0e3899f2d883e575c42d728b5",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Part I chapter 8 §§8.2–8.6 and school worksheet 058. Added AP sums, two-term inference, GP sign ambiguity and exponential change. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Part I chapter 8 §§8.2–8.6 and school worksheet 058. Added AP sums, two-term inference, GP sign ambiguity and exponential change. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-sequences-reviewed-grid-recall",
+    "sha256": "8235ab2d0d563ae9b88d6ff99f350a07053d2a537a55cf9790924e54d4be09fc",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Part I chapter 8 §§8.2–8.6 and school worksheet 058. Added AP sums, two-term inference, GP sign ambiguity and exponential change. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Part I chapter 8 §§8.2–8.6 and school worksheet 058. Added AP sums, two-term inference, GP sign ambiguity and exponential change. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-data-reviewed-grid-academic",
+    "sha256": "63f61906b032e885f9f4640d934d7206ee56dc8e2eca0bd18ddd1e7c4f97a393",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Part II chapter 10 §§10.1–10.2 and school chapter 017. Added weighted means, mixtures and stacked-column interpretation. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Part II chapter 10 §§10.1–10.2 and school chapter 017. Added weighted means, mixtures and stacked-column interpretation. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-data-reviewed-grid-revision",
+    "sha256": "3386067031afc1c0e014d62b931bea8c0a60b170f9dfeb66576f666da385b2e4",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Part II chapter 10 §§10.1–10.2 and school chapter 017. Added weighted means, mixtures and stacked-column interpretation. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Part II chapter 10 §§10.1–10.2 and school chapter 017. Added weighted means, mixtures and stacked-column interpretation. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-data-reviewed-grid-recall",
+    "sha256": "278450e9fd1c020fcb5a6956af5c92ac07e540f67b69ad52db47c1611a32216b",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Part II chapter 10 §§10.1–10.2 and school chapter 017. Added weighted means, mixtures and stacked-column interpretation. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Part II chapter 10 §§10.1–10.2 and school chapter 017. Added weighted means, mixtures and stacked-column interpretation. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-two-variables-reviewed-grid-academic",
+    "sha256": "af4937b1e88a76b39afccf447b346b2f4319b0c6fe3214b2dc15671646341103",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Part II chapter 13 §§13.1–13.6 and school chapter 020. Added slope-intercept, substitution, elimination and line relationships. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Part II chapter 13 §§13.1–13.6 and school chapter 020. Added slope-intercept, substitution, elimination and line relationships. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-two-variables-reviewed-grid-revision",
+    "sha256": "5a3ea27d4dd27f8d0ad06210ba1cb8f07b473e3a03411a18e20b6c8ccfb7fc16",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Part II chapter 13 §§13.1–13.6 and school chapter 020. Added slope-intercept, substitution, elimination and line relationships. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Part II chapter 13 §§13.1–13.6 and school chapter 020. Added slope-intercept, substitution, elimination and line relationships. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-two-variables-reviewed-grid-recall",
+    "sha256": "094b653a2040946d0bf93ab92c606d75af0d58eb2c81d45a27e6b030923a94b9",
+    "status": "partial-source-review",
+    "evidence": "Compared NCERT Part II chapter 13 §§13.1–13.6 and school chapter 020. Added slope-intercept, substitution, elimination and line relationships. Checked plot coordinates and tier consistency.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared NCERT Part II chapter 13 §§13.1–13.6 and school chapter 020. Added slope-intercept, substitution, elimination and line relationships. Checked plot coordinates and tier consistency.",
+    "sourceEvidence": [
+      "NCERT Ganita Manjari Part I",
+      "Entrar mathematics assignments 227, 058, 017, 020"
+    ]
+  }
+]

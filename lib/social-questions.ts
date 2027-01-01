@@ -64,32 +64,32 @@ const topics: Topic[] = [
   {
     subject: "Civics", topic: "Democracy", chapter: "civics-democracy-reviewed",
     choices: [
-      ["Which principle limits arbitrary government action?", ["Rule of law", "Unlimited executive power", "Hereditary privilege", "Secret lawmaking"], 0, "Public authorities are subject to law."],
-      ["What is transparency?", ["Access to relevant information about decisions", "A ban on questions", "One party always winning", "The absence of records"], 0, "Transparency enables people to examine public decisions."],
-      ["Which example is direct participation?", ["Voting on a referendum", "Electing a representative to decide later", "A judge interpreting a law", "A minister implementing a policy"], 0, "A referendum asks voters to decide a specific proposal."],
+      ["A council spends public funds and publishes the accounts, but refuses to explain its decisions. Which principle is weakest?", ["Accountability", "Transparency of the accounts", "Popular sovereignty through voting", "Direct democracy"], 0, "Publishing accounts provides some transparency. Refusing to explain decisions weakens accountability."],
+      ["Residents vote directly on a proposal for a new park. Which form of participation is this?", ["A referendum on a proposal", "Electing a representative", "Judicial review", "A legislative audit"], 0, "A referendum lets voters decide a specific proposal. Electing a representative delegates decisions."],
+      ["Which action is an example of legislative scrutiny of the executive?", ["Members question ministers during Question Hour", "A court reviews a law", "A voter casts a secret ballot", "A council publishes a weather report"], 0, "Question Hour gives legislators a way to ask the government about its work."],
     ],
-    blank: ["A government formed by an alliance of parties is a ____ government.", "coalition", "A coalition brings parties together to govern."],
-    written: ["Explain why elections alone do not guarantee democracy.", "Elections must offer genuine choice. Rights, rule of law and independent oversight protect participation and constrain power between elections.", ["Explains genuine electoral choice", "Names rights or rule of law", "Explains accountability between elections"]],
+    blank: ["The 2005 law that allows requests for public information, subject to exceptions, is the ____ Act.", "Right to Information", "The RTI Act supports access to public information."],
+    written: ["A town holds regular elections but bars criticism of its council. Explain why this weakens democracy and identify two safeguards.", "Regular elections offer a chance to choose representatives, but a ban on criticism prevents citizens from challenging decisions. Freedom of expression and independent judicial review can protect participation and constrain unlawful action.", ["Explains how the ban limits informed participation", "Identifies freedom of expression or another relevant right", "Explains a second safeguard such as independent courts or accountable institutions"]],
   },
   {
     subject: "Civics", topic: "Elections", chapter: "civics-elections-reviewed",
     choices: [
-      ["In FPTP, who wins a constituency?", ["The candidate with the most votes", "Every candidate above 50%", "The oldest candidate", "The candidate with the least votes"], 0, "A plurality can win even without an absolute majority."],
-      ["What is an electoral roll?", ["A list of registered voters", "A list of all laws", "A party manifesto", "A count of seats only"], 0, "The roll identifies registered voters."],
-      ["What does VVPAT support?", ["Voter verification of a paper record", "Automatic party registration", "Delimitation of boundaries", "Counting census households"], 0, "VVPAT provides a visible paper verification record."],
+      ["Candidates receive 40, 35 and 25 votes. Under FPTP, what does the result show?", ["The candidate with 40 wins by plurality", "The candidate with 40 has an absolute majority", "A second round is always required", "All three receive equal seats"], 0, "The highest vote total wins under FPTP. Forty of 100 is 40%, below an absolute majority."],
+      ["A voter has an identity card but is missing from the electoral roll. What is the key issue?", ["The card alone does not establish registration for that constituency", "The voter must be given a ballot on the card alone", "The voter can choose any constituency", "The card automatically changes the roll"], 0, "A voter must be registered on the applicable electoral roll. An identity document helps establish identity."],
+      ["What does VVPAT allow a voter to verify briefly?", ["The printed record of the selected candidate", "The total votes already cast", "The next constituency boundary", "The party’s final seat share"], 0, "VVPAT displays a paper record for voter verification. It does not show the election result."],
     ],
     blank: ["Drawing or adjusting constituency boundaries is called ____.", "delimitation", "Delimitation concerns electoral boundaries."],
-    written: ["Explain how secret voting and transparent counting support fair elections.", "A secret ballot protects voters from pressure over their choice. Transparent counting allows results to be checked. Both support trust in the process.", ["Explains secrecy and freedom of choice", "Explains verification of counting", "Connects both to fairness or trust"]],
+    written: ["A ruling party uses government vehicles to campaign. Explain how this threatens a fair election and describe two safeguards.", "Using public vehicles for a party campaign gives incumbents an advantage unavailable to opponents. Election rules and the Model Code of Conduct restrict misuse of official resources. Impartial monitoring and complaint procedures can help identify and address violations.", ["Explains the unfair advantage from public resources", "Identifies the Model Code or applicable election rules", "Explains monitoring or a complaint mechanism"]],
   },
   {
     subject: "Economics", topic: "Problem of choice", chapter: "economics-choice-reviewed",
     choices: [
-      ["What is the opportunity cost of a choice?", ["Value of the next best alternative forgone", "Sum of all rejected options", "Only the price paid", "Every resource in the economy"], 0, "Opportunity cost refers to the next best alternative."],
-      ["Which input is produced capital?", ["A bakery oven", "Natural soil", "A worker’s effort", "A river"], 0, "An oven is a produced input used in production."],
-      ["Moving along a PPC gains 25 kg barley and loses 20 kg wheat. What is the opportunity cost?", ["20 kg wheat", "25 kg wheat", "45 kg barley", "No cost"], 0, "The forgone output is 20 kg of wheat."],
+      ["A student chooses a book over a game and a snack. The game is the next best choice. What is the opportunity cost?", ["The value of the game forgone", "The value of both rejected options added together", "Only the price of the book", "The value of the book chosen"], 0, "Opportunity cost is the value of the next best alternative forgone."],
+      ["A garment maker replaces some handwork with sewing machines. Which factor is the machinery?", ["Capital", "Land", "Labour", "Technology as a method"], 0, "Machines are produced inputs used in production. Technology concerns methods and knowledge."],
+      ["On the barley–wheat frontier, output moves from (75,40) to (100,0) kg. What is the cost of the extra barley?", ["40 kg of wheat", "25 kg of wheat", "25 kg of barley", "No wheat"], 0, "Wheat falls from 40 kg to 0 kg while barley rises by 25 kg. The forgone wheat is 40 kg."],
     ],
     blank: ["Limited resources relative to wants create ____.", "scarcity", "Scarcity makes choices necessary."],
-    written: ["Compare market, planned and mixed economies.", "Markets rely mainly on private decisions and prices. Planning directs major decisions centrally. Mixed systems combine market activity with public decisions and regulation.", ["Describes market decisions", "Describes central planning", "Explains the combination in a mixed system"]],
+    written: ["A town wants to improve access to a rural clinic. Compare how market, planned and mixed systems might allocate resources, and identify one welfare consideration.", "A market system relies mainly on private provision and prices, which may limit access for low-income patients. A planned system can direct resources to the clinic through public decisions. A mixed system can combine private provision with public funding or regulation. Access and affordability are welfare considerations.", ["Explains market allocation and an access limitation", "Explains public planning and resource allocation", "Explains the mixed approach and connects it to welfare"]],
   },
   {
     subject: "Economics", topic: "Price puzzle", chapter: "price-puzzle-reviewed",
@@ -100,6 +100,16 @@ const topics: Topic[] = [
     ],
     blank: ["When quantity demanded equals quantity supplied, the market is in ____.", "equilibrium", "Equilibrium is the intersection in the simple model."],
     written: ["Distinguish a movement along demand from a demand shift.", "A change in the good’s own price changes quantity demanded along a fixed curve. A change in income, tastes or a related price can shift demand at each price.", ["Identifies own-price movement", "Identifies another determinant", "Explains a shift at a given price"]],
+  },
+  {
+    subject: "Civics", topic: "What Is Democracy? Why Democracy?", chapter: "civics-democracy-old-reviewed",
+    choices: [
+      ["Elected representatives propose a law, but an unelected military leader can veto every decision. Which democratic condition is missing?", ["Elected representatives hold final decision-making power", "The country has elected representatives", "The country has a lawmaking proposal", "The country has public officials"], 0, "Elections cannot ensure popular control when an unelected authority has the final say."],
+      ["An election permits several parties, but opposition candidates cannot campaign. What is the main problem?", ["Voters lack a fair opportunity to hear competing choices", "The election has more than one party", "The voters have equal access to campaigns", "The election takes place regularly"], 0, "Genuine competition requires fair conditions for candidates and voters."],
+      ["A council consults residents before changing a water policy. What is a possible benefit of consultation?", ["It can reveal mistakes and local needs", "It guarantees every resident will agree", "It eliminates the need for rights", "It makes all decisions immediate"], 0, "Consultation can improve decisions by revealing concerns, although it may take time."],
+    ],
+    blank: ["The principle that each adult citizen has one vote of equal value is political ____.", "equality", "Political equality means citizens have equal voting rights subject to eligibility."],
+    written: ["Explain one argument for democratic consultation and one criticism of it. How can institutions help address the criticism?", "Consultation can reveal mistakes and make decisions more responsive. It may delay decisions. Clear procedures and opportunities for review can help institutions reach timely decisions while preserving participation.", ["Explains a benefit of consultation", "Identifies delay or another relevant criticism", "Connects a practical institutional safeguard to the criticism"]],
   },
 ];
 

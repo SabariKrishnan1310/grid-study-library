@@ -10,10 +10,19 @@
 
 - **Hearing and applications** — The outer ear collects sound. The eardrum and middle-ear bones transmit vibrations to the inner ear, where sensory cells convert motion into nerve signals. Ultrasound has frequency above the usual human hearing range and has uses in imaging.
 
-![Sound teaching diagram: Vibrating source, Pressure disturbance, Receiver](__GRID_BASE__/media/grid-science-sound.svg)
+![Air particles between a loudspeaker and an ear](__GRID_BASE__/media/physics/sound-wave.png)
+
+*[School Science Shed, compressions and rarefactions, CC BY 4.0; white background added](https://commons.wikimedia.org/wiki/File:Compressions_and_rarefactions_in_a_sound_wave.png).* [License](https://creativecommons.org/licenses/by/4.0/).
 
 ## Check your understanding
 
 **Why can sound not travel through a vacuum?**
 
 Sound requires a material medium to transmit mechanical disturbances. A vacuum has no particles to carry them.
+
+
+## Wave checks
+
+- v = fλ and T = 1/f.
+- Compressions have higher pressure and density than rarefactions.
+- Echo distance = speed × round-trip time / 2.

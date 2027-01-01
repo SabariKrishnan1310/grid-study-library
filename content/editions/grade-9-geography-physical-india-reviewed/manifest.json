@@ -7,12 +7,15 @@
   "chapter": 0,
   "sources": [
     {
-      "reference": "GRID preserved study edition · physical-india",
-      "scope": "Existing GRID study material"
+      "reference": "Entrar assignment 231 · Physical Features of India class notes",
+      "edition": "Grade 9 school handout",
+      "scope": "Application questions on relief, rainfall and settlement"
     },
     {
-      "reference": "GRID annual examination supplement",
-      "scope": "Original worked examples and supplied annual topic scope"
+      "reference": "NCERT Contemporary India I, Grade 9, Chapter 2: Physical Features of India",
+      "edition": "2025 textbook, mirrored copy",
+      "url": "https://files.supercop.in/ncert-books/2025/class9/iess102.pdf",
+      "scope": "Physiographic divisions and map study"
     }
   ]
 }

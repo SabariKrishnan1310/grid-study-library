@@ -8,10 +8,17 @@
 
 - **Intercepts** — For x + y = 4, setting y = 0 gives x = 4 and setting x = 0 gives y = 4. These intercepts provide two points for the line.
 
-![Two Variables, One Line visual model: Linear equation, Ordered pairs, Straight-line graph](__GRID_BASE__/media/grid-maths-two-variables.svg)
+![Two Variables, One Line mathematical plot](__GRID_BASE__/media/maths-reviewed/two-variables.svg)
 
 ## Worked check
 
 **Does (3, 1) satisfy x + y = 4?**
 
 Yes. Substitution gives 3 + 1 = 4.
+
+
+## Slope and simultaneous solutions
+
+- In y = mx + b, m is slope and b is the y-intercept. Vertical lines have undefined slope.
+- x + y = 4 and y = 2x − 2 meet at (2, 2). Add x + y = 4 to 2x − y = 2 to obtain 3x = 6.
+- Distinct parallel lines have no common solution. Coincident lines have infinitely many.

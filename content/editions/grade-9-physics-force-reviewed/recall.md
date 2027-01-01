@@ -10,8 +10,17 @@
 
 - **Worked example** — A 4 kg trolley experiences 18 N forward and 6 N backward.
 
-![Force and Laws of Motion teaching diagram: Net force, Change in momentum, Acceleration](__GRID_BASE__/media/grid-science-force.svg)
+![Forces on a block on an inclined plane](__GRID_BASE__/media/physics/free-body.png)
+
+*[SlaveOfExam, free-body diagram, public domain](https://commons.wikimedia.org/wiki/File:Free_body_diagram.png).* W is weight, N is the normal force and F is friction.
 
 ## Recall question
 
 Why do action and reaction not cancel on one object?
+
+
+## Rapid recall
+
+- SI unit of force? Newton.
+- Net force zero? Velocity remains constant in an inertial frame.
+- Does an inelastic collision always conserve kinetic energy? No.

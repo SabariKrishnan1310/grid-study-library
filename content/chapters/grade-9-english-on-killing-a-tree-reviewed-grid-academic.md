@@ -37,8 +37,17 @@ The roots may remain alive and support new growth. The poem stresses the resilie
 
 A clinical description of damage contrasts with the long, living process of growth. The contrast invites reflection on destruction.
 
+## Close reading and exam practice
+
+The poem begins with the long time needed for a tree to grow through contact with earth, sunlight, air and water. That timescale makes its later account of destruction especially stark.
+
+A cut trunk may heal and produce new twigs. The poem then shifts to the root, which anchors the tree in the earth. Its description of uprooting and drying the root shows why surface injury alone may not kill the tree. This sequence is a poetic account of resilience, not a universal instruction for every tree species.
+
+Images of bleeding bark and a wounded outer surface give the tree bodily qualities. The matter-of-fact voice and the increasingly violent verbs can make the description disturbing. One defensible reading is that the detached tone exposes the brutality of destruction.
+
+**Model answer** — The bark may heal and fresh growth can emerge if the roots remain alive. By tracing growth and injury in detail, the poem makes the tree’s resilience visible and the destruction unsettling.
 
 ## Source references
 
-- [NCERT Class 9 Beehive · On Killing a Tree](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- [NCERT Class 9 Beehive · On Killing a Tree](https://www.ncert.nic.in/textbook/pdf/iebe107.pdf)
 - GRID original study explanations and practice

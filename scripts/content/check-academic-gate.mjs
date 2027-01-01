@@ -2,6 +2,7 @@ import fs from "node:fs";
 import { createHash } from "node:crypto";
 import { dimensions } from "./academic-dimensions.mjs";
 import { validEvidenceReference } from "./evidence-reference.mjs";
+import { claimCoverage } from "./claim-coverage.mjs";
 
 // This is deliberately a separate release gate. An ordinary site build can
 // succeed while academic verification is still in progress.
@@ -9,6 +10,7 @@ const file = process.argv[2] || "reports/academic-excellence/inventory.jsonl";
 const rows = fs.readFileSync(file, "utf8").trim().split("\n").filter(Boolean).map(JSON.parse);
 const hash = bytes => createHash("sha256").update(bytes).digest("hex");
 const failures = [];
+const claimReviews = JSON.parse(fs.readFileSync("docs/qa/academic-excellence/claim-reviews.json", "utf8"));
 const expectedFiles = fs.readdirSync("content/chapters").filter(f => f.endsWith(".md"))
   .map(f => "content/chapters/" + f);
 const actualFiles = new Set(rows.map(r => r.sourceFile));
@@ -23,6 +25,8 @@ for (const row of rows) {
   const reasons = [];
   if (!fs.existsSync(row.sourceFile) || hash(fs.readFileSync(row.sourceFile)) !== row.contentHash)
     reasons.push("Source changed or missing");
+  else if (!claimCoverage(row.resourceId, fs.readFileSync(row.sourceFile, "utf8"), claimReviews).complete)
+    reasons.push("Claim-level review incomplete");
   for (const name of dimensions) {
     const dimension = row.dimensions?.[name];
     if (dimension?.status === "not-applicable" && dimension.reason?.trim()) continue;

@@ -48,3 +48,26 @@ From 8 students, a captain and vice-captain can be chosen in 8 × 7 = 56 ways. A
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 5; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Advanced mathematics review
+
+### Why order matters
+
+For n distinct objects, an ordered selection of r without replacement has n(n−1)…(n−r+1) = n!/(n−r)! possibilities, for 0 ≤ r ≤ n. An unordered group appears r! times in this count, so its count is n!/[r!(n−r)!]. The empty selection has one outcome and 0! = 1.
+
+### Restrict by cases
+
+A committee of 3 is chosen from 5 students in class A and 4 in class B. Exactly two from A gives C(5,2) × C(4,1) = 40. At least two from A also includes all three from A, giving 40 + C(5,3) = 50. These cases are disjoint.
+
+### Repeated objects
+
+The letters in LEVEL have two Ls, two Es and one V. Labelling all five letters first gives 5! arrangements. Exchanging the two L labels or the two E labels leaves the visible word unchanged. Divide by 2!2! to obtain 30 distinct arrangements.
+
+![Combinatorics worked mathematical model](__GRID_BASE__/media/advanced-maths-review/combinatorics.svg)
+
+## Source references
+
+- [OpenStax Contemporary Mathematics §7.2, Permutations](https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations)
+- [OpenStax Contemporary Mathematics §7.3, Combinations](https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

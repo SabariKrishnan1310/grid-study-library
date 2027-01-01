@@ -41,3 +41,15 @@ Solve log₂(x − 1) = 3.
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 2; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Advanced mathematics review
+
+### Domain checklist
+
+Require b > 0, b ≠ 1 and each argument > 0. Products become sums and quotients become differences. Solve the resulting equation, then reject candidates outside the original domain.
+
+## Source references
+
+- [OpenStax Precalculus 2e §4.3, Logarithmic Functions](https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions)
+
+These references support mathematical concepts. The school sequence worksheet concerns the regular Grade 9 course and supports overlapping sequence concepts only. The advanced course syllabus has not been independently established.

@@ -10,6 +10,8 @@ for slug,title,source,labels,sections,qa in rows:
     ident='grade-9-kannada-'+slug+'-reviewed'
     folder=ROOT/'content/editions'/ident;folder.mkdir(parents=True,exist_ok=True)
     ref=dict(reference='Entrar Kannada assignment '+source,scope='School worksheet and study questions')
+    if slug in ('jayapura','teacher'):
+        ref=dict(reference='KSEEB Grade IX Kannada First Language · '+title,url='https://cdn1.byjus.com/wp-content/uploads/2022/09/KSEEB-Class-9-Kannada-1st-Language-Textbook.pdf',scope='Matching-title textbook scan, PDF pages '+('24–28' if slug=='jayapura' else '47–52')+'; school edition unconfirmed')
     if source=='9_II_KAN': ref=dict(reference='AECS Mysore Grade IX Kannada · Parivala',url='https://www.aecsmysore.edu.in/HH/9_II_KAN.pdf')
     if source=='reference': ref=dict(reference='Grade IX Kannada · Gunasagari Pandaribai study questions',url='https://www.scribd.com/document/1058147533/9th-LBA-Kannada',scope='Study questions; verify details against the school edition')
     manifest=dict(id=ident,title=title,subject='Kannada',grade=9,board='CBSE',chapter=0,sources=[ref,dict(reference='GRID original explanations',scope='Original study paraphrases and practice')])

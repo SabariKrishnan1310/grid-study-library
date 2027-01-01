@@ -30,3 +30,18 @@ How is profit calculated?
 
 - Entrar AI assignment 208
 - GRID original worked examples and diagrams
+
+<!-- GRID employability depth -->
+
+## Retrieve without looking
+
+- What makes a repair shop a service business?
+- How is profit calculated?
+- What happens if revenue is ₹300 and costs are ₹350?
+
+**Check** · It performs repairs. Subtract relevant costs from revenue. The result is a ₹50 loss.
+
+## Review references
+
+- [CBSE Class IX employability curriculum, Unit 4](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf)
+- [NCERT Employability Skills, Class IX](https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf)

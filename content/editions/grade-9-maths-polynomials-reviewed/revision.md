@@ -8,10 +8,16 @@
 
 - **Factor and remainder** — The remainder on dividing p(x) by x − a is p(a). If p(a) = 0, x − a is a factor. Check a factorisation by expanding the factors.
 
-![Polynomials visual model: Expression, Substitute x, Evaluate or factor](__GRID_BASE__/media/grid-maths-polynomials.svg)
+![Polynomials mathematical figure](__GRID_BASE__/media/maths-old-reviewed/polynomials.svg)
 
 ## Worked check
 
 **Find the remainder when x² + 2x + 3 is divided by x − 1.**
 
 Use p(1) = 1 + 2 + 3 = 6.
+
+
+## Worked checks
+- For division by x − a, the remainder is p(a). For x + 2, evaluate p(−2).
+- 2x² − 7x + 3 = (2x − 1)(x − 3).
+- (2x − 3)³ = 8x³ − 36x² + 54x − 27.

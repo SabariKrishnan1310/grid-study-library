@@ -10,10 +10,16 @@
 
 - **Proof structure** — State the given information, identify corresponding parts, apply a valid congruence test and then use corresponding parts. SSA does not generally establish congruence.
 
-![Triangles visual model: Three sides, Congruence test, Equal corresponding parts](__GRID_BASE__/media/grid-maths-triangles.svg)
+![Triangles mathematical figure](__GRID_BASE__/media/maths-old-reviewed/triangles.svg)
 
 ## Worked check
 
 **Two sides and their included angle are equal in two triangles. Which test applies?**
 
 SAS applies because the equal angle lies between the two given sides.
+
+
+## Worked checks
+- For AB = QR, BC = PR, CA = PQ, the correspondence is △ABC ≅ △QRP by SSS.
+- In an isosceles triangle the vertex-angle bisector is also a median and altitude. Prove by SAS.
+- With sides 5, 8 and x, the strict condition is 3 < x < 13.

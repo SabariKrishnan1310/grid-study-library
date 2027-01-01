@@ -90,6 +90,24 @@ A fair coin lands heads three times. What is the chance of tails on an independe
 
 **Answer** — 1/2. The previous outcomes do not make tails due.
 
+## New-book review
+
+### When the second draw changes
+
+A bag contains two blue counters and one red counter. Draw twice without replacement, choosing each remaining counter uniformly. P(blue then red) = (2/3)(1/2) = 1/3. P(red then blue) = (1/3)(2/2) = 1/3. These paths are disjoint, so P(one of each) = 2/3. The chance of two blues is (2/3)(1/2) = 1/3. The three possible colour sequences have total probability 1.
+
+With replacement and mixing, P(one of each) is 4/9. State the replacement rule before multiplying. The difference comes from the changed contents of the bag.
+
+### Compare evidence with a model
+
+![Observed and model probabilities on a common scale](__GRID_BASE__/media/maths-circle-logic-reviewed/probability.svg)
+
+A coin produces 18 heads in 30 tosses. The observed proportion is 0.6. A fair-coin model predicts 0.5 for each independent toss. A difference in a small sample is possible even for a fair coin. Repeat under comparable conditions before making a stronger judgement.
+
+### Choose the correct denominator
+
+In the travel table, 180 of 2,000 people are over 50 and prefer train, so the joint probability is 180/2,000 = 0.09. If selection is restricted to the over-50 group, the denominator is 100 + 180 + 20 + 100 = 400, giving 180/400 = 0.45. Identify the population from which the person is selected.
+
 ## Source references
 
 - [NCERT Ganita Manjari, Grade 9 Part I, Chapter 7, sections 7.1–7.4](https://ncert.nic.in/textbook/pdf/iemh107.pdf)

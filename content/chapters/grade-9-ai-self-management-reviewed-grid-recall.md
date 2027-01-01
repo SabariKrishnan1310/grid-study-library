@@ -30,3 +30,18 @@ What makes a goal measurable?
 
 - Entrar AI assignment 208
 - GRID original worked examples and diagrams
+
+<!-- GRID employability depth -->
+
+## Retrieve without looking
+
+- What evidence could show a personal strength?
+- How can you make a study goal measurable?
+- What can you change if a practice presentation runs long?
+
+**Check** · Use a completed task or feedback. Set a count or deadline. Shorten or reorganise the presentation and practise again.
+
+## Review references
+
+- [CBSE Class IX employability curriculum, Unit 2](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills_IX.pdf)
+- [NCERT Employability Skills, Class IX](https://cbseacademic.nic.in/web_material/Curriculum21/publication/secondary/Employability_Skills_IX.pdf)

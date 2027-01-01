@@ -21,8 +21,13 @@ kind: "Revision"
 - What triggers the memories?
 - How does auditory imagery work?
 
+## Close reading and exam practice
+
+1. What connects rain to memory? Its repeated sound prompts recollections.
+2. What does the weaving image suggest? Separate memories come together into a connected pattern.
+3. Does the poem say the mother has died? It recalls her earlier care without stating that.
 
 ## Source references
 
-- [NCERT Class 9 Beehive · Rain on the Roof](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
+- [NCERT Class 9 Beehive · Rain on the Roof](https://www.ncert.nic.in/textbook/pdf/iebe103.pdf)
 - GRID original study explanations and practice

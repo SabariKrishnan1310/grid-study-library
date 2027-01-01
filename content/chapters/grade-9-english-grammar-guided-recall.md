@@ -7,42 +7,68 @@ subject: "English"
 chapter: 0
 kind: "Revision"
 ---
+## Guided grammar retrieval practice
 
-## Recall checklist
+## Modals
 
-- Find the subject before choosing the verb.
+- The laboratory rules prohibit eating. Complete: You ___ eat here. **Check** · must not
 
-- Use the base verb after a modal.
+- The bus is possibly late. Rewrite using might. **Check** · The bus might be late.
 
-- Report questions with statement word order.
+- Correct: She can solves the puzzle. **Check** · She can solve the puzzle.
 
-- Choose a/an by sound.
+## Tenses
 
-## Recall prompts
+- When we arrived, the film already ___ (begin). Use the past perfect. **Check** · had begun
 
-- Explain modals and give an original example.
+- She usually ___ (walk) to school. **Check** · walks
 
-- Explain tenses and give an original example.
+- Look! The children ___ (play) outside. **Check** · are playing
 
-- Explain subject–verb concord and give an original example.
+## Editing
 
-- Explain determiners and articles and give an original example.
+- Correct: The list of names are on the desk. **Check** · The list of names is on the desk.
 
-- Explain reported statements and give an original example.
+- Correct: He has wrote the answer. **Check** · He has written the answer.
 
-- Explain reported questions and commands and give an original example.
+- Correct: We waited for a hour. **Check** · We waited for an hour.
 
-- Explain editing and give an original example.
+## Subject–verb concord
 
-<!-- English grammar depth -->
+- Choose is or are: The boxes of chalk ___ empty. **Check** · are
 
-## Grammar retrieval
+- Choose is or are: Each of the players ___ ready. **Check** · is
 
-- Prohibition versus no obligation → **must not / need not**
-- Earlier past action → **had + past participle**
-- Singular head in “the box of books” → **is**
-- Countable versus uncountable → **many books / much water**
-- Sound-based articles → **an hour / a university**
-- Reported yes/no question → **if or whether + subject + verb**
-- Reported wh-question → **question word + subject + verb**
-- Edit “Each of the players have a locker” → **Each of the players has a locker**
+- Choose is or are: Either the teachers or the principal ___ coming. **Check** · is
+
+## Determiners
+
+- Choose much or many: How ___ time remains? **Check** · much
+
+- Choose much or many: How ___ notebooks are missing? **Check** · many
+
+- Explain the difference between a few books and few books. **Check** · A few means some books; few suggests fewer than expected.
+
+## Reported speech
+
+- A later report by the listener: Ria said to me, ‘I am ready.’ **Check** · Ria told me that she was ready.
+
+- Report a question to you: He asked, ‘Where do you live?’ **Check** · He asked where I lived.
+
+- Report a request: She said to me, ‘Please wait here.’ Assume the place has changed. **Check** · She asked me to wait there.
+
+## Articles
+
+- Choose a or an: ___ university. **Check** · a
+
+- Choose a or an: ___ honest answer. **Check** · an
+
+- Complete: Water is essential to life. Does water need an article here? **Check** · No article is needed.
+
+## Scope and references
+
+Original exercises aligned to the supplied Grade IX preparatory grammar list.
+
+- https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/modal-verbs
+- https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/reported-speech
+- https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the
