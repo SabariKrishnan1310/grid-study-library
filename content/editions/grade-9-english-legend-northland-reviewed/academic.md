@@ -42,5 +42,5 @@ The short narrative stanzas, recurring rhythm and memorable ending give the poem
 
 ## Source references
 
-- [NCERT Class 9 Beehive · A Legend of the Northland](https://www.ncert.nic.in/textbook/pdf/iebe105.pdf)
+- [NCERT Class 9 Beehive · A Legend of the Northland](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf#page=67)
 - GRID original study explanations and practice

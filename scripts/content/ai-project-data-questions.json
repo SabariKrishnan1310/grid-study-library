@@ -22,7 +22,7 @@
     "topic": "AI Reflection, Project Cycle and Ethics",
     "chapter": "grade-9-ai-project-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "A school wants to use an AI system to grade essays. Identify one fairness risk and one action the school could take to reduce it.",
+    "prompt": "A school wants to use an AI system to grade essays. Identify one fairness risk, one way to test for it and one way to review disputed grades.",
     "options": [],
     "answer": "A model trained on unrepresentative essays may penalise some writing styles unfairly. Evaluate it on representative essays, review errors across groups and provide human review of disputed grades.",
     "explanation": "A model trained on unrepresentative essays may penalise some writing styles unfairly. Evaluate it on representative essays, review errors across groups and provide human review of disputed grades.",

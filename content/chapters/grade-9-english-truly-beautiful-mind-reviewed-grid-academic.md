@@ -82,4 +82,4 @@ Einstein’s scientific originality forms one part of the title’s meaning. His
 - GRID original study explanations and practice
 
 
-[Nobel Prize in Physics 1921 · citation context](https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2001-4.pdf)
+[Nobel Prize in Physics 1921 · citation context](https://www.nobelprize.org/prizes/physics/1921/summary/)

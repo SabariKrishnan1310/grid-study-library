@@ -828,9 +828,9 @@
   },
   {
     "id": "grid-ai-project-written",
-    "sha256": "ba31cd9b9721aa7eb1f2845641c1d515cfb5366933bbf6a53cf7747f4f6f2c7b",
+    "sha256": "f432772b82bf1c620a3d738869613b83bfc0b9791714c484eb6ec6e118e10a6c",
     "subject": "Artificial Intelligence",
-    "review": "Reviewed application and answer against CBSE Units 1–2 and handbook 260. See ai-project-data-review.json for specific checks.",
+    "review": "Reviewed application and answer against CBSE Units 1–2 and handbook 260. See ai-project-data-review.json for specific checks. Independent review aligned the prompt with the testing and appeal criteria.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null

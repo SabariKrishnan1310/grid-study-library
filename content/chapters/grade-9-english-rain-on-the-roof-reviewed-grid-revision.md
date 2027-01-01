@@ -38,5 +38,5 @@ The poem evokes the sound and rhythm of falling rain. This creates a soothing se
 
 ## Source references
 
-- [NCERT Class 9 Beehive · Rain on the Roof](https://www.ncert.nic.in/textbook/pdf/iebe103.pdf)
+- [NCERT Class 9 Beehive · Rain on the Roof](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf#page=43)
 - GRID original study explanations and practice

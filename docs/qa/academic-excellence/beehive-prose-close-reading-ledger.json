@@ -1,7 +1,7 @@
 [
   {
     "resourceId": "grade-9-english-sound-of-music-reviewed-grid-academic",
-    "sha256": "310ad34fc5dfb6d80d01b41ef7603e0de089848ae8fdeb939bc1da258120349b",
+    "sha256": "eece406b44498f49ded6a9e9dc459bd4e2be5266934d9d75418543d115c62749",
     "academicStatus": "partial-source-review",
     "sourceEvidence": [
       "https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=49",
@@ -11,7 +11,7 @@
   },
   {
     "resourceId": "grade-9-english-sound-of-music-reviewed-grid-revision",
-    "sha256": "5e805557295084008a866576f7771202ed1c63892c3420aff2b5f0e7620e945c",
+    "sha256": "aec7c7d326fe98b68679f4d9b32c8ea2b2ebcf93d0314ddc8173844596162530",
     "academicStatus": "partial-source-review",
     "sourceEvidence": [
       "https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=49",
@@ -31,7 +31,7 @@
   },
   {
     "resourceId": "grade-9-english-truly-beautiful-mind-reviewed-grid-academic",
-    "sha256": "8695d392fdf34c4949ec2e01d433d0d5a9078b19f977372df41de6d1bd76fb7e",
+    "sha256": "e3724f7964719dc5ea53edd517114cf0f6ad066a69940ce039c967919588a62b",
     "academicStatus": "partial-source-review",
     "sourceEvidence": [
       "https://www.ncert.nic.in/textbook/pdf/iebe104.pdf",
@@ -91,7 +91,7 @@
   },
   {
     "resourceId": "grade-9-english-reach-for-the-top-reviewed-grid-academic",
-    "sha256": "b85b7cf04e720c38d768a6ad0eaa819f84cfacd07140d4a59216c7b5a366dee6",
+    "sha256": "bf3ae6fcee36ff9f0f372bf129bcce66c6e9bce421ce705d1b726d8e8853d6bc",
     "academicStatus": "partial-source-review",
     "sourceEvidence": [
       "https://www.ncert.nic.in/textbook/pdf/iebe107.pdf",

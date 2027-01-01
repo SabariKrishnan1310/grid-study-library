@@ -50,6 +50,7 @@ export function Exams({
         await offlineDownload(
           id,
           chapters.find((c) => c.id === id)?.assets || [],
+          chapters.find((c) => c.id === id)?.originalPdf,
         );
         update((s) => ({ ...s, offline: [...new Set([...s.offline, id])] }));
       }

@@ -38,5 +38,5 @@ A clinical description of damage contrasts with the long, living process of grow
 
 ## Source references
 
-- [NCERT Class 9 Beehive · On Killing a Tree](https://www.ncert.nic.in/textbook/pdf/iebe107.pdf)
+- [NCERT Class 9 Beehive · On Killing a Tree](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf#page=112)
 - GRID original study explanations and practice

@@ -28,5 +28,5 @@ kind: "Revision"
 
 ## Source references
 
-- [NCERT Class 9 Beehive · Wind](https://www.ncert.nic.in/textbook/pdf/iebe102.pdf)
+- [NCERT Class 9 Beehive · Wind](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf#page=32)
 - GRID original study explanations and practice

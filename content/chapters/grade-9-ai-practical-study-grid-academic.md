@@ -7,6 +7,8 @@ subject: "Artificial Intelligence"
 chapter: 0
 kind: "Notes"
 ---
+> This six-program workbook is practice. The CBSE 2026–27 practical file requires at least 15 programs.
+
 ## Practical examination workbook
 
 Write each program yourself before checking the model. The input examples assume valid integer text. Test the supplied boundary cases as well as a typical value.

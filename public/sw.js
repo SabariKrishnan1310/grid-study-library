@@ -29,7 +29,9 @@ self.addEventListener("message", (event) => {
       const key = "grid-chapter-" + data.id;
       try {
         const cache = await caches.open(key);
-        await cache.addAll(data.urls);
+        const urls = [...new Set(data.urls.map((item) => new URL(item, self.location.href).href))];
+        if (urls.some((item) => new URL(item).origin !== self.location.origin)) throw Error("Only same-origin files can be saved.");
+        await cache.addAll(urls);
         event.ports[0]?.postMessage({ ok: true });
       } catch (error) {
         await caches.delete(key);

@@ -48,7 +48,7 @@ His disciplined training and performances brought the shehnai to concert stages 
 
 Her mother first noticed a hearing difficulty when Evelyn was eight. By eleven, a specialist found severe impairment linked to gradual nerve damage. Ron Forbes tuned two drums to different notes and encouraged her to sense their vibrations. She felt the higher and lower sounds in different parts of her body.
 
-At seventeen she entered the Royal Academy of Music in London. Her three-year course led to major awards, and she moved from orchestral work towards solo performance. On a wooden platform she removed her shoes to feel vibrations through her feet. Her free concerts in prisons and hospitals and classes for young musicians show how she shared music.
+She auditioned for and entered the Royal Academy of Music in London. Her three-year course led to major awards, and she moved from orchestral work towards solo performance. On a wooden platform she removed her shoes to feel vibrations through her feet. Her free concerts in prisons and hospitals and classes for young musicians show how she shared music.
 
 ### Bismillah’s path
 

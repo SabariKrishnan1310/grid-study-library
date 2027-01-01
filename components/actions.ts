@@ -95,7 +95,7 @@ export async function offlineDownload(id: string, images: string[], originalPdf?
       clearTimeout(timer);
       e.data.ok ? resolve() : reject(Error(e.data.error || "Download failed"));
     };
-    worker.postMessage({ type: "SAVE", id, urls }, [ch.port2]);
+    worker.postMessage({ type: "SAVE", id, urls: [...new Set(urls.map((item) => new URL(item, window.location.href).href))] }, [ch.port2]);
   });
 }
 export async function offlineRemove(id: string) {

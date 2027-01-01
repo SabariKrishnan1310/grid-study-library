@@ -31,6 +31,7 @@ for (const directory of ["app", "components", "lib", "scripts"]) await fingerpri
 await fingerprint("content/chapters", /\.md$/);
 await fingerprint("public/media", /./);
 await fingerprint("public/archive", /./);
+hash.update(await fs.readFile("public/sw.js"));
 const metadata = { fingerprint: hash.digest("hex"), routes, widths, schemes,
   axe: process.env.GRID_QA_AXE !== "0" };
 const metaFile = output + ".meta.json";

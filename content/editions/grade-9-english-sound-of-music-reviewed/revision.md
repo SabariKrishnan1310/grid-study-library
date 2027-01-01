@@ -27,7 +27,7 @@ His disciplined training and performances brought the shehnai to concert stages 
 
 ### Evidence to recall
 
-- **Evelyn** — Hearing difficulty noticed at eight; Forbes uses two differently tuned drums. At seventeen she enters the Royal Academy.
+- **Evelyn** — Hearing difficulty noticed at eight; Forbes uses two differently tuned drums. She auditions for and enters the Royal Academy.
 - **Practice** — Vibrations reach her fingertips through sticks and her legs through a wooden platform.
 - **Bismillah** — Learns from Ali Bux, practises in Benares, performs on All India Radio from 1938.
 - **Recognition** — Red Fort performance in 1947; Bharat Ratna in 2001.

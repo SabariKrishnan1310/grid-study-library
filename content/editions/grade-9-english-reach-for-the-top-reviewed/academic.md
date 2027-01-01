@@ -53,7 +53,7 @@ Santosh’s choices about education and mountaineering show independence. Her ox
 
 ### Trace Santosh’s decisions
 
-Santosh challenges expectations about girls’ schooling. In Delhi she watches climbers in the Aravalli Hills, joins them and later saves for training at the Nehru Institute of Mountaineering. The sequence connects curiosity with a deliberate training decision.
+Santosh challenges expectations about girls’ schooling. At her hostel in Jaipur she watches climbers in the Aravalli Hills, joins them and later saves for training at the Nehru Institute of Mountaineering. The sequence connects curiosity with a deliberate training decision.
 
 ### Use the complete teamwork evidence
 

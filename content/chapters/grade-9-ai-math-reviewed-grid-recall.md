@@ -9,7 +9,7 @@ kind: "Revision"
 ---
 ## Visual model
 
-![Study model linking summarising data, measuring uncertainty and interpreting a prediction](__GRID_BASE__/media/grid-ai-math.svg)
+![Four values 1, 2, 4 and 5 with mean and median both equal to 3](__GRID_BASE__/media/grid-ai-math.svg)
 
 ## Recall checklist
 

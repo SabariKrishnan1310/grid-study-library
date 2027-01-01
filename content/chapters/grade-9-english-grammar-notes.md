@@ -24,7 +24,7 @@ Core exampleDirect: Mira said, “I am ready.”   →   Reported: Mira said *
 
 ### Change the sentence carefully
 
-<table><thead><tr><th>Feature</th><th>Usual change when the reporting verb is past</th><th>Example</th></tr></thead><tbody><tr><td>Pronouns</td><td>Change pronouns to match who spoke and who was addressed.</td><td><em>I</em> → <em>she/he</em> when Mira reports her own words</td></tr><tr><td>Present tense</td><td>Usually shifts one step into the past.</td><td>present simple → past simple; present continuous → past continuous</td></tr><tr><td>Perfect / past</td><td>Present perfect usually shifts to past perfect; past simple may shift to past perfect when sequence needs it. Past perfect stays unchanged.</td><td><em>has finished</em> → <em>had finished</em>; <em>finished</em> → sometimes <em>had finished</em></td></tr><tr><td>Will / can / may</td><td>Usually shifts back; must changes to had to when it expresses past obligation.</td><td><em>will go</em> → <em>would go</em>; <em>must leave</em> → <em>had to leave</em></td></tr><tr><td>Time / place</td><td>Shift time/place words only if the speaker’s time or place has changed.</td><td><em>today</em> → <em>that day</em>; <em>here</em> → <em>there</em></td></tr></tbody></table>
+<table><thead><tr><th>Feature</th><th>Usual change when the reporting verb is past</th><th>Example</th></tr></thead><tbody><tr><td>Pronouns</td><td>Change pronouns to match who spoke and who was addressed.</td><td><em>I</em> → <em>she/he</em> when someone else reports Mira’s words</td></tr><tr><td>Present tense</td><td>Usually shifts one step into the past.</td><td>present simple → past simple; present continuous → past continuous</td></tr><tr><td>Perfect / past</td><td>Present perfect usually shifts to past perfect; past simple may shift to past perfect when sequence needs it. Past perfect stays unchanged.</td><td><em>has finished</em> → <em>had finished</em>; <em>finished</em> → sometimes <em>had finished</em></td></tr><tr><td>Will / can / may</td><td>Usually shifts back; must changes to had to when it expresses past obligation.</td><td><em>will go</em> → <em>would go</em>; <em>must leave</em> → <em>had to leave</em></td></tr><tr><td>Time / place</td><td>Shift time/place words only if the speaker’s time or place has changed.</td><td><em>today</em> → <em>that day</em>; <em>here</em> → <em>there</em></td></tr></tbody></table>
 
 -   **No backshift** is needed if the reporting verb is present, the statement is a general truth, or it remains true.
 -   Keep the original time meaning clear.
@@ -86,7 +86,9 @@ Core exampleDirect: Mira said, “I am ready.”   →   Reported: Mira said *
 -   _Scissors_ and _trousers_ take plural verbs; _a pair_ of them takes singular.
 -   Uncountable nouns such as _information_ take singular verbs.
 
-Fast checkCross out the interrupting phrase, identify the subject head, then choose the verb.
+Fast check
+
+Cross out the interrupting phrase, identify the subject head, then choose the verb.
 
 ### Model checks
 

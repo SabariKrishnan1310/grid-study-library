@@ -60,4 +60,4 @@ The roads function as an **extended metaphor** for life choices. The tension bet
 - GRID annual examination supplement
 - [Poetry Foundation · The Road Not Taken](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) · Selected claims only.
 
-- [NCERT Beehive · Chapter 1](https://www.ncert.nic.in/textbook/pdf/iebe101.pdf)
+- [NCERT Beehive · Chapter 1](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf#page=17)

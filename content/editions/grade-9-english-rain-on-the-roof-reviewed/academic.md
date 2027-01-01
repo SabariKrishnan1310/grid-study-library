@@ -40,5 +40,5 @@ The repeated description of rain creates a refrain-like effect. The poem recalls
 
 ## Source references
 
-- [NCERT Class 9 Beehive · Rain on the Roof](https://www.ncert.nic.in/textbook/pdf/iebe103.pdf)
+- [NCERT Class 9 Beehive · Rain on the Roof](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf#page=43)
 - GRID original study explanations and practice

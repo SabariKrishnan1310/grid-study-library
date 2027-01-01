@@ -192,7 +192,7 @@
   {
     "resourceId": "grade-9-ai-math-reviewed-grid-academic",
     "subject": "Artificial Intelligence",
-    "sha256": "b53f7925b31255da932ab3bee421757a7ae25645a91a8cf95d33ade8469a4a6d",
+    "sha256": "8f46de5ce5d168e4ce719dbc77d115c9c4a1bbc6e676afd25410b97c4339e300",
     "academicStatus": "partial-source-review",
     "sourceReview": "Compared all six editions to CBSE Unit 3 p8 and supplied facilitator Unit 3.1; checked examples, event comparisons, diagrams and linked questions. See ai-math-review.md. Full scorecard pending.",
     "evidence": [
@@ -210,7 +210,7 @@
   {
     "resourceId": "grade-9-ai-math-reviewed-grid-recall",
     "subject": "Artificial Intelligence",
-    "sha256": "7e2e7f93eef558d5b2f0ffe01bf61f0a1a901ba57c3df241d25721ad505cace2",
+    "sha256": "199571cf3b9cb59cdcd65f5ab3080e9fbd3b6e1cdb44563d1ec26df5e440f3f5",
     "academicStatus": "partial-source-review",
     "sourceReview": "Compared all six editions to CBSE Unit 3 p8 and supplied facilitator Unit 3.1; checked examples, event comparisons, diagrams and linked questions. See ai-math-review.md. Full scorecard pending.",
     "evidence": [
@@ -228,7 +228,7 @@
   {
     "resourceId": "grade-9-ai-math-reviewed-grid-revision",
     "subject": "Artificial Intelligence",
-    "sha256": "4c66cf7ea2b491b9770d55f8c3fa6bc2ddcb53afce98ee9ba65cf69c2ea72688",
+    "sha256": "600c1bcb464a42aa50d40da9a6163f60b62384c06091431ceb0d7f934ddcab02",
     "academicStatus": "partial-source-review",
     "sourceReview": "Compared all six editions to CBSE Unit 3 p8 and supplied facilitator Unit 3.1; checked examples, event comparisons, diagrams and linked questions. See ai-math-review.md. Full scorecard pending.",
     "evidence": [
