@@ -40,7 +40,7 @@ need a source-by-source visual comparison.
 ## Verification performed
 
 The final production static build, TypeScript check, 55 Node regression tests
-and 9 OmniStudio tests passed. The final interaction suite passed 11 cases,
+and 9 OmniStudio tests passed. The final interaction suite passed 12 cases,
 the state suite passed 72 cases, and the print suite passed. The six corrected
 R3 exports were rechecked against the final build.
 
