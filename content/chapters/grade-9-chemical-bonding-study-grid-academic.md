@@ -41,6 +41,10 @@ One Mg²⁺ needs two Cl⁻ ions to balance its charge.
 - Explain covalent bonding in your own words. Use the section above to check your explanation.
 - Explain formula reasoning in your own words. Use the section above to check your explanation.
 
+## Charge balance and polarity
+
+Two Al³⁺ ions contribute +6 and three O²⁻ ions contribute −6, giving Al₂O₃. In H₂ the shared electrons are attracted equally by identical atoms. In HCl the unequal attraction produces a polar covalent bond.
+
 ## Source and scope
 
 Annual examination portion · Advanced Chemistry; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

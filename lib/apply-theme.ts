@@ -84,7 +84,7 @@ export function applyTheme(theme: Theme, root = document.documentElement) {
     "--surface": `color-mix(in srgb, ${bg} 92%, ${ink})`,
     "--surface2": `color-mix(in srgb, ${bg} 84%, ${ink})`,
     "--line": `color-mix(in srgb, ${bg} 77%, ${ink})`,
-    "--muted": `color-mix(in srgb, ${ink} 72%, ${bg})`,
+    "--muted": `color-mix(in srgb, ${ink} 84%, ${bg})`,
     "--read-bg": bg,
     "--read-ink": ink,
     "--read-accent": accent,

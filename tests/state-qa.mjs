@@ -22,6 +22,9 @@ try {
         current = { name, width, scheme, errors: [], violations: [] };
         results.push(current);
         try {
+          await page.waitForFunction(() => !document.getAnimations().some(
+            animation => animation instanceof CSSTransition && animation.playState === "running"
+          ));
           const axe = await new AxeBuilder({ page })
             .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
             .analyze();
@@ -92,6 +95,7 @@ try {
       await audit("Reader focus mode");
       await page.getByText("Export", { exact: true }).click();
       await audit("Reader export menu");
+      await page.keyboard.press("Escape");
       if (width < 900) {
         await page
           .locator("details > summary")

@@ -21,7 +21,7 @@ Cutting the trunk alone may not end the tree’s life. Regrowth suggests the per
 
 ## The hidden root
 
-The poem turns attention to the roots beneath the soil. Their connection to the earth explains why the tree can recover after surface injury.
+The poem turns attention to the roots beneath the soil. Their connection to the earth explains why the tree can recover after surface injury. The poem describes pulling the root out and exposing it to sun and air until it dries and hardens.
 
 ## Tone and interpretation
 

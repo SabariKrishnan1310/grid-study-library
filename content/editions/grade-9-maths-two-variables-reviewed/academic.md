@@ -28,6 +28,10 @@ For 2x + y = 6, x = 1 gives y = 4. The point (1, 4) is a solution because 2(1) +
 
 Yes. Substitution gives 3 + 1 = 4.
 
+## Intercepts and special lines
+
+For 2x + y = 6, set x = 0 to obtain the y-intercept (0, 6). Set y = 0 to obtain the x-intercept (3, 0). A line x = 4 is vertical and has no y-intercept. A line y = 4 is horizontal and has no x-intercept.
+
 ## Diagnose a misconception
 
 Does (2, 2) satisfy x + y = 5?

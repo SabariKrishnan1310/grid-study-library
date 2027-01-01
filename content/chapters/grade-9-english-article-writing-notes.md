@@ -29,7 +29,7 @@ Plan a focused article, support its ideas and finish with a clear message.
 
 ### 2 · Byline
 
--   Write _By \[Name\]_ only when the question or teacher’s format requires it.
+-   Write _By [Name]_ only when the question or teacher’s format requires it.
 -   Do not invent a role or qualification.
 
 ### 3 · Opening paragraph
@@ -70,3 +70,7 @@ Length and instructionsFor the CBSE Class IX R1 2026–27 Magazine Article, writ
 -   **Accuracy:** grammar, spelling, punctuation, byline and word limit checked.
 
 **Source and scope:** Follows the school revision tracker’s Article Writing portion. The CBSE Class IX R1 2026–27 syllabus includes a 120–150-word Magazine Article; it does not prescribe the full headline/byline template shown here, so treat that structure as a practical writing guide and follow the prompt’s required format. Entrar instructions could not be checked. [Official syllabus, p. 13](https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf).
+
+## Source references
+
+- [CBSE Class IX English assessment material](https://cbseacademic.nic.in/web_material/publication/English%20-%20Language%20and%20Literature%20%28Class%20IX%29.pdf) · Selected claims only.

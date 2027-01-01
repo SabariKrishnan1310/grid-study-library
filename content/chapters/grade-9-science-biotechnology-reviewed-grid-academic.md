@@ -45,6 +45,14 @@ A suitable gene can be inserted into a vector and introduced into a host. Resear
 
 A crop trait may improve one aspect of performance under certain conditions. Evaluate evidence for benefits, environmental effects and access. A claimed benefit needs a comparison and appropriate testing.
 
+## Evidence and comparison
+
+A claim that a crop trait improves yield should compare like conditions and report variation across trials. Weather, soil and other differences can affect the result.
+
+## Traditional and modern uses
+
+Making yoghurt uses microbial fermentation. Modern biotechnology can also use knowledge of DNA to produce useful substances. Both depend on biological processes.
+
 ## Practice with answer
 
 ### Why is sterile technique important in tissue culture?

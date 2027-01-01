@@ -37,8 +37,8 @@ Compare the drawing with the reference. Check the head angle, spacing, light dir
 
 It helps align the features with the head angle. On a turned head the line curves across the form and the visible sides have different widths.
 
-
 ## Source references
 
-- Supplied Grade IX examination portions
-- GRID original explanations and practice
+- [RapidFireArt · Three-quarter view construction](https://rapidfireart.com/2024/05/23/how-to-draw-a-face-from-the-3-4-view-loomis-method/)
+- [Rokeby Museum · Drawing from life](https://rokeby.org/rokeby-museum-distance-drawing-course-week-4-from-life/)
+- GRID original study guidance

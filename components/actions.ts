@@ -73,7 +73,7 @@ export async function pack(ids: string[], format: string) {
     );
   }
 }
-export async function offlineDownload(id: string, images: string[]) {
+export async function offlineDownload(id: string, images: string[], originalPdf?: string) {
   if (!("serviceWorker" in navigator))
     throw Error("Offline reading requires a supported browser and HTTPS.");
   const reg = await navigator.serviceWorker.register(url("/sw.js"), {
@@ -85,6 +85,7 @@ export async function offlineDownload(id: string, images: string[]) {
   const urls = [
     url("/chapter/" + id + "/"),
     ...["pdf", "html", "md"].map((e) => url("/downloads/" + id + "." + e)),
+    ...(originalPdf ? [url("/archive/" + encodeURIComponent(originalPdf))] : []),
     ...images,
   ];
   await new Promise<void>((resolve, reject) => {

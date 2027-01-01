@@ -24,3 +24,7 @@ kind: "Revision"
 ## Source and scope
 
 Supplied Hindi examination portions; Entrar notes 148, 202, 237, 249 and 250. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- Supplied Grade IX examination portions · Selected objectives only.

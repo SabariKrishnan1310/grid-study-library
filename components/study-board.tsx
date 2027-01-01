@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
-import Link from "next/link";
+import Link from "./grid-link";
 import { ArrowDown, ArrowUpRight, Check, GripVertical, Plus, Search, Trash2, X } from "lucide-react";
 import { boardKey, moveCard, parseBoard, stages, type BoardCard, type Stage } from "../lib/study-board";
 import type { Chapter } from "../lib/types";

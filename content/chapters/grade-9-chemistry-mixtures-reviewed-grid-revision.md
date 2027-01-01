@@ -7,6 +7,7 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
+
 ## Revision guide
 
 - **Types of mixtures** — A mixture contains substances physically combined. Homogeneous mixtures have uniform composition at the scale considered. Heterogeneous mixtures contain distinguishable regions or phases. Components can often be separated using differences in physical properties.
@@ -29,6 +30,9 @@ kind: "Revision"
 
 Distil the solution to collect condensed water. Salt remains in the vessel, with suitable care to avoid overheating.
 
+## Concentration and separation
+
+Mass percentage = (mass of solute / mass of solution) × 100. Mass/volume percentage uses grams per 100 mL of solution; volume/volume percentage uses mL per 100 mL. A coagulant can aggregate fine particles before further treatment.
 
 ## Source references
 

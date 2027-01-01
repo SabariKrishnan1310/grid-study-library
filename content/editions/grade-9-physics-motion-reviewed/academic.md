@@ -28,6 +28,14 @@ A bicycle starts from rest and accelerates at 2 m/s² for 3 s. Its final velocit
 
 Distance is 80 m and displacement is 40 m east. Average speed is 4 m/s and average velocity is 2 m/s east.
 
+## Graphs and constant acceleration
+
+For motion from rest with acceleration 2 m/s² for 3 s, a velocity–time graph rises from 0 to 6 m/s. Its slope is 2 m/s² and its triangular area is 9 m. A negative signed area represents displacement in the negative direction.
+
+## Circular motion
+
+A body moving around a circle at constant speed continually changes direction. Its velocity therefore changes, and it has an acceleration towards the centre. After one full lap, displacement is zero although distance equals the circumference.
+
 ## Diagnose a misconception
 
 Can a runner have zero average velocity and nonzero average speed?

@@ -2844,3 +2844,14 @@ a[data-study-link]:focus-visible {
 @media print {
   .chapter-content pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 }
+
+/* Attribution is printed on a white figure surface in every reading theme. */
+.chapter-content .sourced-science-figure figcaption a {
+  color: #245caa;
+}
+.chapter-content .sourced-science-figure figcaption {
+  opacity: 1;
+}
+.mobile-contents > summary {
+  scroll-margin-top: 110px;
+}

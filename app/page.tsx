@@ -6,7 +6,7 @@ import {
 } from "../components/study-tools";
 import { homeMetadata } from "../lib/metadata";
 export const metadata = homeMetadata;
-import Link from "next/link";
+import Link from "../components/grid-link";
 import { ArrowRight, ArrowUpRight, BookOpen, Layers, Columns3, GraduationCap } from "lucide-react";
 import { Reveal } from "../components/reveal";
 import { Horizon } from "../components/horizon";

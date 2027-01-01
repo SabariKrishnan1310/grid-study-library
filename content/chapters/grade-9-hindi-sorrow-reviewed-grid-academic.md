@@ -50,3 +50,4 @@ kind: "Notes"
 
 - Entrar Hindi assignment 250 · दुःख का अधिकार
 - [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+- [NCERT Sparsh · Dukh Ka Adhikar](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf) · Selected claims only.

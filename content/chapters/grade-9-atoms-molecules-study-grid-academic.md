@@ -46,6 +46,10 @@ M(H₂O) = 2(1) + 16 = 18 g/mol. n = 36/18 = 2 mol.
 - Explain ions and valency in your own words. Use the section above to check your explanation.
 - Explain writing equations in your own words. Use the section above to check your explanation.
 
+## Balancing and mass
+
+For 2H₂ + O₂ → 2H₂O, both sides have four hydrogen atoms and two oxygen atoms. Using rounded atomic masses H = 1 and O = 16, 2 mol water has mass 36 g. Coefficients count amounts; subscripts define the formula.
+
 ## Source and scope
 
 Atoms and Molecules – study material (Entrar assignment 224). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

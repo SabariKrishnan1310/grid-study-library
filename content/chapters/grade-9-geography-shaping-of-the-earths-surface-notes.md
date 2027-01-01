@@ -30,10 +30,10 @@ PART I / Earth’s Interior
 
 -   The Earth has three main compositional layers: **crust, mantle and core**.
 -   The crust and upper mantle together form the rigid **lithosphere**, broken into plates.
--   The softer, partly molten **asthenosphere** lies below it and allows plate movement.
+-   The **asthenosphere** is a hot, weak region of the upper mantle. It is mostly solid but can deform slowly over geological time.
 -   **CMC memory cue:** Crust → Mantle → Core.
 
-<table><thead><tr><th>Layer</th><th>What it is</th><th>Figure values / key details</th></tr></thead><tbody><tr><td>Crust</td><td>Outermost surface on which we live.</td><td>Continental: about 30–40 km in the text, 30 km in the figure. Oceanic: about 5–7 km in text, 5 km in figure.</td></tr><tr><td>Lithosphere</td><td>Rigid outer shell of crust plus upper mantle; divided into tectonic plates.</td><td>Figure: about 100 km.</td></tr><tr><td>Asthenosphere</td><td>Hot, mobile, partly molten layer beneath lithosphere.</td><td>Figure: about 200 km.</td></tr><tr><td>Mantle</td><td>Very thick, hot, mostly solid layer above the outer core; moves slowly over long periods.</td><td>Figure: about 2,900 km.</td></tr><tr><td>Outer core</td><td>Fluid, mainly iron and nickel; surrounds the inner core.</td><td>Figure: about 2,200 km.</td></tr><tr><td>Inner core</td><td>Extremely hot, dense, solid centre, mainly iron and nickel.</td><td>Figure: about 1,250 km; radius label: about 6,375 km.</td></tr></tbody></table>
+<table><thead><tr><th>Layer</th><th>What it is</th><th>Figure values / key details</th></tr></thead><tbody><tr><td>Crust</td><td>Outermost surface on which we live.</td><td>Continental: about 30–40 km in the text, 30 km in the figure. Oceanic: about 5–7 km in text, 5 km in figure.</td></tr><tr><td>Lithosphere</td><td>Rigid outer shell of crust plus upper mantle; divided into tectonic plates.</td><td>Figure: about 100 km.</td></tr><tr><td>Asthenosphere</td><td>Hot, weak, mostly solid region beneath the lithosphere.</td><td>Figure: about 200 km.</td></tr><tr><td>Mantle</td><td>Very thick, hot, mostly solid layer above the outer core; moves slowly over long periods.</td><td>Figure: about 2,900 km.</td></tr><tr><td>Outer core</td><td>Fluid, mainly iron and nickel; surrounds the inner core.</td><td>Figure: about 2,200 km.</td></tr><tr><td>Inner core</td><td>Extremely hot, dense, solid centre, mainly iron and nickel.</td><td>Figure: about 1,250 km; radius label: about 6,375 km.</td></tr></tbody></table>
 
 <div class="note"><span class="label">Read the layer diagram correctly</span>The numbers are approximate. <strong>Lithosphere and asthenosphere are physical layers</strong> within the crust/upper mantle region, while crust, mantle and core describe the main compositional layers. Do not add all six thickness labels together.</div>
 
@@ -42,11 +42,9 @@ PART I / Earth’s Interior
 ## Plate Tectonics
 
 -   **Plate tectonics** describes how the lithosphere is broken into large and small solid slabs that move slowly, usually a few centimetres each year, over the asthenosphere.
--   The handouts associate the theory with **W.**
--   **J.**
--   **Morgan**.
+-   W. J. Morgan was one of several scientists who helped develop plate tectonic theory.
 
-<div class="note"><span class="label">How mantle motion moves plates</span><strong>Heat from Earth’s interior</strong> warms mantle material → hot material rises and cooler material sinks → circulating <strong>convection currents</strong> form → currents push and pull plates in different directions. The handout diagram also names <em>advection</em> (heat carried by moving material) and <em>conduction</em> (heat transfer through matter); convection is the circulating motion that moves plates.</div>
+<div class="note"><span class="label">How mantle motion moves plates</span><strong>Heat from Earth’s interior</strong> warms mantle material → hot material rises and cooler material sinks → circulating <strong>convection currents</strong> form. Plate motion also involves gravity-driven slab pull and ridge push. The handout diagram also names <em>advection</em> (heat carried by moving material) and <em>conduction</em> (heat transfer through matter); convection is the circulation of material; plate motion has several contributing forces.</div>
 
 -   A companion infographic labels the shares of “total interior heat flow” as crust 24%, upper mantle 22%, lower mantle 32% and core 22%.
 -   It does not define how these percentages are measured, so treat them as diagram labels rather than values to memorise.
@@ -232,7 +230,7 @@ Sharp ridge between glacially eroded valleys.
 
 Asthenosphere
 
-Hot, mobile, partly molten layer below the lithosphere.
+Hot, weak, mostly solid region below the lithosphere.
 
 Avalanche
 

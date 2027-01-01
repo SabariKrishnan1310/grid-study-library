@@ -282,8 +282,13 @@ for (const file of fs
         .filter((x) => x.startsWith(base + "/media/")),
     ),
   ];
+  const originalPdf = m.archive?.replace(/\.html$/i, ".pdf");
+  const originalPdfFile = originalPdf && path.join("public/archive", originalPdf);
   catalog.push({
     ...m,
+    originalPdf: originalPdfFile && originalPdf.endsWith(".pdf") &&
+      fs.existsSync(originalPdfFile) && fs.statSync(originalPdfFile).size > 0
+      ? originalPdf : undefined,
     html,
     text,
     headings,

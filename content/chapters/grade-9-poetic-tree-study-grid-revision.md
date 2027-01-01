@@ -41,3 +41,7 @@ Why is a small cut insufficient in the poem?
 ## Source and scope
 
 NCERT Beehive, Class IX, On Killing a Tree; supplied examination portions. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Beehive · On Killing a Tree](https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf) · Selected claims only.

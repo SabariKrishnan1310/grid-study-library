@@ -39,3 +39,7 @@ Pollination transfers pollen to a stigma. Fertilisation is the fusion of gametes
 ## Scope
 
 Original GRID study explanations. Check the prescribed textbook and class diagrams for examination terminology.
+
+## Pollination and fertilisation
+
+Pollination transfers pollen to a stigma. Fertilisation occurs when gametes fuse. A flower may be pollinated without fertilisation succeeding. After successful fertilisation the ovule usually develops into a seed and the ovary into a fruit.

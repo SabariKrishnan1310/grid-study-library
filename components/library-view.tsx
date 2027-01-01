@@ -1,7 +1,7 @@
 "use client";
 import { ReadinessChip, ReadingPreview, StudyNavigation } from "./study-tools";
 import { useState, useSyncExternalStore } from "react";
-import Link from "next/link";
+import Link from "./grid-link";
 
 import { BookOpen, ArrowUpRight, Search, Bookmark, Layers } from "lucide-react";
 import { useGrid } from "./shell";

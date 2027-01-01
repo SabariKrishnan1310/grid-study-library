@@ -24,3 +24,7 @@ A chart shows 40 of 100 students walk and 25 cycle. How many more walk?
 ## Source and scope
 
 Supplied preparatory and annual examination portions; original reading strategies. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [CBSE Class IX English assessment material](https://cbseacademic.nic.in/web_material/publication/English%20-%20Language%20and%20Literature%20%28Class%20IX%29.pdf) · Selected claims only.

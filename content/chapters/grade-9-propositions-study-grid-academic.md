@@ -41,6 +41,10 @@ No. A rectangle with unequal adjacent sides is a counterexample.
 - Explain examples and counterexamples in your own words. Use the section above to check your explanation.
 - Explain equivalence in your own words. Use the section above to check your explanation.
 
+## Converse and contrapositive
+
+For integers, if n is divisible by 4 then n is even. Its converse is false for n = 2. Its contrapositive says that if n is not even then it is not divisible by 4, which is true.
+
 ## Source and scope
 
 Propositions and their Converses (Entrar assignment 21). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

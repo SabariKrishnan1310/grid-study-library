@@ -27,6 +27,10 @@ Behrman is an older painter who dreams of making a masterpiece. He paints a leaf
 
 Sue explains the painted leaf to Johnsy. Behrman’s art becomes his masterpiece through the help it gives her. The ending connects friendship, sacrifice and the power of hope.
 
+## Clues to the painted leaf
+
+Sue reveals the truth after Behrman dies of pneumonia. The ladder, lantern, brushes and green and yellow paint show how he made the leaf. The doctor’s confidence in Johnsy’s recovery accompanies her renewed will to live.
+
 ## Practice with answers
 
 ### Why is the leaf Behrman’s masterpiece?
@@ -42,3 +46,7 @@ The leaf appears to endure the storm. She reconsiders her fatalistic belief and 
 
 - [NCERT Class 9 Moments · The Last Leaf](https://files.supercop.in/ncert-books/2025/class9/iemo107.pdf)
 - GRID original study explanations and practice
+
+## Text reference
+
+[NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)

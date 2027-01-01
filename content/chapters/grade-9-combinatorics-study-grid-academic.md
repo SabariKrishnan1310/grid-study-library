@@ -41,6 +41,10 @@ Separate cases or count all possibilities and subtract forbidden ones. Define th
 - Explain combinations in your own words. Use the section above to check your explanation.
 - Explain restrictions in your own words. Use the section above to check your explanation.
 
+## Ordered and unordered choices
+
+From 8 students, a captain and vice-captain can be chosen in 8 × 7 = 56 ways. An unordered pair can be chosen in 56/2 = 28 ways because each pair was counted in both orders. With repetition allowed, a two-position code from 8 symbols has 8² choices.
+
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 5; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

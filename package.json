@@ -22,7 +22,11 @@
     "test:omnistudio": "python3 scripts/omnistudio/grid_omnistudio.py --test && python3 scripts/omnistudio/test_omnistudio.py",
     "content:coverage": "npm run content:check && node scripts/content/edition-coverage.mjs",
     "content:audit": "node scripts/content/audit-resources.mjs",
-    "qa:resources": "node tests/all-resources-browser.mjs"
+    "qa:resources": "node tests/all-resources-browser.mjs",
+    "qa:academic:inventory": "node scripts/content/academic-ledger.mjs",
+    "qa:academic:gate": "node scripts/content/check-academic-gate.mjs",
+    "qa:academic:questions": "node scripts/content/audit-question-bank.mjs",
+    "qa:academic:browser": "node tests/academic-browser-matrix.mjs"
   },
   "keywords": [],
   "type": "module",

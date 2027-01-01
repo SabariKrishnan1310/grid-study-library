@@ -41,6 +41,10 @@ Convert units carefully: 1 mm = 1000 µm. A scale bar gives a physical distance 
 - Explain preparation in your own words. Use the section above to check your explanation.
 - Explain scale in your own words. Use the section above to check your explanation.
 
+## Magnification and resolution
+
+A 10× eyepiece and 40× objective give 400× total magnification. An image measuring 20 mm of a 50 μm specimen has image magnification 20,000/50 = 400. Resolution determines whether nearby points can be distinguished.
+
 ## Source and scope
 
 Annual examination portion · Advanced Biology; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

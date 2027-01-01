@@ -28,3 +28,4 @@ kind: "Revision"
 
 - [Grade IX Kannada · Gunasagari Pandaribai study questions](https://www.scribd.com/document/1058147533/9th-LBA-Kannada)
 - GRID original explanations
+- [Gunasagari Pandaribai · lesson study questions](https://www.scribd.com/document/893384831/9th-LBA-Kannada) · Selected claims only.

@@ -12,6 +12,14 @@
       [
         "Check a claim",
         "The empty set is a subset of every set. A set with three distinct elements has 2³ = 8 subsets. The set itself is one of them."
+      ],
+      [
+        "Two-set example",
+        "In a class of 40, 22 play chess, 18 play tennis and 8 play both. Chess only = 22 − 8 = 14, tennis only = 18 − 8 = 10. At least one = 14 + 8 + 10 = 32, so 8 play neither."
+      ],
+      [
+        "Counting trap",
+        "Adding the two set sizes counts the intersection twice. Subtract it once for a union, and subtract the union from the universal total for neither."
       ]
     ],
     [
@@ -32,6 +40,14 @@
       [
         "Common error",
         "log(a + b) does not generally equal log a + log b. For a = b = 1, the right side is zero while log 2 is nonzero for a valid base."
+      ],
+      [
+        "Domain and equation",
+        "Solve log₃(x − 1) + log₃(x + 1) = 2. Both arguments must be positive, so x > 1. Then x² − 1 = 9, giving x = ±√10. Only √10 satisfies the original domain."
+      ],
+      [
+        "Check the law",
+        "Logarithms do not distribute over addition. For example, log₁₀(10 + 10) is not log₁₀(10) + log₁₀(10)."
       ]
     ],
     [
@@ -52,6 +68,14 @@
       [
         "Composition",
         "If f(x) = x + 1 and g(x) = 2x, then f(g(3)) = 7 while g(f(3)) = 8. The order of composition matters."
+      ],
+      [
+        "Domain and range",
+        "For f(x) = x² with domain {−2, −1, 0, 1, 2}, the range is {0, 1, 4}. Two inputs may share an output, so this function is not one-to-one on that domain."
+      ],
+      [
+        "Inverse restriction",
+        "For f(x) = 2x + 1 on the real numbers, solve y = 2x + 1 for x. The inverse is f⁻¹(y) = (y − 1)/2. Substituting f(x) returns x."
       ]
     ],
     [
@@ -72,6 +96,14 @@
       [
         "Midpoint",
         "The midpoint of (x₁, y₁) and (x₂, y₂) is ((x₁ + x₂)/2, (y₁ + y₂)/2). For the same points the midpoint is (2.5, 4)."
+      ],
+      [
+        "Distance and midpoint",
+        "For A(1, 2) and B(4, 6), the horizontal and vertical differences are 3 and 4. The distance is √(3² + 4²) = 5, and the midpoint is ((1 + 4)/2, (2 + 6)/2) = (2.5, 4)."
+      ],
+      [
+        "Axis check",
+        "A point (−3, 2) lies left of the y-axis and above the x-axis. A point on an axis belongs to no open quadrant."
       ]
     ],
     [
@@ -92,6 +124,14 @@
       [
         "Restrictions",
         "If a code must start with one of two specified letters, count the first choice separately. With five available distinct letters and no repetition, there are 2 × 4 × 3 = 24 such three-letter codes."
+      ],
+      [
+        "Order changes the count",
+        "Choosing a captain and vice-captain from 8 students gives 8 × 7 = 56 ordered choices. Choosing two representatives with identical roles gives 8 × 7 / 2 = 28 unordered pairs."
+      ],
+      [
+        "Restricted counting",
+        "A four-digit code using digits 1–5 without repetition has 5 × 4 × 3 × 2 = 120 possibilities. If the first digit must be 1, there are 4 × 3 × 2 = 24."
       ]
     ],
     [
@@ -111,7 +151,7 @@
       ],
       [
         "Geometric sum",
-        "For 2, 6, 18, …, r = 3. The first four terms sum to 2(1 − 3⁴)/(1 − 3) = 80. If r = 1, the sum is na."
+        "For 2, 6, 18, …, r = 3. The first four terms sum to 2(1 − 3⁴)/(1 − 3) = 80. If r = 1, the sum is n times the first term."
       ]
     ],
     [
@@ -132,6 +172,14 @@
       [
         "Instrument reading",
         "For a scale with a smallest division of 1 mm, record the reading with an appropriate uncertainty. Check zero error and repeat measurements before reporting a mean."
+      ],
+      [
+        "Precision example",
+        "Readings 10.1 cm, 10.1 cm and 10.2 cm are close to one another. If the accepted value is 11.0 cm, they are precise but inaccurate. A zero offset can cause this pattern."
+      ],
+      [
+        "Dimensional check",
+        "A square of side 2 cm has area 4 cm² = 0.0004 m². Convert each length to 0.02 m before multiplying to check the result."
       ]
     ],
     [
@@ -152,6 +200,14 @@
       [
         "Electron sharing",
         "In H₂, two hydrogen atoms share one pair of electrons. In O₂, two pairs are shared in the simple Lewis model. Count valence electrons before drawing bonds."
+      ],
+      [
+        "Polarity and sharing",
+        "In H₂ the shared pair is attracted equally by identical atoms. In HCl the pair is attracted more strongly by chlorine, producing a polar covalent bond."
+      ],
+      [
+        "Charge balance",
+        "For aluminium oxide, Al³⁺ and O²⁻ must balance. Two aluminium ions contribute +6 and three oxide ions contribute −6, giving Al₂O₃."
       ]
     ],
     [
@@ -172,6 +228,14 @@
       [
         "Scale bars",
         "A 20 mm image scale bar representing 100 μm has magnification 200 after converting 100 μm to 0.1 mm. Image resizing changes a numerical magnification, while an attached scale bar scales with the image."
+      ],
+      [
+        "Scale calculation",
+        "A cell measures 80 mm in a printed image and 40 µm in reality. Convert 80 mm to 80,000 µm. Magnification = 80,000/40 = 2,000×."
+      ],
+      [
+        "Resolution check",
+        "Increasing the image size can make a blur larger without revealing two nearby structures. Resolution determines whether they can be distinguished."
       ]
     ],
     [
@@ -192,6 +256,14 @@
       [
         "Evaluate a claim",
         "A crop trait may improve one aspect of performance under certain conditions. Evaluate evidence for benefits, environmental effects and access. A claimed benefit needs a comparison and appropriate testing."
+      ],
+      [
+        "Evidence and comparison",
+        "A claim that a crop trait improves yield should compare like conditions and report variation across trials. Weather, soil and other differences can affect the result."
+      ],
+      [
+        "Traditional and modern uses",
+        "Making yoghurt uses microbial fermentation. Modern biotechnology can also use knowledge of DNA to produce useful substances. Both depend on biological processes."
       ]
     ],
     [
@@ -212,6 +284,22 @@
       [
         "Carbon and nitrogen",
         "Photosynthesis transfers carbon into biomass. Respiration and decomposition return some carbon to the environment. Nitrogen fixation converts atmospheric nitrogen into biologically usable compounds. Other microbes transform nitrogen through the cycle."
+      ],
+      [
+        "Carbon transfers",
+        "Photosynthesis transfers carbon from atmospheric carbon dioxide into organic matter. Respiration and decomposition return carbon to the environment. Carbon moves among reservoirs over different timescales."
+      ],
+      [
+        "Water transfers",
+        "Evaporation transfers liquid water into vapour, condensation forms droplets, and precipitation returns water to the surface. Runoff and infiltration move it through different pathways."
+      ],
+      [
+        "Radiation and albedo",
+        "Earth reflects some incoming sunlight and absorbs the rest. Albedo is the fraction reflected. Snow and ice often reflect more sunlight than dark ground, so melting can expose darker surfaces and increase absorption."
+      ],
+      [
+        "Global winds",
+        "Unequal heating and Earth’s rotation help organise large-scale circulation. Air is deflected to the right of its motion in the Northern Hemisphere and to the left in the Southern Hemisphere. Local winds also depend on terrain and weather."
       ]
     ],
     [
@@ -236,6 +324,22 @@
       [
         "Sea breeze",
         "During the day land often warms faster than the sea. Air rises over warmer land and cooler air moves inland near the surface. Local conditions can modify the pattern."
+      ],
+      [
+        "Density and circulation",
+        "Ocean water density depends on temperature and salinity. Cooling or increased salinity can make surface water denser, contributing to sinking under suitable conditions."
+      ],
+      [
+        "Energy transport",
+        "Ocean currents redistribute heat. Winds drive many surface currents, while density differences also contribute to deeper circulation."
+      ],
+      [
+        "Radiation and albedo",
+        "Earth reflects some incoming sunlight and absorbs the rest. Albedo is the fraction reflected. Snow and ice often reflect more sunlight than dark ground, so melting can expose darker surfaces and increase absorption."
+      ],
+      [
+        "Global winds",
+        "Unequal heating and Earth’s rotation help organise large-scale circulation. Air is deflected to the right of its motion in the Northern Hemisphere and to the left in the Southern Hemisphere. Local winds also depend on terrain and weather."
       ]
     ],
     [

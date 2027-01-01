@@ -38,6 +38,14 @@ For A(1, 2) and B(4, 6), the horizontal and vertical changes are 3 and 4. By Pyt
 
 The midpoint of (x₁, y₁) and (x₂, y₂) is ((x₁ + x₂)/2, (y₁ + y₂)/2). For the same points the midpoint is (2.5, 4).
 
+## Distance and midpoint
+
+For A(1, 2) and B(4, 6), the horizontal and vertical differences are 3 and 4. The distance is √(3² + 4²) = 5, and the midpoint is ((1 + 4)/2, (2 + 6)/2) = (2.5, 4).
+
+## Axis check
+
+A point (−3, 2) lies left of the y-axis and above the x-axis. A point on an axis belongs to no open quadrant.
+
 ## Practice with answer
 
 ### Find the midpoint of (−2, 4) and (6, 2).

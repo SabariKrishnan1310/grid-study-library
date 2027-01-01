@@ -7,7 +7,7 @@ import React, {
   useCallback,
   useRef,
 } from "react";
-import Link from "next/link";
+import Link from "./grid-link";
 import {
   Search,
   Menu,

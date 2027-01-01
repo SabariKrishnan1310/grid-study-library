@@ -36,3 +36,7 @@ Include the occasion, date, time, venue and a way to reply. Use a greeting and c
 
 - Supplied Grade IX examination portions
 - GRID original explanations and practice
+
+## Format check
+
+Identify the audience and purpose. Check all details requested in the prompt, then review organisation, register, grammar and spelling. Follow the school’s word limit and marking guidance.

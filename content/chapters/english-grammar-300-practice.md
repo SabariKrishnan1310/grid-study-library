@@ -27,6 +27,8 @@ Keyboard: Space reveals · ← → moves
 
 ## Practice questions
 
+The reported-speech answers assume a later report and the stated change of time or place. Other forms can be valid when the meaning or reporting context stays the same.
+
 ### 1. a/an chosen by sound
 
 Fill in the blank with a or an: We waited for ___ hour before the doctor arrived.
@@ -749,121 +751,121 @@ Choose the correct verb to complete the sentence: There ___ a message for you on
 
 ### 121. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: The list of names ___ ready / present / available.
+Complete the sentence with the correct verb: The list of names ___ ready. (is/are)
 
 <details><summary>Show answer</summary><p>is</p></details>
 
 ### 122. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: The players on the winning team ___ ready / present / available.
+Complete the sentence with the correct verb: The players on the winning team ___ available. (is/are)
 
 <details><summary>Show answer</summary><p>are</p></details>
 
 ### 123. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: Every student in the two classes ___ ready / present / available.
+Complete the sentence with the correct verb: Every student in the two classes ___ finished the task. (has/have)
 
 <details><summary>Show answer</summary><p>has</p></details>
 
 ### 124. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: Neither the coach nor the players ___ ready / present / available.
+Complete the sentence with the correct verb: Neither the coach nor the players ___ ready. (is/are)
 
 <details><summary>Show answer</summary><p>are</p></details>
 
 ### 125. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: Neither the players nor the coach ___ ready / present / available.
+Complete the sentence with the correct verb: Neither the players nor the coach ___ ready. (is/are)
 
 <details><summary>Show answer</summary><p>is</p></details>
 
 ### 126. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: The box of old photographs ___ ready / present / available.
+Complete the sentence with the correct verb: The box of old photographs ___ ready yesterday. (was/were)
 
 <details><summary>Show answer</summary><p>was</p></details>
 
 ### 127. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: The girls in the front row ___ ready / present / available.
+Complete the sentence with the correct verb: The girls in the front row ___ present yesterday. (was/were)
 
 <details><summary>Show answer</summary><p>were</p></details>
 
 ### 128. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: A series of science lessons ___ ready / present / available.
+Complete the sentence with the correct verb: A series of science lessons ___ ready. (is/are)
 
 <details><summary>Show answer</summary><p>is</p></details>
 
 ### 129. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: The quality of these apples ___ ready / present / available.
+Complete the sentence with the correct verb: The quality of these apples ___ excellent. (is/are)
 
 <details><summary>Show answer</summary><p>is</p></details>
 
 ### 130. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: The students, along with their teacher ___ ready / present / available.
+Complete the sentence with the correct verb: The students, along with their teacher, ___ ready. (is/are)
 
 <details><summary>Show answer</summary><p>are</p></details>
 
 ### 131. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: The teacher, along with her students ___ ready / present / available.
+Complete the sentence with the correct verb: The teacher, along with her students, ___ ready. (is/are)
 
 <details><summary>Show answer</summary><p>is</p></details>
 
 ### 132. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: The books on the top shelf ___ ready / present / available.
+Complete the sentence with the correct verb: The books on the top shelf ___ to the library. (belong/belongs)
 
 <details><summary>Show answer</summary><p>belong</p></details>
 
 ### 133. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: Each boy and girl ___ ready / present / available.
+Complete the sentence with the correct verb: Each boy and girl ___ present yesterday. (was/were)
 
 <details><summary>Show answer</summary><p>was</p></details>
 
 ### 134. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: Many a student ___ ready / present / available.
+Complete the sentence with the correct verb: Many a student ___ completed the task. (has/have)
 
 <details><summary>Show answer</summary><p>has</p></details>
 
 ### 135. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: Some of the milk ___ ready / present / available.
+Complete the sentence with the correct verb: Some of the milk ___ spilled. (has/have)
 
 <details><summary>Show answer</summary><p>has</p></details>
 
 ### 136. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: Some of the oranges ___ ready / present / available.
+Complete the sentence with the correct verb: Some of the oranges ___ been eaten. (has/have)
 
 <details><summary>Show answer</summary><p>have</p></details>
 
 ### 137. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: Physics ___ ready / present / available.
+Complete the sentence with the correct verb: Physics ___ a science subject. (is/are)
 
 <details><summary>Show answer</summary><p>is</p></details>
 
 ### 138. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: My trousers ___ ready / present / available.
+Complete the sentence with the correct verb: My trousers ___ ready for collection. (is/are)
 
 <details><summary>Show answer</summary><p>are</p></details>
 
 ### 139. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: The committee (acting as one group) ___ ready / present / available.
+Complete the sentence with the correct verb: The committee, acting as one group, ___ agreed. (has/have)
 
 <details><summary>Show answer</summary><p>has</p></details>
 
 ### 140. identify the grammatical subject and match the verb
 
-Complete the sentence with the correct verb: A flock of geese ___ ready / present / available.
+Complete the sentence with the correct verb: A flock of geese ___ ready yesterday. (was/were)
 
 <details><summary>Show answer</summary><p>was</p></details>
 
@@ -887,13 +889,13 @@ Use the correct verb form: The bus ___ ten minutes late this morning. (arrive)
 
 ### 144. subject–verb concord in context
 
-Use the correct verb form: The leaves ___ from the trees in autumn. (fall)
+Use the correct verb form: The leaves ___ from the trees last autumn. (fall)
 
 <details><summary>Show answer</summary><p>fell</p></details>
 
 ### 145. subject–verb concord in context
 
-Use the correct verb form: The students ___ their projects before the deadline. (submit)
+Use the correct verb form: The students ___ their projects before yesterday’s deadline. (submit)
 
 <details><summary>Show answer</summary><p>submitted</p></details>
 
@@ -1271,13 +1273,13 @@ Report the statement: “I saw a rainbow,” Tara said.
 
 ### 208. tense shift and pronoun change
 
-Report the statement: “I may join you,” Ali said.
+Report the statement: “I may join you,” Ali said to me.
 
 <details><summary>Show answer</summary><p>Ali said that he might join me.</p></details>
 
 ### 209. tense shift and pronoun change
 
-Report the statement: “I am reading this book,” John said.
+Report the statement: “I am reading this book,” John said. (Reported later, away from the book)
 
 <details><summary>Show answer</summary><p>John said that he was reading that book.</p></details>
 
@@ -1343,7 +1345,7 @@ Report the statement, changing pronouns as needed: “I am bringing my sister,�
 
 ### 220. pronouns and listener
 
-Report the statement, changing pronouns as needed: “We will show you our project,” the children said to the teacher.
+Report the statement, changing pronouns as needed: “We will show you our project,” the children said to Ms Rao.
 
 <details><summary>Show answer</summary><p>The children told the teacher that they would show her their project.</p></details>
 
@@ -1537,13 +1539,13 @@ Report the words and adjust time/place where needed: “I am leaving today,” N
 
 Report the words and adjust time/place where needed: “We met him yesterday,” they said. (Reported two days later)
 
-<details><summary>Show answer</summary><p>They said that they had met him two days before.</p></details>
+<details><summary>Show answer</summary><p>They said that they had met him three days before.</p></details>
 
 ### 253. time and place expressions
 
 Report the words and adjust time/place where needed: “I will finish this tomorrow,” he said. (Reported the next day)
 
-<details><summary>Show answer</summary><p>He said that he would finish it the next day.</p></details>
+<details><summary>Show answer</summary><p>He said that he would finish it that day.</p></details>
 
 ### 254. time and place expressions
 
@@ -1555,13 +1557,13 @@ Report the words and adjust time/place where needed: “I live here,” she said
 
 Report the words and adjust time/place where needed: “We are coming tonight,” they said. (Reported the next morning)
 
-<details><summary>Show answer</summary><p>They said that they were coming that night.</p></details>
+<details><summary>Show answer</summary><p>They said that they were coming the previous night.</p></details>
 
 ### 256. time and place expressions
 
-Report the words and adjust time/place where needed: “I saw her last week,” Aman said. (Reported later)
+Report the words and adjust time/place where needed: “I saw her last week,” Aman said. (Reported the following week)
 
-<details><summary>Show answer</summary><p>Aman said that he had seen her the previous week.</p></details>
+<details><summary>Show answer</summary><p>Aman said that he had seen her two weeks earlier than the week of reporting.</p></details>
 
 ### 257. time and place expressions
 
@@ -1579,7 +1581,7 @@ Report the words and adjust time/place where needed: “We bought these today,�
 
 Report the words and adjust time/place where needed: “I will come here next week,” he said. (Reported elsewhere a week later)
 
-<details><summary>Show answer</summary><p>He said that he would go there the following week.</p></details>
+<details><summary>Show answer</summary><p>He said that he would go there that week.</p></details>
 
 ### 260. time and place expressions
 
@@ -1813,7 +1815,7 @@ Change into reported speech: “I bought this book yesterday,” Anya said.
 
 Change into reported speech: “Can you lend me your ruler?” Kabir asked Neel.
 
-<details><summary>Show answer</summary><p>Kabir asked Neel if he could lend him his ruler.</p></details>
+<details><summary>Show answer</summary><p>Kabir asked Neel if Neel could lend him the ruler.</p></details>
 
 ### 299. mixed reported-speech transformation
 

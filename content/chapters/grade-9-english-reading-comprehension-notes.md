@@ -20,7 +20,7 @@ Discursive Passage · Case based Factual Passage
 -   A passage that explores an idea or issue through reasons, examples and viewpoints.
 -   Read to identify **what the writer argues** and **how the argument is supported**.
 
-R1 passage format · 2026–27**Discursive passage:** 400–450 words, 10 marks. **Case-based passage:** 200–250 words with verbal or visual inputs, 10 marks. Together: 600–700 words. Questions may use selected and written responses. Follow the school paper if its instructions differ.
+R1 passage format · 2026–27**Discursive passage:** identify claims and reasons. **Case-based passage:** interpret factual and visual inputs. Confirm word limits and marks with the school. Follow the school paper if its instructions differ.
 
 ### Read for the line of thought
 
@@ -74,3 +74,7 @@ Answer ruleFor a direct question, give the requested fact. For an inference, inc
 **Trend** : a general direction in data over categories or time.
 
 **Source and scope:** Follows the school revision tracker’s Discursive Passage and Case based Factual Passage portions. The CBSE Class IX R1 2026–27 syllabus gives the passage lengths and question formats above. Entrar material was unavailable, so school-specific wording and marks could not be checked. [Official CBSE English syllabus, pp. 12–13](https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf).
+
+## Source references
+
+- [CBSE Class IX English assessment material](https://cbseacademic.nic.in/web_material/publication/English%20-%20Language%20and%20Literature%20%28Class%20IX%29.pdf) · Selected claims only.

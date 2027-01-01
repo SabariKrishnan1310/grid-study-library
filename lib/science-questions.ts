@@ -15,7 +15,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "Golgi apparatus"
     ],
     "answer": "Plasma membrane",
-    "explanation": "Water enters by osmosis. The rigid cell wall resists expansion and helps establish turgor pressure.",
+    "explanation": "The plasma membrane is selectively permeable and regulates movement of substances into and out of the cell.",
     "type": "MCQ"
   },
   {
@@ -48,7 +48,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "Xylem"
     ],
     "answer": "Xylem",
-    "explanation": "Xylem conducts water and minerals mainly from roots. Phloem transports organic nutrients from sources to sinks.",
+    "explanation": "Xylem conducts water and dissolved minerals from roots through the plant.",
     "type": "MCQ"
   },
   {
@@ -81,7 +81,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "Spore"
     ],
     "answer": "Zygote",
-    "explanation": "Asexual reproduction involves no fusion of gametes and often produces genetically similar offspring. Sexual reproduction involves gamete fusion and usually creates new genetic combinations.",
+    "explanation": "Fusion of male and female gametes produces a zygote.",
     "type": "MCQ"
   },
   {
@@ -114,7 +114,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "Bryophytes"
     ],
     "answer": "Angiosperms",
-    "explanation": "Gymnosperm seeds are not enclosed within a fruit. Angiosperms produce flowers and seeds enclosed in fruits.",
+    "explanation": "Angiosperm seeds develop within an ovary that typically becomes a fruit.",
     "type": "MCQ"
   },
   {
@@ -147,7 +147,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "648 mol"
     ],
     "answer": "2 mol",
-    "explanation": "The lowest common multiple of 3 and 2 is 6. Two aluminium ions balance three oxide ions, so the formula is Al₂O₃.",
+    "explanation": "Number of moles = mass / molar mass = 36 g / (18 g/mol) = 2 mol.",
     "type": "MCQ"
   },
   {
@@ -180,7 +180,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "18"
     ],
     "answer": "18",
-    "explanation": "It has 17 protons, 17 electrons if neutral, and 35 − 17 = 18 neutrons.",
+    "explanation": "Neutrons = mass number − atomic number = 35 − 17 = 18.",
     "type": "MCQ"
   },
   {
@@ -205,15 +205,15 @@ export const scienceQuestions: PracticeQuestion[] = [
     "topic": "Exploration of Mixtures and Their Separation Techniques",
     "chapter": "grade-9-chemistry-mixtures-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "Which method separates insoluble sand from water?",
+    "prompt": "A mixture contains iron filings and dry sand. Which property allows the iron to be removed with a magnet?",
     "options": [
-      "Chromatography",
-      "Crystallisation",
-      "Filtration",
-      "Sublimation"
+      "Solubility in water",
+      "Particle size",
+      "Magnetism",
+      "Boiling point"
     ],
-    "answer": "Filtration",
-    "explanation": "Distil the solution to collect condensed water. Salt remains in the vessel, with suitable care to avoid overheating.",
+    "answer": "Magnetism",
+    "explanation": "Iron is attracted to a magnet while ordinary sand is not. Magnetic separation exploits this difference.",
     "type": "MCQ"
   },
   {
@@ -246,7 +246,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "9 m/s"
     ],
     "answer": "6 m/s",
-    "explanation": "A bicycle starts from rest and accelerates at 2 m/s² for 3 s. Its final velocity is 0 + 2 × 3 = 6 m/s. Its displacement is ½ × 2 × 3² = 9 m. The triangle under its velocity graph also has area 9 m.",
+    "explanation": "Using v = u + at, v = 0 + (2 m/s²)(3 s) = 6 m/s.",
     "type": "MCQ"
   },
   {
@@ -279,7 +279,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "0.33 m/s²"
     ],
     "answer": "3 m/s²",
-    "explanation": "A 4 kg trolley experiences 18 N forward and 6 N backward. The net force is 12 N forward. Acceleration is 12/4 = 3 m/s² forward. The net force determines acceleration.",
+    "explanation": "Newton’s second law gives a = F/m = 12 N / 4 kg = 3 m/s².",
     "type": "MCQ"
   },
   {
@@ -312,7 +312,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "400 J"
     ],
     "answer": "400 J",
-    "explanation": "A 200 N load is lifted 2 m in 5 s. Useful work is 400 J and average useful power is 80 W. If an ideal machine halves the effort, the effort point must move twice the load distance.",
+    "explanation": "Useful work = load × vertical displacement = 200 N × 2 m = 400 J.",
     "type": "MCQ"
   },
   {
@@ -345,7 +345,7 @@ export const scienceQuestions: PracticeQuestion[] = [
       "118 m/s"
     ],
     "answer": "340 m/s",
-    "explanation": "A sound wave has frequency 200 Hz and wavelength 1.7 m. Its speed is 200 × 1.7 = 340 m/s. If an echo returns after 0.4 s at that speed, the reflecting surface is 340 × 0.4/2 = 68 m away.",
+    "explanation": "Wave speed = frequency × wavelength = 200 Hz × 1.7 m = 340 m/s.",
     "type": "MCQ"
   },
   {

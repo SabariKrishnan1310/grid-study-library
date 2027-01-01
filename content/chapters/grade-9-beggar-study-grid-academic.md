@@ -28,6 +28,10 @@ Later Lushkoff has regular employment. He explains how Olga’s care helped him 
 
 Compare Sergei’s initial understanding with the later revelation. Explain the difference between offering work and giving sustained personal support.
 
+## The final meeting
+
+Two years later, Sergei meets Lushkoff at a theatre. Lushkoff is now a notary earning thirty-five roubles a month. He credits Olga’s compassion and her work chopping the wood, alongside Sergei’s help, for his change.
+
 ## Worked application
 
 **What was Olga’s contribution?**
@@ -44,3 +48,7 @@ Her practical help and compassionate concern gave Lushkoff a reason to change. H
 ## Source and scope
 
 NCERT Moments, Class IX, The Beggar; [chapter reference](https://ncert.philoid.app/book/iemo1). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Text reference
+
+[NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)

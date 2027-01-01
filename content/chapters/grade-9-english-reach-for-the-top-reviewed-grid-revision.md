@@ -9,7 +9,7 @@ kind: "Revision"
 ---
 ## Chapter essentials
 
-- **Two climbers** — The chapter follows Santosh Yadav and Maria Sharapova.
+- **Two sportspersons** — The chapter follows Santosh Yadav and Maria Sharapova. The school preparatory portion specifies Santosh Yadav. Maria’s account is additional textbook reading.
 
 - **Santosh’s independence** — Santosh resists restrictive expectations about girls’ education and seeks opportunities to study.
 

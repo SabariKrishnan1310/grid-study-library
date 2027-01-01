@@ -7,6 +7,7 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
+
 ## Revision guide
 
 - **Angle sum** — A diagonal splits a convex quadrilateral into two triangles. Its interior angles therefore sum to 360°. A missing angle equals 360° minus the other three.
@@ -25,6 +26,9 @@ kind: "Revision"
 
 They bisect each other. They need not have equal lengths.
 
+## Key geometry results
+
+For triangle ABC, the segment joining midpoints of AB and AC is parallel to BC and half its length. The centroid divides each median 2:1 from the vertex. A parallelogram has half-turn symmetry about the intersection of its diagonals.
 
 ## Source references
 

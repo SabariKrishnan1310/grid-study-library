@@ -15,6 +15,10 @@ Early human history is reconstructed from material remains such as tools, bones,
 
 The study connects biological change, learned behaviour, environment and technology. Archaeologists compare objects and sites. Fossils provide evidence about past organisms. The interpretation of a site depends on dating, context and comparison with other evidence.
 
+## Human ancestors and dispersal
+
+Fossil and genetic evidence links modern Homo sapiens to an evolutionary history in Africa. The textbook describes Homo erectus dispersing beyond Africa around 2 million years ago and Homo sapiens emerging in Africa around 300,000 years ago. Human evolution involved branching populations, not a simple ladder of progress.
+
 ## Palaeolithic hunter–gatherers
 
 The Palaeolithic is associated with early stone tools and hunting and gathering. Communities moved in response to resources and seasons. Tool forms changed over long periods. Sites and rock shelters preserve traces of activities, although surviving remains show only part of daily life.

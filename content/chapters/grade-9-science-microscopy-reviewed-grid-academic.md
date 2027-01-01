@@ -45,6 +45,14 @@ A 10× eyepiece and 40× objective give 400× total magnification. If an image i
 
 A 20 mm image scale bar representing 100 μm has magnification 200 after converting 100 μm to 0.1 mm. Image resizing changes a numerical magnification, while an attached scale bar scales with the image.
 
+## Scale calculation
+
+A cell measures 80 mm in a printed image and 40 µm in reality. Convert 80 mm to 80,000 µm. Magnification = 80,000/40 = 2,000×.
+
+## Resolution check
+
+Increasing the image size can make a blur larger without revealing two nearby structures. Resolution determines whether they can be distinguished.
+
 ## Practice with answer
 
 ### What is the total magnification for 15× and 20× lenses?

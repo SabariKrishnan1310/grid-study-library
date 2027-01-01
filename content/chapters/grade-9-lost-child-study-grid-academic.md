@@ -44,3 +44,7 @@ The attractions cannot replace the security of his parents’ presence. His fear
 ## Source and scope
 
 NCERT Moments, Class IX, The Lost Child; [chapter reference](https://ncert.philoid.app/book/iemo1). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Moments · The Lost Child](https://docs.aglasem.com/view/b09960cc-3daa-11ea-bb4e-02f21f5619c4) · Selected claims only.

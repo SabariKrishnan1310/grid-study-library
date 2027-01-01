@@ -16,7 +16,7 @@ Je voudrais is a polite way to ask for something. The conditional form of vouloi
 
 ## The pronoun en
 
-En can replace a phrase introduced by de when it refers to a quantity. Keep the quantity: Vous voulez deux pommes ? Oui, j’en veux deux.
+En can replace a partitive or indefinite noun phrase, or a phrase introduced by de. Keep an expressed quantity: Vous voulez deux pommes ? Oui, j’en veux deux. For a specific person after de, a stressed pronoun is often appropriate.
 
 ## Original dialogue
 

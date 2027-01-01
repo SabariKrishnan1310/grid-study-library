@@ -23,7 +23,7 @@ kind: "Revision"
 
 ## Test yourself
 
-Complete: Si j’avais le temps, je ___.
+Complete with venir: Si j’avais le temps, je ___.
 
 
 ## Source references

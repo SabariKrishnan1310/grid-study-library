@@ -39,3 +39,7 @@ By treating wind as an agent that tests structures and people, the poet makes ad
 ## Source and scope
 
 Wind reference notes (Entrar assignment 206). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT · Wind and its discussion](https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf) · Selected claims only.

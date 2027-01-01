@@ -8,7 +8,7 @@
 
 ## Earth systems
 
-Atmosphere, hydrosphere, geosphere and biosphere interact. Energy enters mainly as solar radiation and leaves as infrared radiation. Matter moves between systems through cycles.
+Atmosphere, hydrosphere, geosphere, cryosphere and biosphere interact. The cryosphere includes frozen water such as glaciers and ice sheets and overlaps with the hydrosphere. Energy enters mainly as solar radiation and leaves as infrared radiation. Matter moves between systems through cycles.
 
 ## Solar radiation
 
@@ -47,6 +47,22 @@ Wind and rotation influence surface currents. Density differences linked to temp
 ## Sea breeze
 
 During the day land often warms faster than the sea. Air rises over warmer land and cooler air moves inland near the surface. Local conditions can modify the pattern.
+
+## Density and circulation
+
+Ocean water density depends on temperature and salinity. Cooling or increased salinity can make surface water denser, contributing to sinking under suitable conditions.
+
+## Energy transport
+
+Ocean currents redistribute heat. Winds drive many surface currents, while density differences also contribute to deeper circulation.
+
+## Radiation and albedo
+
+Earth reflects some incoming sunlight and absorbs the rest. Albedo is the fraction reflected. Snow and ice often reflect more sunlight than dark ground, so melting can expose darker surfaces and increase absorption.
+
+## Global winds
+
+Unequal heating and Earth’s rotation help organise large-scale circulation. Air is deflected to the right of its motion in the Northern Hemisphere and to the left in the Southern Hemisphere. Local winds also depend on terrain and weather.
 
 ## Practice with answer
 

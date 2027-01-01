@@ -64,7 +64,7 @@ x=np.linspace(0,4*np.pi,300)
 ax.plot(x,np.sin(x),color=BLUE,linewidth=2);ax.axhline(0,color=INK,linewidth=.8)
 ax.annotate("",xy=(np.pi/2,1.14),xytext=(5*np.pi/2,1.14),arrowprops={"arrowstyle":"<->","color":TEAL})
 ax.text(1.5*np.pi,1.22,"One wavelength",ha="center",color=TEAL)
-ax.set(xlabel="Distance",ylabel="Displacement",yticks=[-1,0,1],xticks=[],ylim=(-1.3,1.55))
+ax.set(xlabel="Distance",ylabel="Particle displacement",yticks=[-1,0,1],xticks=[],ylim=(-1.3,1.55))
 save("sound",fig)
 
 fig,ax=plt.subplots(figsize=(5.5,3.5))

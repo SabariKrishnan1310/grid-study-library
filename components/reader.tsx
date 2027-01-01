@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "./grid-link";
 import {
   ArrowLeft,
   Bookmark,
@@ -28,6 +28,25 @@ export function Reader({
     [notice, setNotice] = useState(""),
     [busy, setBusy] = useState(false);
   const ref = useRef<HTMLElement>(null);
+  const exportMenu = useRef<HTMLDetailsElement>(null);
+  useEffect(() => {
+    const closeOutside = (event: PointerEvent) => {
+      if (exportMenu.current?.open && !exportMenu.current.contains(event.target as Node))
+        exportMenu.current.open = false;
+    };
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape" && exportMenu.current?.open) {
+        exportMenu.current.open = false;
+        exportMenu.current.querySelector("summary")?.focus();
+      }
+    };
+    document.addEventListener("pointerdown", closeOutside);
+    document.addEventListener("keydown", closeOnEscape);
+    return () => {
+      document.removeEventListener("pointerdown", closeOutside);
+      document.removeEventListener("keydown", closeOnEscape);
+    };
+  }, []);
   const [activeHeading, setActiveHeading] = useState("");
   const progress = state.progress[c.id] || 0;
   useEffect(() => {
@@ -90,14 +109,14 @@ export function Reader({
     const article = ref.current;
     if (!article) return;
     const equations = Array.from(
-      article.querySelectorAll<HTMLElement>(".grid-math"),
+      article.querySelectorAll<HTMLElement>(".grid-math, .chapter-content pre"),
     );
     const updateFocus = () => {
       for (const equation of equations) {
         if (equation.scrollWidth > equation.clientWidth + 1) {
           equation.tabIndex = 0;
           equation.setAttribute("role", "region");
-          equation.setAttribute("aria-label", "Scrollable equation");
+          equation.setAttribute("aria-label", equation.tagName === "PRE" ? "Scrollable code example" : "Scrollable equation");
         } else {
           equation.removeAttribute("tabindex");
           equation.removeAttribute("role");
@@ -130,7 +149,7 @@ export function Reader({
         const imgs = Array.from(ref.current?.querySelectorAll("img") || []).map(
           (i) => i.src,
         );
-        await offlineDownload(c.id, imgs);
+        await offlineDownload(c.id, imgs, c.originalPdf);
         update((s) => ({ ...s, offline: [...new Set([...s.offline, c.id])] }));
         setNotice("Chapter saved for offline reading");
       }
@@ -169,15 +188,17 @@ export function Reader({
             disabled={!ready}
             onClick={() => {
               window.open(
-                url("/downloads/" + c.id + ".pdf"),
+                c.originalPdf
+                  ? url("/archive/" + encodeURIComponent(c.originalPdf))
+                  : url("/downloads/" + c.id + ".pdf"),
                 "_blank",
                 "noopener,noreferrer",
               );
             }}
           >
-            <Printer size={16} /> Print original PDF
+            <Printer size={16} /> {c.originalPdf ? "Print original PDF" : "Print editorial PDF"}
           </button>
-          <details className="download-menu">
+          <details className="download-menu" ref={exportMenu}>
             <summary>
               <Download size={16} /> Export
             </summary>

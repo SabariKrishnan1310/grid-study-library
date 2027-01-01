@@ -41,6 +41,10 @@ The segment joining the midpoints of two sides of a triangle is parallel to the 
 - Explain special cases in your own words. Use the section above to check your explanation.
 - Explain midpoint theorem in your own words. Use the section above to check your explanation.
 
+## A parallelogram test
+
+If the diagonals of a quadrilateral bisect each other, the quadrilateral is a parallelogram. Equal diagonals alone do not prove it is a rectangle. For a parallelogram with AO = 4 cm at the diagonal intersection O, AC = 8 cm.
+
 ## Source and scope
 
 Quadrilateral chapter-end worksheet (Entrar assignment 128). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

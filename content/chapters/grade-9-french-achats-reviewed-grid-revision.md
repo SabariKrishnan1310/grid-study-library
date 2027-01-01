@@ -15,7 +15,7 @@ kind: "Revision"
 
 - **Polite requests** — Je voudrais is a polite way to ask for something. The conditional form of vouloir is useful in shops. Est-ce que vous avez… ? introduces a question.
 
-- **The pronoun en** — En can replace a phrase introduced by de when it refers to a quantity. Keep the quantity: Vous voulez deux pommes ? Oui, j’en veux deux.
+- **The pronoun en** — En can replace a partitive or indefinite noun phrase, or a phrase introduced by de. Keep an expressed quantity: Vous voulez deux pommes ? Oui, j’en veux deux. For a specific person after de, a stressed pronoun is often appropriate.
 
 - **Original dialogue** — Client : Je voudrais un kilo de pommes, s’il vous plaît. Vendeur : Voilà. Vous désirez autre chose ? Client : Non, merci. Identify the shop, quantity and polite expressions.
 
@@ -28,5 +28,5 @@ Use d’ before a vowel: une bouteille d’eau.
 
 ## Source references
 
-- [Entre Jeunes I · CBSE French contents](https://cbsefrench.com/cbseResources/gradesIX_X/entreJeunes1/0B_Contents.pdf)
+- [Entre Jeunes I · Leçon 8, pp. 96–101](https://cbsefrench.com/cbseResources/gradesIX_X/entreJeunes1/00EntreJeunes1_FullBook.pdf#page=105)
 - GRID original explanations and practice

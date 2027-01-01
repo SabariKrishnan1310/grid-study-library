@@ -21,8 +21,18 @@ kind: "Revision"
 - अग्निपथ किसका प्रतीक है?
 - आवृत्ति का प्रभाव क्या है?
 
+## स्मरण संकेत
+
+छाया न माँगने का आग्रह कठिन मार्ग पर सुविधा की अपेक्षा छोड़ने का संकेत है।
+
 
 ## Source references
 
+- [NCERT · अग्निपथ](https://ncert.nic.in/textbook/pdf/ihsp109.pdf)
+
 - Entrar Hindi assignment 117 · अग्निपथ
 - [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+
+## स्मरण संकेत
+
+छाया न माँगने का आग्रह कठिन मार्ग पर सुविधा की अपेक्षा छोड़ने का संकेत है।

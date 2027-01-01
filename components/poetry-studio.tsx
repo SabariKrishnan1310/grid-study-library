@@ -1,6 +1,6 @@
 "use client";
 import {useState} from "react";
-import Link from "next/link";
+import Link from "./grid-link";
 import {poetryLessons} from "../lib/poetry-lessons";
 import {devices, poems} from "../lib/poetry";
 import "./poetry.css";

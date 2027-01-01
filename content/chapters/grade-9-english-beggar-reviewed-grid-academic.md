@@ -27,6 +27,10 @@ Sergei meets Lushkoff again and learns that he has found employment as a notary.
 
 Sergei’s offer creates an opportunity, while Olga’s care gives it emotional force. The story explores how practical support and human dignity can contribute to change.
 
+## The final meeting
+
+Two years later, Sergei meets Lushkoff at a theatre. Lushkoff is now a notary earning thirty-five roubles a month. He credits Olga’s compassion and her work chopping the wood, alongside Sergei’s help, for his change.
+
 ## Practice with answers
 
 ### Who does Lushkoff credit for his change?
@@ -42,3 +46,7 @@ It reveals Lushkoff’s condition and Olga’s care. The episode becomes the tur
 
 - [NCERT Class 9 Moments · The Beggar](https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf)
 - GRID original study explanations and practice
+
+## Text reference
+
+[NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)

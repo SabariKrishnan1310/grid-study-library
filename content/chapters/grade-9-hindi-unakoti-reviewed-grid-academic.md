@@ -50,3 +50,4 @@ kind: "Notes"
 
 - Entrar Hindi assignment 043 · कल्लू कुम्हार की उनाकोटी
 - [NCERT कक्षा 9 · संचयन](https://ncert-class-9.github.io/Pdf/pdfs/Hindi/Sanchayan.pdf)
+- [NCERT Sanchayan · Kallu Kumhar Ki Unakoti](https://ncert-class-9.github.io/Pdf/pdfs/Hindi/Sanchayan.pdf) · Selected claims only.

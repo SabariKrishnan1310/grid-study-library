@@ -41,6 +41,10 @@ No. 5 + 3 = 8, giving a degenerate figure. The sum must be strictly greater.
 - Explain inequality in your own words. Use the section above to check your explanation.
 - Explain proof structure in your own words. Use the section above to check your explanation.
 
+## A congruence argument
+
+In triangles ABC and DEF, suppose AB = DE, AC = DF and angle A = angle D. The angle lies between the two equal sides, so SAS gives △ABC ≅ △DEF. Corresponding sides BC and EF are then equal.
+
 ## Source and scope
 
 Triangles chapter-end worksheet (Entrar assignment 203). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

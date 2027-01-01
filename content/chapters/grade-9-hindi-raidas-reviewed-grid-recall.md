@@ -26,3 +26,4 @@ kind: "Revision"
 
 - Entrar Hindi assignment 249 · रैदास के पद
 - [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+- [NCERT Sparsh · Raidas](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf) · Selected claims only.

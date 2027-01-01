@@ -235,3 +235,7 @@ Will to live
 The desire and determination to keep living.
 
 -   [Official NCERT textbook portal](https://ncert.nic.in/textbook.php?iemo1=6-9).
+
+## Source references
+
+- [NCERT Moments · The Last Leaf](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf) · Selected claims only.

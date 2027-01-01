@@ -48,6 +48,10 @@ p = 17, n = 35 − 17 = 18, e = 17.
 - Explain electron distribution in your own words. Use the section above to check your explanation.
 - Explain ions in your own words. Use the section above to check your explanation.
 
+## Counting particles in ions
+
+Magnesium has atomic number 12. A neutral magnesium-24 atom has 12 protons, 12 neutrons and 12 electrons. Mg²⁺ has 10 electrons. The proton and neutron counts remain unchanged during ion formation.
+
 ## Source and scope
 
 Structure of Atom – study material (Entrar assignment 158). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

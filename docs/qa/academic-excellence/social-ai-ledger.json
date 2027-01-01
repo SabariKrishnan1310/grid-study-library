@@ -1,0 +1,1731 @@
+[
+  {
+    "resourceId": "data-literacy-one-page-review",
+    "subject": "Artificial Intelligence",
+    "sha256": "748113718ff0f5ec6fa5243b76739fc2c1b4ea2619efd01e301a5ea424017d71",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared the data literacy definition and the six-stage framework against the supplied facilitator handbook, Unit 2.1.3, printed page 77. Other claims remain pending.",
+    "evidence": [
+      "Provided CBSE Artificial Intelligence Facilitator Handbook, Unit 2.1.3, printed page 77 (Data Literacy Process Framework)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "Provided CBSE Artificial Intelligence Facilitator Handbook, Unit 2.1.3, printed page 77 (Data Literacy Process Framework)"
+    ]
+  },
+  {
+    "resourceId": "generative-ai-one-page-review",
+    "subject": "Artificial Intelligence",
+    "sha256": "ba79dae8697a847ec333bb06ea7be82d58b96cbfe91066c21062f1caf7bbe322",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared model-type and training-method distinction only; remaining claims require review.",
+    "evidence": [
+      "https://developers.google.com/machine-learning/gan/generative",
+      "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://developers.google.com/machine-learning/gan/generative",
+      "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-communication-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "3200048b1e0a8dfd04a8c4e6c04a1033b6606f50f7eede5a13425fb2ee7be5a6",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-communication-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "b0ec0ccbc305a9072f02e8a76d8504d07e59110aaad637f1cecacb663cae5467",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-communication-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "406820a4887a61741793f24ff7c8673af959076108f38417f3bfdcc2dac21e4c",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-data-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "714daa3460f767c1dc14ffe9d7ead77359fe3828e532d44a9afa1ca2f3d1edef",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-data-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "6c8bcdeb60e9d39b35310480a8b5f60d59dd70fa37f6465a0c18b64fa8ffe927",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-data-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "62507fff21bcf628f2045488fc8baf2d23f3c77bb1e4293c00b760676b3287f3",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-entrepreneurship-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "6f136d0ff74f543b108e7a685b7959be1caf9dee396c7a97a5ce731d20196300",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-entrepreneurship-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "b58024186d88e1da90d00b22bb4912fbe05b9354703ba1461ed28e4ee95356d7",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-entrepreneurship-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "29b670cd71cf1b7e05f3980017dbf780786a7102acbc7cf35d02c2937e1d9420",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-generative-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "6ea5747246deea2f8bfc1c9ffb585770063dac78e4dc5014a0ec1ed5c37d46d7",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-generative-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "0875c37ab1819dcd8ca30a48c1a925c3be645177d1ff7bbeeeef9ac18e28f78e",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-generative-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "b86e5e8905e6dabdbf356b698afa7a131f3694109bebdb2def7575d2e370fdd8",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-green-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "76cb00d78f3a293034cbca238b8b362048bab5f09080fa16fcd36e7324c7c755",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-green-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "e1e7de406e5a89d959e4333f12114a324be28ae5cf1caa1d63256558f6299ad4",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-green-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "407919978e1571030e720f6c26b415e54fac9dcd9614b2a0645bd9a555a33336",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-ict-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "1e6b9fd55c51e26c2f959f64fc80ddc7e6cb96382e2d2bd2f65a3ce3b85d8407",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-ict-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "e175e51c55e790b81232f0fd6f2f89e4edbfd1107bd9388ed78f6a9a1722844c",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-ict-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "1bd86c88b7c7d843df442b833494c21533b2b203044101e77f7e5ab137d16393",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-math-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "e805c2fa3287cb8cddf185d18601cde950284fcd1b46ffd3fd2dca8ee78c7d20",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-math-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "5197c64be3de7a70b64915c1125ca35815e2003ec7133ee42ef3931086c2ccf7",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-math-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "9337617e9c0a30e3fdf1d3e51a0c9ef5abf65fb7a34aee560f7d43ad5a027160",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-practical-study-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "3d7f2331e84a7e58f2cc8bc78063a8f3c45fca175c27a603b38008e58d7c8b29",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Input conversion, arithmetic and loop examples compared with the Python tutorial. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-practical-study-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "52245fdff83c122beffdc997d34abc4be7436fb78d6eef50f7431f4b8689f726",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Input conversion, arithmetic and loop examples compared with the Python tutorial. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-practical-study-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "3c19e4481cef40b11c699ef0a5e72039b473338b5acd1543c0793eb52c69e765",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Input conversion, arithmetic and loop examples compared with the Python tutorial. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-project-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "00e7a2d926d03997523d38ace2ba1422c89408de1d14246d0555606fa37b3fce",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-project-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "54ae5b626bae47c3dcbbb7f38333e468a8c532285c516d4d2fb2f2709f513eb9",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-project-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "3f7101b2ede8860b3a3c421c7245e0b5e6ba01c18f4aa4d5b4c36751974ec6c7",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-project-study-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "7a8e3f05654dac6bcaeb6280addc4aa936134a49992f7d47df435bf3b4d5c879",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Problem scoping, data acquisition, evaluation and ethics topics compared with CBSE learning outcomes. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-project-study-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "5807f062baf1dd3da29267ba190d8a4fe9d468efb6a4f03f600032b8bd7e0a45",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Problem scoping, data acquisition, evaluation and ethics topics compared with CBSE learning outcomes. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-project-study-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "a1bf2f83ffc4a50cc000d46dabb9bba2fce39ee02202aa51ab51f94401a69ba2",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Problem scoping, data acquisition, evaluation and ethics topics compared with CBSE learning outcomes. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-python-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "5e47192fc69cc4e3a2fe4487e7036ef11fd2718d936b460f4057bfe0ab3ed85b",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-python-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "dd27b6f71fd2506a126a944005b8fc35cb2d86c56d3fb7e086da0bfee383e0a6",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-python-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "ad8b8f8a3542bc6b75366d503086e8b8121b72c3453fd02807ef75e0b724e274",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-python-study-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "5aed813eee34db693e617c78e31efdf6b2f3955bab55d5728da67c627df5158b",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Python built-in types, arithmetic, conditions and iteration compared with the Python tutorial. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-python-study-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "fac4443eefc694951c6314503d02c0c40b15afe30ff25b2d6e775873fe9eb75c",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Python built-in types, arithmetic, conditions and iteration compared with the Python tutorial. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-python-study-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "634cf8480df7096dc6acc929a307c2196e7968d56ca132a2f98b0bd2c7a6cb5b",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Python built-in types, arithmetic, conditions and iteration compared with the Python tutorial. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-self-management-reviewed-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "52f1a59bcd50d99519f9f49659d0fd92e2cea6f5ff7ca61d2af847067f4d4448",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-self-management-reviewed-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "46944c835b16337b9929c75774d2791b3c86fe5d565f550ce124c1518421a768",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-self-management-reviewed-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "33eb2fe4e5043c13ceb6cef4424c3ca12c82a7cb2f47a69a205bf2a8a67c6110",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-unit-2-data-literacy-notes",
+    "subject": "Artificial Intelligence",
+    "sha256": "f2ea79978bfa74d92f98b72e448304956bc9637336c6022e0ad7aa5ea9f862cd",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared the data literacy definition and the six-stage framework against the supplied facilitator handbook, Unit 2.1.3, printed page 77. Other claims remain pending.",
+    "evidence": [
+      "Provided CBSE Artificial Intelligence Facilitator Handbook, Unit 2.1.3, printed page 77 (Data Literacy Process Framework)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "Provided CBSE Artificial Intelligence Facilitator Handbook, Unit 2.1.3, printed page 77 (Data Literacy Process Framework)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-unit-4-generative-ai-notes",
+    "subject": "Artificial Intelligence",
+    "sha256": "04b091cb6acb89eb7266150afcf19f9e0d74227d99c7bd0729f1f321d3dff360",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared model-type and training-method distinction only; remaining claims require review.",
+    "evidence": [
+      "https://developers.google.com/machine-learning/gan/generative",
+      "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://developers.google.com/machine-learning/gan/generative",
+      "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml"
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-unit-5-green-skills-notes",
+    "subject": "Artificial Intelligence",
+    "sha256": "15911f4d7f78fc5779966eb7c5f3a19d29f27b0f59995136b64431194d702d9f",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Resource categories and sustainability topics compared with the CBSE curriculum. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-art-portrait-reviewed-grid-academic",
+    "subject": "Art",
+    "sha256": "6c5cad753660290b94e4c60bdc92044f0ac224bff288091f956df869215a5525",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared centre-line construction and relative values with the linked drawing demonstrations. Full visual review remains pending.",
+    "evidence": [
+      "https://rapidfireart.com/2024/05/23/how-to-draw-a-face-from-the-3-4-view-loomis-method/",
+      "https://rokeby.org/rokeby-museum-distance-drawing-course-week-4-from-life/"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://rapidfireart.com/2024/05/23/how-to-draw-a-face-from-the-3-4-view-loomis-method/",
+      "https://rokeby.org/rokeby-museum-distance-drawing-course-week-4-from-life/"
+    ]
+  },
+  {
+    "resourceId": "grade-9-art-portrait-reviewed-grid-recall",
+    "subject": "Art",
+    "sha256": "0ca227e3182cd5062ef8b5df4cb3b4ee9b76cf6ea8d4227658579dcd1195abf8",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared centre-line construction and relative values with the linked drawing demonstrations. Full visual review remains pending.",
+    "evidence": [
+      "https://rapidfireart.com/2024/05/23/how-to-draw-a-face-from-the-3-4-view-loomis-method/",
+      "https://rokeby.org/rokeby-museum-distance-drawing-course-week-4-from-life/"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://rapidfireart.com/2024/05/23/how-to-draw-a-face-from-the-3-4-view-loomis-method/",
+      "https://rokeby.org/rokeby-museum-distance-drawing-course-week-4-from-life/"
+    ]
+  },
+  {
+    "resourceId": "grade-9-art-portrait-reviewed-grid-revision",
+    "subject": "Art",
+    "sha256": "6f3f60453910c85c480d44a579178712d1ad3941e13d680f1e7e37439454bf04",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared centre-line construction and relative values with the linked drawing demonstrations. Full visual review remains pending.",
+    "evidence": [
+      "https://rapidfireart.com/2024/05/23/how-to-draw-a-face-from-the-3-4-view-loomis-method/",
+      "https://rokeby.org/rokeby-museum-distance-drawing-course-week-4-from-life/"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://rapidfireart.com/2024/05/23/how-to-draw-a-face-from-the-3-4-view-loomis-method/",
+      "https://rokeby.org/rokeby-museum-distance-drawing-course-week-4-from-life/"
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-old-reviewed-grid-academic",
+    "subject": "Civics",
+    "sha256": "c63edfa1df3c9fdb42a671f639a26a17f6d6063c4c8d62af65ee417265b363a0",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Shared principles of representation, rights and accountability compared with NCERT Chapter 6. Old-textbook coverage remains unverified. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-old-reviewed-grid-recall",
+    "subject": "Civics",
+    "sha256": "fb4946d8ee1469f226ba01e80b5310515414bd8c5f205ccc8a92debe718bdc5c",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Shared principles of representation, rights and accountability compared with NCERT Chapter 6. Old-textbook coverage remains unverified. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-old-reviewed-grid-revision",
+    "subject": "Civics",
+    "sha256": "a031c2c2e5eacc5ff6f845bc59d718bd4e3fdc9dc146c0bc8c5a395edaa9d292",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Shared principles of representation, rights and accountability compared with NCERT Chapter 6. Old-textbook coverage remains unverified. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-reviewed-grid-academic",
+    "subject": "Civics",
+    "sha256": "427e85266549986cd1f7d7d2894cd782a6f42a9d0b3c71409d249e2fa11be0e3",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-reviewed-grid-recall",
+    "subject": "Civics",
+    "sha256": "ffc08a4f09c05769437ebb3223850048189463cd1ea9af502b1a446e7f83ed7e",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-reviewed-grid-revision",
+    "subject": "Civics",
+    "sha256": "299a3cd9ffb2030f298185ab5d809495698ae1c0ec8b438479ec55b9a7a71c4e",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-6.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-elections-reviewed-grid-academic",
+    "subject": "Civics",
+    "sha256": "6ddeee23aa11702296036c1b6f268ea17d5b9228b4882d181978e96884534859",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Voter registration age and eligibility compared with the Election Commission FAQ. Other legal details remain unverified. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-elections-reviewed-grid-recall",
+    "subject": "Civics",
+    "sha256": "a1697655f15575270e08c33923de1da4f2317a05be966e241a78e3a601381c95",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Voter registration age and eligibility compared with the Election Commission FAQ. Other legal details remain unverified. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-elections-reviewed-grid-revision",
+    "subject": "Civics",
+    "sha256": "76b01e708b5adb4de66926e18e70adc37fa83fda66d90367a674b3c0acc1e1f5",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Voter registration age and eligibility compared with the Election Commission FAQ. Other legal details remain unverified. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ]
+  },
+  {
+    "resourceId": "grade-9-democracy-study-grid-academic",
+    "subject": "Civics",
+    "sha256": "48d6a5c2aea2dfb6aa4cdb41a8771146935e7470e659f35587c9444501eb9f9a",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Popular authority, elections and accountability compared with NCERT Chapter 6. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-democracy-study-grid-recall",
+    "subject": "Civics",
+    "sha256": "b4f014219c003f4baa197d3689d7a6931e1d65cc243c4052f915cb98422eb6f1",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Popular authority, elections and accountability compared with NCERT Chapter 6. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-democracy-study-grid-revision",
+    "subject": "Civics",
+    "sha256": "4b3eec101009d173ffc459baef8e402e94574344b35dd04ecde1c697fb7ef5e8",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Popular authority, elections and accountability compared with NCERT Chapter 6. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 6 (Democracy)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-early-humans-study-grid-academic",
+    "subject": "History",
+    "sha256": "7f99d8be2a6c4e41ab80c9e3bdde76cd82c6b85bc536ff28fc53bad0168bb391",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Archaeological evidence, food gathering and farming transitions compared with NCERT Chapter 4. Remaining claims and scope need review.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 4"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 4"
+    ]
+  },
+  {
+    "resourceId": "grade-9-early-humans-study-grid-recall",
+    "subject": "History",
+    "sha256": "7c03119841cd6cb8850a608912d1b0ed9a585f9c7b2cafb97ad8ff78a2aabf9d",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Archaeological evidence, food gathering and farming transitions compared with NCERT Chapter 4. Remaining claims and scope need review.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 4"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 4"
+    ]
+  },
+  {
+    "resourceId": "grade-9-early-humans-study-grid-revision",
+    "subject": "History",
+    "sha256": "5090f010c519bf34bfc903f2bae60918e5c0b8552292cd89e64339a3818eb0f7",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Archaeological evidence, food gathering and farming transitions compared with NCERT Chapter 4. Remaining claims and scope need review.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 4"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 4"
+    ]
+  },
+  {
+    "resourceId": "grade-9-economics-choice-reviewed-grid-academic",
+    "subject": "Economics",
+    "sha256": "e279e6cc4d8271a69a27cd56e5fb202c14428b741ef3be272a1a84f356c48d09",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared scarcity, opportunity cost and production possibilities terminology and the stated trade-off example against OpenStax; remaining claims and school coverage need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ]
+  },
+  {
+    "resourceId": "grade-9-economics-choice-reviewed-grid-recall",
+    "subject": "Economics",
+    "sha256": "fea9386ddd0a74205042f6002a6eb005da4299c43a578255c25c9de1d56b29b0",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared scarcity, opportunity cost and production possibilities terminology and the stated trade-off example against OpenStax; remaining claims and school coverage need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ]
+  },
+  {
+    "resourceId": "grade-9-economics-choice-reviewed-grid-revision",
+    "subject": "Economics",
+    "sha256": "ca3e6888921592fce78bc4144c550ac26a5f86a027e4b06b172d15836f8abb7e",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared scarcity, opportunity cost and production possibilities terminology and the stated trade-off example against OpenStax; remaining claims and school coverage need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ]
+  },
+  {
+    "resourceId": "grade-9-economics-choice-study-grid-academic",
+    "subject": "Economics",
+    "sha256": "c098e460f3f01c38f86abd5283c57cc372891ff34c54e6252eb2c4ff2d635457",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared scarcity, opportunity cost and production possibilities terminology and the stated trade-off example against OpenStax; remaining claims and school coverage need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ]
+  },
+  {
+    "resourceId": "grade-9-economics-choice-study-grid-recall",
+    "subject": "Economics",
+    "sha256": "896fb52f66f9f1d0198a83487470981da382aa515a4877a166e6b5320e1ac25d",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared scarcity, opportunity cost and production possibilities terminology and the stated trade-off example against OpenStax; remaining claims and school coverage need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ]
+  },
+  {
+    "resourceId": "grade-9-economics-choice-study-grid-revision",
+    "subject": "Economics",
+    "sha256": "a079581dd00aecf0eca32a28894921d3e9c32af5769122faead9ccbd15362279",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared scarcity, opportunity cost and production possibilities terminology and the stated trade-off example against OpenStax; remaining claims and school coverage need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/2-key-terms",
+      "https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+    ]
+  },
+  {
+    "resourceId": "grade-9-elections-study-grid-academic",
+    "subject": "Civics",
+    "sha256": "3899174cac809bc4de1feb8ddd2862a38b5ffd1848cc1e8d13db7d36c1da74c3",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Voter registration and eligibility compared with the Election Commission FAQ. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ]
+  },
+  {
+    "resourceId": "grade-9-elections-study-grid-recall",
+    "subject": "Civics",
+    "sha256": "d7d198809f75e2434c52da043a310d8e34193e787b44a9538bef23ba6dbce1a1",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Voter registration and eligibility compared with the Election Commission FAQ. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ]
+  },
+  {
+    "resourceId": "grade-9-elections-study-grid-revision",
+    "subject": "Civics",
+    "sha256": "c3a2f7fa5d2c41afb2244d0c898abac1c8b5c3227e2fed4ea471ba161c6c8ac7",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Voter registration and eligibility compared with the Election Commission FAQ. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.eci.gov.in/faq/2/9"
+    ]
+  },
+  {
+    "resourceId": "grade-9-employability-study-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "89db53b6fa15fd8b7956917e970abd7576cd10ad3168ac27d05cb12c898e2a2c",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Self-management, ICT, entrepreneurship and green skills topics compared with CBSE scope. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-employability-study-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "454314a31abefa38b839b4900ffb3d97da37133415314531e9a7170f77bfb139",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Self-management, ICT, entrepreneurship and green skills topics compared with CBSE scope. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-employability-study-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "6b6ec16256d6b2ccbe5c24a7b3eb20d88f34a6f7dda8a22ba0831ebaf151294b",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Self-management, ICT, entrepreneurship and green skills topics compared with CBSE scope. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-french-revolution-study-grid-academic",
+    "subject": "History",
+    "sha256": "db8e0b200e689b9533bee30f169156894349cb07d70925866421b6a31be60d1d",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Estates-General, the Bastille and the 1792 republic chronology compared with the NCERT chapter. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-french-revolution-study-grid-recall",
+    "subject": "History",
+    "sha256": "f5f8f3618662e9452786b9146506fc6ebe0bf13dc690b14a512077748a089f64",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Estates-General, the Bastille and the 1792 republic chronology compared with the NCERT chapter. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-french-revolution-study-grid-revision",
+    "subject": "History",
+    "sha256": "802563f401e17bea6f8340558c7bf5fcde563c88a38a669c31865afa970e3c30",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Estates-General, the Bastille and the 1792 republic chronology compared with the NCERT chapter. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-atmosphere-and-climate-notes",
+    "subject": "Geography",
+    "sha256": "383c41d7036b73d6ef96605cd2004130a1f09aa031d20391304a8245bcf156ae",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Atmospheric layers, weather and climate definitions compared with NCERT Chapter 3. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 3"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 3"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-climate-reviewed-grid-academic",
+    "subject": "Geography",
+    "sha256": "6e2188ed18da6a0e1c7157e60ad89a3fa981a9fa596e77929e32720a93fd36c5",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-climate-reviewed-grid-recall",
+    "subject": "Geography",
+    "sha256": "2719cb1a2ff9e6a1bbd8011e5fcc24386ed060503d1ac6686a8ec5bb720c0453",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-climate-reviewed-grid-revision",
+    "subject": "Geography",
+    "sha256": "fdf9487fe3ec4a83aefc8277c7fa7294d578a8c07ef314d6f80a895c554570a9",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-life-reviewed-grid-academic",
+    "subject": "Geography",
+    "sha256": "03ff4fa9100f8d557f7b99167b45fb55d0baf7ef6534a1e615e05161cebcc5a0",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Biome, ecosystem and biodiversity terminology compared with NCERT Life on Earth. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part II, Chapter 2 (Life on Earth)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part II, Chapter 2 (Life on Earth)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-life-reviewed-grid-recall",
+    "subject": "Geography",
+    "sha256": "e6fc5f828c6f0382c34c9e475842570d1e455fdcfc54edf36d4e0c70c501c074",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Biome, ecosystem and biodiversity terminology compared with NCERT Life on Earth. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part II, Chapter 2 (Life on Earth)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part II, Chapter 2 (Life on Earth)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-life-reviewed-grid-revision",
+    "subject": "Geography",
+    "sha256": "3c309dd23cd1161bc305df40be89cd24740013de0b7de031a9582748f6a6f8f5",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Biome, ecosystem and biodiversity terminology compared with NCERT Life on Earth. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part II, Chapter 2 (Life on Earth)"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part II, Chapter 2 (Life on Earth)"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-physical-india-reviewed-grid-academic",
+    "subject": "Geography",
+    "sha256": "09d6ad02eaecec2f8dbba1add92c11d5ce46953db829eb9d4c074d15ac41dce0",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Physiographic divisions and alluvial plains compared with NCERT Physical Features of India. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-physical-india-reviewed-grid-recall",
+    "subject": "Geography",
+    "sha256": "ada39988c082205cb77c0910ecacf7e87b7082fb27efc564ba090beb7a3a2a0f",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Physiographic divisions and alluvial plains compared with NCERT Physical Features of India. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-physical-india-reviewed-grid-revision",
+    "subject": "Geography",
+    "sha256": "cfc499699ee2625086de1a1ca2925ac7db19b8d0eec635c962a212a2aeffd51e",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Physiographic divisions and alluvial plains compared with NCERT Physical Features of India. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-shaping-of-the-earths-surface-notes",
+    "subject": "Geography",
+    "sha256": "b512da6ed9a21994b86878843194583968e8d846efa43e1392b1b63b765d60db",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared plate motion and asthenosphere descriptions with USGS; remaining claims require review.",
+    "evidence": [
+      "https://pubs.usgs.gov/gip/dynamic/unanswered.html",
+      "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://pubs.usgs.gov/gip/dynamic/unanswered.html",
+      "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-surface-reviewed-grid-academic",
+    "subject": "Geography",
+    "sha256": "8c2278ccba6c324713a13dbad5b5f1c6dca0e6ffdf657d2bf420885decf54d25",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-surface-reviewed-grid-recall",
+    "subject": "Geography",
+    "sha256": "8320d09a128df7eb18510d97bfd8e2369e0daa9593d85f6f679aa6bedc281d99",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-surface-reviewed-grid-revision",
+    "subject": "Geography",
+    "sha256": "780f325863cadf9c9f3742785767c7e990571f14a0bad9a3df023cc002fc1118",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-early-reviewed-grid-academic",
+    "subject": "History",
+    "sha256": "baa99412e39c3832862024556dbb0e6cb044da83021413d3e0fb14a94b1313ce",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending. Added chronology compared with chapter 4, pp. 5–6 of the downloaded edition.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-early-reviewed-grid-recall",
+    "subject": "History",
+    "sha256": "4c42dd7ec2fb39b2e0e01183f3a4482d6820f86a0c9e292f5e2b68039a061076",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending. Added chronology compared with chapter 4, pp. 5–6 of the downloaded edition.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-early-reviewed-grid-revision",
+    "subject": "History",
+    "sha256": "63ea95cc461cd8b2107796d4b942d4420d496fe565bb90a02804819ea612e3ca",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending. Added chronology compared with chapter 4, pp. 5–6 of the downloaded edition.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-french-revolution-reviewed-grid-academic",
+    "subject": "History",
+    "sha256": "c2234ec7aa5069736589cac84daf31ddb5c85a3a431d702e818c6c0475ae9200",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Estates-General, the Bastille and the 1792 republic chronology compared with the NCERT chapter. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-french-revolution-reviewed-grid-recall",
+    "subject": "History",
+    "sha256": "83494e8c6eb54ea2b06dd2881a8d07dd17c322cfdf210a20a1afce675649ca61",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Estates-General, the Bastille and the 1792 republic chronology compared with the NCERT chapter. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-french-revolution-reviewed-grid-revision",
+    "subject": "History",
+    "sha256": "f2f1951e9828cf9b88ff3e06d2a74dfb3cb99b7934fc369003aecf5d2e412b44",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Estates-General, the Bastille and the 1792 republic chronology compared with the NCERT chapter. Remaining claims and scope need review.",
+    "evidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://www.npds.in/wp-content/uploads/2020/04/NCERT-Books-for-class-9-History-Ncert-Chapter-1.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-state-and-society-up-to-1000-ce-notes",
+    "subject": "History",
+    "sha256": "da88e11e05958caccacbc9682a498a4c3852e4360a9c7ac190282a1f266668e0",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Vedic texts and the janapada transition compared with NCERT Chapter 5. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 5"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 5"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-state-reviewed-grid-academic",
+    "subject": "History",
+    "sha256": "f016cf5df03ea8cf5fea82240b944442567064d63c5bdc030b667975ea6455ff",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-state-reviewed-grid-recall",
+    "subject": "History",
+    "sha256": "f4ec77782dee04efdd9810d5b890fe3ce2ded110985f0d77e925dd7c44c0f241",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-state-reviewed-grid-revision",
+    "subject": "History",
+    "sha256": "53a929065bef6b010bfcbce75ea9004cd259e02c28ec6d55b9f2fd545fb48a95",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "evidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
+    ],
+    "score": null,
+    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-math-ai-study-grid-academic",
+    "subject": "Artificial Intelligence",
+    "sha256": "07d922f726d754fc9f4205e57f2cf2a6ee7a23d5c9a3a8f3413641c2e7e0e479",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Mean, median, range and equally likely probability examples checked against their definitions and CBSE scope. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+    ]
+  },
+  {
+    "resourceId": "grade-9-math-ai-study-grid-recall",
+    "subject": "Artificial Intelligence",
+    "sha256": "4a5851f6f60744179958d647f83b7bad1a5995e76ad4e89ee9dd34e546ecd341",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Mean, median, range and equally likely probability examples checked against their definitions and CBSE scope. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+    ]
+  },
+  {
+    "resourceId": "grade-9-math-ai-study-grid-revision",
+    "subject": "Artificial Intelligence",
+    "sha256": "b0f97e6f3a96e8a5b32f69a8fdecb6476c529627a4aa95986c71e6027037f7ea",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Mean, median, range and equally likely probability examples checked against their definitions and CBSE scope. Full claim and syllabus review remains pending.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+    ]
+  },
+  {
+    "resourceId": "grade-9-physical-india-study-grid-academic",
+    "subject": "Geography",
+    "sha256": "340b3ba1119e4522569db916b173a8d0b0a38eff3ed2c16814f94c7fa2f0caf6",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Physiographic divisions and alluvial plains compared with NCERT Physical Features of India. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-physical-india-study-grid-recall",
+    "subject": "Geography",
+    "sha256": "c94310edf510bda10cf607308ffcf1f7a787f12b7ddffc76ae32b7d95f39a319",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Physiographic divisions and alluvial plains compared with NCERT Physical Features of India. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-physical-india-study-grid-revision",
+    "subject": "Geography",
+    "sha256": "2514746156274e1248d41e4d732b25c432a466820b861e1f6f145955a78f2833",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Physiographic divisions and alluvial plains compared with NCERT Physical Features of India. Other claims and syllabus coverage remain pending.",
+    "evidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://ncert.nic.in/textbook/pdf/iess102.pdf"
+    ]
+  },
+  {
+    "resourceId": "grade-9-price-puzzle-reviewed-grid-academic",
+    "subject": "Economics",
+    "sha256": "c2c400ac2331c9e7c7ee384a410a6ecf41a18d638ee24ee1642ff6e4c354a16c",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Demand, supply, equilibrium and curve shifts compared with OpenStax. Remaining claims and scope need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ]
+  },
+  {
+    "resourceId": "grade-9-price-puzzle-reviewed-grid-recall",
+    "subject": "Economics",
+    "sha256": "5c2665ea41b6f3b4a0517bde77107e01fad41fe805417af614b8ae4971e689e5",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Demand, supply, equilibrium and curve shifts compared with OpenStax. Remaining claims and scope need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ]
+  },
+  {
+    "resourceId": "grade-9-price-puzzle-reviewed-grid-revision",
+    "subject": "Economics",
+    "sha256": "27c429ab6cbe6fe122b698658753fa7047dfbf29fafe13e4fd85d6cc539442a3",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Demand, supply, equilibrium and curve shifts compared with OpenStax. Remaining claims and scope need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ]
+  },
+  {
+    "resourceId": "grade-9-price-puzzle-study-grid-academic",
+    "subject": "Economics",
+    "sha256": "ed92e0741419cbacba4d25d65080ac6850486042e93abe250a4bc1f68190e35a",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Demand, supply and equilibrium definitions compared with OpenStax. Remaining claims and scope need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ]
+  },
+  {
+    "resourceId": "grade-9-price-puzzle-study-grid-recall",
+    "subject": "Economics",
+    "sha256": "76facb8f5a9fc09ac39bbe3500fc63d277b7f0845eba8c671f72aeace1731cce",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Demand, supply and equilibrium definitions compared with OpenStax. Remaining claims and scope need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ]
+  },
+  {
+    "resourceId": "grade-9-price-puzzle-study-grid-revision",
+    "subject": "Economics",
+    "sha256": "f4949741e4a2811a0e34a8d1a66e2db8edc831596149a47df65bfd7adc0e01b9",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Demand, supply and equilibrium definitions compared with OpenStax. Remaining claims and scope need review.",
+    "evidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply"
+    ]
+  },
+  {
+    "resourceId": "green-skills-one-page-review",
+    "subject": "Artificial Intelligence",
+    "sha256": "88fb9d846fcf6f0115dbe9e8dc78f5475161ea26d3c900261c6b6928eefe71fe",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Resource categories and sustainability topics compared with the CBSE curriculum. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    ]
+  },
+  {
+    "resourceId": "reported-speech-flashcards",
+    "subject": "General",
+    "sha256": "1ed8caa863f1848a50fcd662d4775d5f26916e4d720e45db27849ba1750dfcbe",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected statement, question and request transformations compared with reported speech guidance. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech"
+    ]
+  },
+  {
+    "resourceId": "sst-consolidated-map-points",
+    "sha256": "a3887b749a8f01f0240f082967765e6e32c31cbf075fe5b6f05e2213981d2d0c",
+    "academicStatus": "pending",
+    "sourceReview": "Original archive only. Full content and visual comparison pending.",
+    "evidence": [],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-atmosphere-and-climate-grid",
+    "sha256": "3e1a75de9e8f0e27ccd7995f01124ae509129fdc5b86bd81bf2c52522c902053",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Atmospheric layers, weather and climate definitions compared with NCERT Chapter 3. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 3"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 3"
+    ]
+  },
+  {
+    "resourceId": "grade-9-geograph-shaping-of-the-earth-s-surface-grid",
+    "sha256": "381783061302aa3fb0780388234ea2048f8d301dd8ff297351d56bcea58bbcc8",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared plate motion and asthenosphere descriptions with USGS; remaining claims require review.",
+    "evidence": [
+      "https://pubs.usgs.gov/gip/dynamic/unanswered.html",
+      "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://pubs.usgs.gov/gip/dynamic/unanswered.html",
+      "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+    ]
+  },
+  {
+    "resourceId": "mixtures-mindmap",
+    "sha256": "d93ef5c54cf44c93b6bd0e06d3308e8c29020f0e99101957513780b60b1e7932",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Selected solution, colloid and separation definitions compared with OpenStax. The original PDF visual needs separate review. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-state-and-society-up-to-1000-ce-grid",
+    "sha256": "32265022dadf800e61765f18c685b8d2041dc5d67a20331fb798e54e9b8fb3ee",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Vedic texts and the janapada transition compared with NCERT Chapter 5. Remaining claims and syllabus coverage need review.",
+    "evidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 5"
+    ],
+    "score": null,
+    "sourceEvidence": [
+      "NCERT Exploring Society, India and Beyond, Grade 9, Part I, Chapter 5"
+    ]
+  }
+]

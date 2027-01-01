@@ -20,6 +20,21 @@ for slug,title,subject,base,sections,qa in rows:
  academic='## Study model\n\n![Study model for '+title+'](__GRID_BASE__/media/grid-supplement-'+slug+'.svg)\n\n## Core study guide\n\n'+source+'\n\n'+extra+'\n\n## Practice with answer\n\n### '+qa[0]+'\n\n'+qa[1]+'\n'
  revision='## Revision guide\n\n'+'\n\n'.join('- **'+h+'** — '+b for h,b in sections)+'\n\n## Visual reference\n\n![Study model for '+title+'](__GRID_BASE__/media/grid-supplement-'+slug+'.svg)\n\n**'+qa[0]+'**\n\n'+qa[1]+'\n'
  recall='## Recall checklist\n\n'+'\n\n'.join('- **'+h+'** — '+b.split('. ')[0].rstrip('.')+'.' for h,b in sections)+'\n\n![Study model for '+title+'](__GRID_BASE__/media/grid-supplement-'+slug+'.svg)\n\n## Test yourself\n\n'+qa[0]+'\n'
+ # Include the preserved core definitions in the compressed mathematics and
+ # science editions as well as the annual supplement. Otherwise a revision
+ # could contain only two worked extensions and omit the basic rules.
+ if slug.startswith(('math-', 'science-')):
+  core=[]
+  for part in re.split(r'^## ',source,flags=re.M)[1:]:
+   heading,_,body=part.partition('\n')
+   body=body.strip()
+   if heading != 'Worked application' and body:
+    core.append((heading,body))
+  core=[(h,b) for h,b in core if h not in {h for h,b in sections}]
+  core_revision='\n\n'.join('- **'+h+'** — '+b for h,b in core)
+  core_recall='\n\n'.join('- **'+h+'** — '+b.split('. ')[0].rstrip('.')+'.' for h,b in core)
+  revision=revision.replace('## Revision guide\n\n','## Revision guide\n\n'+core_revision+'\n\n',1)
+  recall=recall.replace('## Recall checklist\n\n','## Recall checklist\n\n'+core_recall+'\n\n',1)
  for tier,body in [('academic',academic),('revision',revision),('recall',recall)]:(folder/(tier+'.md')).write_text(body)
  labels=[title, *[h for h,b in sections]]
  # Keep long headings inside their boxes, with full labels in the accessible title.

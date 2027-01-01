@@ -46,6 +46,10 @@ Use a² − b² with a = x and b = 3. The factors are (x − 3)(x + 3).
 - Explain identities in your own words. Use the section above to check your explanation.
 - Explain new-book connections in your own words. Use the section above to check your explanation.
 
+## Why a remainder gives a factor
+
+Write p(x) = (x − a)q(x) + r. Substituting x = a gives r = p(a). Thus p(a) = 0 exactly when x − a divides p(x). For p(x) = x² − 5x + 6, p(2) = 0 and p(x) = (x − 2)(x − 3).
+
 ## Source and scope
 
 Polynomials chapter-end worksheet (Entrar assignment 225). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

@@ -23,3 +23,7 @@ kind: "Revision"
 ## Source and scope
 
 तुम कब जाओगे अतिथि notes (Entrar assignment 149); supplied examination portion. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Sparsh · Tum Kab Jaoge, Atithi](https://ncert.nic.in/textbook/pdf/ihsp103.pdf) · Selected claims only.

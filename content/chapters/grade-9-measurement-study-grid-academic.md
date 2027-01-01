@@ -41,6 +41,10 @@ Instrument resolution limits reported precision. Record readings consistently an
 - Explain scientific notation in your own words. Use the section above to check your explanation.
 - Explain uncertainty in your own words. Use the section above to check your explanation.
 
+## A dimensional conversion
+
+A length of 2 cm equals 0.02 m. A square with that side has area 0.0004 m², equal to 4 cm². Square the length conversion factor when converting an area. Repeated readings can agree closely and still share a systematic offset.
+
 ## Source and scope
 
 Annual examination portion · Advanced Science Physics; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

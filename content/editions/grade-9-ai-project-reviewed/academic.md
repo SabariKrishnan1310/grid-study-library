@@ -18,6 +18,10 @@ Collect relevant data with permission and check its quality. Explore patterns us
 
 A model uses data or rules to produce an output. Test a model on examples kept separate from training. Compare predictions with expected outcomes and examine different kinds of errors.
 
+## Interpreting evaluation errors
+
+For a classifier identifying leaking taps, a true positive is a leaking tap correctly flagged. A false positive is a sound tap flagged as leaking. A false negative is a leaking tap missed, and a true negative is a sound tap correctly ignored. Consider the consequences of each error before deciding whether the model is suitable.
+
 ## Ethics and deployment
 
 Fairness, privacy, transparency and accountability guide responsible use. Deployment places a tested system in a setting where it can be monitored. Feedback can lead back to problem scoping or data collection.

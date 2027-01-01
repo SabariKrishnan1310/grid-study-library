@@ -41,6 +41,10 @@ Place the intersection first, then exclusive regions and the outside region. Che
 - Explain operations in your own words. Use the section above to check your explanation.
 - Explain venn reasoning in your own words. Use the section above to check your explanation.
 
+## Counting overlapping sets
+
+If 18 students study French, 14 study Kannada and 5 study both, then 18 + 14 − 5 = 27 study at least one. The overlap was counted twice. The number studying neither requires the total class size.
+
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 1; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

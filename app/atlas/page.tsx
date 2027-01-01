@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "../../components/grid-link";
 import { summary } from "../../lib/catalog";
 import { chapterGroups, variant } from "../../lib/groups";
 export const metadata = { title: "Syllabus Atlas | GRID" };

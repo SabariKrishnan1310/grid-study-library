@@ -1,8 +1,18 @@
 ## Revision guide
 
+- **Relations** — A Cartesian product A × B contains ordered pairs (a,b). A relation from A to B is a subset of that product. Order matters in a pair.
+
+- **Functions** — A function assigns exactly one output in its codomain to each input in its domain. Different inputs may share an output. The range consists of actual outputs.
+
+- **Graphs** — A graph represents pairs (x, f(x)). A vertical line meeting the graph more than once violates the function condition for real-valued graphs.
+
 - **Mapping example** — Let A = {1, 2, 3} and f(x) = x² on A. The pairs are (1, 1), (2, 4), (3, 9). The range is {1, 4, 9}. Each input has exactly one output.
 
 - **Composition** — If f(x) = x + 1 and g(x) = 2x, then f(g(3)) = 7 while g(f(3)) = 8. The order of composition matters.
+
+- **Domain and range** — For f(x) = x² with domain {−2, −1, 0, 1, 2}, the range is {0, 1, 4}. Two inputs may share an output, so this function is not one-to-one on that domain.
+
+- **Inverse restriction** — For f(x) = 2x + 1 on the real numbers, solve y = 2x + 1 for x. The inverse is f⁻¹(y) = (y − 1)/2. Substituting f(x) returns x.
 
 ## Visual reference
 

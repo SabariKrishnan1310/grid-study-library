@@ -57,7 +57,7 @@ Fraction of full turn × circumference. Semicircle arc **\= πr**; quarter-circl
 
 **Sector perimeter** = arc + two radii:
 
-\\(P\_{\\text{sector}}=\\ell+2r\\)
+\(P_{\mathrm{sector}}=\ell+2r\)
 
 **Use the symbol, not a rounded value:** π is exact in formulas. For decimal answers, use the approximation requested in the question.
 
@@ -105,7 +105,7 @@ Triangle condition: **a+b>c, a+c>b, b+c>a**; non-degenerate only.
 
 **Cyclic:** all four vertices lie on one circle. Let **s=(a+b+c+d)/2**:
 
-A=√\[(s−a)(s−b)(s−c)(s−d)\]
+\(A=\sqrt{(s-a)(s-b)(s-c)(s-d)}\)
 
 **Brahmagupta** applies only to cyclic quadrilaterals; every rectangle is cyclic.
 
@@ -119,7 +119,7 @@ A=√\[(s−a)(s−b)(s−c)(s−d)\]
 
 **Sector** (central angle θ°):
 
-Asector = (θ/360°) · πr²
+\(A_{\mathrm{sector}}=\frac{\theta}{360^\circ}\pi r^2\)
 
 **Semicircle:** arc **πr**; area **½πr²**; full boundary including diameter **πr + 2r**.
 
@@ -133,7 +133,7 @@ Asector = (θ/360°) · πr²
 
 “Square” a shape = construct a square with equal area. For rectangle sides **a, b**:
 
-Arect = ab ⇒ equal-area square side = √(ab)
+\(A_{\mathrm{rect}}=ab\) ⇒ equal-area square side \(=\sqrt{ab}\)
 
 Baudhāyana’s construction in the _Śulbasūtra_ (c. 800 BCE) turns a rectangle (a > b) into an equal-area square. This is area equality, not shape equality.
 
@@ -141,11 +141,15 @@ Baudhāyana’s construction in the _Śulbasūtra_ (c. 800 BCE) turns a rectangl
 
 If all lengths scale by **k**, areas scale by **k²**. Thus for similar shapes **P²/A** stays constant; it depends on shape, not size.
 
-**Square:** P²/A = 16**Equilateral △:** 36/√3 = 12√3**Circle:** C²/A = 4π**Rectangle:** P²/A = 4(l+w)²/(lw)**Square case:** l = w = a, so P²/A = 16
+- **Square:** P²/A = 16
+- **Equilateral triangle:** P²/A = 36/√3 = 12√3
+- **Circle:** C²/A = 4π
+- **Rectangle:** P²/A = 4(l+w)²/(lw)
+- **Square case:** l = w = a, so P²/A = 16
 
 **Special case** = general result under added condition (square is rectangle when **l=w**). The broader result is its **generalisation**. Area-preserving cut-and-slide turns a parallelogram into a rectangle.
 
-## 11 · Symbols & Meaning
+## 10 · Symbols & Meaning
 
 **P** perimeter
 

@@ -43,6 +43,10 @@ Read titles, units, axes and source labels. Distinguish absolute quantities from
 - Explain visual displays in your own words. Use the section above to check your explanation.
 - Explain interpretation in your own words. Use the section above to check your explanation.
 
+## A weighted mean example
+
+A group of 10 with mean 60 has total 600; a group of 20 with mean 75 has total 1500. The combined mean is 2100/30 = 70. Averaging 60 and 75 directly gives 67.5, which is wrong because group sizes differ.
+
 ## Source and scope
 
 How Quantities Combine: Understanding Data (Entrar assignment 17). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

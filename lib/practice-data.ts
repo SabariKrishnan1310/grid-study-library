@@ -1,3 +1,4 @@
+import { mathScienceMarking } from "./math-science-marking.ts";
 import { extendedQuestions } from "./extended-questions.ts";
 import { writtenQuestions } from "./written-questions.ts";
 import { supplementQuestions } from "./supplement-questions.ts";
@@ -641,7 +642,7 @@ const objectiveQuestions: PracticeQuestion[] = rows.map(
   }),
 );
 
-export const questions: PracticeQuestion[] = [
+const allQuestions: PracticeQuestion[] = [
   ...objectiveQuestions,
   ...extendedQuestions,
   ...writtenQuestions,
@@ -655,3 +656,5 @@ export const questions: PracticeQuestion[] = [
   ...grammarQuestions,
   ...supplementQuestions,
 ];
+
+export const questions: PracticeQuestion[] = allQuestions.map((question) => mathScienceMarking[question.id] ? { ...question, criteria: mathScienceMarking[question.id] } : question);

@@ -19,7 +19,7 @@ kind: "Revision"
 
 - **Worked example** — A circle has radius 5 cm.
 
-![I’m Up and Down, and Round and Round visual model: Radius and chord, Central angle, Angle at circumference](__GRID_BASE__/media/grid-maths-circles.svg)
+![I’m Up and Down, and Round and Round visual model: Radius and chord, Perpendicular bisector, Chord length relation](__GRID_BASE__/media/grid-maths-circles.svg)
 
 ## Test yourself
 

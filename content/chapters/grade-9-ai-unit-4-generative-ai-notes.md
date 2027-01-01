@@ -31,7 +31,7 @@ Unit 4 / Introduction to Generative AI
 
 ## How do generative models learn?
 
-<div class="grid2"><div class="pair"><h3>Supervised learning / discriminative modelling</h3><ul class="study-points"><li>People provide examples with categories or labels; the model learns to classify items.</li></ul></div><div class="pair"><h3>Unsupervised or self-supervised learning / generative modelling</h3><ul class="study-points"><li>The model examines unlabelled data and finds patterns or structure without a person labelling each example.</li></ul></div></div>
+<div class="grid2"><div class="pair"><h3>Discriminative modelling</h3><ul class="study-points"><li>A model learns to distinguish categories or predict labels, often using labelled examples.</li></ul></div><div class="pair"><h3>Generative modelling</h3><ul class="study-points"><li>A model learns patterns in data to generate new examples. Training may use self-supervision or labelled data, depending on the task.</li></ul></div></div>
 
 <div class="note"><span class="label">Key distinction</span>A generative model uses learned patterns to create content. The output is newly assembled; it is not automatically a verified copy of a real-world fact.</div>
 

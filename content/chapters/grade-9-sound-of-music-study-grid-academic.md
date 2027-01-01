@@ -44,3 +44,7 @@ Evelyn learns to sense vibrations with guidance; Bismillah Khan develops shehnai
 ## Source and scope
 
 The Sound of Music reference notes (Entrar assignments 181 and 218). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Beehive · The Sound of Music](https://www.ncert.nic.in/textbook/pdf/iebe102.pdf) · Selected claims only.

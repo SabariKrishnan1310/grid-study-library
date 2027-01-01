@@ -39,3 +39,7 @@ The traveller cannot see the future of either route and cannot take both. The ro
 ## Source and scope
 
 The Road Not Taken notes (Entrar assignments 217 and 245). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [Poetry Foundation · The Road Not Taken](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) · Selected claims only.

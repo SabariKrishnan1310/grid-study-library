@@ -23,3 +23,7 @@ kind: "Revision"
 ## Source and scope
 
 नए इलाके में और खुशबू रचते हैं हाथ notes (Entrar assignment 11); supplied examination portion. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Sparsh · Khushboo Rachte Hain Haath](https://ncert.nic.in/textbook/pdf/ihsp110.pdf) · Selected claims only.

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "../components/grid-link";
 import { ArrowLeft, Library } from "lucide-react";
 
 export default function NotFound() {

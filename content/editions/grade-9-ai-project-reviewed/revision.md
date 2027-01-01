@@ -10,6 +10,8 @@
 
 - **Ethics and deployment** — Fairness, privacy, transparency and accountability guide responsible use. Deployment places a tested system in a setting where it can be monitored. Feedback can lead back to problem scoping or data collection.
 
+- **Interpreting evaluation errors** — For a classifier identifying leaking taps, a true positive is a leaking tap correctly flagged. A false positive is a sound tap flagged as leaking. A false negative is a leaking tap missed, and a true negative is a sound tap correctly ignored. Consider the consequences of each error before deciding whether the model is suitable.
+
 ![AI Reflection, Project Cycle and Ethics teaching diagram: Problem scoping, Data and modelling, Evaluation and deployment](__GRID_BASE__/media/grid-ai-project.svg)
 
 ## Check your understanding

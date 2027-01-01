@@ -38,6 +38,10 @@ With forward positive, a car travelling at 10 m/s brakes at −2 m/s². It stops
 
 **Check your answers** Speed = 5 m/s. Final velocity = 6 m/s.
 
+## Signed area under a graph
+
+A velocity–time graph rises uniformly from 4 to 16 m/s over 6 s. Its slope is 2 m/s². The trapezium area is (4 + 16) × 6/2 = 60 m of displacement. Area below the time axis contributes negatively.
+
 ## Source and scope
 
 NCERT Grade 9 Science, Motion; GRID Motion notes. Worked examples are original. Check the prescribed edition and class worksheets for additional requirements.

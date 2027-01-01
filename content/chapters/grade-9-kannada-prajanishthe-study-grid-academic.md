@@ -39,3 +39,7 @@ kind: "Notes"
 ## Source and scope
 
 ಪ್ರಜಾನಿಷ್ಠೆ notes (Entrar assignment 228); supplied examination portion. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [Prajanishte · lesson study questions](https://kannadadeevige.in/9th-standard-prajanishte-question-and-answer-notes/) · Selected claims only.

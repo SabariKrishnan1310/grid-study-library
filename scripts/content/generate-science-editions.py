@@ -16,7 +16,14 @@ for slug,title,subject,source,labels,sections,qa in rows:
     academic='## Visual model\n\n'+pic+'\n\n'+'\n\n'.join('## '+h+'\n\n'+b for h,b in sections)+'\n\n## Check and explain\n\n### '+qa[0]+'\n\n'+qa[1]+'\n'
     revision='## Revision guide\n\n'+'\n\n'.join('- **'+h+'** — '+b for h,b in sections if h!='Worked example')+'\n\n'+pic+'\n\n## Check your understanding\n\n**'+qa[0]+'**\n\n'+qa[1]+'\n'
     recall='## Recall checklist\n\n'+'\n\n'.join('- **'+h+'** — '+b.split('. ')[0].rstrip('.')+'.' for h,b in sections)+'\n\n'+pic+'\n\n## Recall question\n\n'+qa[0]+'\n'
+    if (ROOT/('scripts/content/'+slug+'-supplement.md')).exists():
+        academic += '\n' + (ROOT/('scripts/content/'+slug+'-supplement.md')).read_text()
     question, explanation = checks[slug]
     academic += '\n## Diagnose a misconception\n\n'+question+'\n\n**Reasoning:** '+explanation+'\n'
+    for tier in ('revision','recall'):
+        extra = ROOT/('scripts/content/'+slug+'-'+tier+'-supplement.md')
+        if extra.exists():
+            if tier == 'revision': revision += '\n' + extra.read_text()
+            else: recall += '\n' + extra.read_text()
     for tier,body in [('academic',academic),('revision',revision),('recall',recall)]:
         (folder/(tier+'.md')).write_text(body)

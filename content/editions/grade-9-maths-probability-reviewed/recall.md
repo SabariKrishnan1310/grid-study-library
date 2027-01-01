@@ -14,4 +14,4 @@
 
 ## Test yourself
 
-A fair die is rolled. What is P(number greater than 4)?
+A fair die is rolled. What is P(number less than 3)?

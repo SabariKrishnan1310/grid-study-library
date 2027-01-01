@@ -1,0 +1,216 @@
+[
+  {
+    "paper": "annual-english",
+    "sections": [
+      {
+        "title": "Section A · Multiple choice",
+        "questions": [
+          {
+            "id": "grid-extra-24",
+            "answer": "Personification",
+            "hash": "4a97c8846e457b8898de5c9b28d819ebbbc94a7c5703051f6ed71f843a06e5c0",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-extra-25",
+            "answer": "Olga",
+            "hash": "de94cee70515311a4ab4c6c808b3a095a3b81df5d9ef689cdffd9b18da93ac75",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-extra-26",
+            "answer": "The list of names is ready.",
+            "hash": "7c53773c7a63023557a123598a9c99009e4711e24d7c4bbab30a2f022ed1aa66",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-extra-27",
+            "answer": "an",
+            "hash": "baf53e936d5dfc794813e093f97730b7baf861a2083f9f78e9dcf450684b8591",
+            "type": "MCQ",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "title": "Section B · Written responses",
+        "questions": [
+          {
+            "id": "grid-written-1",
+            "answer": "Mira said that she had finished her project, assuming a later report. The pronoun and possessive change to match Mira, and present perfect backshifts to past perfect.",
+            "hash": "552c2078c637f5f2b18cbca78716d8ec2f0f35f905d96adfd7fb587487fb5461",
+            "type": "Written response",
+            "marks": 3
+          },
+          {
+            "id": "grid-written-2",
+            "answer": "The box of pencils is on the table. The head noun box is singular, so the verb is “is”.",
+            "hash": "2b47f3d1366bd0f0ff6ba9a50a39f7fce534f892886866661727bf9a582b959f",
+            "type": "Written response",
+            "marks": 3
+          },
+          {
+            "id": "grid-written-3",
+            "answer": "You must submit the form today. Must expresses strong obligation and is followed by the base verb submit.",
+            "hash": "6c0b5e7ff6e2c1fc824cbd2dd4afe07b6dd522d452f0c39de1b0774f0105c026",
+            "type": "Written response",
+            "marks": 3
+          },
+          {
+            "id": "grid-written-24",
+            "answer": "Evelyn learns to perceive vibrations through training and guidance. Bismillah Khan develops shehnai practice with his uncle and through sustained discipline. Both connect practice with artistic achievement.",
+            "hash": "2f3ecc409998fc4113f749e45134e7d940af8d586b844ec91109ae00da790783",
+            "type": "Written response",
+            "marks": 3
+          },
+          {
+            "id": "grid-written-25",
+            "answer": "The speaker treats the wind as an agent that tests weak structures. This makes adversity concrete and supports the message that preparation and resilience matter.",
+            "hash": "3378ede12c705f0bb95185da8a5e05b0f475d2536e70a056645c5ae7df28ec2f",
+            "type": "Written response",
+            "marks": 3
+          },
+          {
+            "id": "grid-written-26",
+            "answer": "Their similarity makes the choice uncertain. The poem explores how people interpret decisions afterward, rather than proving one route was obviously better.",
+            "hash": "ada5696d7931f4a0e01a966994e56d0e7646d20d9b65d84feaa59dcc6379229b",
+            "type": "Written response",
+            "marks": 3
+          },
+          {
+            "id": "grid-written-27",
+            "answer": "Greenfield School\nNOTICE\n5 January 2027\nReading Club Meeting\nAll Grade IX reading club members are invited to meet on 8 January at 2 p.m. in the school library to select books for the next discussion. Please inform the organiser if you cannot attend.\nRiya Shah\nClub Secretary",
+            "hash": "658f3727750524859393d262f512c26a23b0ab1a96f9b5f71ec02423377a926e",
+            "type": "Written response",
+            "marks": 3
+          }
+        ]
+      }
+    ],
+    "scope": "Question answers and section placement checked against original practice prompts. Written criteria support self-marking and are not an official school scheme."
+  },
+  {
+    "paper": "english-grammar",
+    "sections": [
+      {
+        "title": "Section A · Multiple choice",
+        "questions": [
+          {
+            "id": "grid-practice-20",
+            "answer": "is",
+            "hash": "b94d1ee750dafe336a806effb951f6aefb23a384e7fb78ef1434043d9f9dc014",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-22",
+            "answer": "He doesn't know.",
+            "hash": "ecd89b4e2e112402afcdf4780e1c355c18070b672118e4c1df18f7525874ad17",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-23",
+            "answer": "She said that she was tired.",
+            "hash": "29e29296bc6cafef82e7edb83d2f072405b691fe22c1bb92d1ab7f0fe1fb893a",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-24",
+            "answer": "an",
+            "hash": "cfa28d713b54795c10360d349021116fe9e7cc270bc7de9c1b495217c52b4c62",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-26",
+            "answer": "The project was completed by the team.",
+            "hash": "01db6b7d171dd78753ace65589ce6549dbf88b518860490188c64bf5563c88d8",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-28",
+            "answer": "might",
+            "hash": "6905c743dcb80fdded4f570957a3c19b49cee0b5b29fec96a34f9d5f41333651",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-52",
+            "answer": "is",
+            "hash": "834cc6015afa451e58655179816547bfd17de1149af2500cd0bd4e1dc0f55507",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-53",
+            "answer": "wrote",
+            "hash": "c4d5c7375c493eeb47aeb72ce19aaf10b73067ac1a550dd8977aceea6141bd81",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-55",
+            "answer": "He asked where I lived.",
+            "hash": "53e3f5643f281b83ddd29994c293aebf82f8cf0d89a188502d38e7402fafda3e",
+            "type": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-57",
+            "answer": "some",
+            "hash": "61eaa4bb27a4b5913e81d7916e5d09d2f43c60252d31e3a6f1ff0e1854eaec9b",
+            "type": "MCQ",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "title": "Section B · Short responses",
+        "questions": [
+          {
+            "id": "grid-practice-21",
+            "answer": "goes",
+            "hash": "3632d80fa3d77bb9d2d41ce1cf6e3935d75296bf8409f827b1edb0af31160710",
+            "type": "Fill in the blank",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-25",
+            "answer": "will stay",
+            "hash": "7f167cb37acb45077137c4ca7aa36656096f9a845e7307d668594b3d2a33709f",
+            "type": "Fill in the blank",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-27",
+            "answer": "has",
+            "hash": "6586bf818664a97568f4136ebaf1243579cbe38ba0f2baf9e5fdb9a4938d21f5",
+            "type": "Fill in the blank",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-54",
+            "answer": "her",
+            "hash": "82a755fff31428d1152d8cbbd1fe6cddc07625fe408b77d1f4be0abbd1b46016",
+            "type": "Fill in the blank",
+            "marks": 1
+          },
+          {
+            "id": "grid-practice-56",
+            "answer": "were",
+            "hash": "110ba976a1accdf400c40f5fd85d86fd121d07347c3b8decbdd180300801e966",
+            "type": "Fill in the blank",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "scope": "Question answers and section placement checked against original practice prompts. Written criteria support self-marking and are not an official school scheme."
+  }
+]

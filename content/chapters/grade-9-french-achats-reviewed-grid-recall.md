@@ -15,7 +15,7 @@ kind: "Revision"
 
 - **Polite requests** — Je voudrais is a polite way to ask for something.
 
-- **The pronoun en** — En can replace a phrase introduced by de when it refers to a quantity.
+- **The pronoun en** — En can replace a partitive or indefinite noun phrase; retain an expressed quantity.
 
 - **Original dialogue** — Client : Je voudrais un kilo de pommes, s’il vous plaît.
 
@@ -28,5 +28,5 @@ Complete: Je voudrais une bouteille ___ eau.
 
 ## Source references
 
-- [Entre Jeunes I · CBSE French contents](https://cbsefrench.com/cbseResources/gradesIX_X/entreJeunes1/0B_Contents.pdf)
+- [Entre Jeunes I · Leçon 8, pp. 96–101](https://cbsefrench.com/cbseResources/gradesIX_X/entreJeunes1/00EntreJeunes1_FullBook.pdf#page=105)
 - GRID original explanations and practice

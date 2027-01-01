@@ -24,3 +24,7 @@ Why is the title appropriate?
 ## Source and scope
 
 A Truly Beautiful Mind notes (Entrar assignments 99 and 116). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Beehive · A Truly Beautiful Mind](https://www.ndl.iitkgp.ac.in/se_document/ncert/ncert/826381b3d93662ae8cd19145c76ad8d3) · Selected claims only.

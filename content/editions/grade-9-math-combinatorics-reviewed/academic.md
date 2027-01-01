@@ -36,6 +36,14 @@ For a three-letter code using five distinct letters without repetition, there ar
 
 If a code must start with one of two specified letters, count the first choice separately. With five available distinct letters and no repetition, there are 2 × 4 × 3 = 24 such three-letter codes.
 
+## Order changes the count
+
+Choosing a captain and vice-captain from 8 students gives 8 × 7 = 56 ordered choices. Choosing two representatives with identical roles gives 8 × 7 / 2 = 28 unordered pairs.
+
+## Restricted counting
+
+A four-digit code using digits 1–5 without repetition has 5 × 4 × 3 × 2 = 120 possibilities. If the first digit must be 1, there are 4 × 3 × 2 = 24.
+
 ## Practice with answer
 
 ### How many unordered pairs can be chosen from six objects?

@@ -1,0 +1,94 @@
+{
+  "grid-french-achats-written": [
+    "Insert d’ before eau.",
+    "Write the complete phrase une bouteille d’eau."
+  ],
+  "grid-french-diner-written": [
+    "Replace au restaurant with y.",
+    "Place y before va: Elle y va."
+  ],
+  "grid-french-mode-written": [
+    "Use the feminine noun robe.",
+    "Use the feminine adjective rouge in une robe rouge."
+  ],
+  "grid-french-fetes-written": [
+    "Use the conditional present of venir.",
+    "Complete the result clause with je viendrais."
+  ],
+  "grid-french-francophonie-written": [
+    "Use en before France.",
+    "Complete the sentence Elle habite en France."
+  ],
+  "grid-hindi-grammar-written": [
+    "अन्याय में अ उपसर्ग पहचानें।",
+    "न्याय के अर्थ में हुए परिवर्तन को समझाएँ।"
+  ],
+  "grid-kannada-grammar-written": [
+    "ದೇವ ಮತ್ತು ಆಲಯವನ್ನು ಸೇರಿಸಿ ದೇವಾಲಯ ಎಂದು ಬರೆಯಿರಿ.",
+    "ಸ್ವರಸಂಧಿಯಲ್ಲಿ ಸ್ವರಗಳ ಸಂಯೋಜನೆಯನ್ನು ಗುರುತಿಸಿ."
+  ],
+  "grid-sanskrit-grammar-written": [
+    "मित्रेण को तृतीया एकवचन पहचानें।",
+    "सह के साथ तृतीया का प्रयोग बताएँ।"
+  ],
+  "grid-english-writing-written": [
+    "Include occasion, date, time and venue.",
+    "Provide a reply method and suitable greeting and closing."
+  ],
+  "grid-english-reading-written": [
+    "Identify 35 of 100 as the afternoon group.",
+    "Calculate 35/100 × 100 = 35%."
+  ],
+  "grid-hindi-r3-written": [
+    "धन जमा करने की सीमा बताएँ।",
+    "धन के उचित उपयोग का महत्व स्पष्ट करें।"
+  ],
+  "grid-sanskrit-r3-written": [
+    "त् को दन्त्य व्यंजन पहचानें।",
+    "त-वर्ग का उच्चारणस्थान दन्त बताएँ।"
+  ],
+  "grid-kannada-r3-written": [
+    "ಪಾತ್ರದ ಗುಣವನ್ನು ಸೂಚಿಸಿ.",
+    "ಪಾಠದ ಘಟನೆಯನ್ನು ಗುಣದೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ."
+  ],
+  "grid-art-portrait-written": [
+    "Explain how the centre line aligns features.",
+    "Describe how the line changes on a turned head."
+  ],
+  "grid-sanskrit-aviveka-written": [
+    "रक्त देखकर नेवले को दोषी मानने की बात बताएँ।",
+    "पूरी स्थिति समझे बिना निर्णय करने की भूल स्पष्ट करें।"
+  ],
+  "grid-sanskrit-patheyam-written": [
+    "पाथेयम् को यात्रा के मार्गदर्शन से जोड़ें।",
+    "सुभाषितों की उपयोगिता समझाएँ।"
+  ],
+  "grid-sanskrit-vijayatam-written": [
+    "स्वतंत्रता के लिए साहस का उल्लेख करें।",
+    "सामूहिक सहयोग का महत्व बताएँ।"
+  ],
+  "grid-sanskrit-vidyaya-written": [
+    "सत्संग से विचार और वाणी में सुधार बताएँ।",
+    "आचरण में सुधार का संबंध समझाएँ।"
+  ],
+  "grid-sanskrit-karmana-written": [
+    "दूसरों के कर्तव्यपालन का उल्लेख करें।",
+    "सेवा और सदाचार की सीख स्पष्ट करें।"
+  ],
+  "grid-sanskrit-tat-tvam-written": [
+    "पिता के प्रश्नों का उद्देश्य ज्ञान पर विचार करना बताएँ।",
+    "पुत्र के गर्व को छोड़ने का संबंध समझाएँ।"
+  ],
+  "grid-sanskrit-tarave-written": [
+    "वृक्षों से फल और छाया मिलने का उल्लेख करें।",
+    "अन्य जीवों के लिए उनकी उपयोगिता बताएँ।"
+  ],
+  "grid-sanskrit-dharmavriddha-written": [
+    "बाहरी रूप या आयु को ज्ञान का निश्चित मानदंड न मानें।",
+    "ज्ञान और चरित्र के मूल्यांकन की बात स्पष्ट करें।"
+  ],
+  "grid-sanskrit-kavayami-written": [
+    "जुलाहे की सहज अभिव्यक्ति का उल्लेख करें।",
+    "राजा की प्रसन्नता को काव्य के सौंदर्य से जोड़ें।"
+  ]
+}

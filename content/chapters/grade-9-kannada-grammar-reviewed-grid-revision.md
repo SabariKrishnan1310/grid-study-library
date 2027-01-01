@@ -34,3 +34,4 @@ kind: "Revision"
 
 - Supplied Grade IX examination portions
 - GRID original explanations and practice
+- [Karnataka SCERT Kannada grammar · selected examples](https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_Kannada_Reader_Text.pdf) · Selected claims only.

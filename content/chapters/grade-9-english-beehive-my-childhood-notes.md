@@ -231,3 +231,7 @@ Undistinguished
 Ordinary-looking; not especially noticeable.
 
 **Source and scope:** This portion follows the school revision tracker. Text checked against NCERT Beehive, Class IX, Chapter 6 “My Childhood”, 2025–26 reprint, pp. 68–79. Entrar material was unavailable; the tracker’s old Beehive portion is not confirmed as the school’s current LMS assignment. [NCERT chapter source](https://www.ncert.nic.in/textbook/pdf/iebe1ps.pdf).
+
+## Source references
+
+- [NCERT Beehive · My Childhood](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf) · Selected claims only.

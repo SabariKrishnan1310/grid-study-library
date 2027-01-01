@@ -53,6 +53,10 @@ a = (16 − 4)/6 = 2 m/s².
 - Explain graphs in your own words. Use the section above to check your explanation.
 - Explain uniform acceleration in your own words. Use the section above to check your explanation.
 
+## Signed area under a graph
+
+A velocity–time graph rises uniformly from 4 to 16 m/s over 6 s. Its slope is 2 m/s². The trapezium area is (4 + 16) × 6/2 = 60 m of displacement. Area below the time axis contributes negatively.
+
 ## Source and scope
 
 Motion – Chapter notes (Entrar assignment 248). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

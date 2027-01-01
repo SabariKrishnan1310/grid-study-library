@@ -1,8 +1,20 @@
 ## Revision guide
 
+- **Valence electrons** — Outer-shell electrons participate in bonding. Atoms can achieve lower-energy arrangements by transferring or sharing electrons. The octet rule is a useful elementary guide with exceptions.
+
+- **Ionic bonding** — Electron transfer forms oppositely charged ions. Electrostatic attraction holds the ions in a lattice. Ionic compounds often conduct when molten or dissolved because ions can move.
+
+- **Covalent bonding** — Atoms share electron pairs. A single bond shares one pair, a double two and a triple three. Molecular properties depend on bonding and intermolecular forces.
+
+- **Formula reasoning** — Balance charges for ionic formulas. For simple covalent structures, count the available electrons and check the bonding around each atom.
+
 - **Electron transfer** — Magnesium loses two electrons to form Mg²⁺. Oxygen gains two to form O²⁻. The charge-balanced formula is MgO. The solid contains a lattice of ions.
 
 - **Electron sharing** — In H₂, two hydrogen atoms share one pair of electrons. In O₂, two pairs are shared in the simple Lewis model. Count valence electrons before drawing bonds.
+
+- **Polarity and sharing** — In H₂ the shared pair is attracted equally by identical atoms. In HCl the pair is attracted more strongly by chlorine, producing a polar covalent bond.
+
+- **Charge balance** — For aluminium oxide, Al³⁺ and O²⁻ must balance. Two aluminium ions contribute +6 and three oxide ions contribute −6, giving Al₂O₃.
 
 ## Visual reference
 

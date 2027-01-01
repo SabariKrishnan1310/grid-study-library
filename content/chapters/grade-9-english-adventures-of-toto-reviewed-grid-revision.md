@@ -34,3 +34,14 @@ The concealed monkey is discovered and the ticket collector treats him as a char
 
 - [NCERT Class 9 Moments · The Adventures of Toto](https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf)
 - GRID original study explanations and practice
+
+- [NCERT excerpt · Adventures Of Toto](https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=51)
+
+## Toto’s return to the tonga-driver
+
+Grandfather buys Toto for five rupees. At the end, repeated damage to household possessions makes keeping him too expensive. Grandfather sells him back to the tonga-driver for three rupees. The difference helps explain the narrator’s final judgement.
+
+
+## Text reference
+
+[NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)

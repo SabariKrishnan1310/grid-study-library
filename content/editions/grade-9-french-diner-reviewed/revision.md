@@ -6,7 +6,7 @@
 
 - **At a restaurant** — Je prends… and Je voudrais… can introduce an order. Ask for a table with Une table pour quatre, s’il vous plaît.
 
-- **Pronouns** — Y can replace a place introduced by à: Nous allons au restaurant → Nous y allons. En can replace a quantity or a phrase introduced by de.
+- **Pronouns** — Y can replace a place introduced by à: Nous allons au restaurant → Nous y allons. En can replace a phrase introduced by de or a quantity. For a question about the dish, use Quel plat préférez-vous ? or Qu’est-ce que vous prenez ?
 
 - **Recent past** — Venir de plus an infinitive expresses a recent action. Nous venons de dîner means we have just eaten dinner.
 

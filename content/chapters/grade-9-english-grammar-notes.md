@@ -108,3 +108,7 @@ Fast checkCross out the interrupting phrase, identify the subject head, then cho
 -   Match the verb to the true subject, not the nearest noun in a phrase.
 
 **Source and scope:** Covers the school tracker’s Reported Speech, Articles, and Subject Verb Concord portions. The examples are original teaching examples; Entrar rules and school-specific exceptions could not be checked. The general CBSE Class IX 2026–27 R1 syllabus lists Reported Speech and Subject–Verb Concord, but lists _Determiners_ rather than a separate Articles item. This note follows the supplied school tracker. [Official syllabus, pp. 12–13](https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf).
+
+## Source references
+
+- [British Council · Reported speech](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech) · Selected claims only.

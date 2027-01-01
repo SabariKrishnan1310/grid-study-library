@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import Link from "next/link";
+import Link from "./grid-link";
 import { Plus, Trash2, Download, ArrowUp, ArrowDown } from "lucide-react";
 import { useGrid } from "./shell";
 import { pack, offlineDownload } from "./actions";

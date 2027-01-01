@@ -14,7 +14,7 @@ kind: "Notes"
 
 ## Earth systems
 
-Atmosphere, hydrosphere, geosphere and biosphere interact. Energy enters mainly as solar radiation and leaves as infrared radiation. Matter moves between systems through cycles.
+Atmosphere, hydrosphere, geosphere, cryosphere and biosphere interact. The cryosphere includes frozen water such as glaciers and ice sheets and overlaps with the hydrosphere. Energy enters mainly as solar radiation and leaves as infrared radiation. Matter moves between systems through cycles.
 
 ## Solar radiation
 
@@ -50,6 +50,10 @@ Land heats faster than water. Rising warmer air over land can be replaced by coo
 - Explain pressure and wind in your own words. Use the section above to check your explanation.
 - Explain ocean currents in your own words. Use the section above to check your explanation.
 - Explain biogeochemical cycles in your own words. Use the section above to check your explanation.
+
+## Heat transport and coastal weather
+
+Land usually heats faster than nearby water in daytime. Rising warm air over land can be replaced by cooler marine air. Ocean currents also redistribute heat, affecting coastal temperatures. Local conditions can modify these patterns.
 
 ## Source and scope
 

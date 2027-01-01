@@ -36,3 +36,7 @@ How does personification support the theme?
 ## Source and scope
 
 Wind reference notes (Entrar assignment 206). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT · Wind and its discussion](https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf) · Selected claims only.

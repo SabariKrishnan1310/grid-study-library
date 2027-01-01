@@ -13,8 +13,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "Use d’ before a vowel: une bouteille d’eau.",
     "type": "Written response",
     "criteria": [
-      "Use d’ before a vowel: une bouteille d’eau.",
-      "Use the relevant French rule or vocabulary."
+      "Insert d’ before eau.",
+      "Write the complete phrase une bouteille d’eau."
     ],
     "grammar": true
   },
@@ -30,8 +30,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "Elle y va. The pronoun y replaces the place phrase.",
     "type": "Written response",
     "criteria": [
-      "Elle y va. The pronoun y replaces the place phrase.",
-      "Use the relevant French rule or vocabulary."
+      "Replace au restaurant with y.",
+      "Place y before va: Elle y va."
     ],
     "grammar": true
   },
@@ -47,8 +47,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "Une robe rouge. Robe is feminine singular.",
     "type": "Written response",
     "criteria": [
-      "Une robe rouge. Robe is feminine singular.",
-      "Use the relevant French rule or vocabulary."
+      "Use the feminine noun robe.",
+      "Use the feminine adjective rouge in une robe rouge."
     ],
     "grammar": true
   },
@@ -58,14 +58,14 @@ export const languageQuestions: PracticeQuestion[] = [
     "topic": "Les fêtes",
     "chapter": "grade-9-french-fetes-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Complete: Si j’avais le temps, je ___.",
+    "prompt": "Complete with venir: Si j’avais le temps, je ___.",
     "options": [],
     "answer": "A possible answer is viendrais. The result uses the conditional present.",
     "explanation": "A possible answer is viendrais. The result uses the conditional present.",
     "type": "Written response",
     "criteria": [
-      "A possible answer is viendrais. The result uses the conditional present.",
-      "Use the relevant French rule or vocabulary."
+      "Use the conditional present of venir.",
+      "Complete the result clause with je viendrais."
     ],
     "grammar": true
   },
@@ -81,8 +81,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "Use en: Elle habite en France.",
     "type": "Written response",
     "criteria": [
-      "Use en: Elle habite en France.",
-      "Use the relevant French rule or vocabulary."
+      "Use en before France.",
+      "Complete the sentence Elle habite en France."
     ],
     "grammar": true
   },
@@ -94,12 +94,12 @@ export const languageQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "ब्राह्मण से क्या भूल हुई?",
     "options": [],
-    "answer": "उसने रक्त देखकर पूरी स्थिति समझे बिना नेवले को दोषी मान लिया।",
-    "explanation": "उसने रक्त देखकर पूरी स्थिति समझे बिना नेवले को दोषी मान लिया।",
+    "answer": "उसने रक्त देखकर बिना पूरी स्थिति समझे नेवले को बच्चे का शत्रु मानकर मार दिया। नेवले ने वास्तव में बच्चे की रक्षा की थी।",
+    "explanation": "उसने रक्त देखकर बिना पूरी स्थिति समझे नेवले को बच्चे का शत्रु मानकर मार दिया। नेवले ने वास्तव में बच्चे की रक्षा की थी।",
     "type": "Written response",
     "criteria": [
-      "उसने रक्त देखकर पूरी स्थिति समझे बिना नेवले को दोषी मान लिया।",
-      "प्रश्न से संबंधित प्रसंग स्पष्ट करें।"
+      "रक्त देखकर नेवले को दोषी मानने की बात बताएँ।",
+      "पूरी स्थिति समझे बिना निर्णय करने की भूल स्पष्ट करें।"
     ],
     "grammar": false
   },
@@ -115,8 +115,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "सुभाषित जीवन की यात्रा में उपयोगी मार्गदर्शन देते हैं।",
     "type": "Written response",
     "criteria": [
-      "सुभाषित जीवन की यात्रा में उपयोगी मार्गदर्शन देते हैं।",
-      "प्रश्न से संबंधित प्रसंग स्पष्ट करें।"
+      "पाथेयम् को यात्रा के मार्गदर्शन से जोड़ें।",
+      "सुभाषितों की उपयोगिता समझाएँ।"
     ],
     "grammar": false
   },
@@ -132,8 +132,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "देश की स्वतंत्रता के लिए साहस और सामूहिक सहयोग का महत्व मुख्य विचार है।",
     "type": "Written response",
     "criteria": [
-      "देश की स्वतंत्रता के लिए साहस और सामूहिक सहयोग का महत्व मुख्य विचार है।",
-      "प्रश्न से संबंधित प्रसंग स्पष्ट करें।"
+      "स्वतंत्रता के लिए साहस का उल्लेख करें।",
+      "सामूहिक सहयोग का महत्व बताएँ।"
     ],
     "grammar": false
   },
@@ -149,8 +149,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "सत्संग से विचार, वाणी और आचरण में सुधार होता है।",
     "type": "Written response",
     "criteria": [
-      "सत्संग से विचार, वाणी और आचरण में सुधार होता है।",
-      "प्रश्न से संबंधित प्रसंग स्पष्ट करें।"
+      "सत्संग से विचार और वाणी में सुधार बताएँ।",
+      "आचरण में सुधार का संबंध समझाएँ।"
     ],
     "grammar": false
   },
@@ -166,8 +166,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "दूसरों के कर्तव्यपालन से मुनि समझते हैं कि सेवा और सदाचार का भी महत्वपूर्ण स्थान है।",
     "type": "Written response",
     "criteria": [
-      "दूसरों के कर्तव्यपालन से मुनि समझते हैं कि सेवा और सदाचार का भी महत्वपूर्ण स्थान है।",
-      "प्रश्न से संबंधित प्रसंग स्पष्ट करें।"
+      "दूसरों के कर्तव्यपालन का उल्लेख करें।",
+      "सेवा और सदाचार की सीख स्पष्ट करें।"
     ],
     "grammar": false
   },
@@ -183,8 +183,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "वे पुत्र को ज्ञान के गहरे अर्थ पर विचार करने और अपना गर्व छोड़ने में सहायता देते हैं।",
     "type": "Written response",
     "criteria": [
-      "वे पुत्र को ज्ञान के गहरे अर्थ पर विचार करने और अपना गर्व छोड़ने में सहायता देते हैं।",
-      "प्रश्न से संबंधित प्रसंग स्पष्ट करें।"
+      "पिता के प्रश्नों का उद्देश्य ज्ञान पर विचार करना बताएँ।",
+      "पुत्र के गर्व को छोड़ने का संबंध समझाएँ।"
     ],
     "grammar": false
   },
@@ -200,8 +200,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "वृक्ष अनेक जीवों को फल, छाया और अन्य उपयोगी वस्तुएँ देते हैं।",
     "type": "Written response",
     "criteria": [
-      "वृक्ष अनेक जीवों को फल, छाया और अन्य उपयोगी वस्तुएँ देते हैं।",
-      "प्रश्न से संबंधित प्रसंग स्पष्ट करें।"
+      "वृक्षों से फल और छाया मिलने का उल्लेख करें।",
+      "अन्य जीवों के लिए उनकी उपयोगिता बताएँ।"
     ],
     "grammar": false
   },
@@ -217,8 +217,8 @@ export const languageQuestions: PracticeQuestion[] = [
     "explanation": "ज्ञान और चरित्र का मूल्यांकन बाहरी रूप या आयु के आधार पर नहीं करना चाहिए।",
     "type": "Written response",
     "criteria": [
-      "ज्ञान और चरित्र का मूल्यांकन बाहरी रूप या आयु के आधार पर नहीं करना चाहिए।",
-      "प्रश्न से संबंधित प्रसंग स्पष्ट करें।"
+      "बाहरी रूप या आयु को ज्ञान का निश्चित मानदंड न मानें।",
+      "ज्ञान और चरित्र के मूल्यांकन की बात स्पष्ट करें।"
     ],
     "grammar": false
   },
@@ -230,12 +230,12 @@ export const languageQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "राजा किस बात से प्रसन्न हुआ?",
     "options": [],
-    "answer": "जुलाहे की सहज अभिव्यक्ति में काव्य का सौंदर्य देखकर राजा प्रसन्न हुआ।",
-    "explanation": "जुलाहे की सहज अभिव्यक्ति में काव्य का सौंदर्य देखकर राजा प्रसन्न हुआ।",
+    "answer": "जुलाहे की लयपूर्ण पदयोजना ‘कवयामि वयामि यामि’ में काव्य, बुनाई और जाने की अभिव्यक्ति देखकर भोज प्रसन्न हुए।",
+    "explanation": "जुलाहे की लयपूर्ण पदयोजना ‘कवयामि वयामि यामि’ में काव्य, बुनाई और जाने की अभिव्यक्ति देखकर भोज प्रसन्न हुए।",
     "type": "Written response",
     "criteria": [
-      "जुलाहे की सहज अभिव्यक्ति में काव्य का सौंदर्य देखकर राजा प्रसन्न हुआ।",
-      "प्रश्न से संबंधित प्रसंग स्पष्ट करें।"
+      "जुलाहे की सहज अभिव्यक्ति का उल्लेख करें।",
+      "राजा की प्रसन्नता को काव्य के सौंदर्य से जोड़ें।"
     ],
     "grammar": false
   }

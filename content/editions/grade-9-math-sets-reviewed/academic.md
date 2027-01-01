@@ -36,6 +36,14 @@ Let A = {1, 2, 3} and B = {3, 4}. Then A ∪ B = {1, 2, 3, 4}, A ∩ B = {3} and
 
 The empty set is a subset of every set. A set with three distinct elements has 2³ = 8 subsets. The set itself is one of them.
 
+## Two-set example
+
+In a class of 40, 22 play chess, 18 play tennis and 8 play both. Chess only = 22 − 8 = 14, tennis only = 18 − 8 = 10. At least one = 14 + 8 + 10 = 32, so 8 play neither.
+
+## Counting trap
+
+Adding the two set sizes counts the intersection twice. Subtract it once for a union, and subtract the union from the universal total for neither.
+
 ## Practice with answer
 
 ### If n(A) = 5, n(B) = 4 and n(A ∩ B) = 2, find n(A ∪ B).

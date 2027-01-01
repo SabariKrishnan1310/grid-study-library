@@ -38,6 +38,10 @@ When a swimmer pushes water backward, water pushes the swimmer forward. The forc
 
 **Check your answers** Acceleration = 3 m/s². Momentum = 12 kg m/s.
 
+## Net force and momentum
+
+A 4 kg trolley has forces of 14 N right and 6 N left. The net force is 8 N right, so acceleration is 2 m/s² right. For a 0.2 kg body changing velocity from 3 to −2 m/s, Δp = −1 kg·m/s.
+
 ## Source and scope
 
 NCERT Grade 9 Science, Force and Laws of Motion; GRID notes. Worked examples are original. Check the prescribed edition and class worksheets for additional requirements.

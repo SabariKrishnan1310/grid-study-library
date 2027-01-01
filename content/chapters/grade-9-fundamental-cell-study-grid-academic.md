@@ -48,6 +48,10 @@ Water enters by osmosis. The expanding contents press against the cell wall, whi
 - Explain organelles in your own words. Use the section above to check your explanation.
 - Explain plant and animal cells in your own words. Use the section above to check your explanation.
 
+## Water movement across the membrane
+
+In dilute surroundings water can enter a plant cell by osmosis. The cell wall resists expansion and turgor rises. In a sufficiently concentrated solution water leaves, and the membrane may pull away from the wall. This is plasmolysis.
+
 ## Source and scope
 
 The Fundamental Unit of Life – PPT (Entrar assignment 241); study handout 220. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

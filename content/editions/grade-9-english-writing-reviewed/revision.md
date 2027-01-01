@@ -21,3 +21,7 @@
 **What details belong in an invitation?**
 
 Include the occasion, date, time, venue and a way to reply. Use a greeting and closing suited to the recipient.
+
+## Format check
+
+Identify the audience and purpose. Check all details requested in the prompt, then review organisation, register, grammar and spelling. Follow the school’s word limit and marking guidance.

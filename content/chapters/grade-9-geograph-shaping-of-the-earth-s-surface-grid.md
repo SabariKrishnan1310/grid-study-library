@@ -31,14 +31,14 @@ PA R T I / E A R T H ’ S I N T E R I O R
 Earth’s Interior
 The Earth has three main compositional layers: crust, mantle and core.
 The crust and upper mantle together form the rigid lithosphere, broken into plates.
-The softer, partly molten asthenosphere lies below it and allows plate movement.
+The asthenosphere is a hot, weak region of the upper mantle. It is mostly solid but can deform slowly over geological time.
 CMC memory cue: Crust → Mantle → Core.
 LAYER WHAT IT IS FIGURE VALUES / KEY DETAILS
 Crust Outermost surface on which we live. Continental: about 30–40 km in the text, 30 km in the figure.
 Oceanic: about 5–7 km in text, 5 km in figure.
 Lithosphere Rigid outer shell of crust plus upper mantle; divided into Figure: about 100 km.
 tectonic plates.
-Asthenosphere Hot, mobile, partly molten layer beneath lithosphere. Figure: about 200 km.
+Asthenosphere Hot, weak, mostly solid region beneath the lithosphere. Figure: about 200 km.
 Mantle Very thick, hot, mostly solid layer above the outer core; Figure: about 2,900 km.
 moves slowly over long periods.
 Outer core Fluid, mainly iron and nickel; surrounds the inner core. Figure: about 2,200 km.
@@ -51,18 +51,16 @@ together.
 Plate Tectonics
 Plate tectonics describes how the lithosphere is broken into large and small solid slabs that move slowly, usually a few
 centimetres each year, over the asthenosphere.
-The handouts associate the theory with W.
-J.
-Morgan.
+W. J. Morgan was one of several scientists who helped develop plate tectonic theory.
 GRID 01
 
 ## Page 2
 
 HOW MANTLE MOTION MOVES PLATES
 Heat from Earth’s interior warms mantle material → hot material rises and cooler material sinks → circulating
-convection currents form → currents push and pull plates in different directions. The handout diagram also names
+convection currents form. Plate motion also involves gravity-driven slab pull and ridge push. The handout diagram also names
 advection (heat carried by moving material) and conduction (heat transfer through matter); convection is the circulating
-motion that moves plates.
+motion of material; plate motion has several contributing forces.
 A companion infographic labels the shares of “total interior heat flow” as crust 24%, upper mantle 22%, lower mantle
 32% and core 22%.
 It does not define how these percentages are measured, so treat them as diagram labels rather than values to
@@ -284,7 +282,7 @@ Glossary
 Advection Alluvial
 Transfer of heat by the movement of material. Made from river-deposited sediment.
 Arête Asthenosphere
-Sharp ridge between glacially eroded valleys. Hot, mobile, partly molten layer below the lithosphere.
+Sharp ridge between glacially eroded valleys. Hot, weak, mostly solid region below the lithosphere.
 Avalanche Barchan
 Rapid downslope flow of snow, ice and debris. Crescent-shaped sand dune formed with limited sand and one
 prevailing wind.

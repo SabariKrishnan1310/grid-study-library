@@ -17,7 +17,7 @@ kind: "Revision"
 
 - **Cyclic quadrilaterals** — A quadrilateral with all vertices on a circle is cyclic. Its opposite angles sum to 180°. An exterior angle equals the interior opposite angle.
 
-![I’m Up and Down, and Round and Round visual model: Radius and chord, Central angle, Angle at circumference](__GRID_BASE__/media/grid-maths-circles.svg)
+![I’m Up and Down, and Round and Round visual model: Radius and chord, Perpendicular bisector, Chord length relation](__GRID_BASE__/media/grid-maths-circles.svg)
 
 ## Worked check
 

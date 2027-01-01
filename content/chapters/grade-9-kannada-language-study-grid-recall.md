@@ -25,3 +25,7 @@ kind: "Revision"
 ## Source and scope
 
 Supplied preparatory and annual Kannada portions; Entrar grammar worksheets 213 and 253. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [Karnataka SCERT Kannada grammar · selected examples](https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_Kannada_Reader_Text.pdf) · Selected claims only.

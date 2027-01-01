@@ -36,3 +36,7 @@ How does the setting lead to memory?
 ## Source and scope
 
 Rain on the Roof notes (Entrar assignments 114 and 115). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Beehive · Rain on the Roof](https://www.ncert.nic.in/textbook/pdf/iebe103.pdf) · Selected claims only.

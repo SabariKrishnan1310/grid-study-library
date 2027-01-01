@@ -15,7 +15,7 @@ export const aiQuestions: PracticeQuestion[] = [
       "Model training"
     ],
     "answer": "Problem scoping",
-    "explanation": "A separate test set helps estimate performance on unseen examples. Testing on training examples can make a model appear more reliable than it is.",
+    "explanation": "Problem scoping identifies the problem, affected stakeholders and goals.",
     "type": "MCQ"
   },
   {
@@ -48,7 +48,7 @@ export const aiQuestions: PracticeQuestion[] = [
       "Bar chart"
     ],
     "answer": "Bar chart",
-    "explanation": "An inappropriate scale, missing units or a biased sample can change the impression readers get. Check the source and axes.",
+    "explanation": "A bar chart compares values across discrete categories.",
     "type": "MCQ"
   },
   {
@@ -81,7 +81,7 @@ export const aiQuestions: PracticeQuestion[] = [
       "2"
     ],
     "answer": "3",
-    "explanation": "The data are already sorted. The third value is 2, so the median is 2.",
+    "explanation": "For four sorted values, average the middle two: (2 + 4) / 2 = 3.",
     "type": "MCQ"
   },
   {
@@ -147,7 +147,7 @@ export const aiQuestions: PracticeQuestion[] = [
       "A list"
     ],
     "answer": "A string",
-    "explanation": "The first assigns a value to a name. The second compares two values for equality.",
+    "explanation": "input() returns the entered text as a string. Convert it with int() when an integer is needed.",
     "type": "MCQ"
   },
   {

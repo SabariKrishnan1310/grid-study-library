@@ -40,7 +40,7 @@ for slug,title,source,kind,labels,sections,qa in ROWS:
             circ(x,y,5,teal,teal);txt(x+9,y-8,label,14)
         txt(425,110,'x + y = 4',20)
     elif kind=='circle':
-        circ(225,180,110,pale);line(115,180,335,180);line(225,180,225,81,teal,3)
+        circ(225,180,110,pale);line(115,180,335,180);line(225,180,225,70,teal,3)
         line(124,136,326,136,blue,3);line(225,180,225,136,teal,3)
         circ(225,180,4,ink,ink);txt(233,195,'O');txt(225,125,'M');txt(117,128,'A');txt(327,128,'B')
         txt(390,120,'OM ⟂ AB',18);txt(390,152,'AM = MB',18);txt(390,184,'r² = OM² + AM²',16)
@@ -49,6 +49,7 @@ for slug,title,source,kind,labels,sections,qa in ROWS:
         for x,y,s in [(85,295,'A'),(370,295,'B'),(204,61,'C')]:txt(x,y,s,18)
         txt(420,125,'SAS',22);txt(420,156,'Two sides and',16);txt(420,179,'included angle',16)
         line(95,275,210,70,teal,4);line(95,275,365,275,teal,4)
+        parts.append('<path d="M130 275 A35 35 0 0 0 112 244" fill="none" stroke="#167a78" stroke-width="3"/>')
     elif kind=='quadrilateral':
         poly([(105,265),(350,265),(425,95),(180,95)],pale)
         line(105,265,425,95,teal,3);line(350,265,180,95,teal,3)

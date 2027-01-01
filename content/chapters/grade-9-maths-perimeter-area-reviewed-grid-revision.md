@@ -7,6 +7,7 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
+
 ## Revision guide
 
 - **Perimeter** — Perimeter is the length of the outside boundary. A rectangle has P = 2(l + w) and a square P = 4a. Use linear units. For a composite shape exclude shared internal edges.
@@ -21,10 +22,13 @@ kind: "Revision"
 
 ## Worked check
 
-**Find the area of a triangle with base 8 cm and perpendicular height 5 cm.**
+**Find the area of a 90° sector of radius 6 cm.**
 
-Area = ½ × 8 × 5 = 20 cm².
+A = (90/360) × π × 6² = 9π cm².
 
+## Perimeter and area formulas
+
+Heron: A = √[s(s − a)(s − b)(s − c)], s = (a + b + c)/2. Cyclic quadrilateral: A = √[(s − a)(s − b)(s − c)(s − d)], s = (a + b + c + d)/2. Arc = (θ/360) × 2πr; sector = (θ/360) × πr² for θ in degrees.
 
 ## Source references
 

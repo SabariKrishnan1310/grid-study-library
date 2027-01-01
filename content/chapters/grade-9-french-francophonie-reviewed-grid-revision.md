@@ -17,7 +17,7 @@ kind: "Revision"
 
 - **Language practice** — Use au with many masculine countries, en with many feminine countries and aux with plural country names. Examples include au Sénégal, en France and aux États-Unis.
 
-- **Original summary** — Le français est parlé dans plusieurs régions du monde. Les communautés francophones ont des cultures diverses. Practise locating each place and explaining the word francophone.
+- **Original summary** — Le français est parlé dans plusieurs régions du monde. Les communautés francophones ont des cultures diverses. Le Sénégal est un pays francophone. Practise describing its location and researching a francophone singer.
 
 ![La Francophonie · Locate French-speaking regions, Compare language use, Describe cultural diversity](__GRID_BASE__/media/grid-french-francophonie.svg)
 

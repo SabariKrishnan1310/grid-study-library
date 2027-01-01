@@ -22,6 +22,17 @@ kind: "Revision"
 
 **Check** · पठति प्रथमपुरुष एकवचन का रूप है।
 
+## त्वरित अभ्यास
+
+- विद्या + आलयः → विद्यालयः
+- देव + इन्द्रः → देवेन्द्रः
+- पठति, पठतः, पठन्ति → एकवचन, द्विवचन, बहुवचन
+- बालकः पुस्तकं पठति → पुस्तकं द्वितीया में है।
+
 ## Source and scope
 
 Supplied preparatory and annual Sanskrit portions; original grammar practice. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [CBSE Manika · Class IX grammar exercises](https://cbseacademic.nic.in/web_material/Manuals/Manika_Class_09.pdf) · Selected claims only.

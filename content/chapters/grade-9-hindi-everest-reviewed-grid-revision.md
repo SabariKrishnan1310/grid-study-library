@@ -36,3 +36,4 @@ kind: "Revision"
 
 - Entrar Hindi assignment 202 · एवरेस्ट : मेरी शिखर यात्रा
 - [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+- [NCERT Sparsh · Everest: Meri Shikhar Yatra](https://ncert.waala.in/uploads/ncert-class-9/hindi-sparsh/chapter-2-1764777908.pdf) · Selected claims only.

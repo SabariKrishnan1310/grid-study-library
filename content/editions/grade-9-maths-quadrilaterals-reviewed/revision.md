@@ -15,3 +15,7 @@
 **What is always true of the diagonals of a parallelogram?**
 
 They bisect each other. They need not have equal lengths.
+
+## Key geometry results
+
+For triangle ABC, the segment joining midpoints of AB and AC is parallel to BC and half its length. The centroid divides each median 2:1 from the vertex. A parallelogram has half-turn symmetry about the intersection of its diagonals.

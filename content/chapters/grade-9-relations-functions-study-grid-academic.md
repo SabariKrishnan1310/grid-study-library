@@ -41,6 +41,10 @@ f(2)=5, then g(5)=25.
 - Explain graphs in your own words. Use the section above to check your explanation.
 - Explain composition in your own words. Use the section above to check your explanation.
 
+## Testing a mapping
+
+For f(x) = x² on {−2, −1, 0, 1, 2}, the range is {0, 1, 4}. Both −2 and 2 map to 4, so the function is not one-to-one on this domain. Restricting the domain to nonnegative numbers makes the square function one-to-one.
+
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 3; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

@@ -43,6 +43,18 @@ kind: "Revision"
 
 **Answer** · पठति प्रथमपुरुष एकवचन का रूप है।
 
+## रूपों की पुनरावृत्ति
+
+- बालकः पठति। प्रथमा में कर्ता है।
+- बालकः पुस्तकं पठति। द्वितीया में कर्म है।
+- बालकः लेखन्या लिखति। तृतीया में साधन है।
+- विद्या + आलयः = विद्यालयः। देव + इन्द्रः = देवेन्द्रः।
+- पठित्वा का अर्थ पढ़कर है। पठितुम् का अर्थ पढ़ने के लिए है।
+
 ## Source and scope
 
 Supplied preparatory and annual Sanskrit portions; original grammar practice. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [CBSE Manika · Class IX grammar exercises](https://cbseacademic.nic.in/web_material/Manuals/Manika_Class_09.pdf) · Selected claims only.

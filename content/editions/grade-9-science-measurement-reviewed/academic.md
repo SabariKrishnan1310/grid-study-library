@@ -36,6 +36,14 @@ A length of 2.5 cm is 0.025 m. Multiply by 10⁻² to convert centimetres to met
 
 For a scale with a smallest division of 1 mm, record the reading with an appropriate uncertainty. Check zero error and repeat measurements before reporting a mean.
 
+## Precision example
+
+Readings 10.1 cm, 10.1 cm and 10.2 cm are close to one another. If the accepted value is 11.0 cm, they are precise but inaccurate. A zero offset can cause this pattern.
+
+## Dimensional check
+
+A square of side 2 cm has area 4 cm² = 0.0004 m². Convert each length to 0.02 m before multiplying to check the result.
+
 ## Practice with answer
 
 ### Convert 72 km/h to m/s.

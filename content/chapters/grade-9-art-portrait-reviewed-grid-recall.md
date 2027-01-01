@@ -25,8 +25,8 @@ kind: "Revision"
 
 Why should you draw a centre line before adding features?
 
-
 ## Source references
 
-- Supplied Grade IX examination portions
-- GRID original explanations and practice
+- [RapidFireArt · Three-quarter view construction](https://rapidfireart.com/2024/05/23/how-to-draw-a-face-from-the-3-4-view-loomis-method/)
+- [Rokeby Museum · Drawing from life](https://rokeby.org/rokeby-museum-distance-drawing-course-week-4-from-life/)
+- GRID original study guidance

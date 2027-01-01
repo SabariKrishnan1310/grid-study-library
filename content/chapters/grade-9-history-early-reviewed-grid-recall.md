@@ -10,6 +10,7 @@ kind: "Revision"
 ## Recall in 60 seconds
 
 - Archaeology · material evidence in context.
+- Homo sapiens · modern humans emerged in Africa around 300,000 years ago.
 - Palaeolithic · hunting and gathering.
 - Mesolithic · microliths and varied foraging.
 - Neolithic · cultivation, herding and settlement.

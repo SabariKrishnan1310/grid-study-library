@@ -1,0 +1,41 @@
+{
+  "resources": 647,
+  "chapterGroups": 134,
+  "subjects": {
+    "Artificial Intelligence": 51,
+    "English": 111,
+    "Advanced Mathematics": 15,
+    "Art": 3,
+    "Science": 54,
+    "Biology": 15,
+    "Advanced Science": 24,
+    "Chemistry": 9,
+    "Civics": 15,
+    "Mathematics": 98,
+    "History": 17,
+    "Economics": 12,
+    "French": 18,
+    "Geography": 19,
+    "Hindi": 66,
+    "Kannada": 66,
+    "Physics": 15,
+    "Sanskrit": 36,
+    "General": 2,
+    "Social Science": 1
+  },
+  "editions": {
+    "Imported study guide": 37,
+    "GRID Academic Edition": 201,
+    "GRID Recall Edition": 193,
+    "GRID Revision Edition": 212,
+    "GRID print edition": 3,
+    "Notes": 1
+  },
+  "questions": 379,
+  "samplePapers": 8,
+  "grammarQuestions": 28,
+  "partialSourceReviews": 643,
+  "staleReviewRecords": 0,
+  "verified100": 0,
+  "note": "Declared sources are unverified until reviewed. Scorecards require version-matched evidence."
+}

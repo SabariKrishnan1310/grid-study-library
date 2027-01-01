@@ -1,6 +1,6 @@
 .poetry-filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
 .poetry-filters button{border:1px solid var(--line);border-radius:20px;padding:8px 14px}
-.poetry-filters button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.poetry-filters button[aria-pressed=true]{border-color:var(--accent);color:var(--ink);box-shadow:inset 0 -2px var(--accent)}
 .poetry-paper{padding:clamp(18px,4vw,42px);border:1px solid var(--line);border-radius:16px;background:var(--surface);margin:16px 0}
 .poetry-lines{font-family:Georgia,serif;font-size:clamp(1.1rem,2.3vw,1.6rem);line-height:1.9;margin:24px 0}
 .poetry-lines p{margin:0}

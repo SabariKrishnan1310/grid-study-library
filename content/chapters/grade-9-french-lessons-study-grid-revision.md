@@ -43,6 +43,19 @@ Translate “I would like a book.”
 
 **Answer** · Je voudrais un livre. Check the article and polite conditional form.
 
+## Exemples à retenir
+
+- Combien coûte ce livre ? Il coûte dix euros.
+- Je veux du lait. Je ne veux pas de lait.
+- Un manteau vert, une robe verte.
+- Nous célébrons la fête dimanche.
+- En France, au Canada, aux États-Unis.
+
 ## Source and scope
 
 Supplied preparatory and annual French portions; original language practice. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [Lawless French · articles in negatives](https://www.lawlessfrench.com/grammar/negative-de/) · Selected claims only.
+- [Lawless French · country prepositions](https://www.lawlessfrench.com/grammar/geographical-prepositions-continents-countries/)

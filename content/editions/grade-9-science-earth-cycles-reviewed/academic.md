@@ -8,7 +8,7 @@
 
 ## Earth systems
 
-Atmosphere, hydrosphere, geosphere and biosphere interact. Energy enters mainly as solar radiation and leaves as infrared radiation. Matter moves between systems through cycles.
+Atmosphere, hydrosphere, geosphere, cryosphere and biosphere interact. The cryosphere includes frozen water such as glaciers and ice sheets and overlaps with the hydrosphere. Energy enters mainly as solar radiation and leaves as infrared radiation. Matter moves between systems through cycles.
 
 ## Solar radiation
 
@@ -43,6 +43,22 @@ Evaporation and transpiration move water into the atmosphere. Condensation forms
 ## Carbon and nitrogen
 
 Photosynthesis transfers carbon into biomass. Respiration and decomposition return some carbon to the environment. Nitrogen fixation converts atmospheric nitrogen into biologically usable compounds. Other microbes transform nitrogen through the cycle.
+
+## Carbon transfers
+
+Photosynthesis transfers carbon from atmospheric carbon dioxide into organic matter. Respiration and decomposition return carbon to the environment. Carbon moves among reservoirs over different timescales.
+
+## Water transfers
+
+Evaporation transfers liquid water into vapour, condensation forms droplets, and precipitation returns water to the surface. Runoff and infiltration move it through different pathways.
+
+## Radiation and albedo
+
+Earth reflects some incoming sunlight and absorbs the rest. Albedo is the fraction reflected. Snow and ice often reflect more sunlight than dark ground, so melting can expose darker surfaces and increase absorption.
+
+## Global winds
+
+Unequal heating and Earth’s rotation help organise large-scale circulation. Air is deflected to the right of its motion in the Northern Hemisphere and to the left in the Southern Hemisphere. Local winds also depend on terrain and weather.
 
 ## Practice with answer
 

@@ -1,18 +1,18 @@
 {
   "id": "grade-9-hindi-r3-reviewed",
-  "title": "Hindi R3 · वर्णमाला और कंजूस और सोना",
+  "title": "Hindi R3 · वर्णमाला, संज्ञा और कंजूस और सोना",
   "subject": "Hindi",
   "grade": 9,
   "board": "CBSE",
   "chapter": 0,
   "sources": [
     {
-      "reference": "Supplied Grade IX examination portions",
-      "scope": "Scope of grammar, reading and writing skills"
+      "reference": "Grade IX Hindi R3 examination portions",
+      "scope": "Prescribed topics"
     },
     {
-      "reference": "GRID original explanations and practice",
-      "scope": "Original rules, examples and study guidance"
+      "reference": "https://ncert.nic.in/textbook/pdf/reva102.pdf",
+      "scope": "कंजूस और सोना की कथा"
     }
   ]
 }

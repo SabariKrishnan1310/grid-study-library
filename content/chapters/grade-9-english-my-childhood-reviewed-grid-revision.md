@@ -36,3 +36,5 @@ His support for further study encourages independence. He accepts the difficulty
 
 - [NCERT Class 9 Beehive · My Childhood](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
 - GRID original study explanations and practice
+
+- [NCERT excerpt · My Childhood](https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf#page=50)

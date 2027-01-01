@@ -41,6 +41,10 @@ a = 3, r = 2, so a₆ = 3 × 2⁵ = 96.
 - Explain patterns in your own words. Use the section above to check your explanation.
 - Explain applications in your own words. Use the section above to check your explanation.
 
+## Arithmetic and geometric sums
+
+For 4, 7, 10, … the tenth term is 31 and S₁₀ = 10(4 + 31)/2 = 175. For 2, 6, 18, … the first four terms sum to 80. In general Sₙ = a(1 − rⁿ)/(1 − r) for r ≠ 1; when r = 1, Sₙ = na.
+
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 6; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

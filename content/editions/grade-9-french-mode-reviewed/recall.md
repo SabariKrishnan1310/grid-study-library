@@ -6,7 +6,7 @@
 
 - **Colours** — Many colour adjectives agree, but some colour expressions remain invariable.
 
-- **Preferences** — J’aime, je préfère and à mon avis express opinions.
+- **Comparisons and opinions** — J’aime, je préfère and à mon avis express opinions.
 
 - **Original description** — Je porte une chemise bleue et un pantalon gris.
 

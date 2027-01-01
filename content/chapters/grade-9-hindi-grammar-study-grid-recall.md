@@ -25,3 +25,7 @@ kind: "Revision"
 ## Source and scope
 
 Supplied preparatory and annual Hindi portions; original grammar practice. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- Supplied Grade IX examination portions · Selected objectives only.

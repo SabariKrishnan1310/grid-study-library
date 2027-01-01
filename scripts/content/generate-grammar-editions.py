@@ -4,6 +4,7 @@ from pathlib import Path
 from html import escape
 import json,base64
 root=Path(__file__).resolve().parents[2]
+criteria=json.loads((root/"scripts/content/language-criteria.json").read_text())
 questions=[]
 for slug,title,subject,labels,sections,qa in json.loads((root/'scripts/content/grammar-lessons.json').read_text()):
  ident=f'grade-9-{slug}-reviewed'
@@ -43,5 +44,5 @@ for slug,title,subject,labels,sections,qa in json.loads((root/'scripts/content/g
    svg+=f'<rect x="16" y="{y}" width="528" height="39" rx="7" fill="{["#dceaff","#d7eee8","#e6e0f9","#f5e7d1","#dceaff"][i]}"/><g fill="#172a43" font-size="19"><text x="38" y="{y+27}">{place}</text><text x="220" y="{y+27}">{letters}</text></g>'
   svg+='</svg>'
  (root/'public/media'/f'grid-{slug}-reviewed.svg').write_text(svg)
- questions.append(dict(id=f'grid-{slug}-written',subject=subject,topic=title,chapter=ident+'-grid-academic',difficulty='Challenge',prompt=qa[0],options=[],answer=qa[1],explanation=qa[1],type='Written response',criteria=[qa[1],'Apply the relevant rule or method.'],grammar='grammar' in slug))
+ questions.append(dict(id=f'grid-{slug}-written',subject=subject,topic=title,chapter=ident+'-grid-academic',difficulty='Challenge',prompt=qa[0],options=[],answer=qa[1],explanation=qa[1],type='Written response',criteria=criteria['grid-'+slug+'-written'],grammar='grammar' in slug))
 (root/'lib/grammar-questions.ts').write_text('import type { PracticeQuestion } from "./practice-data";\n\nexport const grammarQuestions: PracticeQuestion[] = '+json.dumps(questions,ensure_ascii=False,indent=2)+';\n')

@@ -14,9 +14,9 @@ Adjectives generally agree with the noun in gender and number. Un pantalon noir 
 
 Many colour adjectives agree, but some colour expressions remain invariable. Check the specific colour before adding an ending.
 
-## Preferences
+## Comparisons and opinions
 
-J’aime, je préfère and à mon avis express opinions. Add a reason with parce que. Compare two items with plus… que or moins… que.
+J’aime, je préfère and à mon avis express opinions. Add a reason with parce que. Compare two items with plus… que, moins… que or aussi… que. Use le, la or les plus for a superlative. Stressed pronouns include moi, toi, lui and elle.
 
 ## Original description
 

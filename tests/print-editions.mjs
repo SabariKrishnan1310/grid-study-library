@@ -11,7 +11,7 @@ for (const chapter of catalog) {
   const original = archive && "public/archive/" + archive;
   const file = "public/downloads/" + chapter.id + ".pdf";
   const bytes = fs.readFileSync(file);
-  if (original && fs.existsSync(original)) {
+  if (chapter.pdfOnly && original && fs.existsSync(original) && fs.statSync(original).size > 0) {
     assert.ok(
       bytes.equals(fs.readFileSync(original)),
       chapter.id + " original changed",

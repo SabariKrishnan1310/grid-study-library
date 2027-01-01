@@ -22,6 +22,18 @@ Translate “I would like a book.”
 
 **Check** · Je voudrais un livre. Check the article and polite conditional form.
 
+## Vérification rapide
+
+- Une robe ___ (noir) → noire.
+- Je ne bois pas ___ lait → de.
+- Elle habite ___ France → en.
+- Il habite ___ Canada → au.
+
 ## Source and scope
 
 Supplied preparatory and annual French portions; original language practice. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [Lawless French · articles in negatives](https://www.lawlessfrench.com/grammar/negative-de/) · Selected claims only.
+- [Lawless French · country prepositions](https://www.lawlessfrench.com/grammar/geographical-prepositions-continents-countries/)

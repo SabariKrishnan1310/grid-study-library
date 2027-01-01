@@ -29,7 +29,7 @@ kind: "Notes"
 
 ## चिट्ठी और टोपी
 
-बच्चों की योजना में लिखित संदेश और टोपी की भूमिका है। घटनाओं का क्रम समझने के लिए किसने क्या सोचा और किसने क्या किया, अलग लिखें।
+चिट्ठियाँ टोपी से कुएँ में गिरती हैं। लेखक धोती बाँधकर नीचे उतरता है और साँप का ध्यान हटाकर चिट्ठियाँ उठाता है। घटनाओं का क्रम समझने के लिए किसने क्या सोचा और किसने क्या किया, अलग लिखें।
 
 ## कथन में तनाव
 
@@ -50,3 +50,4 @@ kind: "Notes"
 
 - Entrar Hindi assignment 148 · स्मृति
 - [NCERT कक्षा 9 · संचयन](https://ncert-class-9.github.io/Pdf/pdfs/Hindi/Sanchayan.pdf)
+- [NCERT Sanchayan · Smriti](https://cdn1.byjus.com/wp-content/uploads/2019/09/CBSE-Class-9-NCERT-Book-Hindi-Sanchayan-chapter-2.pdf) · Selected claims only.

@@ -43,6 +43,10 @@ Add equations to get 2x = 6, so x = 3 and y = 2.
 - Explain slope in your own words. Use the section above to check your explanation.
 - Explain pairs of equations in your own words. Use the section above to check your explanation.
 
+## Classifying two lines
+
+The equations x + y = 5 and x − y = 1 intersect at (3, 2). The equations x + y = 5 and 2x + 2y = 10 describe the same line. Replacing 10 with 12 gives distinct parallel lines and no common solution.
+
 ## Source and scope
 
 Two Variables, One Line (Entrar assignment 20). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

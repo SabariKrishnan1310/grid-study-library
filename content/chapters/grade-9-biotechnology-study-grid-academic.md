@@ -41,6 +41,10 @@ Microorganisms can compete with the cultured cells and contaminate the medium.
 - Explain tissue culture in your own words. Use the section above to check your explanation.
 - Explain evaluation in your own words. Use the section above to check your explanation.
 
+## Evaluating evidence
+
+A claim that a crop trait improves yield needs comparisons under similar conditions. Soil, water and weather can influence yield. A result in one setting does not establish the same benefit in every setting. Consider risks and access as well as benefits.
+
 ## Source and scope
 
 Annual examination portion · Advanced Biology; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

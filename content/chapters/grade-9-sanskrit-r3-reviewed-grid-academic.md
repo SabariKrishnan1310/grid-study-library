@@ -42,3 +42,4 @@ kind: "Notes"
 
 - Supplied Grade IX examination portions
 - GRID original explanations and practice
+- [CBSE Manika · pronunciation and character exercises](https://cbseacademic.nic.in/web_material/publication/Sanskrit-Manika_2022-IX.pdf) · Selected claims only.

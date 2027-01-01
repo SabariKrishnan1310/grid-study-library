@@ -18,7 +18,7 @@ Learn patterns · generate content · review it responsibly
 ## What generative AI does
 
 -   **Generative AI** learns patterns from existing data to create new text, images, audio, code, simulations, or video. Plausible output is not automatically true.
--   **Discriminative/supervised** learning classifies labelled examples; **generative/unsupervised or self-supervised** learning finds patterns in unlabelled data.
+-   **Discriminative models** distinguish categories or predict labels. **Generative models** learn patterns in data that can be used to generate new examples. Supervised and self-supervised describe training approaches; generative models can also be trained or fine-tuned with labels.
 -   Conventional AI mainly analyses/processes/classifies; generative AI creates new content, often less predictable, for creative fields such as art, music, literature, gaming, and design.
 
 ## Main model families

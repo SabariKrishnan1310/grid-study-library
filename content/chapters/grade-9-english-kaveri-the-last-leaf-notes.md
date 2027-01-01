@@ -13,7 +13,7 @@ Moments   /   Supplementary Reader   /   Class IX
 
 # The Last Leaf
 
-O. Henry · Old NCERT curriculum · Reprint 2025–26 · Chapter 7
+O. Henry · NCERT Moments · Supplementary reader
 
 ## Quick Read
 
@@ -235,3 +235,7 @@ Will to live
 The desire and determination to keep living.
 
 -   Based on “The Last Leaf” in _Moments_, Class IX, Chapter 7, Reprint 2025–26.
+
+## Source references
+
+- [NCERT Moments · The Last Leaf](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf) · Selected claims only.

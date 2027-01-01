@@ -7,6 +7,7 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
+
 ## Revision guide
 
 - **Patterns** — A sequence is an ordered list. A term has a position and a value. A rule can be recursive, using earlier terms, or explicit, using the position directly.
@@ -25,6 +26,9 @@ kind: "Revision"
 
 The ratio is 3. The sixth term is 2 × 3⁵ = 486.
 
+## Sequence rules
+
+For first term a and common difference d, aₙ = a + (n − 1)d. For common ratio r, aₙ = arⁿ⁻¹. The sum 1 + 2 + … + n = n(n + 1)/2. A recursive rule needs an initial term.
 
 ## Source references
 

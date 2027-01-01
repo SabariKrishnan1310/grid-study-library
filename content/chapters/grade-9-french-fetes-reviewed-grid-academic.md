@@ -25,7 +25,7 @@ For a hypothetical situation, si + imparfait can be followed by the present cond
 
 ## Relative pronouns
 
-Qui can be the subject of a relative clause, que its direct object and où can refer to a place or time. Check the role of the missing element.
+Qui can be the subject of a relative clause, que its direct object and où can refer to a place or time. Check the role of the missing element. Au lieu de and à la place de mean instead of.
 
 ## Original invitation
 
@@ -33,7 +33,7 @@ Salut Léa, je t’invite à ma fête samedi à quinze heures, chez moi. Est-ce 
 
 ## Practice with answers
 
-### Complete: Si j’avais le temps, je ___.
+### Complete with venir: Si j’avais le temps, je ___.
 
 A possible answer is viendrais. The result uses the conditional present.
 

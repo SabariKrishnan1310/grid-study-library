@@ -41,6 +41,10 @@ x − 1 = 8, hence x = 9. It satisfies x > 1.
 - Explain change of base in your own words. Use the section above to check your explanation.
 - Explain equations in your own words. Use the section above to check your explanation.
 
+## Checking domains
+
+Solve log₃(x − 1) + log₃(x + 1) = 2. The original domain requires x > 1. Combining gives x² − 1 = 9, so x = ±√10. Reject −√10 and retain √10.
+
 ## Source and scope
 
 Annual examination portion · Advanced Mathematics Ch 2; original foundation exercises. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

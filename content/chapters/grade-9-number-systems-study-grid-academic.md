@@ -46,6 +46,10 @@ Simplify radicals by extracting perfect-square factors. Rationalise a denominato
 - Explain laws of exponents in your own words. Use the section above to check your explanation.
 - Explain surds in your own words. Use the section above to check your explanation.
 
+## A denominator test
+
+Reduce a fraction first. For 6/15 = 2/5 the reduced denominator is a power of 5, so the decimal terminates at 0.4. For 1/6 the denominator contains a factor 3, so its decimal repeats.
+
 ## Source and scope
 
 Number System chapter-end worksheet (Entrar assignment 183). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

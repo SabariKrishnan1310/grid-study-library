@@ -9,7 +9,7 @@ kind: "Revision"
 ---
 ## Evidence and periods
 
-Archaeology studies material remains. Writing adds records, but the Harappan script remains undeciphered. Palaeolithic communities hunted and gathered. Mesolithic communities often used microliths. Neolithic food production encouraged settlements and storage.
+Archaeology studies material remains. Writing adds records, but the Harappan script remains undeciphered. Homo sapiens emerged in Africa around 300,000 years ago. Human evolution branched across populations. Palaeolithic communities hunted and gathered. Mesolithic communities often used microliths. Neolithic food production encouraged settlements and storage.
 
 ## Sites and civilisations
 

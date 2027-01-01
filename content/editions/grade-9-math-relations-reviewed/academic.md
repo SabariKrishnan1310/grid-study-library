@@ -36,6 +36,14 @@ Let A = {1, 2, 3} and f(x) = x² on A. The pairs are (1, 1), (2, 4), (3, 9). The
 
 If f(x) = x + 1 and g(x) = 2x, then f(g(3)) = 7 while g(f(3)) = 8. The order of composition matters.
 
+## Domain and range
+
+For f(x) = x² with domain {−2, −1, 0, 1, 2}, the range is {0, 1, 4}. Two inputs may share an output, so this function is not one-to-one on that domain.
+
+## Inverse restriction
+
+For f(x) = 2x + 1 on the real numbers, solve y = 2x + 1 for x. The inverse is f⁻¹(y) = (y − 1)/2. Substituting f(x) returns x.
+
 ## Practice with answer
 
 ### Can a function map two inputs to the same output?

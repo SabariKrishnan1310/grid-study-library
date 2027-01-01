@@ -21,8 +21,18 @@ kind: "Revision"
 - रचना में व्यंग्य कैसे बनता है?
 - लेखक सीधे प्रश्न क्यों नहीं पूछता?
 
+## स्मरण संकेत
+
+चौथे दिन लेखक अतिथि के लगातार ठहरने से परेशान है।
+
 
 ## Source references
 
+- [NCERT · तुम कब जाओगे, अतिथि](https://ncert.nic.in/textbook/pdf/ihsp103.pdf)
+
 - Entrar Hindi assignment 149 · तुम कब जाओगे, अतिथि
 - [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+
+## स्मरण संकेत
+
+चौथे दिन लेखक अतिथि के लगातार ठहरने से परेशान है।

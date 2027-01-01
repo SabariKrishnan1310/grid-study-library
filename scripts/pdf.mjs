@@ -1,6 +1,5 @@
 import fs from "node:fs";
 import path from "node:path";
-import { pathToFileURL } from "node:url";
 import { chromium } from "playwright-core";
 import { printCSS } from "./print-style.mjs";
 import { standaloneMathCSS } from "./math-style.mjs";
@@ -10,6 +9,7 @@ const kannadaCSS = `@font-face{font-family:GridKannada;src:url(data:font/woff2;b
 const hindiFont = fs.readFileSync("public/fonts/grid-devanagari.woff2").toString("base64");
 const hindiCSS = `@font-face{font-family:GridHindi;src:url(data:font/woff2;base64,${hindiFont}) format("woff2");font-weight:400}body{font-family:Arial,GridHindi,sans-serif}h1,h2,h3,h4{font-family:Georgia,GridHindi,serif}`;
 const catalog = JSON.parse(fs.readFileSync("generated/catalog.json", "utf8"));
+const selectedIds = process.env.GRID_PDF_IDS?.split(",").filter(Boolean);
 fs.mkdirSync("public/downloads", { recursive: true });
 const esc = (s) =>
   String(s)
@@ -60,7 +60,10 @@ try {
   );
 }
 const page = await browser.newPage();
+let generated = 0;
 for (const c of catalog) {
+  if (selectedIds && !selectedIds.includes(c.id)) continue;
+  generated++;
   const clean = c.html.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/i, "");
   // Interactive HTML archives may show only one card at a time. Print their
   // complete reading content with answers expanded into static sections.
@@ -96,35 +99,10 @@ for (const c of catalog) {
   const dest = "public/downloads/" + c.id;
   fs.writeFileSync(dest + ".html", doc);
   fs.writeFileSync(dest + ".md", c.source);
-  const originalPdf = c.archive?.replace(/\.html$/i, ".pdf");
-  if (
-    originalPdf &&
-    originalPdf.endsWith(".pdf") &&
-    fs.existsSync("public/archive/" + originalPdf)
-  ) {
-    fs.copyFileSync("public/archive/" + originalPdf, dest + ".pdf");
-  } else if (
-    !hasDisclosures &&
-    c.archive?.endsWith(".html") &&
-    fs.existsSync("public/archive/" + c.archive)
-  ) {
-    await page.goto(
-      pathToFileURL(path.resolve("public/archive", c.archive)).href,
-      { waitUntil: "domcontentloaded" },
-    );
-    await page.emulateMedia({ media: "print" });
-    await page.evaluate(() =>
-      Promise.race([
-        document.fonts.ready,
-        new Promise((r) => setTimeout(r, 3000)),
-      ]),
-    );
-    await page.pdf({
-      path: dest + ".pdf",
-      printBackground: true,
-      preferCSSPageSize: true,
-      displayHeaderFooter: false,
-    });
+  // A scanned PDF is its own source. For editable resources, generate the
+  // current editorial edition and retain the original separately in /archive.
+  if (c.pdfOnly && c.originalPdf) {
+    fs.copyFileSync("public/archive/" + c.originalPdf, dest + ".pdf");
   } else {
     await page.setContent(
       hasDisclosures
@@ -141,4 +119,4 @@ for (const c of catalog) {
   }
 }
 await browser.close();
-console.log("Generated " + catalog.length + " chapter downloads");
+console.log("Generated " + generated + " chapter downloads");

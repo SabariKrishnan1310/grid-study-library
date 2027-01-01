@@ -260,3 +260,7 @@ Unfurled
 Opened out or spread, as with a flag.
 
 **Source and scope:** This portion follows the school revision tracker. Text checked against NCERT Beehive, Class IX, Chapter 7 “Reach for the Top”, Part I: Santosh Yadav, 2025–26 reprint, pp. 84–88. Entrar material was unavailable; the tracker’s old Beehive portion is not confirmed as the school’s current LMS assignment. [NCERT chapter source](https://www.ncert.nic.in/textbook/pdf/iebe107.pdf).
+
+## Source references
+
+- [NCERT Beehive · Reach for the Top](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf) · Selected claims only.

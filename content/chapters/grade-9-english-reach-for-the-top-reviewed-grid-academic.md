@@ -11,9 +11,9 @@ kind: "Notes"
 
 ![Reach for the Top study sequence: Early determination, Training and setbacks, Achievement and responsibility](__GRID_BASE__/media/grid-english-reach-for-the-top.svg)
 
-## Two climbers
+## Two sportspersons
 
-The chapter follows Santosh Yadav and Maria Sharapova. One pursues mountaineering and the other tennis. Both make difficult choices to develop their abilities.
+The chapter follows Santosh Yadav and Maria Sharapova. The school preparatory portion specifies Santosh Yadav. Maria’s account is additional textbook reading. One pursues mountaineering and the other tennis. Both make difficult choices to develop their abilities.
 
 ## Santosh’s independence
 

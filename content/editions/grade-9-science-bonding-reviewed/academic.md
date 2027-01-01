@@ -36,6 +36,14 @@ Magnesium loses two electrons to form Mg²⁺. Oxygen gains two to form O²⁻. 
 
 In H₂, two hydrogen atoms share one pair of electrons. In O₂, two pairs are shared in the simple Lewis model. Count valence electrons before drawing bonds.
 
+## Polarity and sharing
+
+In H₂ the shared pair is attracted equally by identical atoms. In HCl the pair is attracted more strongly by chlorine, producing a polar covalent bond.
+
+## Charge balance
+
+For aluminium oxide, Al³⁺ and O²⁻ must balance. Two aluminium ions contribute +6 and three oxide ions contribute −6, giving Al₂O₃.
+
 ## Practice with answer
 
 ### Why does molten sodium chloride conduct electricity?

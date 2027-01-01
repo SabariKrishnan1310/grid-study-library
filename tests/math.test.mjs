@@ -49,6 +49,15 @@ test("escapes invalid math and supports re-rendering accumulated chunks", () => 
   assert.doesNotMatch(render(chunks.slice(0, 3).join("")), /class="katex"/);
 });
 
+test("restores imported subscripts and preserves source references as prose", () => {
+  const slash = String.fromCharCode(92);
+  const legacy = slash.repeat(2) + "(P" + slash + "_{sector}=2r" + slash.repeat(2) + ")";
+  assert.match(render(legacy), /<msub>/);
+  const reference = render(slash + "[N5 §§5.1–5.3; old NCERT Ch.10" + slash + "]");
+  assert.match(reference, /\[N5 §§5.1–5.3; old NCERT Ch.10\]/);
+  assert.doesNotMatch(reference, /class="katex"/);
+});
+
 test("preserves adjacent bold spans while repairing imported label spacing", async () => {
   const { normalizeImportedMarkdown } = await import("../scripts/markdown.mjs");
   const source =

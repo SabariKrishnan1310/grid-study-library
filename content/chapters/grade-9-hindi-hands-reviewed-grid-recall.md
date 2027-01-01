@@ -21,8 +21,18 @@ kind: "Revision"
 - हाथ किसका प्रतीक हैं?
 - कविता में विरोध कैसे उभरता है?
 
+## स्मरण संकेत
+
+अरुण कमल सुगंध बनाने वाले हाथों के साथ गंदे और कठिन परिवेश को रखते हैं।
+
 
 ## Source references
 
+- [NCERT · खुशबू रचते हैं हाथ](https://ncert.nic.in/textbook/pdf/ihsp110.pdf)
+
 - Entrar Hindi assignment 011 · खुशबू रचते हैं हाथ
 - [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+
+## स्मरण संकेत
+
+अरुण कमल सुगंध बनाने वाले हाथों के साथ गंदे और कठिन परिवेश को रखते हैं।

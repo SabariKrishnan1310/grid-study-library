@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "./grid-link";
 import { ArrowUpRight, BookOpen, X } from "lucide-react";
 import { chapterGroups, variant } from "../lib/groups";
 import type { Chapter } from "../lib/types";

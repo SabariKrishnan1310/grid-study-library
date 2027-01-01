@@ -1,0 +1,927 @@
+[
+  {
+    "id": "grid-practice-13",
+    "sha256": "496bd0f75553a65bafc31540dce2b640eb62874220252c862872a240fb63199b",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-14",
+    "sha256": "ed1ebf021d8a783d3300c3b1d9fefee65ef97679834c6b31678a12c607bc0a6f",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-15",
+    "sha256": "fc5cd1ad86aab934ac9a20001d8418ab3945cbbd803085b086cacdf62750fddb",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-16",
+    "sha256": "cb7c89ce01648d7575340f408d26e42b3496d5ad0f95cb40cccd4e6bf625f0df",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-17",
+    "sha256": "172da753fe079c3da9177764a95d71ed476b5e08d65f277ab5378cbcb597925c",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-18",
+    "sha256": "dff0fcde7f5b3e19d2d5c2311c153cce1d9f4d70cbd10f7a194d666764117610",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-30",
+    "sha256": "96b2e8ad231dd4339c2bbc98b72e6d8f0324170a55332436ff4df762a647ba15",
+    "subject": "Social Science",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-44",
+    "sha256": "d81803e5ddd0bbd9cce12032abc921a240f6f555c8ad2edd7df62f43cf266795",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-45",
+    "sha256": "719cc2e7b5dfdefb56deb3a87d13f1965fc05a5885b93f1cbcfeff65ef06c69a",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-46",
+    "sha256": "d65dd132aa7807a707ef71bd2e8a6c39eea867337f6dfc7fd2645257c07cf8cc",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-47",
+    "sha256": "52ca5b9d59f760ee0479a6e7d4a36cbabfdc3ee298eb18eb42aa6e75a17fdd16",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-48",
+    "sha256": "0329c622d048c58e9c42a05f6499491f06e776bcf37ec28f6a3fd847c6a9b0f8",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-49",
+    "sha256": "e391f73916840812c8e3a505d7a1676383c4c4665691f9bfda89ceb3d014330c",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-practice-58",
+    "sha256": "743bd101d74e5db5a84129c19c04f2b432f016ae299d6883fb17ea49265738d4",
+    "subject": "Social Science",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-extra-19",
+    "sha256": "9f0e02e53e70cfcdf75faf3ea062687df14589c876e4a2d71dd37350705d6217",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-extra-20",
+    "sha256": "ebe7fc19651b74aa6a861ba6e6d07a80763ce6e8793ff007bde63608e37e7c28",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-extra-21",
+    "sha256": "c190897c74c9be7b9248b134f2fa34a2a2513694473f9be038280c3c18616335",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-extra-22",
+    "sha256": "93d1fd82bab116ce054b95bacb9ff795110478d4ae11930bffc664ecb5311abe",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-extra-23",
+    "sha256": "8ea22685e470869eeeb4f725f2a8da968bee6e746d29158a8ce1ae1da97b54ee",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-extra-28",
+    "sha256": "7530ecc0f3447c71315f506edb4f5b7b8af78dd6be501a2b42ecb81c074e43c0",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [
+      "annual-ai"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-extra-29",
+    "sha256": "1f273176c2e10faabf85913c2c804e916b0f4d73fd702276d0fc77ee07f82549",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [
+      "annual-ai"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-extra-30",
+    "sha256": "f8346b84f818e288cc83d4c903e2c052fa23e3d6680a23b0873f98508db5878a",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [
+      "annual-ai"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-extra-31",
+    "sha256": "337128486497ab8094322cbfeffde88f4e058974206821a2db1ada9a81deee27",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [
+      "annual-ai"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-written-19",
+    "sha256": "6cb089d0e15590112f1e7bb15737e24e6a7eba40b7852368b8050fd284c810b1",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-written-20",
+    "sha256": "7a953c7efc4e2e286c40c8797405af29c3eb7d3e328a7873a87f3bd74a294f69",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-written-21",
+    "sha256": "fca3cb9e0df9cc827691d47ba142e2cfc02ebf25d78be6cb49ec694127610f53",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-written-22",
+    "sha256": "ba6d86cc63104fab5a58cb27aafa6a0acf9b4638c1cdb18ea6080c393cc286b2",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-written-23",
+    "sha256": "9a89358068c389c598018b4ed59a505ed55e38b89760696279162e3f57dc072c",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [
+      "annual-social-science"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-written-28",
+    "sha256": "11ad16f90795324704dcb740ff9d1927e4a9a6529b717db955c9ab863a756c79",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [
+      "annual-ai"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-written-29",
+    "sha256": "a75d4f2d11ffb86b035c21d0bfe2aae640d595ec44ea7a5eaf18a6bb87e0e5ef",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [
+      "annual-ai"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-written-30",
+    "sha256": "ceeca44e01b2b5241714e9734e7e6282da41880a98d48e06a489e7b77bf6c6db",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [
+      "annual-ai"
+    ],
+    "score": null
+  },
+  {
+    "id": "grid-social-1-mcq-1",
+    "sha256": "18870da6f4656b48090f91da0f5aceb7a41dc3beee734973998353200df7c366",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-1-mcq-2",
+    "sha256": "6b8bea053c0103e006685e3bc767f37c922815ec89224daa497de1b83cdd6076",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-1-mcq-3",
+    "sha256": "0e2b0fed98bda24bb27673dc80e3ba8859ee39c2ba827c1fe8e339c49552288c",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-1-blank",
+    "sha256": "393171d0dfd2882979b6155d9f2ade3eabac22a6848a0a5c1b0e93b4d21604db",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-1-written",
+    "sha256": "5568adea57f5835d943b9b46ea0ca31bac902518f372caf77888f78c9923d8c7",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-2-mcq-1",
+    "sha256": "b9c0af4fe2d154566cde03b849d11d1862ea25315cb5c986f7631b90ad8d9697",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-2-mcq-2",
+    "sha256": "c33c10f8d9e5e2af09a83f45c2e1905d168fbfc03092895ca1ce5a93b40d389d",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-2-mcq-3",
+    "sha256": "c0623854c9db295452e0ff18063ae6708da1ac21d758538d9cb4188c78ce4ef4",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-2-blank",
+    "sha256": "cb34e669f110fc1694faa5b3916e8ca0c2be20bf301e7be7f159de36356e44e3",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-2-written",
+    "sha256": "b082e71c0e905f05e1c80a5e75f8a120cf4f5428404f6ae19262ce2d010084fe",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-3-mcq-1",
+    "sha256": "08288f32d2da4b7b365a6a14eff2144b3b567a07e17e8b9f37fcdda4f1c0615f",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-3-mcq-2",
+    "sha256": "7e45e39b97fbcb38b69737e32a6c4ce53ff682fe4126b6b9b5d205446b65d6b7",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-3-mcq-3",
+    "sha256": "d36e8af289c4846daba36d40bdf3eb77329a96473031454cabd1929b1cee14e8",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-3-blank",
+    "sha256": "beb997defa74e26b04ebe0d5b55a596562b124acc8812f8dfeec3536efeea5ac",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-3-written",
+    "sha256": "eaf477e064d893277bf2a3e221f406ef708a323ebf20d80b147f8b15f64fc3eb",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-4-mcq-1",
+    "sha256": "615543957186eabc0e56e2c394f7ae8f507a1b65994584ddd444802013a18ba6",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-4-mcq-2",
+    "sha256": "6ff4758fdda384c91a5b744fe511b84c706ebeb8d4ab69b140a677eb30f247b2",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-4-mcq-3",
+    "sha256": "fcf79e2d1a085cb8cfe3e04c633178c473039d9e8769e68e0f1d5f52ad6c7dbc",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-4-blank",
+    "sha256": "0c851fe9d50130eff5d85da52300375c90246cb092de9689ae5b532b9e3df08a",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-4-written",
+    "sha256": "6bf25ec5e71f046afc6b7d668836105d759dfb028e2508ea9cd6afc2e0268fc0",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-5-mcq-1",
+    "sha256": "d515abb6b20b84f25d69c00e0668ee4e61ff8b28b5567d37d452b807fd111be3",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-5-mcq-2",
+    "sha256": "5031f6fe9e39d3caebc202faf2870083dcfcf6a8158c3352932420bed5473a57",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-5-mcq-3",
+    "sha256": "b4d035e620d758101454f9f0008544afdd3ba635ec78d4eec890c9fb8416cca1",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-5-blank",
+    "sha256": "983323fa8dca40e9a2e674cf22779c18b022388212530ef4f4c6125ec867f216",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-5-written",
+    "sha256": "617ebfb4773da757ebfdcabd84831631ed9db19e24eb379179e3675dbc431120",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-6-mcq-1",
+    "sha256": "fd35929b4e231d8cf063337ce5b68139cd4d3eef19547b814a8f1014ed8d1d94",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-6-mcq-2",
+    "sha256": "333877fb6e3cc20313b1d28d6420318cc2db99607de468588d2f2ca8180dbc17",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-6-mcq-3",
+    "sha256": "3ab6fe79301bbc443bab34aa1f656d08a271d19f48e643eb36f8f043036297fd",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-6-blank",
+    "sha256": "d71751230bfd9889024b2bb1c6bdb0fce34f5957bbd7fe05b824dbfb8dbd6e8c",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-6-written",
+    "sha256": "2f1cd3b73b9f99efce556829c93d3cbe3bedd638068cad36c92a39cbfdb477f4",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-7-mcq-1",
+    "sha256": "66f785dbd0c8dd8c95cdd4e39724bcd61c06def64a66329c0b81075236e99184",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-7-mcq-2",
+    "sha256": "c8ac25be16a2206de8776f6678f0105924cdbd1bae59264be1a3d142c0180573",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-7-mcq-3",
+    "sha256": "52c2cf7741b2aca284948b680d290b06954348c3d5a18ab8c14e6a87b9e83af2",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-7-blank",
+    "sha256": "f255e56cf6d7016d935b6257112029c7523c483cdaeb3d2b211ce60bc2030e34",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-7-written",
+    "sha256": "eaafa1a8663e7412895d861ac206edcecec3fce0b5130877b319d727c3688cca",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-8-mcq-1",
+    "sha256": "96b4b83324bf0550e796f49cb8ed8dd255dcf2c480b3714ac2abd84798f783d9",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-8-mcq-2",
+    "sha256": "633eb225c6499af7b2abc2aa7b7b6643984d7ca3b5c736bd019f80384eb0211b",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-8-mcq-3",
+    "sha256": "ed575d29213c129c16db702d89b3018731b87f749403de3b4e2cbd5c4e23949e",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-8-blank",
+    "sha256": "4b5d99cbec13d598ac4bb3bce3022a3167202e0f35ae6a34ac57962be9292019",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-8-written",
+    "sha256": "185c93025c18bcea9031fa143febd3f7d2c0a4559331d51574452fe1c3765729",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-9-mcq-1",
+    "sha256": "9655600c8104ec7e9867ba4c9600ad6e568f1499597e60fedddc91048ba00c27",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-9-mcq-2",
+    "sha256": "71ff9b912ac0e1a8cdd84343aa93d278fdb98dbfbbfeb218cedfa3df1f2fa8e2",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-9-mcq-3",
+    "sha256": "bb7c47f3dcfd9162b2cd7a6154bb6448b44caaf84f258339c7a4226e229877ea",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-9-blank",
+    "sha256": "6c887e4038ce13a3fca1c148c192c06805153a5d0a8399bc29b9d0c6597ad366",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-social-9-written",
+    "sha256": "1ea9eb0ce6a4f853153d2a6bd89404eaea5c46165d0be7cf3cba388fc9694eaa",
+    "subject": "Economics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-project-mcq",
+    "sha256": "d44500e1e32460c7e04c9dde55353e839dc0366703e963a50b518fd31c587cfd",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-project-written",
+    "sha256": "0e7fe390a29572ae25ca666e09a0de67dbdcd1fc0c09a0b607f063f7a5917184",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-data-mcq",
+    "sha256": "1c6154230f3997707241b792965af07ec0b9bc00df4976fd6f0510c9fc8255b2",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-data-written",
+    "sha256": "44cf9844f0465d26bd5fba8c2a4eace9357ff7f1e9eab361f5c1196bce6cd3a5",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-math-mcq",
+    "sha256": "03fde14b4d85261abfb5616f1150d6fb0f68bacc3abf48a5e90f01233e536c02",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-math-written",
+    "sha256": "9afd455bdd14aec4b3ce88272536a20b1b24b344aaef1a30272e18cd01310700",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-generative-mcq",
+    "sha256": "7ba9ad6799c2e88db29b1ea6936b8a2e1b1e5a49cb828e8427c130a05e8ff156",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-generative-written",
+    "sha256": "ac9238919428822bd23c06c346139bb745debe5776f7abfa7428398ad08e4c89",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-python-mcq",
+    "sha256": "3dde127ca829d77f49fc4005489b5cfc4b158fa8581cd2e895d3c610c2fecd85",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-python-written",
+    "sha256": "92c8d137527e22241ec2f4477deedfb6f831dc77b707c98b99df07290184ecc3",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-self-management-mcq",
+    "sha256": "3304946305a7e00c5c253662f1613f9d4cc7963c87696389c6adada7064d4667",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-self-management-written",
+    "sha256": "5f74758fa2292960f55d28d9fe8485f80687cef269523dc66c31e9c8cf514c16",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-ict-mcq",
+    "sha256": "120a7beaedaf0e96eb64eac1b95f59bcdb719d819c9c4e4e79f4b92f42fd985f",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-ict-written",
+    "sha256": "ca2256bac3ce47e3c829a3b63803f6dca40991ed47dc0b05a5951e7984eb78d3",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-entrepreneurship-mcq",
+    "sha256": "c1ef3954b847a75418712428982974dabdb67e63dfee1ddeddd3d3795715c493",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-entrepreneurship-written",
+    "sha256": "65d439f114d298afe5939cd4831dc6096bc3221df4c696ab8604faca8294248d",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-green-mcq",
+    "sha256": "52cce79aeba313d836df15150486cf1013d529c959232bfb7a808ded660a9a9e",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-green-written",
+    "sha256": "67354c279197dd0b623c97e6d376f849e74d7fd95862b0ddacc8393b36f79bc0",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-communication-mcq",
+    "sha256": "78ba3ed640f4d0e66887949d4af12774bede57b6e91a5ce32e14933741e310ca",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-ai-communication-written",
+    "sha256": "6ccb99b229f81aff8ac31d2137a245297ad0b4d9c7ba3a2c73008a61b8761ad2",
+    "subject": "Artificial Intelligence",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-supplement-history-french-revolution",
+    "sha256": "a654cd348e6ca09fb23241a5388732da2521af114b0535ba3c60e8a8a60044a4",
+    "subject": "History",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-supplement-geography-physical-india",
+    "sha256": "e94f3504963bfadc6fed3a1a35bec7ca79c07305f75e9c9d7076ab81c3438eab",
+    "subject": "Geography",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  },
+  {
+    "id": "grid-supplement-civics-democracy-old",
+    "sha256": "187539ff8998f10589cd61b27a190e9f115632948280b2941258a5b9dbb04ae8",
+    "subject": "Civics",
+    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "source": "",
+    "papers": [],
+    "score": null
+  }
+]

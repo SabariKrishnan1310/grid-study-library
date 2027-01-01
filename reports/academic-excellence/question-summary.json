@@ -1,0 +1,72 @@
+{
+  "questions": 379,
+  "papers": [
+    {
+      "id": "preparatory-science",
+      "questions": 15,
+      "missing": [],
+      "duplicates": [],
+      "calculatedMarks": 29,
+      "academicReview": "unverified"
+    },
+    {
+      "id": "annual-advanced-mathematics",
+      "questions": 9,
+      "missing": [],
+      "duplicates": [],
+      "calculatedMarks": 17,
+      "academicReview": "unverified"
+    },
+    {
+      "id": "annual-english",
+      "questions": 11,
+      "missing": [],
+      "duplicates": [],
+      "calculatedMarks": 25,
+      "academicReview": "unverified"
+    },
+    {
+      "id": "annual-ai",
+      "questions": 7,
+      "missing": [],
+      "duplicates": [],
+      "calculatedMarks": 13,
+      "academicReview": "unverified"
+    },
+    {
+      "id": "annual-social-science",
+      "questions": 11,
+      "missing": [],
+      "duplicates": [],
+      "calculatedMarks": 21,
+      "academicReview": "unverified"
+    },
+    {
+      "id": "science-foundations",
+      "questions": 15,
+      "missing": [],
+      "duplicates": [],
+      "calculatedMarks": 15,
+      "academicReview": "unverified"
+    },
+    {
+      "id": "mathematics-foundations",
+      "questions": 10,
+      "missing": [],
+      "duplicates": [],
+      "calculatedMarks": 10,
+      "academicReview": "unverified"
+    },
+    {
+      "id": "english-grammar",
+      "questions": 15,
+      "missing": [],
+      "duplicates": [],
+      "calculatedMarks": 15,
+      "academicReview": "unverified"
+    }
+  ],
+  "structuralErrors": [],
+  "flaggedForReview": 0,
+  "scope": "Structural checks only. Answers, distractors and explanations require independent academic review."
+}

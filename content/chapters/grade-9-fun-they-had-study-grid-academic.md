@@ -44,3 +44,7 @@ She pictures children learning together and sharing experiences, unlike her soli
 ## Source and scope
 
 NCERT Beehive, Class IX, The Fun They Had; [NDLI catalogue](https://www.ndl.iitkgp.ac.in/se_document/ncert/ncert/3766d5a56be71026e6af78414f37587f). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Beehive · The Fun They Had](https://www.ncert.nic.in/textbook/pdf/iebe101.pdf) · Selected claims only.

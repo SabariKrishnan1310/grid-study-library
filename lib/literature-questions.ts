@@ -563,14 +563,14 @@ export const literatureQuestions: PracticeQuestion[] = [
     "topic": "The Beggar",
     "chapter": "grade-9-english-beggar-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Who does Lushkoff credit for his change?",
+    "prompt": "Why did Sergei initially doubt Lushkoff’s account?",
     "options": [],
-    "answer": "He credits Olga’s compassion. Her concern and willingness to help affected him and encouraged him to change.",
-    "explanation": "He credits Olga’s compassion. Her concern and willingness to help affected him and encouraged him to change.",
+    "answer": "Lushkoff had already given Sergei a different account of his circumstances. Sergei remembered the inconsistency and challenged him.",
+    "explanation": "Lushkoff had already given Sergei a different account of his circumstances. Sergei remembered the inconsistency and challenged him.",
     "type": "Written response",
     "criteria": [
-      "He credits Olga’s compassion.",
-      "Her concern and willingness to help affected him and encouraged him to change."
+      "Identify the earlier inconsistent account.",
+      "Explain why it made Sergei doubt him."
     ]
   },
   {
@@ -710,14 +710,14 @@ export const literatureQuestions: PracticeQuestion[] = [
     "topic": "तुम कब जाओगे, अतिथि",
     "chapter": "grade-9-hindi-guest-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "रचना में व्यंग्य कैसे बनता है?",
+    "prompt": "शीर्षक के प्रश्न की पुनरावृत्ति से व्यंग्य कैसे बनता है?",
     "options": [],
-    "answer": "स्वागत के आरंभिक उत्साह और बाद की परेशानी के बीच अंतर से व्यंग्य बनता है। लेखक अपनी झुँझलाहट को मजेदार विवरणों से व्यक्त करता है।",
-    "explanation": "स्वागत के आरंभिक उत्साह और बाद की परेशानी के बीच अंतर से व्यंग्य बनता है। लेखक अपनी झुँझलाहट को मजेदार विवरणों से व्यक्त करता है।",
+    "answer": "लेखक अतिथि के आने पर प्रसन्न होता है, पर चार दिन बीतने पर उसके जाने की प्रतीक्षा करता है। शीर्षक का प्रश्न इस बदलती मनःस्थिति को व्यंग्यपूर्ण बनाता है।",
+    "explanation": "लेखक अतिथि के आने पर प्रसन्न होता है, पर चार दिन बीतने पर उसके जाने की प्रतीक्षा करता है। शीर्षक का प्रश्न इस बदलती मनःस्थिति को व्यंग्यपूर्ण बनाता है।",
     "type": "Written response",
     "criteria": [
-      "स्वागत के आरंभिक उत्साह और बाद की परेशानी के बीच अंतर से व्यंग्य बनता है।",
-      "लेखक अपनी झुँझलाहट को मजेदार विवरणों से व्यक्त करता है।"
+      "आरंभिक स्वागत और बाद की प्रतीक्षा पहचानें।",
+      "शीर्षक के प्रश्न का व्यंग्यात्मक प्रभाव समझाएँ।"
     ]
   },
   {
@@ -857,14 +857,14 @@ export const literatureQuestions: PracticeQuestion[] = [
     "topic": "खुशबू रचते हैं हाथ",
     "chapter": "grade-9-hindi-hands-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "हाथ किसका प्रतीक हैं?",
+    "prompt": "कविता में श्रमिकों का योगदान किन बिंबों से स्पष्ट होता है?",
     "options": [],
-    "answer": "हाथ उन श्रमिकों के श्रम, कौशल और रचनात्मक योगदान का प्रतीक हैं जो सुगंधित वस्तुएँ बनाते हैं।",
-    "explanation": "हाथ उन श्रमिकों के श्रम, कौशल और रचनात्मक योगदान का प्रतीक हैं जो सुगंधित वस्तुएँ बनाते हैं।",
+    "answer": "घिसे नाखूनों और कटे-फटे हाथों के बिंब श्रम की कठिनाई दिखाते हैं। इन्हीं हाथों से बनी अगरबत्तियाँ दूसरों के जीवन में सुगंध भरती हैं।",
+    "explanation": "घिसे नाखूनों और कटे-फटे हाथों के बिंब श्रम की कठिनाई दिखाते हैं। इन्हीं हाथों से बनी अगरबत्तियाँ दूसरों के जीवन में सुगंध भरती हैं।",
     "type": "Written response",
     "criteria": [
-      "हाथ उन श्रमिकों के श्रम, कौशल और रचनात्मक योगदान का प्रतीक हैं जो सुगंधित वस्तुएँ बनाते हैं।",
-      "प्रश्न के मुख्य विचार से उत्तर का संबंध स्पष्ट करें।"
+      "श्रम से जुड़ा एक बिंब पहचानें।",
+      "श्रम और सुगंधित वस्तुओं के संबंध को समझाएँ।"
     ]
   },
   {
@@ -1249,14 +1249,14 @@ export const literatureQuestions: PracticeQuestion[] = [
     "topic": "कल्लू कुम्हार की उनाकोटी",
     "chapter": "grade-9-hindi-unakoti-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "उनाकोटी नाम का अर्थ क्या है?",
+    "prompt": "कल्लू की लोककथा उनाकोटी के नाम से कैसे जुड़ती है?",
     "options": [],
-    "answer": "नाम का अर्थ एक करोड़ से एक कम है। यह अर्थ स्थान से जुड़ी लोकमान्यता को व्यक्त करता है।",
-    "explanation": "नाम का अर्थ एक करोड़ से एक कम है। यह अर्थ स्थान से जुड़ी लोकमान्यता को व्यक्त करता है।",
+    "answer": "लोककथा के अनुसार शिव ने कल्लू से एक रात में एक करोड़ मूर्तियाँ बनाने को कहा। एक मूर्ति कम बनने पर शिव उसे वहीं छोड़ गए और स्थान उनाकोटी कहलाया।",
+    "explanation": "लोककथा के अनुसार शिव ने कल्लू से एक रात में एक करोड़ मूर्तियाँ बनाने को कहा। एक मूर्ति कम बनने पर शिव उसे वहीं छोड़ गए और स्थान उनाकोटी कहलाया।",
     "type": "Written response",
     "criteria": [
-      "नाम का अर्थ एक करोड़ से एक कम है।",
-      "यह अर्थ स्थान से जुड़ी लोकमान्यता को व्यक्त करता है।"
+      "एक करोड़ मूर्तियाँ बनाने की शर्त पहचानें।",
+      "एक मूर्ति कम रहने और नामकरण का संबंध लोककथा के रूप में समझाएँ।"
     ]
   },
   {

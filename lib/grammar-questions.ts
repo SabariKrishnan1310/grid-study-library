@@ -13,8 +13,8 @@ export const grammarQuestions: PracticeQuestion[] = [
     "explanation": "अ उपसर्ग है। यह न्याय के अर्थ को बदलता है।",
     "type": "Written response",
     "criteria": [
-      "अ उपसर्ग है। यह न्याय के अर्थ को बदलता है।",
-      "Apply the relevant rule or method."
+      "अन्याय में अ उपसर्ग पहचानें।",
+      "न्याय के अर्थ में हुए परिवर्तन को समझाएँ।"
     ],
     "grammar": true
   },
@@ -30,8 +30,8 @@ export const grammarQuestions: PracticeQuestion[] = [
     "explanation": "ದೇವಾಲಯ ಎಂಬ ಪದ ಉಂಟಾಗುತ್ತದೆ. ಸ್ವರಗಳ ಸಂಧಿಯನ್ನು ಗಮನಿಸಬಹುದು.",
     "type": "Written response",
     "criteria": [
-      "ದೇವಾಲಯ ಎಂಬ ಪದ ಉಂಟಾಗುತ್ತದೆ. ಸ್ವರಗಳ ಸಂಧಿಯನ್ನು ಗಮನಿಸಬಹುದು.",
-      "Apply the relevant rule or method."
+      "ದೇವ ಮತ್ತು ಆಲಯವನ್ನು ಸೇರಿಸಿ ದೇವಾಲಯ ಎಂದು ಬರೆಯಿರಿ.",
+      "ಸ್ವರಸಂಧಿಯಲ್ಲಿ ಸ್ವರಗಳ ಸಂಯೋಜನೆಯನ್ನು ಗುರುತಿಸಿ."
     ],
     "grammar": true
   },
@@ -47,8 +47,8 @@ export const grammarQuestions: PracticeQuestion[] = [
     "explanation": "मित्रेण तृतीया विभक्ति एकवचन है। सह के साथ तृतीया का प्रयोग होता है।",
     "type": "Written response",
     "criteria": [
-      "मित्रेण तृतीया विभक्ति एकवचन है। सह के साथ तृतीया का प्रयोग होता है।",
-      "Apply the relevant rule or method."
+      "मित्रेण को तृतीया एकवचन पहचानें।",
+      "सह के साथ तृतीया का प्रयोग बताएँ।"
     ],
     "grammar": true
   },
@@ -64,8 +64,8 @@ export const grammarQuestions: PracticeQuestion[] = [
     "explanation": "Include the occasion, date, time, venue and a way to reply. Use a greeting and closing suited to the recipient.",
     "type": "Written response",
     "criteria": [
-      "Include the occasion, date, time, venue and a way to reply. Use a greeting and closing suited to the recipient.",
-      "Apply the relevant rule or method."
+      "Include occasion, date, time and venue.",
+      "Provide a reply method and suitable greeting and closing."
     ],
     "grammar": false
   },
@@ -81,8 +81,8 @@ export const grammarQuestions: PracticeQuestion[] = [
     "explanation": "35 out of 100 visitors preferred the afternoon, so the percentage is 35%.",
     "type": "Written response",
     "criteria": [
-      "35 out of 100 visitors preferred the afternoon, so the percentage is 35%.",
-      "Apply the relevant rule or method."
+      "Identify 35 of 100 as the afternoon group.",
+      "Calculate 35/100 × 100 = 35%."
     ],
     "grammar": false
   },
@@ -98,8 +98,8 @@ export const grammarQuestions: PracticeQuestion[] = [
     "explanation": "केवल धन जमा करने से लाभ नहीं मिलता। उसका उचित उपयोग भी आवश्यक है।",
     "type": "Written response",
     "criteria": [
-      "केवल धन जमा करने से लाभ नहीं मिलता। उसका उचित उपयोग भी आवश्यक है।",
-      "Apply the relevant rule or method."
+      "धन जमा करने की सीमा बताएँ।",
+      "धन के उचित उपयोग का महत्व स्पष्ट करें।"
     ],
     "grammar": false
   },
@@ -115,8 +115,8 @@ export const grammarQuestions: PracticeQuestion[] = [
     "explanation": "त् दन्त्य व्यंजन है। त-वर्ग का उच्चारणस्थान दन्त है।",
     "type": "Written response",
     "criteria": [
-      "त् दन्त्य व्यंजन है। त-वर्ग का उच्चारणस्थान दन्त है।",
-      "Apply the relevant rule or method."
+      "त् को दन्त्य व्यंजन पहचानें।",
+      "त-वर्ग का उच्चारणस्थान दन्त बताएँ।"
     ],
     "grammar": false
   },
@@ -132,8 +132,8 @@ export const grammarQuestions: PracticeQuestion[] = [
     "explanation": "ಪಾಠದಲ್ಲಿನ ಒಂದು ಘಟನೆಯನ್ನು ಉಲ್ಲೇಖಿಸಿ, ಆ ಘಟನೆಯು ಪಾತ್ರದ ಗುಣವನ್ನು ಹೇಗೆ ತೋರಿಸುತ್ತದೆ ಎಂದು ವಿವರಿಸಬೇಕು.",
     "type": "Written response",
     "criteria": [
-      "ಪಾಠದಲ್ಲಿನ ಒಂದು ಘಟನೆಯನ್ನು ಉಲ್ಲೇಖಿಸಿ, ಆ ಘಟನೆಯು ಪಾತ್ರದ ಗುಣವನ್ನು ಹೇಗೆ ತೋರಿಸುತ್ತದೆ ಎಂದು ವಿವರಿಸಬೇಕು.",
-      "Apply the relevant rule or method."
+      "ಪಾತ್ರದ ಗುಣವನ್ನು ಸೂಚಿಸಿ.",
+      "ಪಾಠದ ಘಟನೆಯನ್ನು ಗುಣದೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ."
     ],
     "grammar": false
   },
@@ -149,8 +149,8 @@ export const grammarQuestions: PracticeQuestion[] = [
     "explanation": "It helps align the features with the head angle. On a turned head the line curves across the form and the visible sides have different widths.",
     "type": "Written response",
     "criteria": [
-      "It helps align the features with the head angle. On a turned head the line curves across the form and the visible sides have different widths.",
-      "Apply the relevant rule or method."
+      "Explain how the centre line aligns features.",
+      "Describe how the line changes on a turned head."
     ],
     "grammar": false
   }

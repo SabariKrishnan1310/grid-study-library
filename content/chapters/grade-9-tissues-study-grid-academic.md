@@ -46,6 +46,10 @@ Phloem transports sugars from a source such as a leaf to a sink such as a growin
 - Explain animal tissues in your own words. Use the section above to check your explanation.
 - Explain muscles in your own words. Use the section above to check your explanation.
 
+## Structure and function
+
+Xylem conducts water and minerals; strengthened conducting elements also support the plant. Phloem carries organic nutrients from sources to sinks. Skeletal muscle is usually voluntary, smooth muscle involuntary, and cardiac muscle rhythmically contracts in the heart.
+
 ## Source and scope
 
 Tissues in Action – chapter PDF (Entrar assignment 161). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

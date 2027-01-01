@@ -43,6 +43,10 @@ Move 3 units left and 2 units up. The point lies in quadrant II.
 - Explain plotting in your own words. Use the section above to check your explanation.
 - Explain reading patterns in your own words. Use the section above to check your explanation.
 
+## Reading a coordinate scale
+
+If each horizontal grid interval is 2 units and each vertical interval is 1 unit, a point three intervals left and two up is (−6, 2). Count units rather than squares. A point on either axis has one coordinate zero.
+
 ## Source and scope
 
 Orienting Yourself with Coordinates (Entrar assignment 227). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.

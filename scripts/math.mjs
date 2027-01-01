@@ -84,7 +84,16 @@ export function protectMath(source) {
         (display || !source.slice(i + open.length, end).includes("\n"))
       ) {
         let tex = source.slice(i + open.length, end);
-        if (legacy) tex = tex.replaceAll(slash.repeat(2), slash);
+        // Imported Markdown also escapes brackets around source labels.
+        if (display && /^\s*(?:N\d+\b|Old (?:NCERT|Ch\.)).*?(?:§|NCERT|Ch\.|EOC)/i.test(tex)) {
+          output += "[" + tex + "]";
+          i = end + close.length;
+          continue;
+        }
+        if (legacy) {
+          tex = tex.replaceAll(slash.repeat(2), slash)
+            .replace(/\\_(?=[{A-Za-z0-9])/g, "_");
+        }
         const token = marker + expressions.length + "END";
         expressions.push({ tex, display });
         output += token;

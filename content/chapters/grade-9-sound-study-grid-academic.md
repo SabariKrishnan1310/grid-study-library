@@ -10,7 +10,7 @@ kind: "Notes"
 
 ## GRID Academic Edition
 
-<figure><img src="__GRID_BASE__/media/study-figure-sound.svg" alt="sound teaching diagram" /><figcaption>Study diagram · sound</figcaption></figure>
+<figure><img src="__GRID_BASE__/media/study-figure-sound.svg" alt="sound teaching diagram" /><figcaption>Spatial snapshot of particle displacement · particles oscillate along the direction of travel</figcaption></figure>
 
 <figure><img src="__GRID_BASE__/media/grade-9-sound-study.svg" alt="Sound concept map showing related study topics" /><figcaption>Concept map · Sound</figcaption></figure>
 
@@ -47,6 +47,10 @@ v = 500 × 0.68 = 340 m/s.
 - Explain pitch and loudness in your own words. Use the section above to check your explanation.
 - Explain reflection in your own words. Use the section above to check your explanation.
 - Explain hearing in your own words. Use the section above to check your explanation.
+
+## Interpreting a sound graph
+
+A pressure–distance graph shows spatial variation at one instant; successive compression peaks are one wavelength apart. A pressure–time graph at a fixed point shows the period between peaks. If f = 500 Hz and λ = 0.68 m, v = 340 m/s.
 
 ## Source and scope
 

@@ -25,7 +25,8 @@
   },
   {
     "name": "Math fixture, alignment, chemistry and streamed completion",
-    "ok": true
+    "ok": false,
+    "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok((await page.locator(\".katex-display\").count()) >= 3)\n"
   },
   {
     "name": "Subject navigation, history and adversarial filters",

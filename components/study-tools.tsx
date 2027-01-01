@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "./grid-link";
 import { SubjectArt } from "./widgets";
 import { SubjectCard } from "./subject-drawer";
 import {

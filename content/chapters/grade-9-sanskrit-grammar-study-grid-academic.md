@@ -46,6 +46,32 @@ kind: "Notes"
 - Explain धातुरूप in your own words. Use the section above to check your explanation.
 - Explain पाठबोधन in your own words. Use the section above to check your explanation.
 
+## रूपों का अभ्यास
+
+| विभक्ति | एकवचन का उदाहरण | प्रयोग |
+| --- | --- | --- |
+| प्रथमा | बालकः पठति। | बालकः कर्ता है। |
+| द्वितीया | बालकः पुस्तकं पठति। | पुस्तकं कर्म है। |
+| तृतीया | बालकः लेखन्या लिखति। | लेखन्या साधन बताता है। |
+| चतुर्थी | बालकाय पुस्तकं ददाति। | बालकाय प्राप्तकर्ता बताता है। |
+| पञ्चमी | वृक्षात् फलं पतति। | वृक्षात् अलग होने का स्थान बताता है। |
+| षष्ठी | बालकस्य पुस्तकम्। | बालकस्य सम्बन्ध बताता है। |
+| सप्तमी | बालकः विद्यालये पठति। | विद्यालये स्थान बताता है। |
+
+## सन्धि और प्रत्यय के उदाहरण
+
+विद्या + आलयः = विद्यालयः (आ + आ = आ)। देव + इन्द्रः = देवेन्द्रः (अ + इ = ए)। सत् + जनः = सज्जनः। नमः + ते = नमस्ते।
+
+पठित्वा का अर्थ पढ़कर है। पठितुम् का अर्थ पढ़ने के लिए है। छात्रः पठितुं विद्यालयं गच्छति। यहाँ पढ़ना जाने का उद्देश्य है।
+
+## प्रश्ननिर्माण
+
+बालकः फलं खादति। यदि फलं रेखांकित है, तो बालकः किम् खादति? लिखें। यदि बालकः रेखांकित है, तो कः फलं खादति? लिखें।
+
 ## Source and scope
 
 Supplied preparatory and annual Sanskrit portions; original grammar practice. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [CBSE Manika · Class IX grammar exercises](https://cbseacademic.nic.in/web_material/Manuals/Manika_Class_09.pdf) · Selected claims only.

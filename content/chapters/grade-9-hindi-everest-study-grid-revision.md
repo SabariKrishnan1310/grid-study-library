@@ -41,3 +41,7 @@ kind: "Revision"
 ## Source and scope
 
 एवरेस्ट मेरी शिखर यात्रा notes (Entrar assignment 202); supplied examination portion. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Sparsh · Everest: Meri Shikhar Yatra](https://ncert.waala.in/uploads/ncert-class-9/hindi-sparsh/chapter-2-1764777908.pdf) · Selected claims only.

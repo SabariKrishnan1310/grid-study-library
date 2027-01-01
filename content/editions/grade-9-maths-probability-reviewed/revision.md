@@ -12,6 +12,6 @@
 
 ## Worked check
 
-**A fair die is rolled. What is P(number greater than 4)?**
+**A fair die is rolled. What is P(number less than 3)?**
 
-The favourable outcomes are 5 and 6, so P = 2/6 = 1/3.
+The favourable outcomes are 1 and 2, so P = 2/6 = 1/3.

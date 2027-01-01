@@ -44,3 +44,7 @@ The roots remain alive and can produce new growth. The poem emphasises the tree�
 ## Source and scope
 
 NCERT Beehive, Class IX, On Killing a Tree; supplied examination portions. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Beehive · On Killing a Tree](https://www.ncert.nic.in/pdf/notice/BhashaSangamMazineIV.pdf) · Selected claims only.

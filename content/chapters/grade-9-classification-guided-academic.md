@@ -35,3 +35,7 @@ Genetic diversity occurs within a species, species diversity concerns different 
 ## Scope
 
 Original GRID study explanations. Classification covers plant groups through angiosperms. Detailed animal classification is outside this preparatory portion. Check the prescribed textbook for exact terminology.
+
+## Classifying by evidence
+
+A fern has vascular tissue and reproduces by spores, while a moss lacks true vascular tissue. A seed plant with seeds enclosed in fruit is an angiosperm. Use several features before deciding a group.

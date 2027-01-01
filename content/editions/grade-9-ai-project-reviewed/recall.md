@@ -12,6 +12,8 @@
 
 - **Worked example** — A school wants to identify classrooms wasting electricity.
 
+- **Interpreting evaluation errors** — For a classifier identifying leaking taps, a true positive is a leaking tap correctly flagged.
+
 ![AI Reflection, Project Cycle and Ethics teaching diagram: Problem scoping, Data and modelling, Evaluation and deployment](__GRID_BASE__/media/grid-ai-project.svg)
 
 ## Recall question

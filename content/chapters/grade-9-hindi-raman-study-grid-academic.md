@@ -39,3 +39,7 @@ kind: "Notes"
 ## Source and scope
 
 वैज्ञानिक चेतना के वाहक notes (Entrar assignment 67); supplied examination portion. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [NCERT Sparsh · Vaigyanik Chetna Ke Vahak: Chandra Shekhar Venkata Raman](https://ncert.nic.in/textbook/pdf/ihsp104.pdf) · Selected claims only.

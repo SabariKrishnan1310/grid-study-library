@@ -34,7 +34,7 @@ For 3, 7, 11, …, a = 3 and d = 4. The tenth term is 39. The sum of ten terms i
 
 ## Geometric sum
 
-For 2, 6, 18, …, r = 3. The first four terms sum to 2(1 − 3⁴)/(1 − 3) = 80. If r = 1, the sum is na.
+For 2, 6, 18, …, r = 3. The first four terms sum to 2(1 − 3⁴)/(1 − 3) = 80. If r = 1, the sum is n times the first term.
 
 ## Practice with answer
 

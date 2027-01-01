@@ -261,7 +261,7 @@ const rows: Row[] = [
     "English",
     "Grammar",
     "english-grammar",
-    "Choose the correct sentence.",
+    "Choose the sentence with correct subject–verb agreement.",
     [
       "The list of names are ready.",
       "The list of names is ready.",

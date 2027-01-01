@@ -47,3 +47,7 @@ Establish setting and viewpoint, introduce a conflict or challenge, develop even
 - Check format against classroom instructions.
 
 - Proofread tense, names and dates.
+
+## Format check
+
+Identify the audience and purpose. Check all details requested in the prompt, then review organisation, register, grammar and spelling. Follow the school’s word limit and marking guidance.

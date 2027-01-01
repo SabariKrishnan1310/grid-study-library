@@ -24,3 +24,12 @@ What was Olga’s contribution?
 ## Source and scope
 
 NCERT Moments, Class IX, The Beggar; [chapter reference](https://ncert.philoid.app/book/iemo1). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## The final meeting
+
+Two years later, Sergei meets Lushkoff at a theatre. Lushkoff is now a notary earning thirty-five roubles a month. He credits Olga’s compassion and her work chopping the wood, alongside Sergei’s help, for his change.
+
+
+## Text reference
+
+[NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)

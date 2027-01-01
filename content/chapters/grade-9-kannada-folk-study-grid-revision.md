@@ -36,3 +36,7 @@ kind: "Revision"
 ## Source and scope
 
 ಜನಪದ ಕಲೆಗಳ ವೈಭವ notes (Entrar assignment 85); supplied examination portion. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [Karnataka textbook · Janapada Kalegala Vaibhava](https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th_Kannada_Reader_Text.pdf) · Selected claims only.

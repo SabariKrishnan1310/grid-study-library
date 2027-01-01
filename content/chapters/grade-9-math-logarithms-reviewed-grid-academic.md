@@ -45,6 +45,14 @@ log₂ 8 = 3 because 2³ = 8. To solve log₃(x − 1) = 2, first require x > 1,
 
 log(a + b) does not generally equal log a + log b. For a = b = 1, the right side is zero while log 2 is nonzero for a valid base.
 
+## Domain and equation
+
+Solve log₃(x − 1) + log₃(x + 1) = 2. Both arguments must be positive, so x > 1. Then x² − 1 = 9, giving x = ±√10. Only √10 satisfies the original domain.
+
+## Check the law
+
+Logarithms do not distribute over addition. For example, log₁₀(10 + 10) is not log₁₀(10) + log₁₀(10).
+
 ## Practice with answer
 
 ### Solve log₅ x = 2.

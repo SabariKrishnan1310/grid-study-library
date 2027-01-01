@@ -36,3 +36,4 @@ kind: "Revision"
 
 - Entrar Hindi assignment 148 · स्मृति
 - [NCERT कक्षा 9 · संचयन](https://ncert-class-9.github.io/Pdf/pdfs/Hindi/Sanchayan.pdf)
+- [NCERT Sanchayan · Smriti](https://cdn1.byjus.com/wp-content/uploads/2019/09/CBSE-Class-9-NCERT-Book-Hindi-Sanchayan-chapter-2.pdf) · Selected claims only.

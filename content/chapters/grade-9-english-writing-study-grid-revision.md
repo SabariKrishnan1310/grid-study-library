@@ -51,3 +51,7 @@ Plan a notice for a school reading club.
 ## Source and scope
 
 English writing handouts (Entrar assignments 104, 105, 108, 109, 214 and 243); supplied examination portions. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Format check
+
+Identify the audience and purpose. Check all details requested in the prompt, then review organisation, register, grammar and spelling. Follow the school’s word limit and marking guidance.

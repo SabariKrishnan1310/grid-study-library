@@ -20,7 +20,7 @@ Use au with many masculine countries, en with many feminine countries and aux wi
 
 ## Original summary
 
-Le français est parlé dans plusieurs régions du monde. Les communautés francophones ont des cultures diverses. Practise locating each place and explaining the word francophone.
+Le français est parlé dans plusieurs régions du monde. Les communautés francophones ont des cultures diverses. Le Sénégal est un pays francophone. Practise describing its location and researching a francophone singer.
 
 ## Practice with answers
 

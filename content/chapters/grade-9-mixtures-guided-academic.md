@@ -38,6 +38,10 @@ Mass percentage = mass of solute / mass of solution × 100. Dissolving 10 g of s
 
 **Check your answers** Filter the mixture. Mass percentage = 5%.
 
+## Choosing a separation method
+
+Filter a sand–salt–water mixture to retain sand. Distil the filtrate to collect water and leave salt behind. Evaporation alone can recover salt but does not collect the water. The choice depends on which components are required.
+
 ## Source and scope
 
 NCERT Grade 9 Science, Is Matter Around Us Pure; GRID mixtures notes. Worked examples are original. Check the prescribed edition and class worksheets for additional requirements.

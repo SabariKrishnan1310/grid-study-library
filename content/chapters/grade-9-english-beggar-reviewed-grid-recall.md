@@ -26,3 +26,12 @@ kind: "Revision"
 
 - [NCERT Class 9 Moments · The Beggar](https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf)
 - GRID original study explanations and practice
+
+## The final meeting
+
+Two years later, Sergei meets Lushkoff at a theatre. Lushkoff is now a notary earning thirty-five roubles a month. He credits Olga’s compassion and her work chopping the wood, alongside Sergei’s help, for his change.
+
+
+## Text reference
+
+[NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)

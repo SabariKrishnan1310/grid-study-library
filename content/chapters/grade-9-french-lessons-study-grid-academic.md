@@ -46,6 +46,19 @@ Je voudrais un livre. Check the article and polite conditional form.
 - Explain leçon 11 · les fêtes in your own words. Use the section above to check your explanation.
 - Explain leçon 12 · la francophonie in your own words. Use the section above to check your explanation.
 
+## Exemples de langue
+
+- **Achats** · Combien coûte cette chemise ? Elle coûte vingt euros.
+- **Repas** · Je prends du pain. Je ne prends pas de pain. Avec être, l’article peut rester, comme dans « Ce n’est pas du pain ».
+- **Mode** · Un pantalon noir, une robe noire, des robes noires. L’adjectif s’accorde avec le nom.
+- **Fêtes** · Nous fêtons un anniversaire samedi. Nous invitons nos amis à la maison.
+- **Francophonie** · Elle habite en France. Il habite au Canada. Ils habitent aux États-Unis. Les prépositions varient selon le nom du pays.
+
 ## Source and scope
 
 Supplied preparatory and annual French portions; original language practice. Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+
+## Source references
+
+- [Lawless French · articles in negatives](https://www.lawlessfrench.com/grammar/negative-de/) · Selected claims only.
+- [Lawless French · country prepositions](https://www.lawlessfrench.com/grammar/geographical-prepositions-continents-countries/)

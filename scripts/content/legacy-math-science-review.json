@@ -1,0 +1,254 @@
+[
+  {
+    "resourceId": "grade-9-advanced-progressions-study-grid-academic",
+    "heading": "Arithmetic and geometric sums",
+    "body": "For 4, 7, 10, … the tenth term is 31 and S₁₀ = 10(4 + 31)/2 = 175. For 2, 6, 18, … the first four terms sum to 80. In general Sₙ = a(1 − rⁿ)/(1 − r) for r ≠ 1; when r = 1, Sₙ = na.",
+    "source": "https://openstax.org/books/college-algebra-2e/pages/9-3-geometric-sequences",
+    "evidence": "OpenStax §9.3 geometric sequences; checked finite sums and the r = 1 boundary."
+  },
+  {
+    "resourceId": "grade-9-math-progressions-reviewed-grid-academic",
+    "heading": "Arithmetic and geometric sums",
+    "body": "For 4, 7, 10, … the tenth term is 31 and S₁₀ = 10(4 + 31)/2 = 175. For 2, 6, 18, … the first four terms sum to 80. In general Sₙ = a(1 − rⁿ)/(1 − r) for r ≠ 1; when r = 1, Sₙ = na.",
+    "source": "https://openstax.org/books/college-algebra-2e/pages/9-3-geometric-sequences",
+    "evidence": "OpenStax §9.3 geometric sequences; checked finite sums and the r = 1 boundary."
+  },
+  {
+    "resourceId": "grade-9-combinatorics-study-grid-academic",
+    "heading": "Ordered and unordered choices",
+    "body": "From 8 students, a captain and vice-captain can be chosen in 8 × 7 = 56 ways. An unordered pair can be chosen in 56/2 = 28 ways because each pair was counted in both orders. With repetition allowed, a two-position code from 8 symbols has 8² choices.",
+    "source": "https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles",
+    "evidence": "Checked counting by independent choices and the division by 2 for unordered pairs. Advanced chapter scope depends on school materials."
+  },
+  {
+    "resourceId": "grade-9-math-combinatorics-reviewed-grid-academic",
+    "heading": "Ordered and unordered choices",
+    "body": "From 8 students, a captain and vice-captain can be chosen in 8 × 7 = 56 ways. An unordered pair can be chosen in 56/2 = 28 ways because each pair was counted in both orders. With repetition allowed, a two-position code from 8 symbols has 8² choices.",
+    "source": "https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles",
+    "evidence": "Checked counting by independent choices and the division by 2 for unordered pairs. Advanced chapter scope depends on school materials."
+  },
+  {
+    "resourceId": "grade-9-logarithms-study-grid-academic",
+    "heading": "Checking domains",
+    "body": "Solve log₃(x − 1) + log₃(x + 1) = 2. The original domain requires x > 1. Combining gives x² − 1 = 9, so x = ±√10. Reject −√10 and retain √10.",
+    "source": "https://openstax.org/books/college-algebra-2e/pages/6-3-logarithmic-functions",
+    "evidence": "OpenStax §6.3 confirms real logarithm domain and exponential equivalence; substituted candidate into original domain."
+  },
+  {
+    "resourceId": "grade-9-math-logarithms-reviewed-grid-academic",
+    "heading": "Checking domains",
+    "body": "Solve log₃(x − 1) + log₃(x + 1) = 2. The original domain requires x > 1. Combining gives x² − 1 = 9, so x = ±√10. Reject −√10 and retain √10.",
+    "source": "https://openstax.org/books/college-algebra-2e/pages/6-3-logarithmic-functions",
+    "evidence": "OpenStax §6.3 confirms real logarithm domain and exponential equivalence; substituted candidate into original domain."
+  },
+  {
+    "resourceId": "grade-9-relations-functions-study-grid-academic",
+    "heading": "Testing a mapping",
+    "body": "For f(x) = x² on {−2, −1, 0, 1, 2}, the range is {0, 1, 4}. Both −2 and 2 map to 4, so the function is not one-to-one on this domain. Restricting the domain to nonnegative numbers makes the square function one-to-one.",
+    "source": "https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation",
+    "evidence": "Checked function definition and calculated outputs; advanced chapter scope depends on school materials."
+  },
+  {
+    "resourceId": "grade-9-math-relations-reviewed-grid-academic",
+    "heading": "Testing a mapping",
+    "body": "For f(x) = x² on {−2, −1, 0, 1, 2}, the range is {0, 1, 4}. Both −2 and 2 map to 4, so the function is not one-to-one on this domain. Restricting the domain to nonnegative numbers makes the square function one-to-one.",
+    "source": "https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation",
+    "evidence": "Checked function definition and calculated outputs; advanced chapter scope depends on school materials."
+  },
+  {
+    "resourceId": "grade-9-sets-study-grid-academic",
+    "heading": "Counting overlapping sets",
+    "body": "If 18 students study French, 14 study Kannada and 5 study both, then 18 + 14 − 5 = 27 study at least one. The overlap was counted twice. The number studying neither requires the total class size.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked inclusion–exclusion by counting disjoint regions. Exact advanced scope requires school materials."
+  },
+  {
+    "resourceId": "grade-9-math-sets-reviewed-grid-academic",
+    "heading": "Counting overlapping sets",
+    "body": "If 18 students study French, 14 study Kannada and 5 study both, then 18 + 14 − 5 = 27 study at least one. The overlap was counted twice. The number studying neither requires the total class size.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked inclusion–exclusion by counting disjoint regions. Exact advanced scope requires school materials."
+  },
+  {
+    "resourceId": "grade-9-coordinates-study-grid-academic",
+    "heading": "Reading a coordinate scale",
+    "body": "If each horizontal grid interval is 2 units and each vertical interval is 1 unit, a point three intervals left and two up is (−6, 2). Count units rather than squares. A point on either axis has one coordinate zero.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared coordinate plotting and axis outcomes with NCERT Grade 9 mathematics; checked unequal axis scales."
+  },
+  {
+    "resourceId": "grade-9-math-coordinate-geometry-reviewed-grid-academic",
+    "heading": "Reading a coordinate scale",
+    "body": "If each horizontal grid interval is 2 units and each vertical interval is 1 unit, a point three intervals left and two up is (−6, 2). Count units rather than squares. A point on either axis has one coordinate zero.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared coordinate plotting and axis outcomes with NCERT Grade 9 mathematics; checked unequal axis scales."
+  },
+  {
+    "resourceId": "grade-9-data-study-grid-academic",
+    "heading": "A weighted mean example",
+    "body": "A group of 10 with mean 60 has total 600; a group of 20 with mean 75 has total 1500. The combined mean is 2100/30 = 70. Averaging 60 and 75 directly gives 67.5, which is wrong because group sizes differ.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked weighted totals and comparison of graphical displays against Grade 9 data outcomes."
+  },
+  {
+    "resourceId": "grade-9-number-systems-study-grid-academic",
+    "heading": "A denominator test",
+    "body": "Reduce a fraction first. For 6/15 = 2/5 the reduced denominator is a power of 5, so the decimal terminates at 0.4. For 1/6 the denominator contains a factor 3, so its decimal repeats.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked the rational decimal criterion and the examples against the number-system chapter."
+  },
+  {
+    "resourceId": "grade-9-polynomials-study-grid-academic",
+    "heading": "Why a remainder gives a factor",
+    "body": "Write p(x) = (x − a)q(x) + r. Substituting x = a gives r = p(a). Thus p(a) = 0 exactly when x − a divides p(x). For p(x) = x² − 5x + 6, p(2) = 0 and p(x) = (x − 2)(x − 3).",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked factor and remainder theorem algebra and expansion; school scope includes old/new polynomials."
+  },
+  {
+    "resourceId": "grade-9-quadrilaterals-study-grid-academic",
+    "heading": "A parallelogram test",
+    "body": "If the diagonals of a quadrilateral bisect each other, the quadrilateral is a parallelogram. Equal diagonals alone do not prove it is a rectangle. For a parallelogram with AO = 4 cm at the diagonal intersection O, AC = 8 cm.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared quadrilateral criteria with NCERT rationalisation list and syllabus; checked the diagonal example."
+  },
+  {
+    "resourceId": "grade-9-triangles-study-grid-academic",
+    "heading": "A congruence argument",
+    "body": "In triangles ABC and DEF, suppose AB = DE, AC = DF and angle A = angle D. The angle lies between the two equal sides, so SAS gives △ABC ≅ △DEF. Corresponding sides BC and EF are then equal.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked corresponding vertices and SAS against NCERT geometry outcomes."
+  },
+  {
+    "resourceId": "grade-9-propositions-study-grid-academic",
+    "heading": "Converse and contrapositive",
+    "body": "For integers, if n is divisible by 4 then n is even. Its converse is false for n = 2. Its contrapositive says that if n is not even then it is not divisible by 4, which is true.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked implication, converse and contrapositive with an explicit counterexample."
+  },
+  {
+    "resourceId": "grade-9-two-variables-study-grid-academic",
+    "heading": "Classifying two lines",
+    "body": "The equations x + y = 5 and x − y = 1 intersect at (3, 2). The equations x + y = 5 and 2x + 2y = 10 describe the same line. Replacing 10 with 12 gives distinct parallel lines and no common solution.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked substitution and proportionality of linear equations against NCERT mathematics outcomes."
+  },
+  {
+    "resourceId": "grade-9-fundamental-cell-study-grid-academic",
+    "heading": "Water movement across the membrane",
+    "body": "In dilute surroundings water can enter a plant cell by osmosis. The cell wall resists expansion and turgor rises. In a sufficiently concentrated solution water leaves, and the membrane may pull away from the wall. This is plasmolysis.",
+    "source": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+    "evidence": "OpenStax §4.1 supports cell structure and microscopy; NCERT cell outcomes include membrane transport. Checked osmotic directions."
+  },
+  {
+    "resourceId": "grade-9-classification-guided-academic",
+    "heading": "Classifying by evidence",
+    "body": "A fern has vascular tissue and reproduces by spores, while a moss lacks true vascular tissue. A seed plant with seeds enclosed in fruit is an angiosperm. Use several features before deciding a group.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared plant-group distinctions with the NCERT classification scope and checked example traits."
+  },
+  {
+    "resourceId": "grade-9-reproduction-guided-academic",
+    "heading": "Pollination and fertilisation",
+    "body": "Pollination transfers pollen to a stigma. Fertilisation occurs when gametes fuse. A flower may be pollinated without fertilisation succeeding. After successful fertilisation the ovule usually develops into a seed and the ovary into a fruit.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared flowering-plant reproduction with NCERT reproduction outcomes; checked sequence and distinction."
+  },
+  {
+    "resourceId": "grade-9-tissues-study-grid-academic",
+    "heading": "Structure and function",
+    "body": "Xylem conducts water and minerals; strengthened conducting elements also support the plant. Phloem carries organic nutrients from sources to sinks. Skeletal muscle is usually voluntary, smooth muscle involuntary, and cardiac muscle rhythmically contracts in the heart.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared plant and animal tissue types with NCERT tissue outcomes; checked transport directions and muscle distinctions."
+  },
+  {
+    "resourceId": "grade-9-structure-atom-study-grid-academic",
+    "heading": "Counting particles in ions",
+    "body": "Magnesium has atomic number 12. A neutral magnesium-24 atom has 12 protons, 12 neutrons and 12 electrons. Mg²⁺ has 10 electrons. The proton and neutron counts remain unchanged during ion formation.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared atomic-number, mass-number and ion outcomes with NCERT atomic structure; checked particle counts."
+  },
+  {
+    "resourceId": "grade-9-atoms-molecules-study-grid-academic",
+    "heading": "Balancing and mass",
+    "body": "For 2H₂ + O₂ → 2H₂O, both sides have four hydrogen atoms and two oxygen atoms. Using rounded atomic masses H = 1 and O = 16, 2 mol water has mass 36 g. Coefficients count amounts; subscripts define the formula.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared chemical laws and formula-unit outcomes with NCERT atoms and molecules; verified atom balance and mass."
+  },
+  {
+    "resourceId": "grade-9-mixtures-guided-academic",
+    "heading": "Choosing a separation method",
+    "body": "Filter a sand–salt–water mixture to retain sand. Distil the filtrate to collect water and leave salt behind. Evaporation alone can recover salt but does not collect the water. The choice depends on which components are required.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared mixture separation outcomes with NCERT syllabus and school handout; checked each collected component."
+  },
+  {
+    "resourceId": "grade-9-motion-study-grid-academic",
+    "heading": "Signed area under a graph",
+    "body": "A velocity–time graph rises uniformly from 4 to 16 m/s over 6 s. Its slope is 2 m/s². The trapezium area is (4 + 16) × 6/2 = 60 m of displacement. Area below the time axis contributes negatively.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared motion graph outcomes with NCERT syllabus and checked slope and area units."
+  },
+  {
+    "resourceId": "grade-9-motion-guided-academic",
+    "heading": "Signed area under a graph",
+    "body": "A velocity–time graph rises uniformly from 4 to 16 m/s over 6 s. Its slope is 2 m/s². The trapezium area is (4 + 16) × 6/2 = 60 m of displacement. Area below the time axis contributes negatively.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared motion graph outcomes with NCERT syllabus and checked slope and area units."
+  },
+  {
+    "resourceId": "grade-9-force-guided-academic",
+    "heading": "Net force and momentum",
+    "body": "A 4 kg trolley has forces of 14 N right and 6 N left. The net force is 8 N right, so acceleration is 2 m/s² right. For a 0.2 kg body changing velocity from 3 to −2 m/s, Δp = −1 kg·m/s.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared Newton-law outcomes with NCERT syllabus and checked signed force and momentum."
+  },
+  {
+    "resourceId": "grade-9-sound-study-grid-academic",
+    "heading": "Interpreting a sound graph",
+    "body": "A pressure–distance graph shows spatial variation at one instant; successive compression peaks are one wavelength apart. A pressure–time graph at a fixed point shows the period between peaks. If f = 500 Hz and λ = 0.68 m, v = 340 m/s.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared wave graph and speed outcomes with NCERT syllabus; checked graph axes and calculation."
+  },
+  {
+    "resourceId": "grade-9-sound-guided-academic",
+    "heading": "Interpreting a sound graph",
+    "body": "A pressure–distance graph shows spatial variation at one instant; successive compression peaks are one wavelength apart. A pressure–time graph at a fixed point shows the period between peaks. If f = 500 Hz and λ = 0.68 m, v = 340 m/s.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared wave graph and speed outcomes with NCERT syllabus; checked graph axes and calculation."
+  },
+  {
+    "resourceId": "grade-9-measurement-study-grid-academic",
+    "heading": "A dimensional conversion",
+    "body": "A length of 2 cm equals 0.02 m. A square with that side has area 0.0004 m², equal to 4 cm². Square the length conversion factor when converting an area. Repeated readings can agree closely and still share a systematic offset.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked SI conversions and measurement concepts; exact advanced-science scope requires school materials."
+  },
+  {
+    "resourceId": "grade-9-microscopy-study-grid-academic",
+    "heading": "Magnification and resolution",
+    "body": "A 10× eyepiece and 40× objective give 400× total magnification. An image measuring 20 mm of a 50 μm specimen has image magnification 20,000/50 = 400. Resolution determines whether nearby points can be distinguished.",
+    "source": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+    "evidence": "OpenStax §4.1 compares microscopy methods; independently checked magnification and unit conversions."
+  },
+  {
+    "resourceId": "grade-9-chemical-bonding-study-grid-academic",
+    "heading": "Charge balance and polarity",
+    "body": "Two Al³⁺ ions contribute +6 and three O²⁻ ions contribute −6, giving Al₂O₃. In H₂ the shared electrons are attracted equally by identical atoms. In HCl the unequal attraction produces a polar covalent bond.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+    "evidence": "OpenStax §7.2 distinguishes polar and nonpolar covalent bonding; checked ionic charge balance."
+  },
+  {
+    "resourceId": "grade-9-biotechnology-study-grid-academic",
+    "heading": "Evaluating evidence",
+    "body": "A claim that a crop trait improves yield needs comparisons under similar conditions. Soil, water and weather can influence yield. A result in one setting does not establish the same benefit in every setting. Consider risks and access as well as benefits.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Checked basic biotechnology and evidence reasoning; exact advanced-biology syllabus requires school materials."
+  },
+  {
+    "resourceId": "grade-9-earth-system-study-grid-academic",
+    "heading": "Heat transport and coastal weather",
+    "body": "Land usually heats faster than nearby water in daytime. Rising warm air over land can be replaced by cooler marine air. Ocean currents also redistribute heat, affecting coastal temperatures. Local conditions can modify these patterns.",
+    "source": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+    "evidence": "Compared Earth-system energy and circulation concepts; checked the direction of a daytime sea breeze."
+  }
+]

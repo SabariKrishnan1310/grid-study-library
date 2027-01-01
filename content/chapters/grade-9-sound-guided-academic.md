@@ -38,6 +38,10 @@ An echo travels to a reflecting surface and back. If the delay is 0.4 s and spee
 
 **Check your answers** Wavelength = 2 m. Echo distance = 34 m.
 
+## Interpreting a sound graph
+
+A pressure–distance graph shows spatial variation at one instant; successive compression peaks are one wavelength apart. A pressure–time graph at a fixed point shows the period between peaks. If f = 500 Hz and λ = 0.68 m, v = 340 m/s.
+
 ## Source and scope
 
 NCERT Grade 9 Science, Sound; GRID notes. Worked examples are original. Check the prescribed edition and class worksheets for additional requirements.

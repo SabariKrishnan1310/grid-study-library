@@ -21,8 +21,18 @@ kind: "Revision"
 - कवि रास्ता क्यों भूल सकता है?
 - कविता में स्मृति की भूमिका क्या है?
 
+## स्मरण संकेत
+
+कवि बताता है कि एक दिन में ही नया इलाका पुराना पड़ सकता है।
+
 
 ## Source references
 
+- [NCERT · नए इलाके में](https://ncert.nic.in/textbook/pdf/ihsp110.pdf)
+
 - Entrar Hindi assignment 011 · नए इलाके में
 - [NCERT कक्षा 9 · स्पर्श](https://opjvnschool.org/images/e-book/class%209/Hindi---Sparsh---Class-9.pdf)
+
+## स्मरण संकेत
+
+कवि बताता है कि एक दिन में ही नया इलाका पुराना पड़ सकता है।

@@ -253,8 +253,8 @@ export const supplementQuestions: PracticeQuestion[] = [
     "explanation": "Their usual reading is on screens. The fixed printed words make the old book unusual to them.",
     "type": "Written response",
     "criteria": [
-      "Their usual reading is on screens. The fixed printed words make the old book unusual to them.",
-      "Show the reasoning or evidence that connects the answer to the question."
+      "Identify the children’s usual screen-based reading.",
+      "Explain why fixed printed words seem unusual to them."
     ]
   },
   {
@@ -269,8 +269,8 @@ export const supplementQuestions: PracticeQuestion[] = [
     "explanation": "One path leads onward to others. The speaker doubts a return, suggesting how choices shape later possibilities.",
     "type": "Written response",
     "criteria": [
-      "One path leads onward to others. The speaker doubts a return, suggesting how choices shape later possibilities.",
-      "Show the reasoning or evidence that connects the answer to the question."
+      "Explain that one path leads onward to other paths.",
+      "Connect this to the speaker’s doubt about returning."
     ]
   },
   {
@@ -285,8 +285,8 @@ export const supplementQuestions: PracticeQuestion[] = [
     "explanation": "The child is frightened by separation. Finding his parents becomes more important than the earlier objects of desire.",
     "type": "Written response",
     "criteria": [
-      "The child is frightened by separation. Finding his parents becomes more important than the earlier objects of desire.",
-      "Show the reasoning or evidence that connects the answer to the question."
+      "Identify the child’s separation from his parents.",
+      "Explain why finding them becomes more important than the fair’s attractions."
     ]
   }
 ];

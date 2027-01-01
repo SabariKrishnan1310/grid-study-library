@@ -28,3 +28,4 @@ kind: "Revision"
 
 - Entrar Kannada assignment 008
 - GRID original explanations
+- [Karnataka Class IX Kannada textbook · Hemanta](https://cdn1.byjus.com/wp-content/uploads/2022/09/KSEEB-Class-9-Kannada-1st-Language-Textbook.pdf) · Selected claims only.

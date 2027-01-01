@@ -15,7 +15,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "−3"
     ],
     "answer": "√2",
-    "explanation": "For 13/40, the denominator is 2³ × 5, so the decimal terminates. For 1/3, the denominator contains 3, so the decimal repeats.",
+    "explanation": "√2 is irrational. The other choices are 3, 1/2 and −3, all rational.",
     "type": "MCQ"
   },
   {
@@ -48,7 +48,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "0"
     ],
     "answer": "0",
-    "explanation": "For p(x) = x² − 5x + 6, p(2) = 4 − 10 + 6 = 0. Therefore x − 2 is a factor. The full factorisation is (x − 2)(x − 3).",
+    "explanation": "Substitute x = 2: p(2) = 4 − 10 + 6 = 0.",
     "type": "MCQ"
   },
   {
@@ -81,7 +81,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "SSA"
     ],
     "answer": "SAS",
-    "explanation": "SAS applies because the equal angle lies between the two given sides.",
+    "explanation": "SAS uses two sides and their included angle. SSA does not generally establish congruence.",
     "type": "MCQ"
   },
   {
@@ -114,7 +114,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "90°"
     ],
     "answer": "60°",
-    "explanation": "If adjacent angles of a parallelogram are x and 2x, then x + 2x = 180°. Thus x = 60° and 2x = 120°. Opposite angles repeat these values.",
+    "explanation": "Adjacent angles of a parallelogram sum to 180°. Thus x + 2x = 180° and x = 60°.",
     "type": "MCQ"
   },
   {
@@ -147,7 +147,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "15π cm³"
     ],
     "answer": "45π cm³",
-    "explanation": "A cylinder of radius 3 cm and height 5 cm has volume π × 3² × 5 = 45π cm³. Its total surface area is 2π × 3 × (5 + 3) = 48π cm².",
+    "explanation": "Cylinder volume is πr²h = π × 3² × 5 = 45π cm³.",
     "type": "MCQ"
   },
   {
@@ -180,7 +180,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "II"
     ],
     "answer": "II",
-    "explanation": "A(−2, 3) and B(4, 3) lie on the same horizontal line. The distance is |4 − (−2)| = 6 units.",
+    "explanation": "Negative x and positive y place the point in quadrant II.",
     "type": "MCQ"
   },
   {
@@ -213,7 +213,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "4 cm"
     ],
     "answer": "8 cm",
-    "explanation": "A circle has radius 5 cm. A perpendicular from its centre to a chord is 3 cm. Half the chord is √(5² − 3²) = 4 cm, so the chord is 8 cm.",
+    "explanation": "The perpendicular from the centre bisects the chord. Half the chord is √(5² − 3²) = 4 cm, so the chord is 8 cm.",
     "type": "MCQ"
   },
   {
@@ -222,7 +222,7 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "I’m Up and Down, and Round and Round",
     "chapter": "grade-9-maths-circles-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "A central angle is 120°. Find the angle on the opposite arc subtending it.",
+    "prompt": "A minor arc has a central angle of 120°. Find the inscribed angle intercepting that minor arc.",
     "options": [],
     "answer": "The inscribed angle is half of 120°, or 60°.",
     "explanation": "The inscribed angle is half of 120°, or 60°.",
@@ -246,7 +246,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "1/2"
     ],
     "answer": "1/3",
-    "explanation": "A bag contains 3 red and 2 blue identical-size counters. One random draw gives P(red) = 3/5 and P(blue) = 2/5. Their probabilities sum to 1.",
+    "explanation": "The outcomes greater than 4 are 5 and 6. For a fair die, P = 2/6 = 1/3.",
     "type": "MCQ"
   },
   {
@@ -255,13 +255,13 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "The Mathematics of Maybe: Introduction to Probability",
     "chapter": "grade-9-maths-probability-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "A fair die is rolled. What is P(number greater than 4)?",
+    "prompt": "A fair die is rolled. What is P(number less than 3)?",
     "options": [],
-    "answer": "The favourable outcomes are 5 and 6, so P = 2/6 = 1/3.",
-    "explanation": "The favourable outcomes are 5 and 6, so P = 2/6 = 1/3.",
+    "answer": "The favourable outcomes are 1 and 2, so P = 2/6 = 1/3.",
+    "explanation": "The favourable outcomes are 1 and 2, so P = 2/6 = 1/3.",
     "type": "Written response",
     "criteria": [
-      "The favourable outcomes are 5 and 6, so P = 2/6 = 1/3.",
+      "The favourable outcomes are 1 and 2, so P = 2/6 = 1/3.",
       "Show the relevant rule or reasoning and check the result."
     ]
   },
@@ -279,7 +279,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "27"
     ],
     "answer": "31",
-    "explanation": "For 4, 7, 10, 13, the common difference is 3. The tenth term is 4 + 9 × 3 = 31. The next term is 16.",
+    "explanation": "The common difference is 3. The tenth term is 4 + (10 − 1) × 3 = 31.",
     "type": "MCQ"
   },
   {
@@ -312,7 +312,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "If n is even, then n is divisible by 4"
     ],
     "answer": "If n is even, then n is divisible by 4",
-    "explanation": "A square is a rectangle. The converse says every rectangle is a square. A rectangle with sides 2 and 3 is a counterexample.",
+    "explanation": "The converse exchanges the hypothesis and conclusion. The converse is a statement to test, and n = 2 disproves it.",
     "type": "MCQ"
   },
   {
@@ -345,7 +345,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "3"
     ],
     "answer": "4",
-    "explanation": "For 2, 3, 3, 8, the mean is 16/4 = 4, median is 3, mode is 3 and range is 6. The value 8 pulls the mean above the median.",
+    "explanation": "The mean is (2 + 3 + 3 + 8)/4 = 16/4 = 4.",
     "type": "MCQ"
   },
   {
@@ -378,7 +378,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "(2, 3)"
     ],
     "answer": "(1, 4)",
-    "explanation": "For 2x + y = 6, x = 1 gives y = 4. The point (1, 4) is a solution because 2(1) + 4 = 6. The point (2, 3) is not.",
+    "explanation": "Substitute (1, 4): 2 × 1 + 4 = 6. The other listed points do not satisfy the equation.",
     "type": "MCQ"
   },
   {
@@ -411,7 +411,7 @@ export const mathsQuestions: PracticeQuestion[] = [
       "13 cm²"
     ],
     "answer": "20 cm²",
-    "explanation": "A 10 cm by 6 cm rectangle has a 2 cm by 3 cm rectangular cut-out. The remaining area is 60 − 6 = 54 cm². The perimeter depends on where the cut-out lies.",
+    "explanation": "Triangle area = base × perpendicular height / 2 = 8 × 5 / 2 = 20 cm².",
     "type": "MCQ"
   },
   {
@@ -420,13 +420,13 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "Measuring Space: Perimeter and Area",
     "chapter": "grade-9-maths-perimeter-area-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Find the area of a triangle with base 8 cm and perpendicular height 5 cm.",
+    "prompt": "Find the area of a 90° sector of radius 6 cm.",
     "options": [],
-    "answer": "Area = ½ × 8 × 5 = 20 cm².",
-    "explanation": "Area = ½ × 8 × 5 = 20 cm².",
+    "answer": "A = (90/360) × π × 6² = 9π cm².",
+    "explanation": "A = (90/360) × π × 6² = 9π cm².",
     "type": "Written response",
     "criteria": [
-      "Area = ½ × 8 × 5 = 20 cm².",
+      "A = (90/360) × π × 6² = 9π cm².",
       "Show the relevant rule or reasoning and check the result."
     ]
   }

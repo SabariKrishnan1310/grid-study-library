@@ -28,3 +28,4 @@ One path leads onward to others. The speaker doubts a return, suggesting how cho
 
 - GRID preserved study edition · road-not-taken
 - GRID annual examination supplement
+- [Poetry Foundation · The Road Not Taken](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) · Selected claims only.
