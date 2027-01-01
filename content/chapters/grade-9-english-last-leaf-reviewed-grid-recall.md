@@ -51,5 +51,3 @@ Sue reveals the truth after Behrman dies of pneumonia. The ladder, lantern, brus
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
-
-- [NCERT Moments · The Last Leaf](https://www.ncert.nic.in/textbook/pdf/iemo107.pdf)

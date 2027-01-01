@@ -8,7 +8,7 @@
 {"resourceId":"grade-9-ai-communication-reviewed-grid-recall","units":4,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-communication-reviewed-grid-revision","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-data-reviewed-grid-academic","units":11,"verified":0,"complete":false}
-{"resourceId":"grade-9-ai-data-reviewed-grid-recall","units":4,"verified":0,"complete":false}
+{"resourceId":"grade-9-ai-data-reviewed-grid-recall","units":4,"verified":4,"complete":true}
 {"resourceId":"grade-9-ai-data-reviewed-grid-revision","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-entrepreneurship-reviewed-grid-academic","units":14,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-entrepreneurship-reviewed-grid-recall","units":8,"verified":0,"complete":false}
@@ -23,13 +23,13 @@
 {"resourceId":"grade-9-ai-ict-reviewed-grid-recall","units":8,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-ict-reviewed-grid-revision","units":8,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-math-reviewed-grid-academic","units":22,"verified":0,"complete":false}
-{"resourceId":"grade-9-ai-math-reviewed-grid-recall","units":5,"verified":0,"complete":false}
+{"resourceId":"grade-9-ai-math-reviewed-grid-recall","units":5,"verified":5,"complete":true}
 {"resourceId":"grade-9-ai-math-reviewed-grid-revision","units":9,"verified":0,"complete":false}
-{"resourceId":"grade-9-ai-practical-study-grid-academic","units":50,"verified":0,"complete":false}
+{"resourceId":"grade-9-ai-practical-study-grid-academic","units":51,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-practical-study-grid-recall","units":3,"verified":3,"complete":true}
 {"resourceId":"grade-9-ai-practical-study-grid-revision","units":13,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-project-reviewed-grid-academic","units":12,"verified":0,"complete":false}
-{"resourceId":"grade-9-ai-project-reviewed-grid-recall","units":4,"verified":0,"complete":false}
+{"resourceId":"grade-9-ai-project-reviewed-grid-recall","units":4,"verified":4,"complete":true}
 {"resourceId":"grade-9-ai-project-reviewed-grid-revision","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-project-study-grid-academic","units":10,"verified":0,"complete":false}
 {"resourceId":"grade-9-ai-project-study-grid-recall","units":4,"verified":0,"complete":false}
@@ -89,7 +89,7 @@
 {"resourceId":"grade-9-civics-democracy-reviewed-grid-recall","units":4,"verified":0,"complete":false}
 {"resourceId":"grade-9-civics-democracy-reviewed-grid-revision","units":4,"verified":0,"complete":false}
 {"resourceId":"grade-9-civics-elections-reviewed-grid-academic","units":24,"verified":0,"complete":false}
-{"resourceId":"grade-9-civics-elections-reviewed-grid-recall","units":4,"verified":0,"complete":false}
+{"resourceId":"grade-9-civics-elections-reviewed-grid-recall","units":4,"verified":4,"complete":true}
 {"resourceId":"grade-9-civics-elections-reviewed-grid-revision","units":4,"verified":0,"complete":false}
 {"resourceId":"grade-9-classification-guided-academic","units":8,"verified":0,"complete":false}
 {"resourceId":"grade-9-classification-guided-recall","units":2,"verified":0,"complete":false}
@@ -113,7 +113,7 @@
 {"resourceId":"grade-9-earth-system-study-grid-recall","units":4,"verified":0,"complete":false}
 {"resourceId":"grade-9-earth-system-study-grid-revision","units":10,"verified":0,"complete":false}
 {"resourceId":"grade-9-economics-choice-reviewed-grid-academic","units":29,"verified":0,"complete":false}
-{"resourceId":"grade-9-economics-choice-reviewed-grid-recall","units":4,"verified":0,"complete":false}
+{"resourceId":"grade-9-economics-choice-reviewed-grid-recall","units":4,"verified":4,"complete":true}
 {"resourceId":"grade-9-economics-choice-reviewed-grid-revision","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-economics-choice-study-grid-academic","units":9,"verified":0,"complete":false}
 {"resourceId":"grade-9-economics-choice-study-grid-recall","units":4,"verified":0,"complete":false}
@@ -132,7 +132,7 @@
 {"resourceId":"grade-9-english-beehive-my-childhood-notes","units":55,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-beehive-reach-for-the-top-santosh-yadav-notes","units":82,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-beggar-reviewed-grid-academic","units":19,"verified":0,"complete":false}
-{"resourceId":"grade-9-english-beggar-reviewed-grid-recall","units":9,"verified":0,"complete":false}
+{"resourceId":"grade-9-english-beggar-reviewed-grid-recall","units":8,"verified":8,"complete":true}
 {"resourceId":"grade-9-english-beggar-reviewed-grid-revision","units":12,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-fun-they-had-reviewed-grid-academic","units":13,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-fun-they-had-reviewed-grid-recall","units":4,"verified":0,"complete":false}
@@ -140,7 +140,7 @@
 {"resourceId":"grade-9-english-grammar-guided-academic","units":72,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-grammar-guided-recall","units":9,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-grammar-guided-revision","units":16,"verified":0,"complete":false}
-{"resourceId":"grade-9-english-grammar-notes","units":22,"verified":0,"complete":false}
+{"resourceId":"grade-9-english-grammar-notes","units":23,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-grammar-study-grid-academic","units":35,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-grammar-study-grid-recall","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-grammar-study-grid-revision","units":13,"verified":0,"complete":false}
@@ -149,10 +149,10 @@
 {"resourceId":"grade-9-english-happy-prince-reviewed-grid-revision","units":12,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-kaveri-the-last-leaf-notes","units":68,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-last-leaf-reviewed-grid-academic","units":19,"verified":0,"complete":false}
-{"resourceId":"grade-9-english-last-leaf-reviewed-grid-recall","units":9,"verified":0,"complete":false}
+{"resourceId":"grade-9-english-last-leaf-reviewed-grid-recall","units":8,"verified":8,"complete":true}
 {"resourceId":"grade-9-english-last-leaf-reviewed-grid-revision","units":12,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-legend-northland-reviewed-grid-academic","units":13,"verified":0,"complete":false}
-{"resourceId":"grade-9-english-legend-northland-reviewed-grid-recall","units":5,"verified":0,"complete":false}
+{"resourceId":"grade-9-english-legend-northland-reviewed-grid-recall","units":5,"verified":5,"complete":true}
 {"resourceId":"grade-9-english-legend-northland-reviewed-grid-revision","units":8,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-lost-child-reviewed-grid-academic","units":13,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-lost-child-reviewed-grid-recall","units":4,"verified":0,"complete":false}
@@ -162,10 +162,10 @@
 {"resourceId":"grade-9-english-my-childhood-reviewed-grid-recall","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-my-childhood-reviewed-grid-revision","units":9,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-on-killing-a-tree-reviewed-grid-academic","units":12,"verified":0,"complete":false}
-{"resourceId":"grade-9-english-on-killing-a-tree-reviewed-grid-recall","units":5,"verified":0,"complete":false}
+{"resourceId":"grade-9-english-on-killing-a-tree-reviewed-grid-recall","units":5,"verified":5,"complete":true}
 {"resourceId":"grade-9-english-on-killing-a-tree-reviewed-grid-revision","units":8,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-rain-on-the-roof-reviewed-grid-academic","units":12,"verified":0,"complete":false}
-{"resourceId":"grade-9-english-rain-on-the-roof-reviewed-grid-recall","units":5,"verified":0,"complete":false}
+{"resourceId":"grade-9-english-rain-on-the-roof-reviewed-grid-recall","units":5,"verified":5,"complete":true}
 {"resourceId":"grade-9-english-rain-on-the-roof-reviewed-grid-revision","units":8,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-reach-for-the-top-reviewed-grid-academic","units":17,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-reach-for-the-top-reviewed-grid-recall","units":6,"verified":0,"complete":false}
@@ -187,7 +187,7 @@
 {"resourceId":"grade-9-english-truly-beautiful-mind-reviewed-grid-recall","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-truly-beautiful-mind-reviewed-grid-revision","units":9,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-wind-reviewed-grid-academic","units":12,"verified":0,"complete":false}
-{"resourceId":"grade-9-english-wind-reviewed-grid-recall","units":5,"verified":0,"complete":false}
+{"resourceId":"grade-9-english-wind-reviewed-grid-recall","units":5,"verified":5,"complete":true}
 {"resourceId":"grade-9-english-wind-reviewed-grid-revision","units":8,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-writing-guided-academic","units":62,"verified":0,"complete":false}
 {"resourceId":"grade-9-english-writing-guided-recall","units":2,"verified":0,"complete":false}
@@ -232,7 +232,7 @@
 {"resourceId":"grade-9-geography-atmosphere-and-climate-grid","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-geography-atmosphere-and-climate-notes","units":111,"verified":0,"complete":false}
 {"resourceId":"grade-9-geography-climate-reviewed-grid-academic","units":30,"verified":0,"complete":false}
-{"resourceId":"grade-9-geography-climate-reviewed-grid-recall","units":4,"verified":0,"complete":false}
+{"resourceId":"grade-9-geography-climate-reviewed-grid-recall","units":4,"verified":4,"complete":true}
 {"resourceId":"grade-9-geography-climate-reviewed-grid-revision","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-geography-life-reviewed-grid-academic","units":20,"verified":0,"complete":false}
 {"resourceId":"grade-9-geography-life-reviewed-grid-recall","units":4,"verified":0,"complete":false}
@@ -427,10 +427,10 @@
 {"resourceId":"grade-9-maths-circles-reviewed-grid-recall","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-circles-reviewed-grid-revision","units":7,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-coordinates-reviewed-grid-academic","units":15,"verified":0,"complete":false}
-{"resourceId":"grade-9-maths-coordinates-reviewed-grid-recall","units":5,"verified":0,"complete":false}
+{"resourceId":"grade-9-maths-coordinates-reviewed-grid-recall","units":5,"verified":5,"complete":true}
 {"resourceId":"grade-9-maths-coordinates-reviewed-grid-revision","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-data-reviewed-grid-academic","units":17,"verified":0,"complete":false}
-{"resourceId":"grade-9-maths-data-reviewed-grid-recall","units":5,"verified":0,"complete":false}
+{"resourceId":"grade-9-maths-data-reviewed-grid-recall","units":5,"verified":5,"complete":true}
 {"resourceId":"grade-9-maths-data-reviewed-grid-revision","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-formulas-only","units":118,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-formulas-with-diagrams","units":118,"verified":0,"complete":false}
@@ -453,7 +453,7 @@
 {"resourceId":"grade-9-maths-quadrilaterals-reviewed-grid-recall","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-quadrilaterals-reviewed-grid-revision","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-sequences-reviewed-grid-academic","units":20,"verified":0,"complete":false}
-{"resourceId":"grade-9-maths-sequences-reviewed-grid-recall","units":5,"verified":0,"complete":false}
+{"resourceId":"grade-9-maths-sequences-reviewed-grid-recall","units":5,"verified":5,"complete":true}
 {"resourceId":"grade-9-maths-sequences-reviewed-grid-revision","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-surface-area-volume-reviewed-grid-academic","units":19,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-surface-area-volume-reviewed-grid-recall","units":5,"verified":0,"complete":false}
@@ -462,7 +462,7 @@
 {"resourceId":"grade-9-maths-triangles-reviewed-grid-recall","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-triangles-reviewed-grid-revision","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-maths-two-variables-reviewed-grid-academic","units":16,"verified":0,"complete":false}
-{"resourceId":"grade-9-maths-two-variables-reviewed-grid-recall","units":5,"verified":0,"complete":false}
+{"resourceId":"grade-9-maths-two-variables-reviewed-grid-recall","units":5,"verified":5,"complete":true}
 {"resourceId":"grade-9-maths-two-variables-reviewed-grid-revision","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-measurement-study-grid-academic","units":10,"verified":0,"complete":false}
 {"resourceId":"grade-9-measurement-study-grid-recall","units":4,"verified":0,"complete":false}
@@ -498,7 +498,7 @@
 {"resourceId":"grade-9-physics-sound-reviewed-grid-recall","units":6,"verified":0,"complete":false}
 {"resourceId":"grade-9-physics-sound-reviewed-grid-revision","units":7,"verified":0,"complete":false}
 {"resourceId":"grade-9-physics-work-energy-reviewed-grid-academic","units":26,"verified":0,"complete":false}
-{"resourceId":"grade-9-physics-work-energy-reviewed-grid-recall","units":6,"verified":0,"complete":false}
+{"resourceId":"grade-9-physics-work-energy-reviewed-grid-recall","units":6,"verified":6,"complete":true}
 {"resourceId":"grade-9-physics-work-energy-reviewed-grid-revision","units":7,"verified":0,"complete":false}
 {"resourceId":"grade-9-poetic-tree-study-grid-academic","units":10,"verified":0,"complete":false}
 {"resourceId":"grade-9-poetic-tree-study-grid-recall","units":5,"verified":0,"complete":false}
@@ -507,7 +507,7 @@
 {"resourceId":"grade-9-polynomials-study-grid-recall","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-polynomials-study-grid-revision","units":11,"verified":0,"complete":false}
 {"resourceId":"grade-9-price-puzzle-reviewed-grid-academic","units":28,"verified":0,"complete":false}
-{"resourceId":"grade-9-price-puzzle-reviewed-grid-recall","units":4,"verified":0,"complete":false}
+{"resourceId":"grade-9-price-puzzle-reviewed-grid-recall","units":4,"verified":4,"complete":true}
 {"resourceId":"grade-9-price-puzzle-reviewed-grid-revision","units":5,"verified":0,"complete":false}
 {"resourceId":"grade-9-price-puzzle-study-grid-academic","units":10,"verified":0,"complete":false}
 {"resourceId":"grade-9-price-puzzle-study-grid-recall","units":4,"verified":0,"complete":false}

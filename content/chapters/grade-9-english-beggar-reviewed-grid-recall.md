@@ -51,5 +51,3 @@ Two years later, Sergei meets Lushkoff at a theatre. Lushkoff is now a notary ea
 ## Text reference
 
 [NCERT Moments, Class IX](https://schorbit.com/hub-downloads/class-9/english/books/class-9-english-book-moments-2026-27.pdf)
-
-- [NCERT Moments · The Beggar](https://www.ncert.nic.in/textbook/pdf/iemo109.pdf)

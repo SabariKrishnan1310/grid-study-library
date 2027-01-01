@@ -1,6 +1,6 @@
 ## Recall checklist
 
-- **Work** — For a constant force parallel to displacement, W = Fs.
+- **Work** — For a constant force in the same direction as displacement, W = Fs.
 
 - **Energy** — Kinetic energy is ½mv².
 

@@ -1,7 +1,7 @@
 ## Retrieve without looking
 
 1. Why does scarcity require choice?
-2. What is the next best alternative?
+2. What is opportunity cost?
 3. Name the four production factors in the textbook.
 4. What is the cost of moving from (25,90) to (50,70) on the barley–wheat frontier?
 5. Distinguish market, planned and mixed systems.

@@ -17,3 +17,8 @@ Three read-only reviewers checked selected source-to-claim comparisons in Englis
 | Scope · Six-program workbook could be mistaken for a complete CBSE practical file | Added the 15-program minimum and identified the workbook as practice. |
 
 The sources include third-party copies of older NCERT editions and school handouts. Exact school editions and complete independent verification remain outstanding. Hash refreshes bind the changed source versions to the scoped records, without assigning a perfect score.
+
+The second review batch also aligned the economics opportunity-cost prompt,
+removed redundant inaccessible links in two Moments recall editions, and
+clarified the direction condition in the work formula. The updated evidence
+reports record the reviewed source and unit hashes.

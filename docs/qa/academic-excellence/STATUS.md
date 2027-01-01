@@ -9,7 +9,7 @@ The generated inventory and progress summary are the authoritative counts.
 No resource has a verified 100/100 scorecard. The academic release gate remains
 open. The recorded partial comparisons cover selected claims and examples.
 They do not establish complete independent verification. The claim ledger
-currently records 17 reviewed units in four resources out of 9,009 units.
+currently records 94 reviewed units in 19 resources out of 9,009 units.
 
 ## Changes in the current review
 
