@@ -7,21 +7,28 @@ subject: "Artificial Intelligence"
 chapter: 3
 kind: "Revision"
 ---
+## Study model
 
-## GRID Recall Edition
+![Math for AI model showing the sample mean and the probability of a spinner outcome](__GRID_BASE__/media/grid-ai-math-study.svg)
 
-- **Data and variables** · Counts and measurements are numerical.
-- **Centre** · Order data before finding the median.
-- **Spread** · Range = max − min.
-- **Probability** · P(not E) = 1 − P(E).
-- **AI interpretation** · A sample may not represent the population.
+## Recall checklist
+
+- **Data** — Identify the observation, variable and units.
+- **Mean** — Sum divided by count.
+- **Median** — Sort first. Average the middle two when the count is even.
+- **Range** — Largest minus smallest.
+- **Probability** — Count equally likely outcomes.
+- **Complement** — Subtract the event probability from 1.
+- **AI evaluation** — Test on representative unseen examples.
+- **Patterns** — State the rule and check each step.
 
 ## Retrieval check
 
-Find the mean and median of 2, 4, 4, 6, 9.
+What is P(B) if five of eight equally likely sectors are marked B?
 
-**Check** · Mean = 25/5 = 5. Median = 4.
+**Answer** — 5/8.
 
-## Source and scope
+## Source references
 
-Mathematics for AI reference materials (Entrar assignments 135 and 140). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+- [CBSE Artificial Intelligence Class IX curriculum, Unit 3](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf)
+- Class IX AI facilitator handbook, Unit 3.1. Examples and exercises above are original GRID study aids.

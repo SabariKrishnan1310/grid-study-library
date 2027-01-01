@@ -7,30 +7,31 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
-## Revision guide
+## Cycle at a glance
 
-- **AI and reflection** — Artificial intelligence describes systems that perform tasks such as recognising patterns, making predictions or generating content. A system’s output depends on its design and data. Identify who benefits, who might be harmed and where human judgement remains necessary.
+1. **Scope** — use Who, What, Where and Why to define the goal.
+2. **Acquire** — gather relevant, reliable and permitted data.
+3. **Explore** — clean records and inspect patterns.
+4. **Model** — compare explicit rules with patterns learned from examples.
+5. **Evaluate** — compare predictions with known outcomes on unseen data.
+6. **Deploy** — use the tested solution with oversight, monitor it and revise when needed.
 
-- **Problem scoping** — Define the problem with the 4Ws. Who is affected, what is the problem, where does it occur and why does it matter? A clear problem statement identifies stakeholders and a measurable aim.
+## Evaluation and ethics
 
-- **Data and exploration** — Collect relevant data with permission and check its quality. Explore patterns using tables and graphs. Missing values or unrepresentative samples can distort conclusions. Keep personal data limited to what is necessary.
+- **TP** means a leak correctly flagged. **FP** means a sound tap flagged. **FN** means a leak missed. **TN** means a sound tap correctly ignored.
+- In the worked example, accuracy is (6 + 9)/20 = 75%. A missed leak and a needless inspection have different costs.
+- **Fairness** asks who is excluded, **privacy** limits personal data use, **transparency** makes decisions understandable, and **accountability** identifies who can act on errors.
+- **Morality** concerns beliefs about right and wrong. **Ethics** examines principles for making decisions.
 
-- **Modelling and evaluation** — A model uses data or rules to produce an output. Test a model on examples kept separate from training. Compare predictions with expected outcomes and examine different kinds of errors.
+## Apply it
 
-- **Ethics and deployment** — Fairness, privacy, transparency and accountability guide responsible use. Deployment places a tested system in a setting where it can be monitored. Feedback can lead back to problem scoping or data collection.
-
-- **Interpreting evaluation errors** — For a classifier identifying leaking taps, a true positive is a leaking tap correctly flagged. A false positive is a sound tap flagged as leaking. A false negative is a leaking tap missed, and a true negative is a sound tap correctly ignored. Consider the consequences of each error before deciding whether the model is suitable.
+A tool grades essays. Consider errors across writing styles, student privacy and a teacher’s review process before using grades. Explain why a human appeal matters.
 
 ![AI Reflection, Project Cycle and Ethics teaching diagram: Problem scoping, Data and modelling, Evaluation and deployment](__GRID_BASE__/media/grid-ai-project.svg)
-
-## Check your understanding
-
-**Why keep test data separate from training data?**
-
-A separate test set helps estimate performance on unseen examples. Testing on training examples can make a model appear more reliable than it is.
 
 
 ## Source references
 
 - Entrar AI assignment 260
 - GRID original worked examples and diagrams
+- [CBSE Class IX Artificial Intelligence 2026–27 curriculum, pp. 4–6](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf)

@@ -7,42 +7,27 @@ subject: "Artificial Intelligence"
 chapter: 3
 kind: "Revision"
 ---
+## Study model
 
-## GRID Revision Edition
+![Math for AI model showing the sample mean and the probability of a spinner outcome](__GRID_BASE__/media/grid-ai-math-study.svg)
 
-<figure><img src="__GRID_BASE__/media/grade-9-math-ai-study.svg" alt="Math for AI · Statistics and Probability concept map showing related study topics" /><figcaption>Concept map · Math for AI · Statistics and Probability</figcaption></figure>
+## Revision guide
 
-### Data and variables
+- **Observation** — Identify what each value measures and record its units.
+- **Mean** — Add values and divide by count. For 2, 4, 4, 6, 9, the mean is 5.
+- **Median** — Sort first. The median is 4 in the five-value example.
+- **Mode and range** — The mode is 4 and the range is 7.
+- **Probability** — On a fair eight-sector spinner with three A sectors, P(A) = 3/8 and P(not A) = 5/8.
+- **AI** — Use representative data and separate testing. A prediction can be wrong.
+- **Patterns** — Adding 3 to 5, 8, 11, 14 gives 17 under that rule.
+- **Tools** — Statistics summarises data, probability describes uncertainty, linear algebra transforms arrays and calculus studies change.
+- **Events** — On a fair die, 7 is impossible, 1–6 is certain, and odd and even are equally likely.
 
-- **Rule:** Counts and measurements are numerical.
-- Data are recorded observations.
+## Test yourself
 
-### Centre
+If 9 changes to 19 in the five-value example, the mean rises to 7 while the median stays 4.
 
-- **Rule:** Order data before finding the median.
-- Mean is total divided by count.
+## Source references
 
-### Spread
-
-- **Rule:** Range = max − min.
-- Range is maximum minus minimum.
-
-### Probability
-
-- **Rule:** P(not E) = 1 − P(E).
-- For equally likely outcomes, probability is favourable outcomes divided by all outcomes.
-
-### AI interpretation
-
-- **Rule:** A sample may not represent the population.
-- A model’s performance depends on the data used to train and evaluate it.
-
-## Practice
-
-Find the mean and median of 2, 4, 4, 6, 9.
-
-**Answer** · Mean = 25/5 = 5. Median = 4.
-
-## Source and scope
-
-Mathematics for AI reference materials (Entrar assignments 135 and 140). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+- [CBSE Artificial Intelligence Class IX curriculum, Unit 3](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf)
+- Class IX AI facilitator handbook, Unit 3.1. Examples and exercises above are original GRID study aids.

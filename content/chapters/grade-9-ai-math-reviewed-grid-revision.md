@@ -7,28 +7,39 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
-## Revision guide
+## Visual model
 
-- **Statistics** — The mean is the sum divided by the number of values. The median is the middle of sorted values, averaging the middle two when needed. The mode is a most frequent value. Range is maximum minus minimum.
+![Study model linking summarising data, measuring uncertainty and interpreting a prediction](__GRID_BASE__/media/grid-ai-math.svg)
 
-- **Probability** — For equally likely outcomes, probability is favourable outcomes divided by all outcomes. Values range from 0 to 1. Complementary probabilities sum to 1. A model prediction is uncertain even when expressed as a number.
+## Patterns and AI
 
-- **Mathematics in AI** — Statistics summarises observations. Probability represents uncertainty. Linear algebra represents and transforms collections of numbers. Calculus studies change and can help optimise a model during training.
+State the rule and test it against the examples. In 3, 7, 11, 15, adding 4 gives 19. A finite sequence may fit several rules. For picture analogies, check shape, count, position and rotation.
 
-- **Worked statistics** — For 1, 2, 4, 5 the mean is 12/4 = 3. The median is (2 + 4)/2 = 3. There is no single most frequent value. The range is 5 − 1 = 4.
+| Mathematics | Use |
+| --- | --- |
+| Statistics | Summarise data |
+| Probability | Describe uncertainty |
+| Linear algebra | Represent and transform arrays |
+| Calculus | Study change during training |
 
-- **Worked probability** — A bag has one red, one blue, one green and one yellow marble. With a fair random draw, P(red) = 1/4 = 25%. Check that the sample space matches the experiment.
+## Data and summaries
 
-![Mathematics for AI: Statistics and Probability teaching diagram: Summarise data, Measure uncertainty, Interpret a prediction](__GRID_BASE__/media/grid-ai-math.svg)
+Record the variable, units and source. A biased sample can mislead. Mean = sum/count. Median = middle of sorted data, or the average of the middle two. Mode = most frequent value; there need not be one unique mode. Range = maximum − minimum.
 
-## Check your understanding
+For 5, 10, 10, 15, 20, mean = 12, median = 10, mode = 10 and range = 15. Replacing 20 with 70 raises the mean to 22, while the median stays 10.
 
-**What is the median of 0, 1, 2, 4, 5?**
+## Events and probability
 
-The data are already sorted. The third value is 2, so the median is 2.
+For equally likely outcomes, P(E) = favourable outcomes / total outcomes. Impossible = 0, certain = 1. P(not E) = 1 − P(E). A bag with one red, two blue and one green marble gives P(blue) = 2/4 = 1/2. Count individual marbles, not colours.
 
+A fair coin has theoretical P(heads) = 1/2. Observing 18 heads in 30 tosses gives experimental frequency 0.6. A forecast expresses uncertainty, and a model can fail on unfamiliar data.
+
+## Test yourself
+
+**Find the median of 2, 4, 8, 10.** The middle values are 4 and 8, so the median is 6.
 
 ## Source references
 
-- Entrar AI assignment 140
-- GRID original worked examples and diagrams
+- [CBSE Artificial Intelligence Class IX curriculum, Unit 3](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf)
+- Class IX AI facilitator handbook, Unit 3.1
+- GRID original worked examples and diagram

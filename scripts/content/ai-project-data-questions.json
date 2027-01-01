@@ -1,0 +1,70 @@
+{
+  "grid-ai-project-mcq": {
+    "id": "grid-ai-project-mcq",
+    "subject": "Artificial Intelligence",
+    "topic": "AI Reflection, Project Cycle and Ethics",
+    "chapter": "grade-9-ai-project-reviewed-grid-academic",
+    "difficulty": "Standard",
+    "prompt": "A detector flags a sound tap as leaking. If leaking is the positive class, what is this outcome?",
+    "options": [
+      "True positive",
+      "False positive",
+      "True negative",
+      "False negative"
+    ],
+    "answer": "False positive",
+    "explanation": "The prediction is positive, but the actual tap is not leaking. This is a false positive.",
+    "type": "MCQ"
+  },
+  "grid-ai-project-written": {
+    "id": "grid-ai-project-written",
+    "subject": "Artificial Intelligence",
+    "topic": "AI Reflection, Project Cycle and Ethics",
+    "chapter": "grade-9-ai-project-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "A school wants to use an AI system to grade essays. Identify one fairness risk and one action the school could take to reduce it.",
+    "options": [],
+    "answer": "A model trained on unrepresentative essays may penalise some writing styles unfairly. Evaluate it on representative essays, review errors across groups and provide human review of disputed grades.",
+    "explanation": "A model trained on unrepresentative essays may penalise some writing styles unfairly. Evaluate it on representative essays, review errors across groups and provide human review of disputed grades.",
+    "type": "Written response",
+    "criteria": [
+      "Identify a plausible fairness risk linked to the training data or grading process.",
+      "Describe a practical check using representative essays or error comparisons.",
+      "Explain how human review or an appeal can address errors."
+    ]
+  },
+  "grid-ai-data-mcq": {
+    "id": "grid-ai-data-mcq",
+    "subject": "Artificial Intelligence",
+    "topic": "Data Literacy",
+    "chapter": "grade-9-ai-data-reviewed-grid-academic",
+    "difficulty": "Standard",
+    "prompt": "A school surveys students using an online form only. Which group may be underrepresented?",
+    "options": [
+      "Students without internet access",
+      "Students who submit the form",
+      "Students with reliable internet",
+      "Students who read the questions"
+    ],
+    "answer": "Students without internet access",
+    "explanation": "An online-only form can exclude students without internet access. Offer another response method and check representation.",
+    "type": "MCQ"
+  },
+  "grid-ai-data-written": {
+    "id": "grid-ai-data-written",
+    "subject": "Artificial Intelligence",
+    "topic": "Data Literacy",
+    "chapter": "grade-9-ai-data-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "A bar chart compares library visits of 90 and 100 in two months, but its vertical axis starts at 85. Explain how the display may mislead and suggest a correction.",
+    "options": [],
+    "answer": "The truncated axis makes the second bar appear much larger even though the difference is 10 visits. Use a zero baseline for bars and label the axis and units clearly.",
+    "explanation": "The truncated axis makes the second bar appear much larger even though the difference is 10 visits. Use a zero baseline for bars and label the axis and units clearly.",
+    "type": "Written response",
+    "criteria": [
+      "Identify the truncated vertical axis.",
+      "State that the actual difference is 10 visits.",
+      "Recommend a zero baseline and clear axis units for the bar chart."
+    ]
+  }
+}

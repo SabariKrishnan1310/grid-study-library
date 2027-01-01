@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" role="img" aria-labelledby="title desc">
+<title id="title">Even or odd flowchart</title>
+<desc id="desc">Read an integer, test whether its remainder on division by two is zero, print Even or Odd, then end.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#2865a0"/></marker></defs>
+<rect width="560" height="350" rx="12" fill="#f4f8ff"/>
+<g fill="#dceaff" stroke="#2865a0" stroke-width="2">
+<ellipse cx="280" cy="35" rx="50" ry="19"/>
+<path d="M210 68 H365 L350 104 H195Z"/>
+<path d="M280 118 L365 164 L280 210 L195 164Z"/>
+<path d="M35 224 H195 L180 259 H20Z"/>
+<path d="M380 224 H540 L525 259 H365Z"/>
+<ellipse cx="280" cy="320" rx="50" ry="19"/>
+</g>
+<g fill="none" stroke="#2865a0" stroke-width="2" marker-end="url(#arrow)">
+<path d="M280 54 V68"/><path d="M280 104 V118"/>
+<path d="M195 164 H108 V224"/><path d="M365 164 H453 V224"/>
+<path d="M100 259 V283 H260 V302"/><path d="M445 259 V283 H300 V302"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#162238">
+<text x="280" y="40">Start</text><text x="280" y="91">Read n</text>
+<text x="280" y="160">n % 2</text><text x="280" y="179">== 0?</text>
+<text x="150" y="155">Yes</text><text x="410" y="155">No</text>
+<text x="108" y="247">Print Even</text><text x="453" y="247">Print Odd</text><text x="280" y="325">End</text>
+</g></svg>

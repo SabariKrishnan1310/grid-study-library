@@ -1,17 +1,24 @@
+## Visual model
+
+![Study model linking summarising data, measuring uncertainty and interpreting a prediction](__GRID_BASE__/media/grid-ai-math.svg)
+
 ## Recall checklist
 
-- **Statistics** — The mean is the sum divided by the number of values.
+- **Pattern** — State and test the rule. Check number, shape, position and rotation.
+- **Statistics** — Summarise observations. Check the sample and units.
+- **Probability** — Describe uncertainty from a defined experiment.
+- **Linear algebra** — Represent and transform arrays of numbers.
+- **Calculus** — Study change, including during model training.
+- **Mean** — Sum divided by count.
+- **Median** — Sort first. Average the middle two when the count is even.
+- **Mode** — Most frequent value. There may be no unique mode.
+- **Range** — Maximum minus minimum.
+- **Complement** — P(not E) = 1 − P(E).
+- **Equally likely** — Count outcomes only when each has the same chance.
+- **Experiment** — Observed frequency can differ from theoretical probability.
 
-- **Probability** — For equally likely outcomes, probability is favourable outcomes divided by all outcomes.
+## Retrieval check
 
-- **Mathematics in AI** — Statistics summarises observations.
+A bag has one red, two blue and one green marble. What is P(blue)?
 
-- **Worked statistics** — For 1, 2, 4, 5 the mean is 12/4 = 3.
-
-- **Worked probability** — A bag has one red, one blue, one green and one yellow marble.
-
-![Mathematics for AI: Statistics and Probability teaching diagram: Summarise data, Measure uncertainty, Interpret a prediction](__GRID_BASE__/media/grid-ai-math.svg)
-
-## Recall question
-
-What is the median of 0, 1, 2, 4, 5?
+**Answer** — 2/4 = 1/2 when each marble is equally likely.

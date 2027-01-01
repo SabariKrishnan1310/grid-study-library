@@ -7,15 +7,15 @@ export const aiQuestions: PracticeQuestion[] = [
     "topic": "AI Reflection, Project Cycle and Ethics",
     "chapter": "grade-9-ai-project-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "Which step identifies stakeholders and the problem?",
+    "prompt": "A detector flags a sound tap as leaking. If leaking is the positive class, what is this outcome?",
     "options": [
-      "Problem scoping",
-      "Deployment",
-      "Evaluation",
-      "Model training"
+      "True positive",
+      "False positive",
+      "True negative",
+      "False negative"
     ],
-    "answer": "Problem scoping",
-    "explanation": "Problem scoping identifies the problem, affected stakeholders and goals.",
+    "answer": "False positive",
+    "explanation": "The prediction is positive, but the actual tap is not leaking. This is a false positive.",
     "type": "MCQ"
   },
   {
@@ -24,14 +24,15 @@ export const aiQuestions: PracticeQuestion[] = [
     "topic": "AI Reflection, Project Cycle and Ethics",
     "chapter": "grade-9-ai-project-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Why keep test data separate from training data?",
+    "prompt": "A school wants to use an AI system to grade essays. Identify one fairness risk and one action the school could take to reduce it.",
     "options": [],
-    "answer": "A separate test set helps estimate performance on unseen examples. Testing on training examples can make a model appear more reliable than it is.",
-    "explanation": "A separate test set helps estimate performance on unseen examples. Testing on training examples can make a model appear more reliable than it is.",
+    "answer": "A model trained on unrepresentative essays may penalise some writing styles unfairly. Evaluate it on representative essays, review errors across groups and provide human review of disputed grades.",
+    "explanation": "A model trained on unrepresentative essays may penalise some writing styles unfairly. Evaluate it on representative essays, review errors across groups and provide human review of disputed grades.",
     "type": "Written response",
     "criteria": [
-      "A separate test set helps estimate performance on unseen examples. Testing on training examples can make a model appear more reliable than it is.",
-      "Explain the connection to the question using the unit’s terminology."
+      "Identify a plausible fairness risk linked to the training data or grading process.",
+      "Describe a practical check using representative essays or error comparisons.",
+      "Explain how human review or an appeal can address errors."
     ]
   },
   {
@@ -40,15 +41,15 @@ export const aiQuestions: PracticeQuestion[] = [
     "topic": "Data Literacy",
     "chapter": "grade-9-ai-data-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "Which display best compares categories?",
+    "prompt": "A school surveys students using an online form only. Which group may be underrepresented?",
     "options": [
-      "Histogram of intervals",
-      "Unlabelled line chart",
-      "A paragraph without values",
-      "Bar chart"
+      "Students without internet access",
+      "Students who submit the form",
+      "Students with reliable internet",
+      "Students who read the questions"
     ],
-    "answer": "Bar chart",
-    "explanation": "A bar chart compares values across discrete categories.",
+    "answer": "Students without internet access",
+    "explanation": "An online-only form can exclude students without internet access. Offer another response method and check representation.",
     "type": "MCQ"
   },
   {
@@ -57,14 +58,15 @@ export const aiQuestions: PracticeQuestion[] = [
     "topic": "Data Literacy",
     "chapter": "grade-9-ai-data-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Why might a chart be misleading?",
+    "prompt": "A bar chart compares library visits of 90 and 100 in two months, but its vertical axis starts at 85. Explain how the display may mislead and suggest a correction.",
     "options": [],
-    "answer": "An inappropriate scale, missing units or a biased sample can change the impression readers get. Check the source and axes.",
-    "explanation": "An inappropriate scale, missing units or a biased sample can change the impression readers get. Check the source and axes.",
+    "answer": "The truncated axis makes the second bar appear much larger even though the difference is 10 visits. Use a zero baseline for bars and label the axis and units clearly.",
+    "explanation": "The truncated axis makes the second bar appear much larger even though the difference is 10 visits. Use a zero baseline for bars and label the axis and units clearly.",
     "type": "Written response",
     "criteria": [
-      "An inappropriate scale, missing units or a biased sample can change the impression readers get. Check the source and axes.",
-      "Explain the connection to the question using the unit’s terminology."
+      "Identify the truncated vertical axis.",
+      "State that the actual difference is 10 visits.",
+      "Recommend a zero baseline and clear axis units for the bar chart."
     ]
   },
   {
@@ -73,15 +75,15 @@ export const aiQuestions: PracticeQuestion[] = [
     "topic": "Mathematics for AI: Statistics and Probability",
     "chapter": "grade-9-ai-math-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "What is the median of 1, 2, 4, 5?",
+    "prompt": "A bag contains one red, two blue and one green marble. If every marble is equally likely to be drawn, what is P(blue)?",
     "options": [
-      "4",
-      "12",
-      "3",
-      "2"
+      "1/4",
+      "3/4",
+      "1/2",
+      "1/3"
     ],
-    "answer": "3",
-    "explanation": "For four sorted values, average the middle two: (2 + 4) / 2 = 3.",
+    "answer": "1/2",
+    "explanation": "Two of the four equally likely marbles are blue, so P(blue) = 2/4 = 1/2. The colours are not equally likely.",
     "type": "MCQ"
   },
   {
@@ -90,14 +92,15 @@ export const aiQuestions: PracticeQuestion[] = [
     "topic": "Mathematics for AI: Statistics and Probability",
     "chapter": "grade-9-ai-math-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "What is the median of 0, 1, 2, 4, 5?",
+    "prompt": "For 5, 10, 10, 15, 20 minutes, find the mean and median. Explain what happens if 20 is replaced by 70.",
     "options": [],
-    "answer": "The data are already sorted. The third value is 2, so the median is 2.",
-    "explanation": "The data are already sorted. The third value is 2, so the median is 2.",
+    "answer": "The mean is 60/5 = 12 minutes and the median is 10 minutes. Replacing 20 with 70 gives a mean of 110/5 = 22 minutes; the median remains 10 minutes.",
+    "explanation": "The mean is 60/5 = 12 minutes and the median is 10 minutes. Replacing 20 with 70 gives a mean of 110/5 = 22 minutes; the median remains 10 minutes.",
     "type": "Written response",
     "criteria": [
-      "The data are already sorted. The third value is 2, so the median is 2.",
-      "Explain the connection to the question using the unit’s terminology."
+      "Mean 60/5 = 12 minutes and median 10 minutes.",
+      "New mean 110/5 = 22 minutes and median 10 minutes.",
+      "Explain that the extreme value shifts the mean more in this example."
     ]
   },
   {
@@ -106,15 +109,15 @@ export const aiQuestions: PracticeQuestion[] = [
     "topic": "Generative Artificial Intelligence",
     "chapter": "grade-9-ai-generative-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "Which claim about generated content is accurate?",
+    "prompt": "In a GAN, which part learns to distinguish generated samples from training samples?",
     "options": [
-      "It cannot reflect bias",
-      "It can be plausible and incorrect",
-      "It is always factual",
-      "It needs no review"
+      "Output file",
+      "Discriminator",
+      "Generator",
+      "Prompt"
     ],
-    "answer": "It can be plausible and incorrect",
-    "explanation": "A generative model can produce fluent but inaccurate information. Checking the answer against reliable material helps catch errors.",
+    "answer": "Discriminator",
+    "explanation": "The discriminator learns to distinguish generated samples from training samples. The generator produces samples.",
     "type": "MCQ"
   },
   {
@@ -123,14 +126,15 @@ export const aiQuestions: PracticeQuestion[] = [
     "topic": "Generative Artificial Intelligence",
     "chapter": "grade-9-ai-generative-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Why should a student verify a generated answer?",
+    "prompt": "A photograph shared online appears to show a school event. Explain two checks before sharing it as evidence.",
     "options": [],
-    "answer": "A generative model can produce fluent but inaccurate information. Checking the answer against reliable material helps catch errors.",
-    "explanation": "A generative model can produce fluent but inaccurate information. Checking the answer against reliable material helps catch errors.",
+    "answer": "Check the image source and seek independent corroboration. A realistic image can be generated, so appearance alone cannot establish that the event happened.",
+    "explanation": "Check the image source and seek independent corroboration. A realistic image can be generated, so appearance alone cannot establish that the event happened.",
     "type": "Written response",
     "criteria": [
-      "A generative model can produce fluent but inaccurate information. Checking the answer against reliable material helps catch errors.",
-      "Explain the connection to the question using the unit’s terminology."
+      "Check the source of the image.",
+      "Seek independent corroboration of the event.",
+      "Explain that realistic generated images can be misleading."
     ]
   },
   {
@@ -156,13 +160,13 @@ export const aiQuestions: PracticeQuestion[] = [
     "topic": "Introduction to Python",
     "chapter": "grade-9-ai-python-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "What is the difference between = and ==?",
+    "prompt": "Trace a loop starting with total = 0. For each n in range(1, 5), add n to total only when n % 2 == 0. What does print(total) show after the loop?",
     "options": [],
-    "answer": "The first assigns a value to a name. The second compares two values for equality.",
-    "explanation": "The first assigns a value to a name. The second compares two values for equality.",
+    "answer": "The range supplies 1, 2, 3 and 4. Only 2 and 4 are even, so total changes from 0 to 2 to 6. The program prints 6.",
+    "explanation": "The range supplies 1, 2, 3 and 4. Only 2 and 4 are even, so total changes from 0 to 2 to 6. The program prints 6.",
     "type": "Written response",
     "criteria": [
-      "The first assigns a value to a name. The second compares two values for equality.",
+      "The range supplies 1, 2, 3 and 4. Only 2 and 4 are even, so total changes from 0 to 2 to 6. The program prints 6.",
       "Explain the connection to the question using the unit’s terminology."
     ]
   },

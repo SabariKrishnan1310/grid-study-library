@@ -1,17 +1,24 @@
+## Visual model
+
+![Generative AI study model from examples to output and review](__GRID_BASE__/media/grid-ai-generative.svg)
+
 ## Revision guide
 
-- **Definition** — Generative AI produces content such as text, images or audio from patterns learned during training. A prompt supplies input or instructions. Outputs can be plausible and still incorrect.
+- **Generative AI** produces content from learned patterns. A prompt can guide generation. Plausibility does not establish truth.
+- **Discriminative models** distinguish labels or categories. Generative models produce examples. Training can use labels in either workflow.
+- **GAN** — A generator produces samples and a discriminator distinguishes generated from training samples.
+- **VAE** — A probabilistic representation can be sampled and decoded.
+- **RNN** — Processes sequences using earlier information. Some RNNs generate sequences.
+- **Autoencoder** — Reconstructs inputs through an internal representation. A basic autoencoder is not automatically generative.
+- **Transformer** — Uses attention across positions. Some transformers generate text.
+- **Benefits** — Drafting, exploration and personalisation can save time.
+- **Risks** — False content, bias, privacy, ownership and computing cost. Check sources and follow school rules.
+- **Activity** — Change one GAN Paint control at a time. Compare outputs and record unexpected changes.
+- **Compare tools** — Give approved tools the same prompt and verify their answers.
+- **Examples** — Images: Artbreeder, Midjourney. Text: ChatGPT, Gemini. Music: AIVA, Boomy. Availability can change.
 
-- **Training and generation** — Training adjusts a model using examples. During generation, the model uses its learned parameters and the supplied context to produce an output. Different prompts or settings can produce different results.
+## Check yourself
 
-- **Uses** — A model can draft a study outline, suggest examples or generate a practice image. A person should verify facts, check the audience and revise the result before sharing.
+A generated image looks realistic. Does that establish the event happened?
 
-- **Risks** — Outputs may contain errors or bias. Prompts can expose private information. Generated material can raise questions about attribution and rights. Use approved tools, protect data and check claims.
-
-![Generative Artificial Intelligence teaching diagram: Learn patterns from examples, Generate new content, Review and verify output](__GRID_BASE__/media/grid-ai-generative.svg)
-
-## Check your understanding
-
-**Why should a student verify a generated answer?**
-
-A generative model can produce fluent but inaccurate information. Checking the answer against reliable material helps catch errors.
+**Answer** — No. Verify its origin and seek reliable corroboration.

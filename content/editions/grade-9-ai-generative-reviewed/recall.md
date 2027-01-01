@@ -1,17 +1,27 @@
+## Visual model
+
+![Generative AI study model from examples to output and review](__GRID_BASE__/media/grid-ai-generative.svg)
+
 ## Recall checklist
 
-- **Definition** — Generative AI produces content such as text, images or audio from patterns learned during training.
+- **Generate** — Produce text, images, audio or other content from learned patterns.
+- **Classify** — Assign a label to an input.
+- **Train** — Adjust parameters using examples and an objective.
+- **Prompt** — Supply a request or context for generation.
+- **GAN (generative adversarial network)** — Generator and discriminator learn with competing objectives.
+- **VAE (variational autoencoder)** — Sample a learned probabilistic representation and decode it.
+- **RNN (recurrent neural network)** — Process a sequence using earlier information.
+- **Autoencoder** — Encode and reconstruct an input.
+- **Transformer** — Use attention across positions.
+- **Benefit** — Draft and explore ideas, then check the result.
+- **Check** — Verify facts, bias, privacy and attribution.
+- **Images** — Artbreeder, Midjourney.
+- **Text** — ChatGPT, Gemini.
+- **Music** — AIVA, Boomy.
+- **Remember** — Realistic output can be false.
 
-- **Training and generation** — Training adjusts a model using examples.
+## Retrieval check
 
-- **Uses** — A model can draft a study outline, suggest examples or generate a practice image.
+What is the discriminator's role in a GAN?
 
-- **Risks** — Outputs may contain errors or bias.
-
-- **Worked example** — Ask for a five-question revision quiz on probability with explanations.
-
-![Generative Artificial Intelligence teaching diagram: Learn patterns from examples, Generate new content, Review and verify output](__GRID_BASE__/media/grid-ai-generative.svg)
-
-## Recall question
-
-Why should a student verify a generated answer?
+**Answer** — It learns to distinguish training samples from generated samples.

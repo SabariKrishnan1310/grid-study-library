@@ -9,28 +9,35 @@ kind: "Revision"
 ---
 ## Recall checklist
 
-- **Programs and syntax** — An algorithm is a sequence of steps for a task.
+![Introduction to Python study model](__GRID_BASE__/media/grid-ai-python.svg)
 
-- **Values and input** — Common types include int, float, str and bool.
+- **Algorithms and flowcharts** · An algorithm is a finite, ordered set of steps for solving a problem.
 
-- **Operators** — Arithmetic includes +, −, *, /, //, % and **.
+- **Names and statements** · Python executes statements in order unless control flow changes the order.
 
-- **Lists and tuples** — A list is an ordered mutable collection.
+- **Values and conversion** · A variable name refers to a value.
 
-- **Control flow** — if, elif and else select a branch.
+- **Operators and expressions** · Use +, -, *, /, //, % and ** for arithmetic.
 
-- **Worked trace** — For values = [3, 6, 9], total = 0 followed by a loop adding each value gives totals 3, 9 and 18.
+- **Lists and indexing** · A list is ordered and mutable.
 
-- **Practice code** — Read this original example and predict the output before running it.
+- **List operations** · append(x) adds one item, insert(i, x) adds at a position and extend(items) adds each item from an iterable.
 
-![Introduction to Python teaching diagram: Input and data types, Conditions and collections, Loops and output](__GRID_BASE__/media/grid-ai-python.svg)
+- **Conditions** · An if statement tests a condition.
 
-## Recall question
+- **Loops** · A for loop visits items in an iterable.
 
-What is the difference between = and ==?
+- **Running and checking programs** · Python can run in an editor, terminal or notebook.
+
+## Test yourself
+
+Explain an input conversion, a branch, a loop and a list operation without looking.
 
 
 ## Source references
 
-- Entrar AI assignment 046
-- GRID original worked examples and diagrams
+- Entrar Grade IX Python Content Manual, assignment 046
+- [CBSE 417 Class IX curriculum 2026–27, Unit 5](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf)
+- [Python tutorial — introduction](https://docs.python.org/3/tutorial/introduction.html)
+- [Python tutorial — control flow](https://docs.python.org/3/tutorial/controlflow.html)
+- [Python tutorial — data structures](https://docs.python.org/3/tutorial/datastructures.html)

@@ -2,33 +2,41 @@
 
 ![AI Reflection, Project Cycle and Ethics teaching diagram: Problem scoping, Data and modelling, Evaluation and deployment](__GRID_BASE__/media/grid-ai-project.svg)
 
-## AI and reflection
+## AI reflection
 
-Artificial intelligence describes systems that perform tasks such as recognising patterns, making predictions or generating content. A system’s output depends on its design and data. Identify who benefits, who might be harmed and where human judgement remains necessary.
+AI systems perform tasks such as recognising images, processing language or finding patterns in data. Computer vision works with images, natural language processing works with language, and data-based systems can find patterns in records. A system can be useful without being infallible. Ask who benefits, who may be excluded and who remains responsible.
 
 ## Problem scoping
 
-Define the problem with the 4Ws. Who is affected, what is the problem, where does it occur and why does it matter? A clear problem statement identifies stakeholders and a measurable aim.
+The 4Ws are Who, What, Where and Why. Identify affected stakeholders, the problem, its setting and the reason it matters. State a specific goal before choosing a tool. For a leaking-tap detector, students and maintenance staff are stakeholders, school washrooms are the setting, and earlier identification of leaks is the goal.
 
-## Data and exploration
+## Data acquisition
 
-Collect relevant data with permission and check its quality. Explore patterns using tables and graphs. Missing values or unrepresentative samples can distort conclusions. Keep personal data limited to what is necessary.
+Identify the features needed to answer the question, such as the time and observed flow rate of a tap. Choose reliable sources, obtain permission and collect observations from different locations and times. A sample from one washroom may not represent the whole school. Avoid collecting identifying information when it is unnecessary.
 
-## Modelling and evaluation
+## Data exploration
 
-A model uses data or rules to produce an output. Test a model on examples kept separate from training. Compare predictions with expected outcomes and examine different kinds of errors.
+Inspect the acquired data for missing records, duplicates, inconsistent units and unusual values. Clean errors with a documented reason, then use tables or graphs to examine patterns. A relationship between two features does not by itself prove that one causes the other.
 
-## Interpreting evaluation errors
+## Modelling
 
-For a classifier identifying leaking taps, a true positive is a leaking tap correctly flagged. A false positive is a sound tap flagged as leaking. A false negative is a leaking tap missed, and a true negative is a sound tap correctly ignored. Consider the consequences of each error before deciding whether the model is suitable.
+A rule-based model follows rules specified by people, such as flagging a flow rate above a chosen threshold. A learning-based model learns patterns from examples. Choose an approach suited to the problem and available data. Keep test examples separate from training so evaluation can measure performance on unseen cases.
 
-## Ethics and deployment
+## Evaluation
 
-Fairness, privacy, transparency and accountability guide responsible use. Deployment places a tested system in a setting where it can be monitored. Feedback can lead back to problem scoping or data collection.
+Compare predictions with known outcomes. For a leak detector, a true positive is a leak correctly flagged, a false positive is a sound tap flagged, a false negative is a leak missed, and a true negative is a sound tap correctly ignored. If 8 leaks and 12 sound taps are tested, with 6 leaks flagged and 3 sound taps flagged, TP = 6, FN = 2, FP = 3 and TN = 9. Accuracy is (6 + 9)/20 = 75%. A missed leak and an unnecessary inspection have different consequences.
+
+## Deployment and iteration
+
+Deployment makes a tested solution available for use. Monitor errors and feedback in the actual setting, retain human oversight and revisit earlier stages when conditions change. A school could pilot the detector with maintenance staff before widening its use.
+
+## Ethics and access
+
+Morality concerns beliefs about right and wrong, while ethics examines principles for deciding what ought to be done. AI ethics considers fairness, privacy, transparency and accountability. A learning tool that works only on expensive devices can exclude students. Check who is missing from the data, minimise personal information, explain decisions and provide a way to challenge errors. Ethical questions arise throughout the cycle.
 
 ## Worked example
 
-A school wants to identify classrooms wasting electricity. Define the users and objective, collect room-level usage with permission, inspect patterns and test a simple prediction. Review errors before using it to inform staff decisions.
+A school proposes a leak detector. Scope the problem with the 4Ws, collect flow observations with permission, and check measurements for errors. Compare a threshold rule with a learned model on held-out observations. Ask staff to inspect flagged taps, review missed leaks and revise the system when feedback shows a weakness.
 
 ## Check and explain
 

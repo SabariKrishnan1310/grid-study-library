@@ -1,17 +1,14 @@
 ## Recall checklist
 
-- **Data literacy** — Data literacy is the ability to read, interpret, evaluate and communicate data.
+- Define data literacy and explain why the source matters.
+- Classify travel time as quantitative and transport type as qualitative.
+- Distinguish primary from secondary data.
+- Name two checks before interpreting a dataset.
+- Choose a bar chart for categories and a line graph for a time series.
+- Explain the difference between privacy and security.
 
-- **Types and sources** — Numerical data represent quantities.
+## Quick retrieval
 
-- **Cleaning** — Look for missing entries, duplicates, inconsistent units and impossible values.
-
-- **Visualisation** — Bar charts compare categories.
-
-- **Worked example** — A class records daily travel times of 10, 15, 15, 20 and 40 minutes.
+A survey excludes students without internet access. What is the risk? **Selection bias**. The responses may not represent all students.
 
 ![Data Literacy teaching diagram: Collect data, Explore and interpret, Communicate findings](__GRID_BASE__/media/grid-ai-data.svg)
-
-## Recall question
-
-Why might a chart be misleading?

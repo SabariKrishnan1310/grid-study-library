@@ -7,12 +7,17 @@
   "chapter": 0,
   "sources": [
     {
-      "reference": "Entrar AI assignment 140",
-      "scope": "School handout used to determine scope"
+      "reference": "CBSE Artificial Intelligence Class IX curriculum, Unit 3",
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "scope": "Prescribed learning outcomes"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "Class IX AI facilitator handbook, Unit 3.1",
+      "scope": "Teaching scope and examples"
+    },
+    {
+      "reference": "GRID original worked examples and diagram",
+      "scope": "Original teaching material"
     }
   ]
 }

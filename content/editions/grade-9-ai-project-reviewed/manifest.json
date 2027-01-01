@@ -8,11 +8,16 @@
   "sources": [
     {
       "reference": "Entrar AI assignment 260",
-      "scope": "School handout used to determine scope"
+      "scope": "Supplied CBSE/Intel AI Facilitator Handbook, Units 1.1–1.3"
     },
     {
       "reference": "GRID original worked examples and diagrams",
       "scope": "Explanations and teaching models"
+    },
+    {
+      "reference": "CBSE Class IX Artificial Intelligence 2026–27 curriculum, pp. 4–6",
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "scope": "Curricular learning outcomes"
     }
   ]
 }

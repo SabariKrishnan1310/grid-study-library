@@ -37,7 +37,28 @@ need a source-by-source visual comparison.
   resources were preserved byte for byte. Raster checks detect blank pages;
   they do not establish visual or academic correctness.
 
-## Verification performed
+## Current review batch
+
+The latest batch expands 29 resources covering English grammar and AI
+mathematics, project cycle, data literacy, generative AI and Python.
+The academic comparisons remain scoped. The AI mathematics and generative
+families received a second review, and corrections were incorporated.
+The Python study programs were executed against their documented outputs.
+The project and data question keys and rubrics were checked against the
+revised scenarios.
+
+The current build regenerated the 29 changed Markdown, HTML and PDF
+downloads. Their PDF parsing and raster checks passed. Offline download and
+disconnected reading passed for all 29 changed chapters. The changed-route
+browser matrix is recorded in `browser-changed-matrix.jsonl` and its metadata.
+The earlier full matrix below describes its original build and is historical
+evidence. A fresh full-library sweep is still required before release.
+
+The academic gate remains open. The current inventory has 643 scoped partial
+reviews and zero fully verified 100/100 scorecards. The changed-resource
+browser and export checks do not establish full academic certification.
+
+## Verification performed on the earlier full-library build
 
 The final production static build, TypeScript check, 55 Node regression tests
 and 9 OmniStudio tests passed. The final interaction suite passed 12 cases,

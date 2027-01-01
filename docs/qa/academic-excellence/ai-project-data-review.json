@@ -1,0 +1,55 @@
+{
+  "scope": "AI Project Cycle/Ethics and Data Literacy; substantive source-based review, not an independent external certification.",
+  "sources": [
+    {
+      "reference": "CBSE Class IX AI 2026–27 curriculum pp 4–7",
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+    },
+    {
+      "reference": "Entrar assignment 260, Grade 9 AI Facilitator Handbook, Units 1.1–1.3 and 2.1–2.3"
+    }
+  ],
+  "coverage": [
+    "4Ws, six stages, acquisition and exploration, modelling approaches, held-out evaluation, confusion outcomes, deployment, ethics and access",
+    "Data literacy, qualitative/quantitative and primary/secondary, features, acquisition, cleaning, interpretation, chart choice, dashboards, privacy and security"
+  ],
+  "edition_sha256": {
+    "content/editions/grade-9-ai-project-reviewed/academic.md": "a5ccd50eccae909918669ea50e258d7d71ef469ef16f8c1e7b1492b4c7c867e0",
+    "content/chapters/grade-9-ai-project-reviewed-grid-academic.md": "7a1a5f566bbdc6f0722cc65a6657500e85b2249050b907eda8fa0f36690944ab",
+    "content/editions/grade-9-ai-project-reviewed/revision.md": "55d9328005d618da0ad95c705b6a69ce62737161c7590d24614f23843179543d",
+    "content/chapters/grade-9-ai-project-reviewed-grid-revision.md": "9a8b1d34bc98142523dae849115c75073f755e738aa12fa2c2e0ce4395daac81",
+    "content/editions/grade-9-ai-project-reviewed/recall.md": "26b419eb78c86a3044e25f385a0544990d49796975a7f64ef9c86672a306f2d5",
+    "content/chapters/grade-9-ai-project-reviewed-grid-recall.md": "47466484dc35a99dfb1449142499de0cea3484142d6852ea58d88b731208078a",
+    "content/editions/grade-9-ai-data-reviewed/academic.md": "82e72fddd748b7656e684606582ca5e07f4302fd235db55f6d47dfbb5c29f086",
+    "content/chapters/grade-9-ai-data-reviewed-grid-academic.md": "491ecaf9bdf4bbb723e0b676bd1e9efa594dd0a151b96f2ab59ba883454a5140",
+    "content/editions/grade-9-ai-data-reviewed/revision.md": "54e021f6084a41d721595a71a9699e44003a57d87f95ff037c50f54783c5930d",
+    "content/chapters/grade-9-ai-data-reviewed-grid-revision.md": "5408ba01595f20a6ceec39986b08bafd08430f3daea5647899112d71de0b39d0",
+    "content/editions/grade-9-ai-data-reviewed/recall.md": "70c27aa6f18e20612cb0180cbc9c954f5e529980af4eb414c1a9cc7efa5a75db",
+    "content/chapters/grade-9-ai-data-reviewed-grid-recall.md": "999419b45a6dc7ce7ee4533f32b29463a939fbf7ff59cde010afd4719645be11"
+  },
+  "question_review": [
+    {
+      "id": "grid-ai-project-mcq",
+      "sha256": "bfafb168ebdd9a173b76740e64fa2f67320038d2576c4ee9cf118524e94dc9d3",
+      "evidence": "Handbook 260 §1.2 evaluation, TP/FP/FN/TN; sound tap is a negative actual outcome, flagged positive is FP."
+    },
+    {
+      "id": "grid-ai-project-written",
+      "sha256": "ba31cd9b9721aa7eb1f2845641c1d515cfb5366933bbf6a53cf7747f4f6f2c7b",
+      "evidence": "Handbook 260 §1.3 essay-grading ethical scenario and personal-data principles; CBSE 2026–27 p6 AI bias and access."
+    },
+    {
+      "id": "grid-ai-data-mcq",
+      "sha256": "23e25dc762fcc0c48f23fd6e3ebab6e6047a86042ef2371fcbb371ba7e646feb",
+      "evidence": "Handbook 260 §2.1 data literacy and §2.2 acquisition; CBSE 2026–27 p7. Online-only sampling excludes students without access."
+    },
+    {
+      "id": "grid-ai-data-written",
+      "sha256": "fa621baf2f07cb07f579a7f92b332dd3138b359b333d414a988fd96bb864c116",
+      "evidence": "Handbook 260 §2.2–2.3 interpretation and visualisation; compare axis values, sample and period."
+    }
+  ],
+  "limitations": [
+    "Examples are original applications; not an exhaustive transcription of handbook activities. Diagrams are introductory teaching models. No independent teacher certification."
+  ]
+}

@@ -16,17 +16,21 @@
   {
     "resourceId": "generative-ai-one-page-review",
     "subject": "Artificial Intelligence",
-    "sha256": "ba79dae8697a847ec333bb06ea7be82d58b96cbfe91066c21062f1caf7bbe322",
+    "sha256": "90dfab7e9b85a699f6ca9912d36f540abac52c84e9e2ed3f0458c83c933f3d5c",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Compared model-type and training-method distinction only; remaining claims require review.",
+    "sourceReview": "Compared generative definitions, model families, classroom activities and risk examples to CBSE Unit 4 and IBM model references. Corrected broad timeline and autoencoder distinctions. Full certification pending.",
     "evidence": [
-      "https://developers.google.com/machine-learning/gan/generative",
-      "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://developers.google.com/machine-learning/gan/generative",
-      "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ]
   },
   {
@@ -74,43 +78,55 @@
   {
     "resourceId": "grade-9-ai-data-reviewed-grid-academic",
     "subject": "Artificial Intelligence",
-    "sha256": "714daa3460f767c1dc14ffe9d7ead77359fe3828e532d44a9afa1ca2f3d1edef",
+    "sha256": "491ecaf9bdf4bbb723e0b676bd1e9efa594dd0a151b96f2ab59ba883454a5140",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Source-expanded project/data editions checked against CBSE 2026–27 curriculum and supplied handbook 260. See ai-project-data-review.json for file hashes, coverage and limitations.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ]
   },
   {
     "resourceId": "grade-9-ai-data-reviewed-grid-recall",
     "subject": "Artificial Intelligence",
-    "sha256": "6c8bcdeb60e9d39b35310480a8b5f60d59dd70fa37f6465a0c18b64fa8ffe927",
+    "sha256": "999419b45a6dc7ce7ee4533f32b29463a939fbf7ff59cde010afd4719645be11",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Source-expanded project/data editions checked against CBSE 2026–27 curriculum and supplied handbook 260. See ai-project-data-review.json for file hashes, coverage and limitations.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ]
   },
   {
     "resourceId": "grade-9-ai-data-reviewed-grid-revision",
     "subject": "Artificial Intelligence",
-    "sha256": "62507fff21bcf628f2045488fc8baf2d23f3c77bb1e4293c00b760676b3287f3",
+    "sha256": "5408ba01595f20a6ceec39986b08bafd08430f3daea5647899112d71de0b39d0",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Source-expanded project/data editions checked against CBSE 2026–27 curriculum and supplied handbook 260. See ai-project-data-review.json for file hashes, coverage and limitations.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ]
   },
   {
@@ -158,43 +174,61 @@
   {
     "resourceId": "grade-9-ai-generative-reviewed-grid-academic",
     "subject": "Artificial Intelligence",
-    "sha256": "6ea5747246deea2f8bfc1c9ffb585770063dac78e4dc5014a0ec1ed5c37d46d7",
+    "sha256": "ac183d8bc667866065a56ebdf94ca6b4c4e19856c8d0c418eb2d679565bd64eb",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Compared generative definitions, model families, classroom activities and risk examples to CBSE Unit 4 and IBM model references. Corrected broad timeline and autoencoder distinctions. Full certification pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ]
   },
   {
     "resourceId": "grade-9-ai-generative-reviewed-grid-recall",
     "subject": "Artificial Intelligence",
-    "sha256": "0875c37ab1819dcd8ca30a48c1a925c3be645177d1ff7bbeeeef9ac18e28f78e",
+    "sha256": "20ffbba777081585f2e9718101817bd250f6ed394f91e2d2c5565311c914fb56",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Compared generative definitions, model families, classroom activities and risk examples to CBSE Unit 4 and IBM model references. Corrected broad timeline and autoencoder distinctions. Full certification pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ]
   },
   {
     "resourceId": "grade-9-ai-generative-reviewed-grid-revision",
     "subject": "Artificial Intelligence",
-    "sha256": "b86e5e8905e6dabdbf356b698afa7a131f3694109bebdb2def7575d2e370fdd8",
+    "sha256": "5cb2eac5d5a8040fd7f8d6421eec0493a584f1d39ce42fc31532df58974d6ebf",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Compared generative definitions, model families, classroom activities and risk examples to CBSE Unit 4 and IBM model references. Corrected broad timeline and autoencoder distinctions. Full certification pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ]
   },
   {
@@ -284,43 +318,55 @@
   {
     "resourceId": "grade-9-ai-math-reviewed-grid-academic",
     "subject": "Artificial Intelligence",
-    "sha256": "e805c2fa3287cb8cddf185d18601cde950284fcd1b46ffd3fd2dca8ee78c7d20",
+    "sha256": "b53f7925b31255da932ab3bee421757a7ae25645a91a8cf95d33ade8469a4a6d",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Compared all six editions to CBSE Unit 3 p8 and supplied facilitator Unit 3.1; checked examples, event comparisons, diagrams and linked questions. See ai-math-review.md. Full scorecard pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ]
   },
   {
     "resourceId": "grade-9-ai-math-reviewed-grid-recall",
     "subject": "Artificial Intelligence",
-    "sha256": "5197c64be3de7a70b64915c1125ca35815e2003ec7133ee42ef3931086c2ccf7",
+    "sha256": "7e2e7f93eef558d5b2f0ffe01bf61f0a1a901ba57c3df241d25721ad505cace2",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Compared all six editions to CBSE Unit 3 p8 and supplied facilitator Unit 3.1; checked examples, event comparisons, diagrams and linked questions. See ai-math-review.md. Full scorecard pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ]
   },
   {
     "resourceId": "grade-9-ai-math-reviewed-grid-revision",
     "subject": "Artificial Intelligence",
-    "sha256": "9337617e9c0a30e3fdf1d3e51a0c9ef5abf65fb7a34aee560f7d43ad5a027160",
+    "sha256": "4c66cf7ea2b491b9770d55f8c3fa6bc2ddcb53afce98ee9ba65cf69c2ea72688",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Compared all six editions to CBSE Unit 3 p8 and supplied facilitator Unit 3.1; checked examples, event comparisons, diagrams and linked questions. See ai-math-review.md. Full scorecard pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ]
   },
   {
@@ -374,43 +420,55 @@
   {
     "resourceId": "grade-9-ai-project-reviewed-grid-academic",
     "subject": "Artificial Intelligence",
-    "sha256": "00e7a2d926d03997523d38ace2ba1422c89408de1d14246d0555606fa37b3fce",
+    "sha256": "7a1a5f566bbdc6f0722cc65a6657500e85b2249050b907eda8fa0f36690944ab",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Source-expanded project/data editions checked against CBSE 2026–27 curriculum and supplied handbook 260. See ai-project-data-review.json for file hashes, coverage and limitations.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ]
   },
   {
     "resourceId": "grade-9-ai-project-reviewed-grid-recall",
     "subject": "Artificial Intelligence",
-    "sha256": "54ae5b626bae47c3dcbbb7f38333e468a8c532285c516d4d2fb2f2709f513eb9",
+    "sha256": "47466484dc35a99dfb1449142499de0cea3484142d6852ea58d88b731208078a",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Source-expanded project/data editions checked against CBSE 2026–27 curriculum and supplied handbook 260. See ai-project-data-review.json for file hashes, coverage and limitations.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ]
   },
   {
     "resourceId": "grade-9-ai-project-reviewed-grid-revision",
     "subject": "Artificial Intelligence",
-    "sha256": "3f7101b2ede8860b3a3c421c7245e0b5e6ba01c18f4aa4d5b4c36751974ec6c7",
+    "sha256": "9a8b1d34bc98142523dae849115c75073f755e738aa12fa2c2e0ce4395daac81",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "Source-expanded project/data editions checked against CBSE 2026–27 curriculum and supplied handbook 260. See ai-project-data-review.json for file hashes, coverage and limitations.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "CBSE Class IX curriculum pp 4–7",
+      "Supplied AI facilitator handbook assignment 260 Units 1–2",
+      "docs/qa/academic-excellence/ai-project-data-review.json"
     ]
   },
   {
@@ -458,91 +516,133 @@
   {
     "resourceId": "grade-9-ai-python-reviewed-grid-academic",
     "subject": "Artificial Intelligence",
-    "sha256": "5e47192fc69cc4e3a2fe4487e7036ef11fd2718d936b460f4057bfe0ab3ed85b",
+    "sha256": "855418d23537c6e918b725aafd367df7db90bed8a23e9629664462d9b189b0f9",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "School manual 046 printed pp. 3–72 and 75–85 compared with CBSE 2026–27 Unit 5 and Part C, Python tutorial §§3–5. Sixteen original program outputs executed. Excluded pages 73–74 and 86 onward. Independent full review remains pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ]
   },
   {
     "resourceId": "grade-9-ai-python-reviewed-grid-recall",
     "subject": "Artificial Intelligence",
-    "sha256": "dd27b6f71fd2506a126a944005b8fc35cb2d86c56d3fb7e086da0bfee383e0a6",
+    "sha256": "373aeea864e7389d4a2d392a40a0498c856c85495b6fd22685347e2b95f97d3c",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "School manual 046 printed pp. 3–72 and 75–85 compared with CBSE 2026–27 Unit 5 and Part C, Python tutorial §§3–5. Sixteen original program outputs executed. Excluded pages 73–74 and 86 onward. Independent full review remains pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ]
   },
   {
     "resourceId": "grade-9-ai-python-reviewed-grid-revision",
     "subject": "Artificial Intelligence",
-    "sha256": "ad8b8f8a3542bc6b75366d503086e8b8121b72c3453fd02807ef75e0b724e274",
+    "sha256": "2cc4a6672d16647fbe865411d8eca192b4517e21ccada1e6d06e54aae1b3ec8d",
     "academicStatus": "partial-source-review",
-    "sourceReview": "CBSE AI curriculum pp 3–10 inspected; topic-level comparison partial",
+    "sourceReview": "School manual 046 printed pp. 3–72 and 75–85 compared with CBSE 2026–27 Unit 5 and Part C, Python tutorial §§3–5. Sixteen original program outputs executed. Excluded pages 73–74 and 86 onward. Independent full review remains pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf"
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ]
   },
   {
     "resourceId": "grade-9-ai-python-study-grid-academic",
     "subject": "Artificial Intelligence",
-    "sha256": "5aed813eee34db693e617c78e31efdf6b2f3955bab55d5728da67c627df5158b",
+    "sha256": "fbd85a3f3a17178462191bb12f33bdce9142f611ad7d4710dd5b73acbd95d5f7",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Python built-in types, arithmetic, conditions and iteration compared with the Python tutorial. Full claim and syllabus review remains pending.",
+    "sourceReview": "School manual 046 printed pp. 3–72 and 75–85 compared with CBSE 2026–27 Unit 5 and Part C, Python tutorial §§3–5. Sixteen original program outputs executed. Excluded pages 73–74 and 86 onward. Independent full review remains pending.",
     "evidence": [
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
       "https://docs.python.org/3/tutorial/introduction.html",
-      "https://docs.python.org/3/tutorial/controlflow.html"
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ],
     "score": null,
     "sourceEvidence": [
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
       "https://docs.python.org/3/tutorial/introduction.html",
-      "https://docs.python.org/3/tutorial/controlflow.html"
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ]
   },
   {
     "resourceId": "grade-9-ai-python-study-grid-recall",
     "subject": "Artificial Intelligence",
-    "sha256": "fac4443eefc694951c6314503d02c0c40b15afe30ff25b2d6e775873fe9eb75c",
+    "sha256": "0d795f29a1ae49e8e2e42d6e70beca96e066544d4e8948f0df04df5b3213a7a1",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Python built-in types, arithmetic, conditions and iteration compared with the Python tutorial. Full claim and syllabus review remains pending.",
+    "sourceReview": "School manual 046 printed pp. 3–72 and 75–85 compared with CBSE 2026–27 Unit 5 and Part C, Python tutorial §§3–5. Sixteen original program outputs executed. Excluded pages 73–74 and 86 onward. Independent full review remains pending.",
     "evidence": [
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
       "https://docs.python.org/3/tutorial/introduction.html",
-      "https://docs.python.org/3/tutorial/controlflow.html"
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ],
     "score": null,
     "sourceEvidence": [
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
       "https://docs.python.org/3/tutorial/introduction.html",
-      "https://docs.python.org/3/tutorial/controlflow.html"
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ]
   },
   {
     "resourceId": "grade-9-ai-python-study-grid-revision",
     "subject": "Artificial Intelligence",
-    "sha256": "634cf8480df7096dc6acc929a307c2196e7968d56ca132a2f98b0bd2c7a6cb5b",
+    "sha256": "366fc73c9aed72be23acbdb0f5ae215e30840e19acd58f2fc7471061f339f605",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Python built-in types, arithmetic, conditions and iteration compared with the Python tutorial. Full claim and syllabus review remains pending.",
+    "sourceReview": "School manual 046 printed pp. 3–72 and 75–85 compared with CBSE 2026–27 Unit 5 and Part C, Python tutorial §§3–5. Sixteen original program outputs executed. Excluded pages 73–74 and 86 onward. Independent full review remains pending.",
     "evidence": [
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
       "https://docs.python.org/3/tutorial/introduction.html",
-      "https://docs.python.org/3/tutorial/controlflow.html"
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ],
     "score": null,
     "sourceEvidence": [
+      "../entrar-resource-archive/assignments/ARTIFICIAL-INTELLIGENCE/046-Grade-IX-Python-Content-Manual",
+      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
       "https://docs.python.org/3/tutorial/introduction.html",
-      "https://docs.python.org/3/tutorial/controlflow.html"
+      "https://docs.python.org/3/tutorial/controlflow.html",
+      "https://docs.python.org/3/tutorial/datastructures.html"
     ]
   },
   {
@@ -604,17 +704,21 @@
   {
     "resourceId": "grade-9-ai-unit-4-generative-ai-notes",
     "subject": "Artificial Intelligence",
-    "sha256": "04b091cb6acb89eb7266150afcf19f9e0d74227d99c7bd0729f1f321d3dff360",
+    "sha256": "4f3f3d590d8380281b2cf9a5a54b6e3770fc95c318525a9dcdce796a624c8085",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Compared model-type and training-method distinction only; remaining claims require review.",
+    "sourceReview": "Compared generative definitions, model families, classroom activities and risk examples to CBSE Unit 4 and IBM model references. Corrected broad timeline and autoencoder distinctions. Full certification pending.",
     "evidence": [
-      "https://developers.google.com/machine-learning/gan/generative",
-      "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://developers.google.com/machine-learning/gan/generative",
-      "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml"
+      "CBSE Class IX curriculum Unit 4 p9",
+      "Supplied AI facilitator handbook assignment 260 Unit 4",
+      "https://www.ibm.com/think/topics/generative-model",
+      "https://www.ibm.com/think/topics/autoencoder"
     ]
   },
   {
@@ -1467,49 +1571,55 @@
   {
     "resourceId": "grade-9-math-ai-study-grid-academic",
     "subject": "Artificial Intelligence",
-    "sha256": "07d922f726d754fc9f4205e57f2cf2a6ee7a23d5c9a3a8f3413641c2e7e0e479",
+    "sha256": "467f05377551147e37d8f91c97188d81cf7120a84931f1d5e9ca077c31ad7c98",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Mean, median, range and equally likely probability examples checked against their definitions and CBSE scope. Full claim and syllabus review remains pending.",
+    "sourceReview": "Compared all six editions to CBSE Unit 3 p8 and supplied facilitator Unit 3.1; checked examples, event comparisons, diagrams and linked questions. See ai-math-review.md. Full scorecard pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
-      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
-      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ]
   },
   {
     "resourceId": "grade-9-math-ai-study-grid-recall",
     "subject": "Artificial Intelligence",
-    "sha256": "4a5851f6f60744179958d647f83b7bad1a5995e76ad4e89ee9dd34e546ecd341",
+    "sha256": "e3cfddf70ffc7a967e799ac4382ef3f6435737f5bd9fa454bcc324771b545a6e",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Mean, median, range and equally likely probability examples checked against their definitions and CBSE scope. Full claim and syllabus review remains pending.",
+    "sourceReview": "Compared all six editions to CBSE Unit 3 p8 and supplied facilitator Unit 3.1; checked examples, event comparisons, diagrams and linked questions. See ai-math-review.md. Full scorecard pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
-      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
-      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ]
   },
   {
     "resourceId": "grade-9-math-ai-study-grid-revision",
     "subject": "Artificial Intelligence",
-    "sha256": "b0f97e6f3a96e8a5b32f69a8fdecb6476c529627a4aa95986c71e6027037f7ea",
+    "sha256": "2cc65aab87fe0d7b2fd63104e9c69e92958a1c7d97a36ebdc1217a74038cc24a",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Mean, median, range and equally likely probability examples checked against their definitions and CBSE scope. Full claim and syllabus review remains pending.",
+    "sourceReview": "Compared all six editions to CBSE Unit 3 p8 and supplied facilitator Unit 3.1; checked examples, event comparisons, diagrams and linked questions. See ai-math-review.md. Full scorecard pending.",
     "evidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
-      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ],
     "score": null,
     "sourceEvidence": [
-      "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
-      "https://openstax.org/books/introductory-statistics-2e/pages/2-introduction"
+      "CBSE AI Class IX curriculum Unit 3 p8",
+      "Supplied Class IX facilitator handbook Unit 3.1",
+      "docs/qa/academic-excellence/ai-math-review.md"
     ]
   },
   {

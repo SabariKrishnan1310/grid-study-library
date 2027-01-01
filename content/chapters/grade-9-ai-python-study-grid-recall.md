@@ -7,31 +7,37 @@ subject: "Artificial Intelligence"
 chapter: 5
 kind: "Revision"
 ---
+## Recall checklist
 
-## GRID Recall Edition
+![Introduction to Python study model](__GRID_BASE__/media/grid-ai-python.svg)
 
-- **Values and variables** · input() returns str.
-- **Expressions** · % gives remainder; ** gives power.
-- **Conditions** · if → optional elif → optional else.
-- **Loops** · range(3) gives 0, 1, 2.
-- **Lists** · The first item is items[0].
+- **Algorithms and flowcharts** · An algorithm is a finite, ordered set of steps for solving a problem.
 
-## Retrieval check
+- **Names and statements** · Python executes statements in order unless control flow changes the order.
 
-Write a program that reads a number and prints whether it is even.
+- **Values and conversion** · A variable name refers to a value.
 
-**Check** · `n = int(input())` then `if n % 2 == 0:` followed by an indented `print('Even')`. Add an else block to print Odd.
+- **Operators and expressions** · Use +, -, *, /, //, % and ** for arithmetic.
 
-## Source and scope
+- **Lists and indexing** · A list is ordered and mutable.
 
-Grade IX Python Content Manual (Entrar assignment 46). Explanations and examples are original study aids. Check class worksheets for additional prescribed details.
+- **List operations** · append(x) adds one item, insert(i, x) adds at a position and extend(items) adds each item from an iterable.
+
+- **Conditions** · An if statement tests a condition.
+
+- **Loops** · A for loop visits items in an iterable.
+
+- **Running and checking programs** · Python can run in an editor, terminal or notebook.
+
+## Test yourself
+
+Explain an input conversion, a branch, a loop and a list operation without looking.
 
 
-## Practical recall
+## Source references
 
-- What type does input return?
-- What does range(3) produce?
-- Why can a while loop run forever?
-- What is the output of 7 % 2?
-
-**Check** str; 0, 1, 2; the condition may never become false; 1.
+- Entrar Grade IX Python Content Manual, assignment 046
+- [CBSE 417 Class IX curriculum 2026–27, Unit 5](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf)
+- [Python tutorial — introduction](https://docs.python.org/3/tutorial/introduction.html)
+- [Python tutorial — control flow](https://docs.python.org/3/tutorial/controlflow.html)
+- [Python tutorial — data structures](https://docs.python.org/3/tutorial/datastructures.html)

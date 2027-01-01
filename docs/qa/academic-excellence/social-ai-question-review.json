@@ -719,72 +719,72 @@
   },
   {
     "id": "grid-ai-project-mcq",
-    "sha256": "d44500e1e32460c7e04c9dde55353e839dc0366703e963a50b518fd31c587cfd",
+    "sha256": "bfafb168ebdd9a173b76740e64fa2f67320038d2576c4ee9cf118524e94dc9d3",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Reviewed application and answer against CBSE Units 1–2 and handbook 260. See ai-project-data-review.json for specific checks.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null
   },
   {
     "id": "grid-ai-project-written",
-    "sha256": "0e7fe390a29572ae25ca666e09a0de67dbdcd1fc0c09a0b607f063f7a5917184",
+    "sha256": "ba31cd9b9721aa7eb1f2845641c1d515cfb5366933bbf6a53cf7747f4f6f2c7b",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Reviewed application and answer against CBSE Units 1–2 and handbook 260. See ai-project-data-review.json for specific checks.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null
   },
   {
     "id": "grid-ai-data-mcq",
-    "sha256": "1c6154230f3997707241b792965af07ec0b9bc00df4976fd6f0510c9fc8255b2",
+    "sha256": "23e25dc762fcc0c48f23fd6e3ebab6e6047a86042ef2371fcbb371ba7e646feb",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Reviewed application and answer against CBSE Units 1–2 and handbook 260. See ai-project-data-review.json for specific checks.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null
   },
   {
     "id": "grid-ai-data-written",
-    "sha256": "44cf9844f0465d26bd5fba8c2a4eace9357ff7f1e9eab361f5c1196bce6cd3a5",
+    "sha256": "fa621baf2f07cb07f579a7f92b332dd3138b359b333d414a988fd96bb864c116",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Reviewed application and answer against CBSE Units 1–2 and handbook 260. See ai-project-data-review.json for specific checks.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null
   },
   {
     "id": "grid-ai-math-mcq",
-    "sha256": "03fde14b4d85261abfb5616f1150d6fb0f68bacc3abf48a5e90f01233e536c02",
+    "sha256": "ce170bed93623d124e2c7352105f9248beed348b5631c00f6d150dd008fb092c",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Independently checked probability options and the outlier calculations and rubric against the worked examples. See ai-math-review.md.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null
   },
   {
     "id": "grid-ai-math-written",
-    "sha256": "9afd455bdd14aec4b3ce88272536a20b1b24b344aaef1a30272e18cd01310700",
+    "sha256": "41f959de9ca6c9d08fddd643469c0ccf54c8d90662163c5ba2e8c406d1483500",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Independently checked probability options and the outlier calculations and rubric against the worked examples. See ai-math-review.md.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null
   },
   {
     "id": "grid-ai-generative-mcq",
-    "sha256": "7ba9ad6799c2e88db29b1ea6936b8a2e1b1e5a49cb828e8427c130a05e8ff156",
+    "sha256": "dd1bd6aee1b576a5fb6cfa4640c41d73061ec1cd0decaed00d2c8bc4fe985bda",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Checked GAN roles and source-verification scenario and rubric against CBSE Unit 4 and IBM generative model reference.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null
   },
   {
     "id": "grid-ai-generative-written",
-    "sha256": "ac9238919428822bd23c06c346139bb745debe5776f7abfa7428398ad08e4c89",
+    "sha256": "6af8aa1860253bdd2b0d9d0abfb7a7b7ce471694d2f35b7cddaa835ec1c8b4ae",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Checked GAN roles and source-verification scenario and rubric against CBSE Unit 4 and IBM generative model reference.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null
@@ -793,16 +793,16 @@
     "id": "grid-ai-python-mcq",
     "sha256": "3dde127ca829d77f49fc4005489b5cfc4b158fa8581cd2e895d3c610c2fecd85",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Checked Python input type and traced range, remainder and accumulator values against Python documentation and execution semantics.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null
   },
   {
     "id": "grid-ai-python-written",
-    "sha256": "92c8d137527e22241ec2f4477deedfb6f831dc77b707c98b99df07290184ecc3",
+    "sha256": "c0fafa2128b8959b20b999fb6d06a3911d8cde83bb5d4968cf23d4d1f6b32240",
     "subject": "Artificial Intelligence",
-    "review": "Answer and explanation inspected for conceptual consistency; full independent source verification pending",
+    "review": "Checked Python input type and traced range, remainder and accumulator values against Python documentation and execution semantics.",
     "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
     "papers": [],
     "score": null

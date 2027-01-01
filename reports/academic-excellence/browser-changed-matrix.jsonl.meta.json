@@ -1,0 +1,50 @@
+{
+  "fingerprint": "01624ebf61ee98aba8399d9a295acb835cdcc16686649dba9d010e00221ba893",
+  "routes": [
+    "/",
+    "/library/",
+    "/board/",
+    "/practice/",
+    "/papers/",
+    "/flashcards/",
+    "/chapter/generative-ai-one-page-review/",
+    "/chapter/grade-9-ai-data-reviewed-grid-academic/",
+    "/chapter/grade-9-ai-data-reviewed-grid-recall/",
+    "/chapter/grade-9-ai-data-reviewed-grid-revision/",
+    "/chapter/grade-9-ai-generative-reviewed-grid-academic/",
+    "/chapter/grade-9-ai-generative-reviewed-grid-recall/",
+    "/chapter/grade-9-ai-generative-reviewed-grid-revision/",
+    "/chapter/grade-9-ai-math-reviewed-grid-academic/",
+    "/chapter/grade-9-ai-math-reviewed-grid-recall/",
+    "/chapter/grade-9-ai-math-reviewed-grid-revision/",
+    "/chapter/grade-9-ai-project-reviewed-grid-academic/",
+    "/chapter/grade-9-ai-project-reviewed-grid-recall/",
+    "/chapter/grade-9-ai-project-reviewed-grid-revision/",
+    "/chapter/grade-9-ai-python-reviewed-grid-academic/",
+    "/chapter/grade-9-ai-python-reviewed-grid-recall/",
+    "/chapter/grade-9-ai-python-reviewed-grid-revision/",
+    "/chapter/grade-9-ai-python-study-grid-academic/",
+    "/chapter/grade-9-ai-python-study-grid-recall/",
+    "/chapter/grade-9-ai-python-study-grid-revision/",
+    "/chapter/grade-9-ai-unit-4-generative-ai-notes/",
+    "/chapter/grade-9-english-grammar-guided-academic/",
+    "/chapter/grade-9-english-grammar-guided-recall/",
+    "/chapter/grade-9-english-grammar-guided-revision/",
+    "/chapter/grade-9-english-grammar-study-grid-academic/",
+    "/chapter/grade-9-english-grammar-study-grid-recall/",
+    "/chapter/grade-9-english-grammar-study-grid-revision/",
+    "/chapter/grade-9-math-ai-study-grid-academic/",
+    "/chapter/grade-9-math-ai-study-grid-recall/",
+    "/chapter/grade-9-math-ai-study-grid-revision/"
+  ],
+  "widths": [
+    320,
+    778,
+    1440
+  ],
+  "schemes": [
+    "light",
+    "dark"
+  ],
+  "axe": true
+}

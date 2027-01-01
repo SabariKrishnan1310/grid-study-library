@@ -19,19 +19,19 @@ Learn patterns · generate content · review it responsibly
 
 -   **Generative AI** learns patterns from existing data to create new text, images, audio, code, simulations, or video. Plausible output is not automatically true.
 -   **Discriminative models** distinguish categories or predict labels. **Generative models** learn patterns in data that can be used to generate new examples. Supervised and self-supervised describe training approaches; generative models can also be trained or fine-tuned with labels.
--   Conventional AI mainly analyses/processes/classifies; generative AI creates new content, often less predictable, for creative fields such as art, music, literature, gaming, and design.
+-   A discriminative model can classify an input; a generative model can produce content. Applications may combine both.
 
 ## Main model families
 
 -   **GAN:** generator creates; discriminator evaluates; feedback improves generated content.
 -   **VAE:** learns data patterns/distribution and samples new examples.
 -   **RNN:** uses earlier sequence elements to predict later text or music.
--   **Autoencoder:** compresses information, then reconstructs it; used for denoising and compression.
+-   **Autoencoder:** encodes and reconstructs input; a basic autoencoder is not automatically generative.
 
 ## Examples and milestones
 
 -   **Art:** The Next Rembrandt used data and 3D printing. **Music:** AIVA composes original music. **Language:** chatbots and text generation.
--   Timeline highlights: VAEs (2013), GANs (2014), Transformers (2017), GPT (2018), GPT-2 (2019), GPT-3 (2020), Midjourney/Stable Diffusion/ChatGPT (2022), GPT-4/Bard/Firefly (2023).
+-   GANs were introduced in 2014. Transformers can support text generation. A broad AI timeline may also include systems that are not generative.
 -   GAN Paint illustrates how adjusting learned visual features can alter generated images.
 
 ## Benefits and limitations

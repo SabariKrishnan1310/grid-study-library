@@ -7,12 +7,28 @@
   "chapter": 0,
   "sources": [
     {
-      "reference": "Entrar AI assignment 046",
-      "scope": "School handout used to determine scope"
+      "reference": "Entrar Grade IX Python Content Manual, assignment 046",
+      "scope": "School portion, printed pages 3–72 and 75–85"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "CBSE 417 Class IX curriculum 2026–27, Unit 5",
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "scope": "Unit 5 and Part C practical work"
+    },
+    {
+      "reference": "Python tutorial — introduction",
+      "url": "https://docs.python.org/3/tutorial/introduction.html",
+      "scope": "Values and operators"
+    },
+    {
+      "reference": "Python tutorial — control flow",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "scope": "Conditions and iteration"
+    },
+    {
+      "reference": "Python tutorial — data structures",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "scope": "List operations"
     }
   ]
 }

@@ -7,12 +7,23 @@
   "chapter": 0,
   "sources": [
     {
-      "reference": "Entrar AI assignment 260",
-      "scope": "School handout used to determine scope"
+      "reference": "CBSE Artificial Intelligence Class IX curriculum, Unit 4",
+      "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf",
+      "scope": "Prescribed learning outcomes"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "CBSE/Intel Class IX AI facilitator handbook, Unit 4 (school assignment 260)",
+      "scope": "Teaching topics and activities"
+    },
+    {
+      "reference": "IBM, What is a generative model?",
+      "url": "https://www.ibm.com/think/topics/generative-model",
+      "scope": "Model families"
+    },
+    {
+      "reference": "IBM, What is an autoencoder?",
+      "url": "https://www.ibm.com/think/topics/autoencoder",
+      "scope": "Autoencoder and VAE distinction"
     }
   ]
 }

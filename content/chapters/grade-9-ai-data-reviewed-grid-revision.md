@@ -7,26 +7,30 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
-## Revision guide
+## Read the evidence
 
-- **Data literacy** — Data literacy is the ability to read, interpret, evaluate and communicate data. Ask what was measured, by whom and for what purpose before using a chart.
+- **Quantitative** data are counts or measurements. **Qualitative** data describe categories or experiences.
+- **Primary** data are collected for the current investigation. **Secondary** data already exist. Check how each source was obtained.
+- **Features** are recorded characteristics. Identify the population and whether the sample represents it.
+- **Processing** checks missing values, duplicates, units and errors. Document changes.
+- **Interpretation** explains what results mean in context. A pattern alone does not prove causation.
 
-- **Types and sources** — Numerical data represent quantities. Categorical data describe groups. Primary data are collected for the current purpose and secondary data come from existing sources. Check reliability and permissions.
+## Choose a display
 
-- **Cleaning** — Look for missing entries, duplicates, inconsistent units and impossible values. Decide how to handle them and record the decision. Removing records without checking can introduce bias.
+- **Bar chart** — compare categories.
+- **Histogram** — compare frequencies in numerical intervals.
+- **Line graph** — examine change over time.
+- **Dashboard** — combine displays and check active filters and date ranges.
 
-- **Visualisation** — Bar charts compare categories. Histograms show frequencies across numerical intervals. Line graphs can show change over time. Label axes, units and the source.
+## Protect the data
+
+Privacy concerns appropriate collection, use and sharing. Security protects against unauthorised access, change or loss. Limit collection and access, use strong unique passwords and keep software updated. Secure storage alone does not justify sharing personal data.
 
 ![Data Literacy teaching diagram: Collect data, Explore and interpret, Communicate findings](__GRID_BASE__/media/grid-ai-data.svg)
-
-## Check your understanding
-
-**Why might a chart be misleading?**
-
-An inappropriate scale, missing units or a biased sample can change the impression readers get. Check the source and axes.
 
 
 ## Source references
 
 - Entrar AI assignment 260
 - GRID original worked examples and diagrams
+- [CBSE Class IX Artificial Intelligence 2026–27 curriculum, pp. 7](https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-IX.pdf)
