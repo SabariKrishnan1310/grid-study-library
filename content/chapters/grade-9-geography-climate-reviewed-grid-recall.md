@@ -22,8 +22,8 @@ kind: "Revision"
 - Less air lies above at higher altitudes.
 - Water vapour can condense into cloud droplets.
 - Summer winds often bring moist air toward land. Cooler-season winds often blow from land to sea.
-- Air rises and cools on the windward side, then descends and warms on the leeward side.
-- **Weather** · short term. **Climate** · long-term patterns. **Carbon footprint** · emissions associated with an activity or product.
+- Air rises and cools on the windward side. Condensation and rain can remove moisture before the air descends and warms on the leeward side.
+- **Weather** · short term. **Climate** · long-term patterns. **Carbon footprint** · greenhouse-gas emissions associated with an activity or product.
 
 ![Study model for Atmosphere and Climate](__GRID_BASE__/media/grid-social-climate.svg)
 

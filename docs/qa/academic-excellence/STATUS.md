@@ -9,7 +9,7 @@ The generated inventory and progress summary are the authoritative counts.
 No resource has a verified 100/100 scorecard. The academic release gate remains
 open. The recorded partial comparisons cover selected claims and examples.
 They do not establish complete independent verification. The claim ledger
-currently records 3 reviewed units in one resource out of 9,009 units.
+currently records 17 reviewed units in four resources out of 9,009 units.
 
 ## Changes in the current review
 
@@ -43,7 +43,7 @@ currently records 3 reviewed units in one resource out of 9,009 units.
 
 ## Technical verification
 
-The production build, TypeScript check, 79 Node tests, OmniStudio tests,
+The production build, TypeScript check, 81 Node tests, OmniStudio tests,
 question structure, diagram and rendered-math checks passed. A fresh full
 browser matrix and offline checks are tracked separately by build fingerprint.
 Earlier browser matrices apply only to their recorded builds.
