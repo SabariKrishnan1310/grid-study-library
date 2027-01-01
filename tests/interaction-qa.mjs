@@ -222,7 +222,7 @@ try {
         .waitFor();
       const filter = page.getByRole("textbox", { name: "Filter chapters" });
       await filter.fill("  العربية 🧪 <script>  ".repeat(20));
-      await page.getByText("No chapters match these filters.").waitFor();
+      await page.getByText("No matching chapters").waitFor();
       await page.getByRole("button", { name: "Clear filters" }).click();
       await page.getByRole("heading", { name: "Study Library" }).waitFor();
       await filter.fill("   ");

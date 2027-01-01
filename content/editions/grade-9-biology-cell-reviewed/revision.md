@@ -8,7 +8,7 @@
 
 - **Energy and storage** — Mitochondria release usable energy through cellular respiration. Chloroplasts in photosynthetic plant cells contain chlorophyll. Vacuoles store materials and a large central vacuole helps maintain plant cell turgor. Lysosomes contain digestive enzymes.
 
-- **Compare cells** — Prokaryotic cells lack a membrane-bound nucleus and membrane-bound organelles. Eukaryotic cells have these structures. Plant cells typically have a cellulose wall and may contain chloroplasts. Animal cells lack a cell wall.
+- **Compare cells** — Prokaryotic cells lack a membrane-bound nucleus and membrane-bound organelles. Eukaryotic cells typically have a membrane-bound nucleus and organelles, although some specialised cells, such as mature mammalian red blood cells, lose their nucleus. Plant cells typically have a cellulose wall and may contain chloroplasts. Animal cells lack a cell wall.
 
 - **Worked application** — A plant cell placed in concentrated salt solution loses water by osmosis. The membrane can pull away from the wall, a process called plasmolysis. Compare water movement and the role of the wall when the solution is dilute.
 

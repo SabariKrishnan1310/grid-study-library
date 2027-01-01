@@ -41,6 +41,11 @@ For sand and salt, add water to dissolve salt, filter out sand and recover salt 
 
 Distil the solution to collect condensed water. Salt remains in the vessel, with suitable care to avoid overheating.
 
+## Diagnose a misconception
+
+Can filtration remove dissolved salt from water?
+
+**Reasoning:** No. Dissolved ions pass through ordinary filter paper. Evaporation or crystallisation can recover salt.
 
 ## Source references
 

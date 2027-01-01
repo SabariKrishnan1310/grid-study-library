@@ -27,3 +27,9 @@ Puberty brings physical and hormonal changes. The testes produce sperm and the o
 ### How does asexual reproduction differ from sexual reproduction?
 
 Asexual reproduction involves no fusion of gametes and often produces genetically similar offspring. Sexual reproduction involves gamete fusion and usually creates new genetic combinations.
+
+## Diagnose a misconception
+
+Does pollination itself form a zygote?
+
+**Reasoning:** No. Pollination transfers pollen to the stigma. Fertilisation occurs later when gametes fuse.

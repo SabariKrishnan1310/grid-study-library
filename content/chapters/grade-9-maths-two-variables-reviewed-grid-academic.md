@@ -37,6 +37,11 @@ For 2x + y = 6, x = 1 gives y = 4. The point (1, 4) is a solution because 2(1) +
 
 Yes. Substitution gives 3 + 1 = 4.
 
+## Diagnose a misconception
+
+Does (2, 2) satisfy x + y = 5?
+
+**Reasoning:** Substitute the coordinates. Since 2 + 2 = 4, the point does not satisfy the equation.
 
 ## Source references
 

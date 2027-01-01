@@ -27,3 +27,9 @@ A square is a rectangle. The converse says every rectangle is a square. A rectan
 ### Is the converse of “every square is a rectangle” true?
 
 No. A rectangle with unequal adjacent sides is not a square.
+
+## Diagnose a misconception
+
+Does every even number have to be divisible by 4?
+
+**Reasoning:** No. The number 6 is even and is not divisible by 4. One counterexample disproves the universal claim.

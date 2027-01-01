@@ -37,6 +37,11 @@ For water, using H = 1 and O = 16, molar mass is 2(1) + 16 = 18 g/mol. A 36 g sa
 
 The lowest common multiple of 3 and 2 is 6. Two aluminium ions balance three oxide ions, so the formula is Al₂O₃.
 
+## Diagnose a misconception
+
+Why is the formula of magnesium chloride MgCl₂ rather than MgCl?
+
+**Reasoning:** Mg²⁺ requires two Cl⁻ ions for a net charge of zero.
 
 ## Source references
 

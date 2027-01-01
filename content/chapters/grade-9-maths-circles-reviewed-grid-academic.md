@@ -33,10 +33,15 @@ A circle has radius 5 cm. A perpendicular from its centre to a chord is 3 cm. Ha
 
 ## Check and explain
 
-### A central angle is 120°. Find the angle on the opposite arc subtending it.
+### A minor arc has a central angle of 120°. Find the inscribed angle intercepting that minor arc.
 
 The inscribed angle is half of 120°, or 60°.
 
+## Diagnose a misconception
+
+An angle at the circumference intercepts an arc with central angle 80°. Find the angle.
+
+**Reasoning:** The angle at the circumference is half the central angle subtending the same arc, so it is 40°.
 
 ## Source references
 

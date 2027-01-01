@@ -11,6 +11,7 @@ import {
   Palette,
   WifiOff,
   Columns3,
+  ListTree,
 } from "lucide-react";
 import { useGrid } from "./shell";
 import { downloadChapter, offlineDownload, offlineRemove } from "./actions";
@@ -27,6 +28,31 @@ export function Reader({
     [notice, setNotice] = useState(""),
     [busy, setBusy] = useState(false);
   const ref = useRef<HTMLElement>(null);
+  const [activeHeading, setActiveHeading] = useState("");
+  const progress = state.progress[c.id] || 0;
+  useEffect(() => {
+    let frame = 0;
+    const refresh = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        let current = "";
+        for (const heading of c.headings) {
+          const target = document.getElementById(heading.id);
+          if (target && target.getBoundingClientRect().top <= 145) current = heading.id;
+        }
+        setActiveHeading(current);
+      });
+    };
+    refresh();
+    window.addEventListener("scroll", refresh, { passive: true });
+    window.addEventListener("resize", refresh);
+    return () => {
+      window.removeEventListener("scroll", refresh);
+      window.removeEventListener("resize", refresh);
+      if (frame) cancelAnimationFrame(frame);
+    };
+  }, [c.headings]);
   useEffect(() => {
     if (!ready) return;
     update((s) => ({
@@ -193,11 +219,19 @@ export function Reader({
           </nav>
         </details>
         <aside className="contents no-print">
-          <span className="eyebrow">On this page</span>
+          <div className="outline-heading">
+            <ListTree size={17} aria-hidden="true" />
+            <span>On this page</span>
+          </div>
+          <div className="outline-progress" aria-label={"Reading progress " + progress + "%"}>
+            <span>Reading progress</span><strong>{progress}%</strong>
+            <div className="outline-track"><i style={{ width: progress + "%" }} /></div>
+          </div>
           {c.headings.map((h) => (
             <a
               key={h.id}
               href={"#" + h.id}
+              aria-current={activeHeading === h.id ? "location" : undefined}
               className={h.level > 2 ? "subheading" : ""}
             >
               {h.text}

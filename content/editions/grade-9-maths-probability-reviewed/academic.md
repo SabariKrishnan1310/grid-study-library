@@ -27,3 +27,9 @@ A bag contains 3 red and 2 blue identical-size counters. One random draw gives P
 ### A fair die is rolled. What is P(number greater than 4)?
 
 The favourable outcomes are 5 and 6, so P = 2/6 = 1/3.
+
+## Diagnose a misconception
+
+A fair die is rolled. What is the probability of an odd number?
+
+**Reasoning:** The favourable outcomes are 1, 3 and 5. The probability is 3/6 = 1/2.

@@ -27,3 +27,9 @@ For 2, 3, 3, 8, the mean is 16/4 = 4, median is 3, mode is 3 and range is 6. The
 ### Find the median of 2, 5, 7, 10.
 
 The two middle values are 5 and 7. Their average is 6.
+
+## Diagnose a misconception
+
+Find the median of 9, 1, 4, 6.
+
+**Reasoning:** Sort first to obtain 1, 4, 6, 9. Average the middle two values, giving 5.

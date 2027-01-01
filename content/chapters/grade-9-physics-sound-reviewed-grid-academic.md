@@ -41,6 +41,11 @@ A sound wave has frequency 200 Hz and wavelength 1.7 m. Its speed is 200 × 1.7 
 
 Sound requires a material medium to transmit mechanical disturbances. A vacuum has no particles to carry them.
 
+## Diagnose a misconception
+
+If frequency doubles while wave speed stays constant, what happens to wavelength?
+
+**Reasoning:** From v = fλ, λ = v/f. Doubling f halves λ.
 
 ## Source references
 

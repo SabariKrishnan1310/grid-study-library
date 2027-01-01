@@ -43,6 +43,7 @@ export function chapterGroups(items: Chapter[]) {
     );
 }
 export function variant(c: Chapter) {
+  if (c.converted) return "Imported study guide";
   if (c.id.endsWith("-grid-academic")) return "GRID Academic Edition";
   if (c.id.endsWith("-grid-revision")) return "GRID Revision Edition";
   if (c.id.endsWith("-grid-recall")) return "GRID Recall Edition";

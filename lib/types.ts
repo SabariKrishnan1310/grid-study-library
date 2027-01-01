@@ -7,6 +7,7 @@ export type Chapter = {
   chapter: number;
   kind?: string;
   archive?: string;
+  converted?: boolean;
   pdfOnly?: boolean;
   assets?: string[];
   html?: string;

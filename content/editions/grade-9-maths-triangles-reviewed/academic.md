@@ -27,3 +27,9 @@ State the given information, identify corresponding parts, apply a valid congrue
 ### Two sides and their included angle are equal in two triangles. Which test applies?
 
 SAS applies because the equal angle lies between the two given sides.
+
+## Diagnose a misconception
+
+Do three equal angles prove triangle congruence?
+
+**Reasoning:** No. AAA establishes similarity. Different-sized equilateral triangles provide a counterexample.

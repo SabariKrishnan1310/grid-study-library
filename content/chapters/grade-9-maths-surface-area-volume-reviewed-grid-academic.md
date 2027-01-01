@@ -37,6 +37,11 @@ A cylinder of radius 3 cm and height 5 cm has volume π × 3² × 5 = 45π cm³.
 
 2πrh = 2π × 2 × 4 = 16π cm².
 
+## Diagnose a misconception
+
+A cylinder has radius 2 cm and height 3 cm. Find its total surface area.
+
+**Reasoning:** Add the curved area and two circular bases. 2πrh + 2πr² = 12π + 8π = 20π cm².
 
 ## Source references
 

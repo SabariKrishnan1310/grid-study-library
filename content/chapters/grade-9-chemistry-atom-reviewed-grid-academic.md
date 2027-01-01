@@ -37,6 +37,11 @@ For the first twenty elements, use the shell arrangement taught in class. Sodium
 
 It has 17 protons, 17 electrons if neutral, and 35 − 17 = 18 neutrons.
 
+## Diagnose a misconception
+
+How many electrons does Cl⁻ have when Z = 17?
+
+**Reasoning:** A neutral chlorine atom has 17 electrons. The negative ion has gained one, giving 18.
 
 ## Source references
 

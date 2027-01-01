@@ -3,6 +3,7 @@ from pathlib import Path
 import json
 ROOT=Path(__file__).resolve().parents[2]
 rows=json.loads((ROOT/'scripts/content/maths-lessons.json').read_text())
+checks=json.loads((ROOT/'scripts/content/diagnostic-checks.json').read_text())
 for slug,title,source,kind,labels,sections,qa in rows:
     ident='grade-9-maths-'+slug+'-reviewed'
     folder=ROOT/'content/editions'/ident;folder.mkdir(parents=True,exist_ok=True)
@@ -14,5 +15,7 @@ for slug,title,source,kind,labels,sections,qa in rows:
     academic='## Visual model\n\n'+pic+'\n\n'+'\n\n'.join('## '+h+'\n\n'+b for h,b in sections)+'\n\n## Check and explain\n\n### '+qa[0]+'\n\n'+qa[1]+'\n'
     revision='## Revision guide\n\n'+'\n\n'.join('- **'+h+'** — '+b for h,b in sections if h!='Worked example')+'\n\n'+pic+'\n\n## Worked check\n\n**'+qa[0]+'**\n\n'+qa[1]+'\n'
     recall='## Recall checklist\n\n'+'\n\n'.join('- **'+h+'** — '+b.split('. ')[0].rstrip('.')+'.' for h,b in sections)+'\n\n'+pic+'\n\n## Test yourself\n\n'+qa[0]+'\n'
+    question, explanation = checks[slug]
+    academic += '\n## Diagnose a misconception\n\n'+question+'\n\n**Reasoning:** '+explanation+'\n'
     for tier,body in [('academic',academic),('revision',revision),('recall',recall)]:
         (folder/(tier+'.md')).write_text(body)

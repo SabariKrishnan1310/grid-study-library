@@ -37,6 +37,11 @@ Biodiversity includes variety within species, among species and among ecosystems
 
 Gymnosperm seeds are not enclosed within a fruit. Angiosperms produce flowers and seeds enclosed in fruits.
 
+## Diagnose a misconception
+
+A plant has vascular tissue and spores but no seeds. Which traditional group fits?
+
+**Reasoning:** Pteridophytes fit these features. Bryophytes lack well-developed vascular tissue, while seed plants produce seeds.
 
 ## Source references
 

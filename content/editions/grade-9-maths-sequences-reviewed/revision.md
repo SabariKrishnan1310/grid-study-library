@@ -4,7 +4,7 @@
 
 - **Arithmetic sequences** — An arithmetic sequence has constant difference d. Its nth term is a + (n − 1)d, with first term a. Check the formula at n = 1.
 
-- **Geometric patterns** — A geometric sequence has a constant ratio r between successive nonzero terms. Its nth term is a × r^(n−1). Negative ratios alternate signs.
+- **Geometric patterns** — A geometric sequence has a constant ratio r between successive nonzero terms. Its nth term is a × r^(n−1). A negative ratio makes successive nonzero terms alternate signs.
 
 - **Representations** — Tables, diagrams and formulas can describe the same pattern. Look for how the figure grows and connect the change to the difference or ratio. A finite list can have multiple possible rules.
 

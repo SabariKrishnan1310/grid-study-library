@@ -27,3 +27,9 @@ A 200 N load is lifted 2 m in 5 s. Useful work is 400 J and average useful power
 ### Does a machine reduce the ideal work needed to lift a load?
 
 An ideal machine trades force for distance. The useful work remains the increase in gravitational potential energy.
+
+## Diagnose a misconception
+
+A force acts perpendicular to displacement. How much work does it do?
+
+**Reasoning:** W = Fs cos 90° = 0. The force may change direction of motion without doing work.

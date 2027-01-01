@@ -23,7 +23,7 @@ kind: "Revision"
 
 ## Test yourself
 
-A central angle is 120°. Find the angle on the opposite arc subtending it.
+A minor arc has a central angle of 120°. Find the inscribed angle intercepting that minor arc.
 
 
 ## Source references

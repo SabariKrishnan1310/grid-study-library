@@ -27,3 +27,9 @@ A root tip grows because its apical meristem divides. A leaf needs transport tis
 ### How do xylem and phloem differ?
 
 Xylem conducts water and minerals mainly from roots. Phloem transports organic nutrients from sources to sinks.
+
+## Diagnose a misconception
+
+Does phloem carry only downward?
+
+**Reasoning:** No. Phloem moves organic nutrients from a source to a sink. Direction depends on the locations of those tissues.

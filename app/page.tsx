@@ -15,7 +15,7 @@ import { chapters, summary, homeConfig, official } from "../lib/catalog";
 export default function Home() {
   const subjects = [...new Set(chapters.map((c) => c.subject))].sort();
   return (
-    <main className="home">
+    <main className="home grid-home">
       <section
         className={"hero hero-" + homeConfig.hero}
         style={{ "--hero-accent": homeConfig.accent } as React.CSSProperties}
@@ -52,6 +52,10 @@ export default function Home() {
           </a>
         </div>
       </section>
+      <div className="home-path-heading">
+        <div><span className="eyebrow">Study workspace</span><h2>Choose your next step</h2></div>
+        <span>Plan · Study · Practise</span>
+      </div>
       <section className="home-study-paths" aria-label="Study tools">
         <Link href="/board/"><Columns3 size={22}/><span><strong>Personal study board</strong><small>Plan, move and track your chapters</small></span><ArrowUpRight size={18}/></Link>
         <Link href="/practice/"><GraduationCap size={22}/><span><strong>Question bank</strong><small>Practise by subject and topic</small></span><ArrowUpRight size={18}/></Link>

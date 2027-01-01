@@ -37,6 +37,11 @@ For p(x) = x² − 5x + 6, p(2) = 4 − 10 + 6 = 0. Therefore x − 2 is a facto
 
 Use p(1) = 1 + 2 + 3 = 6.
 
+## Diagnose a misconception
+
+Is 1/x a polynomial in x?
+
+**Reasoning:** No. It is x⁻¹, which has a negative exponent. Polynomial powers must be nonnegative integers.
 
 ## Source references
 

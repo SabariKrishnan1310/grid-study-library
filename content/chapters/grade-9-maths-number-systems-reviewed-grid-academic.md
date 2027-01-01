@@ -37,6 +37,11 @@ For 13/40, the denominator is 2³ × 5, so the decimal terminates. For 1/3, the 
 
 No. √9 = 3, which is an integer and therefore rational.
 
+## Diagnose a misconception
+
+Does 7/12 have a terminating decimal?
+
+**Reasoning:** The fraction is in lowest terms and 12 = 2² × 3. The factor 3 means its decimal repeats.
 
 ## Source references
 

@@ -37,6 +37,11 @@ If adjacent angles of a parallelogram are x and 2x, then x + 2x = 180°. Thus x 
 
 They bisect each other. They need not have equal lengths.
 
+## Diagnose a misconception
+
+Must the diagonals of every parallelogram be equal?
+
+**Reasoning:** No. They bisect each other, but equality is not guaranteed. A non-square rhombus provides a counterexample.
 
 ## Source references
 

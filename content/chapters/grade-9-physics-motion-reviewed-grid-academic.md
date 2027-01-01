@@ -37,6 +37,11 @@ A bicycle starts from rest and accelerates at 2 m/s² for 3 s. Its final velocit
 
 Distance is 80 m and displacement is 40 m east. Average speed is 4 m/s and average velocity is 2 m/s east.
 
+## Diagnose a misconception
+
+Can a runner have zero average velocity and nonzero average speed?
+
+**Reasoning:** Yes. Returning to the starting point makes displacement zero, while the path length can be positive.
 
 ## Source references
 

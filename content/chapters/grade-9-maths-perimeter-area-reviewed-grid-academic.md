@@ -37,6 +37,11 @@ A 10 cm by 6 cm rectangle has a 2 cm by 3 cm rectangular cut-out. The remaining 
 
 Area = ½ × 8 × 5 = 20 cm².
 
+## Diagnose a misconception
+
+If a square's side doubles, how do perimeter and area change?
+
+**Reasoning:** P = 4a doubles when a doubles. A = a² becomes (2a)² = 4a², so area quadruples.
 
 ## Source references
 

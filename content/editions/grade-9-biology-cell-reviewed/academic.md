@@ -20,7 +20,7 @@ Mitochondria release usable energy through cellular respiration. Chloroplasts in
 
 ## Compare cells
 
-Prokaryotic cells lack a membrane-bound nucleus and membrane-bound organelles. Eukaryotic cells have these structures. Plant cells typically have a cellulose wall and may contain chloroplasts. Animal cells lack a cell wall.
+Prokaryotic cells lack a membrane-bound nucleus and membrane-bound organelles. Eukaryotic cells typically have a membrane-bound nucleus and organelles, although some specialised cells, such as mature mammalian red blood cells, lose their nucleus. Plant cells typically have a cellulose wall and may contain chloroplasts. Animal cells lack a cell wall.
 
 ## Worked application
 
@@ -31,3 +31,9 @@ A plant cell placed in concentrated salt solution loses water by osmosis. The me
 ### Why does a plant cell resist bursting in dilute water?
 
 Water enters by osmosis. The rigid cell wall resists expansion and helps establish turgor pressure.
+
+## Diagnose a misconception
+
+A cell in concentrated salt solution loses water. Why can the membrane pull away from the wall?
+
+**Reasoning:** Water leaves by osmosis. The cell contents shrink while the rigid wall retains its shape. This is plasmolysis.

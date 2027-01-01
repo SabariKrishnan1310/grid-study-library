@@ -56,12 +56,17 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
   return (
     <main className="page library-page">
       <div className="page-title">
+        <span className="eyebrow">GRID / Resource catalogue</span>
         <h1>{subject === "All" ? "Study Library" : subject}</h1>
         <p>
           {subject === "All"
             ? "Explore the collection by subject and chapter. Every resource is organised for focused study."
             : "Select a chapter and choose the resource that best serves your preparation."}
         </p>
+        <div className="catalogue-metrics" aria-label="Catalogue overview">
+          <span><strong>{groups.length}</strong> chapters shown</span>
+          <span><strong>{filtered.length}</strong> resources shown</span>
+        </div>
       </div>
       <div className="subject-tabs" aria-label="Browse subjects">
         {["All", ...subjects].map((s) => (
@@ -106,9 +111,6 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
           <Bookmark size={16} /> Saved
         </button>
       </div>
-      <p className="eyebrow">
-        {groups.length} chapters · {filtered.length} resources
-      </p>
       <StudyNavigation>
         <div className="chapter-groups">
           {groups.map((g) => (
@@ -128,7 +130,7 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
               <div className="variant-list">
                 {g.items.map((c) => (
                   <div className="variant-row" key={c.id}>
-                    <Link data-study-link href={"/chapter/" + c.id + "/"}>
+                    <Link data-study-link prefetch={false} href={"/chapter/" + c.id + "/"}>
                       <BookOpen size={17} />
                       <span>{variant(c)}</span>
                       <ArrowUpRight size={16} />
@@ -143,8 +145,9 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
         </div>
       </StudyNavigation>
       {!groups.length && (
-        <p>
-          No chapters match these filters.{" "}
+        <div className="catalogue-empty" role="status">
+          <strong>No matching chapters</strong>
+          <p>Try another subject, grade or search term to find a resource.</p>
           <button
             onClick={() => {
               setQuery("");
@@ -155,7 +158,7 @@ export function LibraryView({ chapters }: { chapters: Chapter[] }) {
           >
             Clear filters
           </button>
-        </p>
+        </div>
       )}
     </main>
   );

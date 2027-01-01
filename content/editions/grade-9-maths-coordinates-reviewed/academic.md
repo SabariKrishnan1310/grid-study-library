@@ -27,3 +27,9 @@ A(−2, 3) and B(4, 3) lie on the same horizontal line. The distance is |4 − (
 ### Which quadrant contains (4, −2)?
 
 Quadrant IV because x is positive and y is negative.
+
+## Diagnose a misconception
+
+Which quadrant contains (0, −4)?
+
+**Reasoning:** None. Its x-coordinate is zero, so the point lies on the negative y-axis.

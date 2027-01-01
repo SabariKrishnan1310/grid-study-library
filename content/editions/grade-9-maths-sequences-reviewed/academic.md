@@ -12,7 +12,7 @@ An arithmetic sequence has constant difference d. Its nth term is a + (n − 1)d
 
 ## Geometric patterns
 
-A geometric sequence has a constant ratio r between successive nonzero terms. Its nth term is a × r^(n−1). Negative ratios alternate signs.
+A geometric sequence has a constant ratio r between successive nonzero terms. Its nth term is a × r^(n−1). A negative ratio makes successive nonzero terms alternate signs.
 
 ## Representations
 
@@ -27,3 +27,9 @@ For 4, 7, 10, 13, the common difference is 3. The tenth term is 4 + 9 × 3 = 31.
 ### Find the sixth term of 2, 6, 18, 54, …
 
 The ratio is 3. The sixth term is 2 × 3⁵ = 486.
+
+## Diagnose a misconception
+
+Find the next term of 5, 8, 11, 14 if the difference stays constant.
+
+**Reasoning:** The common difference is 3. Add 3 to 14 to obtain 17.

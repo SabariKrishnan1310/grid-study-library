@@ -27,3 +27,9 @@ A 4 kg trolley experiences 18 N forward and 6 N backward. The net force is 12 N 
 ### Why do action and reaction not cancel on one object?
 
 They act on different objects. A single-object force diagram includes only forces acting on that object.
+
+## Diagnose a misconception
+
+A 2 kg object has a net force of 6 N. What is its acceleration?
+
+**Reasoning:** Use a = F/m. The acceleration is 6/2 = 3 m/s² in the direction of the net force.

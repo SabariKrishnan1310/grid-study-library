@@ -66,10 +66,11 @@ export function StudyBoard({ chapters }: { chapters: Chapter[] }) {
   return <main className="page board-page">
     <header className="board-heading">
       <div><div className="board-breadcrumb"><Link href="/workspace/">Workspace</Link> / Study board</div>
+        <div className="board-eyebrow"><span/> Personal workspace</div>
         <h1>Personal study board</h1>
         <p>Plan your chapters, move work through revision, and see your progress.</p>
       </div>
-      <button className="board-primary" onClick={() => openNew()}><Plus size={18}/> Add study card</button>
+      <div className="board-heading-action"><span>Private to this browser</span><button className="board-primary" onClick={() => openNew()}><Plus size={18}/> Add study card</button></div>
     </header>
     <section className="board-overview" aria-label="Board progress">
       <div><span>Study cards</span><strong>{cards.length}</strong></div>
