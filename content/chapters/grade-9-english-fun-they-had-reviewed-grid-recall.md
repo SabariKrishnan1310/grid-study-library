@@ -24,6 +24,4 @@ Why does the printed book interest the children?
 
 ## Source references
 
-- GRID preserved study edition · fun-they-had
-- GRID annual examination supplement
-- [NCERT Beehive · The Fun They Had](https://www.ncert.nic.in/textbook/pdf/iebe101.pdf) · Selected claims only.
+- [NCERT Beehive · The Fun They Had](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf#page=8) · Selected claims only.

@@ -12,7 +12,7 @@ kind: "Revision"
 
 - **Notice** · Notice: what, when, where, who.
 - **Descriptive writing** · Describe through specific details and a clear order.
-- **Formal correspondence** · Formal tone · issue → impact → action.
+- **Letter to the editor** · Formal tone · issue → impact → action.
 - **Order letter** · Order: item, quantity, specification, delivery.
 - **Invitation** · Invitation needs complete event details.
 - **Article and narrative** · Article develops an idea; narrative develops events.

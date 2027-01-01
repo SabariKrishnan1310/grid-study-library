@@ -37,7 +37,7 @@
   },
   {
     "resourceId": "grade-9-physics-motion-reviewed-grid-recall",
-    "sha256": "24d5f9fdeb967ed8489aec1d77840ffb1dd0a8b01a41f9bf40f3880b484222d9",
+    "sha256": "ae026537c7d95e2752957c405c59459227dcd730307478b685a5e1fcd8ee81be",
     "status": "partial-source-review",
     "evidence": "Compared school handout 248 and NCERT Grade 9 motion outcomes. Expanded signed graph areas, distance/displacement and constant-acceleration braking calculations. Inspected the sourced graph and checked linked answers. Revision and recall checked against academic text. This is a selected-claim review.",
     "sources": [

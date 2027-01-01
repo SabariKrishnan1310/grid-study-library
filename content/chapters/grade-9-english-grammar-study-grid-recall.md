@@ -32,7 +32,7 @@ English grammar handouts (Entrar assignments 37, 133, 139 and 180); supplied exa
 ## Grammar retrieval
 
 - Prohibition versus no obligation → **must not / need not**
-- Earlier past action → **had + past participle**
+- To mark an action earlier than another past point, we can use **had + past participle**
 - Singular head in “the box of books” → **is**
 - Countable versus uncountable → **many books / much water**
 - Sound-based articles → **an hour / a university**

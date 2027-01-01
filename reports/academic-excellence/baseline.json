@@ -34,8 +34,8 @@
   "questions": 386,
   "samplePapers": 8,
   "grammarQuestions": 28,
-  "partialSourceReviews": 647,
-  "staleReviewRecords": 0,
+  "partialSourceReviews": 646,
+  "staleReviewRecords": 1,
   "verified100": 0,
   "note": "Declared sources are unverified until reviewed. Scorecards require version-matched evidence."
 }

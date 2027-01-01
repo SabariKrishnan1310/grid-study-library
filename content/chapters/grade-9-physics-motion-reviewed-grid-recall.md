@@ -11,7 +11,7 @@ kind: "Revision"
 
 - **Reference and measurement** — Motion is change of position relative to a reference.
 
-- **Acceleration** — Acceleration is change in velocity divided by time.
+- **Acceleration** — Average acceleration is change in velocity divided by elapsed time.
 
 - **Graphs** — The slope of a position–time graph gives velocity.
 

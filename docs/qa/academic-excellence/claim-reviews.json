@@ -84,57 +84,6 @@
     ]
   },
   {
-    "resourceId": "grade-9-ai-math-reviewed-grid-recall",
-    "sourceHash": "199571cf3b9cb59cdcd65f5ab3080e9fbd3b6e1cdb44563d1ec26df5e440f3f5",
-    "units": [
-      {
-        "index": 1,
-        "sha256": "ee25d4cfa5a04e9d38a1ff14c00ecabb971e733ebc0f32cee8d6060e1cdfce63",
-        "status": "verified",
-        "allClaimsChecked": true,
-        "evidence": [
-          "docs/qa/academic-excellence/ai-math-recall-claim-review.md#sha256=f8f9ab00f365f3b8df48b52c575798f84cda63d9a6314844c76076793915409f"
-        ]
-      },
-      {
-        "index": 2,
-        "sha256": "4ef75d8bd5b23a8b95532a0fe7d9c66f006fc26d7aef01599b7416e90659a326",
-        "status": "verified",
-        "allClaimsChecked": true,
-        "evidence": [
-          "docs/qa/academic-excellence/ai-math-recall-claim-review.md#sha256=f8f9ab00f365f3b8df48b52c575798f84cda63d9a6314844c76076793915409f"
-        ]
-      },
-      {
-        "index": 3,
-        "sha256": "d5f853a70db047b87694568b62f83d8cd46fd32ab176824e0c4fe3d74d375102",
-        "status": "verified",
-        "allClaimsChecked": true,
-        "evidence": [
-          "docs/qa/academic-excellence/ai-math-recall-claim-review.md#sha256=f8f9ab00f365f3b8df48b52c575798f84cda63d9a6314844c76076793915409f"
-        ]
-      },
-      {
-        "index": 4,
-        "sha256": "3eebf33d676795de0a750f559c1ea463521cf54d80f3f9eb6875a647efbf35bb",
-        "status": "verified",
-        "allClaimsChecked": true,
-        "evidence": [
-          "docs/qa/academic-excellence/ai-math-recall-claim-review.md#sha256=f8f9ab00f365f3b8df48b52c575798f84cda63d9a6314844c76076793915409f"
-        ]
-      },
-      {
-        "index": 5,
-        "sha256": "743f4bd05d7a5225f4b0b0cd4df60609bf6becf38798cb112ab61bfaf5743c2b",
-        "status": "verified",
-        "allClaimsChecked": true,
-        "evidence": [
-          "docs/qa/academic-excellence/ai-math-recall-claim-review.md#sha256=f8f9ab00f365f3b8df48b52c575798f84cda63d9a6314844c76076793915409f"
-        ]
-      }
-    ]
-  },
-  {
     "resourceId": "grade-9-geography-climate-reviewed-grid-recall",
     "sourceHash": "8f8b1947322f843346b4cb9ce88c77fcadb7e23e792534986d90690ef6431947",
     "units": [
@@ -955,6 +904,1410 @@
         "allClaimsChecked": true,
         "evidence": [
           "docs/qa/academic-excellence/maths-batch2-claim-review.md#sha256=a19299f6a523e49bcfd18a9f893872d991b1d2e7dfe9dde74873ccab7a445075"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-number-systems-reviewed-grid-recall",
+    "sourceHash": "4fea939ed90e66ea9cd77a6053efa79369965bf0f0fa210ec1407e6603f509c6",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "977986583b4d9a6be99276beca7d816992799e39bf9156f0fd1933189603221b",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "d4ba28e3d0f40417bd38471dda80eaf377b3167286ca7b1bbc48c5e83221aae7",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "94d0acfeee578e30a9a16075e99c2f67f702a237f416a96f4fb00744e9f4e092",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "2a1103267f53e93305eb1974d850d5d31379e2cdf8eb370dd87cd694967eaf1a",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "4ef6a3a0ff385061873dace37c3dacfe5e4a5b0ca1f0caff82ee4c769f02247e",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-polynomials-reviewed-grid-recall",
+    "sourceHash": "1f786a0f4c079098fb2c2b604304cda516e83e5b65b07fceaf5c5b96e426fd4c",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "e681028126e9bc6ac9d9204996942f543843e800e29ac8a5c2825c772d876bd8",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "2f73c725974f80a6e6d2c7014e06df0037b499e436bb8dba5147170127ec3681",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "248d19fc7a0200fd35e66f5a8afa1dfd457d6ac1890fbfd9b6c60401bc110b50",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "896dd773c436c9f208376cab50e913c5fc1aef1fd7b9817c1b1d83825d8f18f0",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "fbaab29d4e7983092f5e032fa4e7e3f627c11e3979d041b3df0a8bf1e63f88c5",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-triangles-reviewed-grid-recall",
+    "sourceHash": "8e0e15d5286719659aee54b4a7f1106b1c61af94a91586bdc1a5a68387a720b0",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "1da9ffe75b42e8cfbb80e2983174419518d0d5025d46fc52e9ec7d398509b9aa",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "942843089bef13abf0ef4c6a4bae8f8f6fbc0db7a0268512bce5913832dec3c4",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "39e3c8bd2ac3877ae702b32272aa4b54d37bd4664ec768cce3ab97b4dda875bc",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "de559a3ddb1d06f9b18e162ce1880cfc38b27aa10545997466d96dabb83b1cb2",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "b8eae274df3ff1f67ee13781d585a08388fedaff9a285b5b03f2b895cebc69e6",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-quadrilaterals-reviewed-grid-recall",
+    "sourceHash": "450b7be93c65f6f6d52ca15c4cb35de51df467d8e618ea35f2e31efa197c0905",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "ba24b5f14a4196019bc1e84e1249a0e74d33385991d397dd77cfa681136fca24",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "e5b7f88712b9ef90211a3e01d5eb2ad7c358068af8738ab4809fe87835e0bbcd",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "445b78a32cdea2e042e54cfb6dab5bbcfbf9ee349da958a9ce27f4569277ffc6",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "4e5b1850e6067e692eda8599f2e718581e65b1b9824ec0042a240545e734d5ca",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "d8dc1b5efeeda03ec8c82b116b6d5f543140b0391c85ef901d97762ceec0f7b6",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-surface-area-volume-reviewed-grid-recall",
+    "sourceHash": "7391f5369c572d4a42d24ef36e2a8c0b7a93823fbb7eafee1ce03913e258a9e1",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "7b6d9502b030c05947d8706736f0fd444f4bcbdfa34d37070ef837beaf960ffc",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "3e21c0323fe039d72814a4af2103a39428e94d8ef3fbdc47834c73dd303e7387",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "dd07abddb7834746e9fbe4d6a5ce16c93bd99e1292960c050a0e392f031f7b75",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "480c0cfdd0111ab8914f72b916eb524e81d34eb92d6ff378bf61dd430adfa613",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "122501db8120beaeee95f97d4bb355f6d24a3785340b32fc166913f5972498bb",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-circles-reviewed-grid-recall",
+    "sourceHash": "f694ec29045a4252a21b3334b1ccec9478f54e5e17a1a92106ad8d6404508fa2",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "cbf7413ecc730aa09b234de7bc46dddb90f1b475421e6ac4e8c6cc4afbb17600",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "ef582a5b955fef098d30f895e44caaee3dd6f136b61549596baa0bb5c44ee9c5",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "0202e89c6e2b1a1f4d5a7ae687621404846c0aceffa8b6db7bc4fcfe03a5eadb",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "66118448cfd7e23dc199b45a25255d6ca16e290d81f2c302f69bb4a43324a8cb",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "4d97e8d61a73a09a20b3b20389d7d37afdc0289ff21cbda151ec14e5e88577ef",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-propositions-reviewed-grid-recall",
+    "sourceHash": "069991851a6f74601f4fdb6b1e1c6e48d942b1ac69248673ca8fef6f400936b9",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "86769cb95f9ec6082729809108fddbd39e5adb5ad86e445194f9ed8e27867fdc",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "76e530ee001fd2874259454452a697cdbe544f44597cd5f084b18ad02f608fbc",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "4746b3f84bec20aeb0251ac36cdc5fbb8cf2aa1f222b3606b902a7d373bc2563",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "0de9538d832f3e89cec58e2396d740f5bc160e9410eba439cb5a367be7472178",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "deadfac4a411201712d66286eaa38e7dfa9a1eb5716a7fc5439e1925bc3a3dd2",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-maths-probability-reviewed-grid-recall",
+    "sourceHash": "1d9388e69643715a5226c5ff7ae33efa1b325dcfee88788f3fecaeeb2cb82203",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "020c59e22ca870205cb26e36d8c6c5de738ca4bf7933322eba6042ab02ce5ba7",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "488455c16abaef139e3a1894e18aa98d21ebd0c594736536f79e4dd8fc548b0a",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "662d851395a12e0b942c60a413a511234d80095b13765d183aa51c2f12a4c787",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "95479d4fba3ae5020f3f4efedce2f2bceeeea0d76908f2e20e62c9ef556345b9",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "c6c2e38829a94d7f4c008e42911e13c08308ab67aca7abb7e8107c2c9c09162e",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 6,
+        "sha256": "f9b9864b1943276fe4a60a15c2f6de98ddb4485df703c68153dc61a0cb55bd4f",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-physics-motion-reviewed-grid-recall",
+    "sourceHash": "ae026537c7d95e2752957c405c59459227dcd730307478b685a5e1fcd8ee81be",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "9150587f1bd9b71abf866a2590f042d2414dbded8cdf871c91d50e569e2b649a",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "832de87c78f4bf2a58d1f7ea1d95b36371417801e4bf600a485727435be2b0f1",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "bacdc92186e5f2db35bef3d9f1b6f74bce1493e807504655bded6625942a1ec6",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "054e91ef0685ee259e37c53250aec9ccc26031afe2589ab0832710969ac6a158",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "d422b991296c47e37788dfd7874eea8deceb238d996405180b56f6e905e820f0",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 6,
+        "sha256": "bc9f56366c9d61b60ad251b9044f7fe14027940e802d46b54c145c35fe6349a8",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-physics-sound-reviewed-grid-recall",
+    "sourceHash": "c8dc041da8bc338068f02a4e9f4163e0ae1325a717849f75238fddc6358c191f",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "5607de430b929e8609ce0c876e67beadb7d769c4defcff2d0ab399861b28d44a",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "80359e2f7a246dd542da2bb9e194ae164766a756b48b2311e660ac9e001896e6",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "928e9a86f80a031cb7fb0db17eea9c9867c049a0f68a0c6bab196538eaf8a245",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "00253aeda930231fbf7dfdf765685d1593a909a80e1c8f943048372064b1d35f",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "1e026738ca941459c70670d83f28d7f848493b5078036dc1e3800d14f520a352",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      },
+      {
+        "index": 6,
+        "sha256": "ce01b011d0f1c55071146766ece143495f11a964cf84773def187910de6d4ddb",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/maths-b3-claim-review.md#sha256=3ce786d572d7cac3fa55ff6235d6af49b5a0ef348768d3fd0b689cb352b55a14"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-early-reviewed-grid-recall",
+    "sourceHash": "126e192cbe753ea78af2a673092fac07f4dcd8b136b8cdeda14bc3c4814f5220",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "925fe1f85c38bc0914aaaddd4393205adf3c8a96ed12a54464b35555af24e718",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "df81ea522bf5c50f832812fd8b747123d8f825eb8fde26dc6094cb6e12cafab4",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "4dba029416f8430d13c63d94f1a86c67f141385bdb87116ad16c8adcd1deac09",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "68d512ad7dc58aac16e4eeae2e86c30ca2a0fb0968751a73e862e34da6043451",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-history-state-reviewed-grid-recall",
+    "sourceHash": "8d218a0f674cae49a90dec2deac4c859aca95d890fbc0a6bfc464c8ffa6175d3",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "6051e18fc2c5a620a280722e324cd0eab90df1305623b82ae55bc9af25adade1",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "d27b39f311229dec5b8c20f7f5d1186bbd84c058d8429478728698da23e2501b",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "b4730c9ae0787f34875bea48e8a5f70549cf167273ad7185d286fcd0012a8f49",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "830498dbad1a1d4cc877dad0d50b13160b8367de809e1f25ef387794bd667ce0",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-surface-reviewed-grid-recall",
+    "sourceHash": "b00a5c5ac5ef5e182b313a1f1e0df0ce854c2355bc032a79d938e6ebeda90c24",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "f2b9d830f4d81061f70ce9ea30c52a19010294c784ba6c1beed8c63f5fbe5190",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "97fb1c7d65200eec4b9aeb83e774c97448932ab695578bc64739bcf83c564c03",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "956e53fb019b56c1cfc6ae820d18d7e7e0154fe8f669719319a26aa2c382dfa3",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "82495393fa11b64e49c870d8ca41981cfb5aa6582d7081a78d36c01785885de3",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-life-reviewed-grid-recall",
+    "sourceHash": "bec3496984337bd1e1e7a0623f2282e6b1aef75acd70c7c7ec659c213b3f455b",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "9c92ebbc64b3e6c53ae3b3d205531dcf6b758ffc8e576059ca3247b503c83af6",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "0106c0ae14fc4e5d1d068696e5bb4a155b7136f125a8330b81dbd26b514c1d99",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "134dfa0f2ce0eef4960cfb1a6f6196800e86f21416873c7e772609da46ccbabb",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "764c7fcdd6d18d14e8bd5e0da239525d5d817db1c2711756fbd567978f9406a2",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-geography-physical-india-reviewed-grid-recall",
+    "sourceHash": "2733399e7520c7744e5bbfa726c8199b3f7a721909f90a62dbba52ffe46fe16e",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "82e83d7fdd5bcef63f54210354650683d5be8dd1158dc59e14a4aec2cf1a9d02",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "f561a6a4dae32155734a7b9edee3686a403c87016cca276b8043f1ec2d13fbdc",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "7849f477e9a6596be096e287f7157b373d470c597782ca5fb2912851063de6c8",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "fcfde8b7b25cba12f731ed11dc182c37dcb2fa1cd5c0b4de107b53550ca7b99d",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-reviewed-grid-recall",
+    "sourceHash": "6653c15ad8dec524f33b6da6ab377c55c5fced02761b7e0cb2d33d15e85e2c00",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "3074df4aecd2eb0769592068358ffcca05816dbc4115e9a5f024fc5770460a4c",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "c9c1cb2f2d5fa17c381baea7447349a16b707924d35219f966abc1a10dfb8c59",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "d58d7b4376c4a68e47093ca97eff64f22b26a74a05aeeadfecb74af9c2003ad2",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "a136ac5827fe30fdb7e1208e1129d435ab5315a198ef57aa127531ad2d80815a",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-civics-democracy-old-reviewed-grid-recall",
+    "sourceHash": "058b82410c62051920686407d9e72f2dcb768cec4892718526508d50b398120d",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "ca002aad3d6cc216850c3c19771f357dac61db61b1668fec3fa87f75e969fddc",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "f016a38d761541a0bac574b24531aea61dc4c97b19a93c46aa67ded613bcbbf1",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "585141b4073d71b251c7d1cc80bbac26c16d11c7b43eaa87e98c287f264f5e2b",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "10fd71f736aae84d318c7d76b67e297ab2b8fc6a0b4f0e27cd432f37e141f1dc",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-math-reviewed-grid-recall",
+    "sourceHash": "199571cf3b9cb59cdcd65f5ab3080e9fbd3b6e1cdb44563d1ec26df5e440f3f5",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "ee25d4cfa5a04e9d38a1ff14c00ecabb971e733ebc0f32cee8d6060e1cdfce63",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "4ef75d8bd5b23a8b95532a0fe7d9c66f006fc26d7aef01599b7416e90659a326",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "d5f853a70db047b87694568b62f83d8cd46fd32ab176824e0c4fe3d74d375102",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "3eebf33d676795de0a750f559c1ea463521cf54d80f3f9eb6875a647efbf35bb",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "743f4bd05d7a5225f4b0b0cd4df60609bf6becf38798cb112ab61bfaf5743c2b",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-generative-reviewed-grid-recall",
+    "sourceHash": "20ffbba777081585f2e9718101817bd250f6ed394f91e2d2c5565311c914fb56",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "4447a5188d1a625b813e25bd598852ad3ff7a47ed6154cdc4c153c41dbf99eff",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "247510a7a0bcc29f42498b408b0cd9f26fb84fcf911445d8d188f08bae56cb97",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "a7c0ca7c24de145ecfcc1873637d5806755e262d35bbf5dea1adb995d2703e91",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "aa56a1d59c45f32e02efd831c8ad91b4e2df33424322b4b32bd6091ade1c546e",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "e9c2a78a784d7c646869033b18ece88cf4bf6be802374ede65c01dae18627cab",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-ai-python-reviewed-grid-recall",
+    "sourceHash": "373aeea864e7389d4a2d392a40a0498c856c85495b6fd22685347e2b95f97d3c",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "7972b54090447fbc32afc71fcf39a360fcc280484aa8c291167cb8700577efc7",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "7b335b8c7bd67c375c6b6140ac2ed6f7d99a63208dcf8e8519e9903f9dad4ac6",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "a05ff8051379bc7520a2a7593df9d8df45dea342ea97d4808fc27611ae2072c8",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "c3894d86d597ca5eeca68f16252edb02a838afc47ac18b97bc4447eab15f92ba",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/social-b3-claim-review.md#sha256=1870906b374183dd04810a1bc61f9b516a4ab06aaf0c6822dcd52e8b06b31314"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-reading-guided-recall",
+    "sourceHash": "f925824668942de30de5883e0ecdd28297fe4b34c2ff83ed57d9c1bd85512313",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "4662073473fbe26e6a986a11c451d6147684a7a17c144e46619aa1fb9116c471",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-reading-guided-claim-review.md#sha256=0240a332a6989f35b65833689402a29545f70b41ce6e4635a729bd871f0ee006"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "ac97531b00d6dfef751b7e6a98f94040ebe68cd05265b4bbd2bce708511ced1f",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-reading-guided-claim-review.md#sha256=0240a332a6989f35b65833689402a29545f70b41ce6e4635a729bd871f0ee006"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-writing-guided-recall",
+    "sourceHash": "631c0f22d37005ffe015dc7828f2a25b41584cbed2e1caaa7def24e8a62d9f7d",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "cfe006086026ba17c4522a761f3e5d390f24e82d4f417601d989fb891085ebd1",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-guided-claim-review.md#sha256=dd6c15f5cfd55530a4a681e65d3dce4b68a229e62818d9d415bab4c16a3df7ea"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "c40337dd257a68fc75900b21f93205f749583f6ab3087dd9136bd9395f3cb19d",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-guided-claim-review.md#sha256=dd6c15f5cfd55530a4a681e65d3dce4b68a229e62818d9d415bab4c16a3df7ea"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-lost-child-reviewed-grid-recall",
+    "sourceHash": "79e9fc19de4d610adb5960df4e3ca83e29b58a6456a43c4caba4e79a7f87ae85",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "51cbdd83064ca9b13997cb5c0de8b334f82f8d549ddfc90eaf31d162a7a1ec9a",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-lost-child-reviewed-grid-claim-review.md#sha256=d34c7c1104368bb5efa6d8f8647d7cc858b9ef896da51b616d2e5b5c26da9934"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "2bf74f1d9820798bf0da94c7568a04c934d4f1ed67d30e82c49e40d4c377bf4a",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-lost-child-reviewed-grid-claim-review.md#sha256=d34c7c1104368bb5efa6d8f8647d7cc858b9ef896da51b616d2e5b5c26da9934"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "776d5609a4cc4ab921a208bfa84aa758119d9606b2390d09afae5b9d18335655",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-lost-child-reviewed-grid-claim-review.md#sha256=d34c7c1104368bb5efa6d8f8647d7cc858b9ef896da51b616d2e5b5c26da9934"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "1ad5abac710bac26f73ba87bce762372bc9f5c3df5116496bdda8834a20840a0",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-lost-child-reviewed-grid-claim-review.md#sha256=d34c7c1104368bb5efa6d8f8647d7cc858b9ef896da51b616d2e5b5c26da9934"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-fun-they-had-reviewed-grid-recall",
+    "sourceHash": "d29e9e8d0f9df885860c0379324fbb51d5f122dd3b40220e89808b732edb4073",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "debf39ecfa8fad4b9a93a55530290de5322d3ae4b031f52f2c2e068ac3aa5a73",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-fun-they-had-reviewed-grid-claim-review.md#sha256=491bdc55a3a34bbea2189a272bf0a69256de9be34e632639234dd963802f4eda"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "27465950a30097c650eca80f58e95069f0034de5c1e4186cf49a7d2f71e5a9ed",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-fun-they-had-reviewed-grid-claim-review.md#sha256=491bdc55a3a34bbea2189a272bf0a69256de9be34e632639234dd963802f4eda"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "d938e7a02f42b76ba35217d20d992de8d7fc758564df692fffeaf5525fd62f02",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-fun-they-had-reviewed-grid-claim-review.md#sha256=491bdc55a3a34bbea2189a272bf0a69256de9be34e632639234dd963802f4eda"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "931d3c88195306b7d1797ac9ef657fadbe00bec12e86c6b6f06f8923aa308d65",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-fun-they-had-reviewed-grid-claim-review.md#sha256=491bdc55a3a34bbea2189a272bf0a69256de9be34e632639234dd963802f4eda"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-reading-reviewed-grid-recall",
+    "sourceHash": "26e83db69f39afb88f0298ef775b75f84b377b4319197a28b58c202a87c6b2c5",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "6f15e51ae85a127e35eab56449c3335a1f8c0039db9b81e3f00c24b4879a557c",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-reading-reviewed-grid-claim-review.md#sha256=53e7919840d74377b45438484bfe7ed5d3c9794e3a0d246a36a6bbbd6107f382"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "d727c19fe4f417869224c5a9ec5c9f80c61ed0fa5e9e5571974ee662d757a11a",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-reading-reviewed-grid-claim-review.md#sha256=53e7919840d74377b45438484bfe7ed5d3c9794e3a0d246a36a6bbbd6107f382"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "0bdfea16bbec43f7ef5246091ce158a50e9dffaaec0d0e6b042624d170b5af39",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-reading-reviewed-grid-claim-review.md#sha256=53e7919840d74377b45438484bfe7ed5d3c9794e3a0d246a36a6bbbd6107f382"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "92af60e0f16f27955749f2d2630e753d4af2e1d5a6bd27b635c29f5867208fd4",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-reading-reviewed-grid-claim-review.md#sha256=53e7919840d74377b45438484bfe7ed5d3c9794e3a0d246a36a6bbbd6107f382"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-writing-study-grid-recall",
+    "sourceHash": "36c90391a83eaf37a670fc631e36cecd2ac22fe6715bd32a7d256a0f38ae9612",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "55ffae60265c7348dd7ada1fd00fd3b7baaf093a19d30e6559e5766a45c93f22",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-study-grid-claim-review.md#sha256=1c039123248c2d8b7f3fc5890cc33f1a3ad47f917e3c73a27fd20bc27f9d2a80"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "8e8cc9d666aaa06ea0096f21149c50824a75e69df3dc1657c7f82098bc3950ed",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-study-grid-claim-review.md#sha256=1c039123248c2d8b7f3fc5890cc33f1a3ad47f917e3c73a27fd20bc27f9d2a80"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "5e87eefa9fb9f9aef47d356ac25922cf6225268b603254ceb2ea50576500cc4c",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-study-grid-claim-review.md#sha256=1c039123248c2d8b7f3fc5890cc33f1a3ad47f917e3c73a27fd20bc27f9d2a80"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "97d027744415e73983084a19dfdf03a2109b93c882b5a8acfaf334a1a3d0520c",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-study-grid-claim-review.md#sha256=1c039123248c2d8b7f3fc5890cc33f1a3ad47f917e3c73a27fd20bc27f9d2a80"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-road-not-taken-reviewed-grid-recall",
+    "sourceHash": "0076f6f3499d6ccefa48c6829ffdce78f40d65030a722a2b309a7fbc29389eec",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "19defbac65451aa59fcb37d98b6ad781f2fc84b39331f3e4c68bf1822326b965",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-road-not-taken-reviewed-grid-claim-review.md#sha256=f0d411f67d1f5bd3ee05f37e5205ceaef8897a95ceee4586270246dbd43dd195"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "712c98f2dceef5429574ce1fe9860a2dd4589b5e74279a67bbcd49501bec4aa3",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-road-not-taken-reviewed-grid-claim-review.md#sha256=f0d411f67d1f5bd3ee05f37e5205ceaef8897a95ceee4586270246dbd43dd195"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "a4b6d790ee77ac6bea99d61b58e7b6f64dd86d9f0b6ed59305b440c6c3c3ff1e",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-road-not-taken-reviewed-grid-claim-review.md#sha256=f0d411f67d1f5bd3ee05f37e5205ceaef8897a95ceee4586270246dbd43dd195"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "1ac5c886726bf9217dd64c4eb2901e107817ed8e7ef89921c4d5472509c00061",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-road-not-taken-reviewed-grid-claim-review.md#sha256=f0d411f67d1f5bd3ee05f37e5205ceaef8897a95ceee4586270246dbd43dd195"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "6007c73a3b35c4da1af7a60ea8d8f6f238193c3e886c9e92c2ea60b30820b174",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-road-not-taken-reviewed-grid-claim-review.md#sha256=f0d411f67d1f5bd3ee05f37e5205ceaef8897a95ceee4586270246dbd43dd195"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-writing-reviewed-grid-recall",
+    "sourceHash": "309be2509354876c0c187aa641186365b6ca24ea630231ffee6397cf7eb6590e",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "26d0e8091351d216c6e6e0464b8cbfdc72cd0a9b4bc1ea736b17464784754c45",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-reviewed-grid-claim-review.md#sha256=2ade66376247063026c1424a4294d9af49ae7d7ab9c3d82d7744a7e930be3431"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "dcbb94c16e172b53ed2a30214c0ecb667bb06d743e0c8eb417a6aadfa6267e61",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-reviewed-grid-claim-review.md#sha256=2ade66376247063026c1424a4294d9af49ae7d7ab9c3d82d7744a7e930be3431"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "a9c6aded6430775e727842188cb45ec4a5d133436983c0b790c0311091bf8cfa",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-reviewed-grid-claim-review.md#sha256=2ade66376247063026c1424a4294d9af49ae7d7ab9c3d82d7744a7e930be3431"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "92af60e0f16f27955749f2d2630e753d4af2e1d5a6bd27b635c29f5867208fd4",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-writing-reviewed-grid-claim-review.md#sha256=2ade66376247063026c1424a4294d9af49ae7d7ab9c3d82d7744a7e930be3431"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-grammar-study-grid-recall",
+    "sourceHash": "8507d382a0b1eea1c7d902d5369b14462e5044198712b304cdaa5a6915f49ace",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "5beaa43f2e7f2a01cc5498185beb9fce3207b3092f6bc12089c82c227eafde8e",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-grammar-study-grid-claim-review.md#sha256=fc65ff210400815f59876f3db536f6a5d193e91d43f4aad36a0a76b42f917f43"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "a93c08374ec48221b49bb6f2f3a1a3fb3acee791726b3a8014e99fe18adab7a5",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-grammar-study-grid-claim-review.md#sha256=fc65ff210400815f59876f3db536f6a5d193e91d43f4aad36a0a76b42f917f43"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "bb710fd858517aa1ecf3cf9b2aea64f3416900e83df3c302ebb369ba47f6c9c7",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-grammar-study-grid-claim-review.md#sha256=fc65ff210400815f59876f3db536f6a5d193e91d43f4aad36a0a76b42f917f43"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "4ff68012b821828c537d964906ff43b8c0cd3bed7b1f2aaa12117ac7c0b920f4",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-grammar-study-grid-claim-review.md#sha256=fc65ff210400815f59876f3db536f6a5d193e91d43f4aad36a0a76b42f917f43"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "d9f45a4fc3fe6c3b4210e4c9167f7899361cce90d0a8767e30b59bfb59de0242",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-grammar-study-grid-claim-review.md#sha256=fc65ff210400815f59876f3db536f6a5d193e91d43f4aad36a0a76b42f917f43"
+        ]
+      },
+      {
+        "index": 6,
+        "sha256": "ecadba194f1755f03393483ad89f25723df5fca9c7ceb68378eef141fc4be8cd",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-grammar-study-grid-claim-review.md#sha256=fc65ff210400815f59876f3db536f6a5d193e91d43f4aad36a0a76b42f917f43"
+        ]
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-english-sound-of-music-reviewed-grid-recall",
+    "sourceHash": "8c2f69d3b84a1978ff53bbb938ad6a14a08120da1df653ce49707bf7098f64cc",
+    "units": [
+      {
+        "index": 1,
+        "sha256": "1e33606cb2c6749083be736dd3a0dc7859e9f5f823935992dac5cee4de2e5c9a",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-sound-of-music-reviewed-grid-claim-review.md#sha256=c91ca35343372d70c8eb24e8a1609feabc847ebbeea5364a6f0d6dbb210fd665"
+        ]
+      },
+      {
+        "index": 2,
+        "sha256": "16a12c01a27db4c35e59a034ca22c3bcaa1969de72257f5acdc014f2920415fe",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-sound-of-music-reviewed-grid-claim-review.md#sha256=c91ca35343372d70c8eb24e8a1609feabc847ebbeea5364a6f0d6dbb210fd665"
+        ]
+      },
+      {
+        "index": 3,
+        "sha256": "95f3890db166fc3447ea1ac1ad7fdeb5fd2900350b4b8709d179230b0fcd00d5",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-sound-of-music-reviewed-grid-claim-review.md#sha256=c91ca35343372d70c8eb24e8a1609feabc847ebbeea5364a6f0d6dbb210fd665"
+        ]
+      },
+      {
+        "index": 4,
+        "sha256": "3187b134cc38025b2dfb5181627f547713861972fc4a188ba3dc0eba7208b6a4",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-sound-of-music-reviewed-grid-claim-review.md#sha256=c91ca35343372d70c8eb24e8a1609feabc847ebbeea5364a6f0d6dbb210fd665"
+        ]
+      },
+      {
+        "index": 5,
+        "sha256": "a4e069836d74ade8b33c7fe3a50355b170249970ba0c6806835793f55c310bbe",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-sound-of-music-reviewed-grid-claim-review.md#sha256=c91ca35343372d70c8eb24e8a1609feabc847ebbeea5364a6f0d6dbb210fd665"
+        ]
+      },
+      {
+        "index": 6,
+        "sha256": "63bd05e1688318ff088798bef299384a0c798ecb5d1c142046a981ff3c379061",
+        "status": "verified",
+        "allClaimsChecked": true,
+        "evidence": [
+          "docs/qa/academic-excellence/english-b3-sound-of-music-reviewed-grid-claim-review.md#sha256=c91ca35343372d70c8eb24e8a1609feabc847ebbeea5364a6f0d6dbb210fd665"
         ]
       }
     ]

@@ -32,7 +32,8 @@
     "Notes": 1
   },
   "sourceReview": {
-    "partial-source-review": 647
+    "needs-review": 1,
+    "partial-source-review": 646
   },
   "questions": {
     "total": 386,
@@ -55,9 +56,9 @@
     },
     "sourceVerification": {
       "verified": 0,
-      "partial": 647,
+      "partial": 646,
       "notApplicable": 0,
-      "pending": 0
+      "pending": 1
     },
     "academicDepth": {
       "verified": 0,
