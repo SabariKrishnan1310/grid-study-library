@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import { dimensions } from "./academic-dimensions.mjs";
+import { validEvidenceReference } from "./evidence-reference.mjs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import matter from "gray-matter";
@@ -57,10 +58,10 @@ const records = catalog.map(c => {
     const entry = card?.dimensions?.[d];
     const verified = entry?.status === "verified" && entry.score === 100 &&
       Array.isArray(entry.evidence) && entry.evidence.length > 0 &&
-      entry.evidence.every(e => typeof e === "string" && e.trim());
+      entry.evidence.every(e => validEvidenceReference(e));
     const inapplicable = entry?.status === "not-applicable" && entry.reason?.trim();
     const partial = entry?.status === "partial" && Array.isArray(entry.evidence) &&
-      entry.evidence.length > 0 && entry.evidence.every(e => typeof e === "string" && e.trim());
+      entry.evidence.length > 0 && entry.evidence.every(e => validEvidenceReference(e));
     if (verified || inapplicable || partial) return [d, entry];
     if (d === "sourceVerification" && currentReviews.length) {
       return [d, { status: "partial", score: null, evidence: currentReviews.map(r => r.file) }];
@@ -69,7 +70,7 @@ const records = catalog.map(c => {
   }));
   const completeCard = !!card && Object.values(reviewedDimensions).every(d =>
     d.status === "verified" || d.status === "not-applicable") &&
-    card.independentReview?.status === "verified" && !!card.independentReview.evidence?.trim() &&
+    card.independentReview?.status === "verified" && validEvidenceReference(card.independentReview.evidence) &&
     Array.isArray(card.criticalIssues) && card.criticalIssues.length === 0;
   return {
     resourceId: c.id, title: c.title, subject: c.subject, grade: c.grade, board: c.board,

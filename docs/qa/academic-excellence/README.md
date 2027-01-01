@@ -28,7 +28,9 @@ Partial evidence can be recorded with `status: "partial"`, `score: null` and evi
 
 Record reviewed entries in `verified-scorecards.json`. Each entry needs
 `resourceId`, `sha256`, `dimensions`, `criticalIssues` and
-`independentReview`. For each applicable dimension, record
+`independentReview`. For certification, each evidence reference must identify a repository-relative file and its SHA-256 as `path/to/report.md#sha256=<64 lowercase hex digits>`. The gate checks the file and hash. Use the same form for independent review evidence.
+
+For each applicable dimension, record
 `status: "verified"`, `score: 100` and an array of evidence references.
 For a genuinely inapplicable dimension, record
 `status: "not-applicable"` and a specific reason. Independent review requires

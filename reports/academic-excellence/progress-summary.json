@@ -85,9 +85,9 @@
     },
     "workedExamples": {
       "verified": 0,
-      "partial": 6,
+      "partial": 0,
       "notApplicable": 0,
-      "pending": 641
+      "pending": 647
     },
     "misconceptions": {
       "verified": 0,
@@ -97,15 +97,15 @@
     },
     "diagramAccuracy": {
       "verified": 0,
-      "partial": 6,
+      "partial": 0,
       "notApplicable": 0,
-      "pending": 641
+      "pending": 647
     },
     "mathematicalCorrectness": {
       "verified": 0,
-      "partial": 6,
+      "partial": 0,
       "notApplicable": 0,
-      "pending": 641
+      "pending": 647
     },
     "mathRendering": {
       "verified": 0,
@@ -151,9 +151,9 @@
     },
     "interactiveLearning": {
       "verified": 0,
-      "partial": 6,
+      "partial": 0,
       "notApplicable": 0,
-      "pending": 641
+      "pending": 647
     },
     "accessibility": {
       "verified": 0,
@@ -205,21 +205,21 @@
     },
     "browserReliability": {
       "verified": 0,
-      "partial": 6,
+      "partial": 0,
       "notApplicable": 0,
-      "pending": 641
+      "pending": 647
     },
     "exportReliability": {
       "verified": 0,
-      "partial": 6,
+      "partial": 0,
       "notApplicable": 0,
-      "pending": 641
+      "pending": 647
     },
     "offlineReliability": {
       "verified": 0,
-      "partial": 6,
+      "partial": 0,
       "notApplicable": 0,
-      "pending": 641
+      "pending": 647
     }
   },
   "verified100": 0,
