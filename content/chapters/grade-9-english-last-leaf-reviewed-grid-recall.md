@@ -22,6 +22,16 @@ kind: "Revision"
 - What changes Johnsy’s outlook?
 
 
+## Additional source-checked study
+
+## Recall the evidence
+
+- Johnsy counts leaves; Sue supports her.
+- Behrman paints the leaf in the storm.
+- Ladder, lantern, brushes and paint reveal the truth.
+- Behrman dies; Johnsy regains hope.
+- Hope supports recovery alongside medical care.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Last Leaf](https://files.supercop.in/ncert-books/2025/class9/iemo107.pdf)

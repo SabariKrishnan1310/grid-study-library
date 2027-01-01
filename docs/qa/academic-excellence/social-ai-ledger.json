@@ -1233,51 +1233,6 @@
     ]
   },
   {
-    "resourceId": "grade-9-geography-climate-reviewed-grid-academic",
-    "subject": "Geography",
-    "sha256": "6e2188ed18da6a0e1c7157e60ad89a3fa981a9fa596e77929e32720a93fd36c5",
-    "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
-    "evidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
-    ],
-    "score": null,
-    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
-    "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
-    ]
-  },
-  {
-    "resourceId": "grade-9-geography-climate-reviewed-grid-recall",
-    "subject": "Geography",
-    "sha256": "2719cb1a2ff9e6a1bbd8011e5fcc24386ed060503d1ac6686a8ec5bb720c0453",
-    "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
-    "evidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
-    ],
-    "score": null,
-    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
-    "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
-    ]
-  },
-  {
-    "resourceId": "grade-9-geography-climate-reviewed-grid-revision",
-    "subject": "Geography",
-    "sha256": "fdf9487fe3ec4a83aefc8277c7fa7294d578a8c07ef314d6f80a895c554570a9",
-    "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
-    "evidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
-    ],
-    "score": null,
-    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
-    "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf"
-    ]
-  },
-  {
     "resourceId": "grade-9-geography-life-reviewed-grid-academic",
     "subject": "Geography",
     "sha256": "03ff4fa9100f8d557f7b99167b45fb55d0baf7ef6534a1e615e05161cebcc5a0",
@@ -1378,93 +1333,35 @@
     ]
   },
   {
-    "resourceId": "grade-9-geography-surface-reviewed-grid-academic",
-    "subject": "Geography",
-    "sha256": "8c2278ccba6c324713a13dbad5b5f1c6dca0e6ffdf657d2bf420885decf54d25",
-    "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
-    "evidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
-    ],
-    "score": null,
-    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
-    "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
-    ]
-  },
-  {
-    "resourceId": "grade-9-geography-surface-reviewed-grid-recall",
-    "subject": "Geography",
-    "sha256": "8320d09a128df7eb18510d97bfd8e2369e0daa9593d85f6f679aa6bedc281d99",
-    "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
-    "evidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
-    ],
-    "score": null,
-    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
-    "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
-    ]
-  },
-  {
-    "resourceId": "grade-9-geography-surface-reviewed-grid-revision",
-    "subject": "Geography",
-    "sha256": "780f325863cadf9c9f3742785767c7e990571f14a0bad9a3df023cc002fc1118",
-    "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
-    "evidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
-    ],
-    "score": null,
-    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
-    "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf"
-    ]
-  },
-  {
-    "resourceId": "grade-9-history-early-reviewed-grid-academic",
-    "subject": "History",
-    "sha256": "baa99412e39c3832862024556dbb0e6cb044da83021413d3e0fb14a94b1313ce",
-    "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending. Added chronology compared with chapter 4, pp. 5–6 of the downloaded edition.",
-    "evidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
-    ],
-    "score": null,
-    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
-    "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
-    ]
-  },
-  {
     "resourceId": "grade-9-history-early-reviewed-grid-recall",
     "subject": "History",
-    "sha256": "4c42dd7ec2fb39b2e0e01183f3a4482d6820f86a0c9e292f5e2b68039a061076",
+    "sha256": "126e192cbe753ea78af2a673092fac07f4dcd8b136b8cdeda14bc3c4814f5220",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending. Added chronology compared with chapter 4, pp. 5–6 of the downloaded edition.",
+    "sourceReview": "Compared Archaeological context, Stone Age and Chalcolithic transitions, sites, comparative river civilisations and limits of evidence with NCERT Understanding Society Grade 9 Part I chapter 4 and supplied school assignment 163. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
     "evidence": [
       "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
     ],
     "score": null,
     "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
     "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf",
+      "Entrar school assignment 163, Grade 9 History handout"
     ]
   },
   {
     "resourceId": "grade-9-history-early-reviewed-grid-revision",
     "subject": "History",
-    "sha256": "63ea95cc461cd8b2107796d4b942d4420d496fe565bb90a02804819ea612e3ca",
+    "sha256": "da873bafef8712762364cc4b4e6c486c7fb55c1f61c61a8eec1beaf0654d0eb1",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending. Added chronology compared with chapter 4, pp. 5–6 of the downloaded edition.",
+    "sourceReview": "Compared Archaeological context, Stone Age and Chalcolithic transitions, sites, comparative river civilisations and limits of evidence with NCERT Understanding Society Grade 9 Part I chapter 4 and supplied school assignment 163. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
     "evidence": [
       "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
     ],
     "score": null,
     "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
     "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf"
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf",
+      "Entrar school assignment 163, Grade 9 History handout"
     ]
   },
   {
@@ -1524,48 +1421,35 @@
     ]
   },
   {
-    "resourceId": "grade-9-history-state-reviewed-grid-academic",
-    "subject": "History",
-    "sha256": "f016cf5df03ea8cf5fea82240b944442567064d63c5bdc030b667975ea6455ff",
-    "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
-    "evidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
-    ],
-    "score": null,
-    "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
-    "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
-    ]
-  },
-  {
     "resourceId": "grade-9-history-state-reviewed-grid-recall",
     "subject": "History",
-    "sha256": "f4ec77782dee04efdd9810d5b890fe3ce2ded110985f0d77e925dd7c44c0f241",
+    "sha256": "8d218a0f674cae49a90dec2deac4c859aca95d890fbc0a6bfc464c8ffa6175d3",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "sourceReview": "Compared Vedic and territorial institutions, Mauryan/Gupta/Chola governance, social and religious life, learning, routes and guild evidence with NCERT Understanding Society Grade 9 Part I chapter 5 and supplied school assignment 170. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
     "evidence": [
       "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
     ],
     "score": null,
     "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
     "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf",
+      "Entrar school assignment 170, Grade 9 History handout"
     ]
   },
   {
     "resourceId": "grade-9-history-state-reviewed-grid-revision",
     "subject": "History",
-    "sha256": "53a929065bef6b010bfcbce75ea9004cd259e02c28ec6d55b9f2fd545fb48a95",
+    "sha256": "b49370196637bb1408c7246326c6be823fd7eb673ec6ca35bcf2da555662731d",
     "academicStatus": "partial-source-review",
-    "sourceReview": "Downloaded chapter PDF; compared chapter headings and broad topic coverage only. Claim-level review pending.",
+    "sourceReview": "Compared Vedic and territorial institutions, Mauryan/Gupta/Chola governance, social and religious life, learning, routes and guild evidence with NCERT Understanding Society Grade 9 Part I chapter 5 and supplied school assignment 170. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
     "evidence": [
       "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
     ],
     "score": null,
     "sourceMappingScope": "Chapter headings and big questions, not every claim or exercise",
     "sourceEvidence": [
-      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf"
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf",
+      "Entrar school assignment 170, Grade 9 History handout"
     ]
   },
   {
@@ -1775,14 +1659,6 @@
     "sourceEvidence": [
       "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech"
     ]
-  },
-  {
-    "resourceId": "sst-consolidated-map-points",
-    "sha256": "a3887b749a8f01f0240f082967765e6e32c31cbf075fe5b6f05e2213981d2d0c",
-    "academicStatus": "pending",
-    "sourceReview": "Original archive only. Full content and visual comparison pending.",
-    "evidence": [],
-    "score": null
   },
   {
     "resourceId": "grade-9-geography-atmosphere-and-climate-grid",

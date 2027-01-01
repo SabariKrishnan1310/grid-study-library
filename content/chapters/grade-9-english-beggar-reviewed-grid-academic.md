@@ -42,6 +42,20 @@ He credits Olga’s compassion. Her concern and willingness to help affected him
 It reveals Lushkoff’s condition and Olga’s care. The episode becomes the turning point that he later identifies as important to his recovery.
 
 
+## Additional source-checked study
+
+## Evidence across the turning point
+
+Lushkoff first tells Sergei that he was a village schoolteacher. Sergei recognises him from an earlier appeal in which he claimed to be an expelled student. Lushkoff admits he formerly sang in a Russian choir and lost his place through drunkenness.
+
+Sergei offers wood-chopping work. Olga initially scolds Lushkoff, but she does the chopping herself. Sergei later finds other tasks for him and offers an introduction for copying work after asking whether he can write. His support creates opportunities, while Olga’s tears and deeds are the help Lushkoff identifies as decisive.
+
+Two years later, Sergei meets him at a theatre ticket window. Lushkoff is a notary earning thirty-five roubles a month. He acknowledges Sergei’s kindness and gives Olga the central credit for his change.
+
+### Evidence-based response
+
+Sergei initially believes his stern advice has transformed Lushkoff. The final conversation complicates that judgement. Olga’s compassion, expressed through both words and labour, makes a deeper impression. Lushkoff also acts on the opportunities available to him.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Beggar](https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf)

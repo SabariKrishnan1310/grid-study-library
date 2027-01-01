@@ -1,1 +1,380 @@
-[]
+[
+  {
+    "resourceId": "grade-9-maths-probability-reviewed-grid-academic",
+    "sha256": "78d100bb4e32c0ab03983b9bd46fe81339b240f2ae93faaf6b3d6cf742ce73dc",
+    "dimensions": {
+      "mathematicalCorrectness": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md",
+          "tests/probability-content.test.mjs"
+        ]
+      },
+      "workedExamples": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md"
+        ]
+      },
+      "diagramAccuracy": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-content.test.mjs",
+          "public/media/grid-maths-two-bag-tree.svg"
+        ]
+      },
+      "interactiveLearning": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-lab-browser.mjs",
+          "lib/probability-simulation.ts"
+        ]
+      },
+      "browserReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/browser-batch-2.jsonl.meta.json"
+        ]
+      },
+      "exportReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/export-checks.jsonl"
+        ]
+      },
+      "offlineReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/offline-batch-2.json"
+        ]
+      }
+    },
+    "criticalIssues": [],
+    "independentReview": {
+      "status": "pending",
+      "evidence": ""
+    }
+  },
+  {
+    "resourceId": "grade-9-maths-probability-reviewed-grid-recall",
+    "sha256": "1640347044bc52a42c3df11eaf201dc914321b251a28a4548de51f9c9598e243",
+    "dimensions": {
+      "mathematicalCorrectness": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md",
+          "tests/probability-content.test.mjs"
+        ]
+      },
+      "workedExamples": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md"
+        ]
+      },
+      "diagramAccuracy": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-content.test.mjs",
+          "public/media/grid-maths-two-bag-tree.svg"
+        ]
+      },
+      "interactiveLearning": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-lab-browser.mjs",
+          "lib/probability-simulation.ts"
+        ]
+      },
+      "browserReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/browser-batch-2.jsonl.meta.json"
+        ]
+      },
+      "exportReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/export-checks.jsonl"
+        ]
+      },
+      "offlineReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/offline-batch-2.json"
+        ]
+      }
+    },
+    "criticalIssues": [],
+    "independentReview": {
+      "status": "pending",
+      "evidence": ""
+    }
+  },
+  {
+    "resourceId": "grade-9-maths-probability-reviewed-grid-revision",
+    "sha256": "9150ffd8c59d190737b87fd221aa3aa139d6d4cf78a663b683c94f25a49d7229",
+    "dimensions": {
+      "mathematicalCorrectness": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md",
+          "tests/probability-content.test.mjs"
+        ]
+      },
+      "workedExamples": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md"
+        ]
+      },
+      "diagramAccuracy": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-content.test.mjs",
+          "public/media/grid-maths-two-bag-tree.svg"
+        ]
+      },
+      "interactiveLearning": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-lab-browser.mjs",
+          "lib/probability-simulation.ts"
+        ]
+      },
+      "browserReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/browser-batch-2.jsonl.meta.json"
+        ]
+      },
+      "exportReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/export-checks.jsonl"
+        ]
+      },
+      "offlineReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/offline-batch-2.json"
+        ]
+      }
+    },
+    "criticalIssues": [],
+    "independentReview": {
+      "status": "pending",
+      "evidence": ""
+    }
+  },
+  {
+    "resourceId": "grade-9-probability-guided-academic",
+    "sha256": "b067b00f4dc73530315b1997b3ce24d4915b5626cfc778ebf1226289e7add53f",
+    "dimensions": {
+      "mathematicalCorrectness": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md",
+          "tests/probability-content.test.mjs"
+        ]
+      },
+      "workedExamples": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md"
+        ]
+      },
+      "diagramAccuracy": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-content.test.mjs",
+          "public/media/grid-maths-two-bag-tree.svg"
+        ]
+      },
+      "interactiveLearning": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-lab-browser.mjs",
+          "lib/probability-simulation.ts"
+        ]
+      },
+      "browserReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/browser-batch-2.jsonl.meta.json"
+        ]
+      },
+      "exportReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/export-checks.jsonl"
+        ]
+      },
+      "offlineReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/offline-batch-2.json"
+        ]
+      }
+    },
+    "criticalIssues": [],
+    "independentReview": {
+      "status": "pending",
+      "evidence": ""
+    }
+  },
+  {
+    "resourceId": "grade-9-probability-guided-recall",
+    "sha256": "bdbbb16e66b57bd8fba703c36ae1bb569fd5afeebe0ab7b501c8912aba1e9e99",
+    "dimensions": {
+      "mathematicalCorrectness": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md",
+          "tests/probability-content.test.mjs"
+        ]
+      },
+      "workedExamples": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md"
+        ]
+      },
+      "diagramAccuracy": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-content.test.mjs",
+          "public/media/grid-maths-two-bag-tree.svg"
+        ]
+      },
+      "interactiveLearning": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-lab-browser.mjs",
+          "lib/probability-simulation.ts"
+        ]
+      },
+      "browserReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/browser-batch-2.jsonl.meta.json"
+        ]
+      },
+      "exportReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/export-checks.jsonl"
+        ]
+      },
+      "offlineReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/offline-batch-2.json"
+        ]
+      }
+    },
+    "criticalIssues": [],
+    "independentReview": {
+      "status": "pending",
+      "evidence": ""
+    }
+  },
+  {
+    "resourceId": "grade-9-probability-guided-revision",
+    "sha256": "f8a04597c2c5f16f5c1b32ad80e456cbebdff4a4d1b489fb57be42cb54cad691",
+    "dimensions": {
+      "mathematicalCorrectness": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md",
+          "tests/probability-content.test.mjs"
+        ]
+      },
+      "workedExamples": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "docs/qa/academic-excellence/probability-review.md"
+        ]
+      },
+      "diagramAccuracy": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-content.test.mjs",
+          "public/media/grid-maths-two-bag-tree.svg"
+        ]
+      },
+      "interactiveLearning": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "tests/probability-lab-browser.mjs",
+          "lib/probability-simulation.ts"
+        ]
+      },
+      "browserReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/browser-batch-2.jsonl.meta.json"
+        ]
+      },
+      "exportReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/export-checks.jsonl"
+        ]
+      },
+      "offlineReliability": {
+        "status": "partial",
+        "score": null,
+        "evidence": [
+          "reports/academic-excellence/offline-batch-2.json"
+        ]
+      }
+    },
+    "criticalIssues": [],
+    "independentReview": {
+      "status": "pending",
+      "evidence": ""
+    }
+  }
+]

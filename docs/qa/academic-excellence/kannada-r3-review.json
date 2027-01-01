@@ -1,0 +1,26 @@
+[
+  {
+    "resourceId": "grade-9-kannada-r3-reviewed-grid-academic",
+    "sha256": "c2c9824d975b663328e5f59581aaf88a185af73a7f1e89e4f33e316c620bc81f",
+    "academicReview": "partial",
+    "syllabusCoverage": "unverified",
+    "source": "Supplied annual examination portions, R3 Kannada lines 12–16",
+    "scope": "R3 text reads ಆದರ್ಶ ಮಾನವ ವಯಕ್ತಿತವ and ಹ ಮ್ಮರ. Normalisation to ವ್ಯಕ್ತಿತ್ವ and possible ಹೆಮ್ಮರ are tentative. No matching textbook chapter or poem verified. School assignments 172 and 008 belong to separate annual list and are optional only."
+  },
+  {
+    "resourceId": "grade-9-kannada-r3-reviewed-grid-revision",
+    "sha256": "4a8823b3fd46054ee7e0d1cec60b18ba839b8c23d8f7b784a43d151be6bed967",
+    "academicReview": "partial",
+    "syllabusCoverage": "unverified",
+    "source": "Supplied annual examination portions, R3 Kannada lines 12–16",
+    "scope": "R3 text reads ಆದರ್ಶ ಮಾನವ ವಯಕ್ತಿತವ and ಹ ಮ್ಮರ. Normalisation to ವ್ಯಕ್ತಿತ್ವ and possible ಹೆಮ್ಮರ are tentative. No matching textbook chapter or poem verified. School assignments 172 and 008 belong to separate annual list and are optional only."
+  },
+  {
+    "resourceId": "grade-9-kannada-r3-reviewed-grid-recall",
+    "sha256": "aa0eddfe4f2bdcdaae3fcf236d8cc1c1eb60af44fcf7edad3eed6f117040620c",
+    "academicReview": "partial",
+    "syllabusCoverage": "unverified",
+    "source": "Supplied annual examination portions, R3 Kannada lines 12–16",
+    "scope": "R3 text reads ಆದರ್ಶ ಮಾನವ ವಯಕ್ತಿತವ and ಹ ಮ್ಮರ. Normalisation to ವ್ಯಕ್ತಿತ್ವ and possible ಹೆಮ್ಮರ are tentative. No matching textbook chapter or poem verified. School assignments 172 and 008 belong to separate annual list and are optional only."
+  }
+]

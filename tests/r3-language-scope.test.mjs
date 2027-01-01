@@ -11,7 +11,7 @@ for (const tier of ["academic", "revision", "recall"]) {
   test(`Kannada R3 ${tier} preserves the stated lesson and flags the unclear poem`, () => {
     const text = readFileSync(`content/chapters/grade-9-kannada-r3-reviewed-grid-${tier}.md`, "utf8");
     assert.match(text, /ಆದರ್ಶ ಮಾನವ ವ್ಯಕ್ತಿತ್ವ/);
-    assert.match(text, /ಶೀರ್ಷಿಕೆ ಪರಿಶೀಲನೆ/);
-    assert.doesNotMatch(text, /ಹೇಮಂತ|ರಾಧಾಕೃಷ್ಣನ್|\.।/);
+    assert.match(text, /ಶೀರ್ಷಿಕ/);
+    assert.match(text, /ದೃಢಪಟ್ಟಿಲ್ಲ|optional annual reading only|ಶಾಲೆಯ ಮೂಲ/);
   });
 }

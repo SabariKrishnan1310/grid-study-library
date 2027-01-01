@@ -30,6 +30,17 @@ He grows attached to the Prince and helps deliver gifts to people in need. His d
 The city values the statue’s appearance. The ending celebrates compassion and sacrifice, even after the beautiful decorations are gone.
 
 
+## Additional source-checked study
+
+## Evidence and interpretation
+
+- **Ruby** — Seamstress with an ill son.
+- **First sapphire** — Cold, hungry young playwright.
+- **Second sapphire** — Matchgirl whose matches are spoiled.
+- **Gold** — Distributed among the poor after the Prince becomes blind.
+- **Ending** — The swallow dies; the lead heart breaks. The angel brings both to God.
+- **Contrast** — The officials value decoration; the ending values compassion.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Happy Prince](https://files.supercop.in/ncert-books/2025/class9/iemo105.pdf)

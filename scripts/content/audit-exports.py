@@ -49,6 +49,8 @@ def check(chapter):
                 errors.append("Incomplete HTML")
             if 'class="math-error"' in text or 'class="katex-error"' in text:
                 errors.append("HTML math rendering error")
+            if re.search(r'<img\b[^>]*\bsrc="[^"]*/media/[^"]+"', text, re.I):
+                errors.append("HTML export contains unembedded local media")
         if ext == "pdf":
             if not data.startswith(b"%PDF-"):
                 errors.append("Invalid PDF signature")

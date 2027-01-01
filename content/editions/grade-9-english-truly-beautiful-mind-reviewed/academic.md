@@ -12,7 +12,7 @@ Einstein studies in Switzerland and later works at the patent office. Thinking a
 
 ## Scientific contribution
 
-His work on relativity changes how physicists understand space and time. The chapter also refers to his Nobel recognition for the photoelectric effect. Keep the prize distinct from the theory of relativity.
+His work on relativity changes how physicists understand space and time. The chapter mentions the 1921 Nobel Prize. The Nobel citation recognised his work on the photoelectric effect. Keep this distinction separate from the theory of relativity.
 
 ## War and responsibility
 
@@ -28,6 +28,9 @@ The title combines intellectual brilliance with concern for humanity. A strong a
 
 Einstein’s original scientific thinking is paired with concern about war and peace. The title values his intellect and his humanitarian commitments.
 
-### What was his Nobel Prize associated with?
+### Why did Einstein write to President Roosevelt in 1939?
 
-The chapter identifies his work on the photoelectric effect. His wider scientific fame also rests on relativity.
+The chapter mentions the 1921 Nobel Prize. Einstein and his colleagues feared Nazi Germany might develop an atomic bomb. The letter warned Roosevelt of this danger.
+
+
+[Nobel Prize in Physics 1921 · citation context](https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2001-4.pdf)

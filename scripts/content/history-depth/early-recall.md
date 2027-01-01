@@ -1,0 +1,17 @@
+## Retrieve without looking
+
+1. What can an artefact tell us, and why does its layer matter?
+2. How do Palaeolithic, Mesolithic and Neolithic ways of life differ?
+3. What does Chalcolithic mean?
+4. Name one feature of Mehrgarh, Burzahom and Bhimbetka.
+5. Which rivers supported the four early urban regions?
+6. Why can a Harappan seal not yet tell us the meaning of its inscription?
+
+## Check your answers
+
+- **Context** links finds to a place and period. Disturbed layers can mislead.
+- **Palaeolithic** · hunting and gathering. **Mesolithic** · frequent use of microliths. **Neolithic** · food production and, in many places, settled life.
+- **Chalcolithic** · copper and stone used together.
+- **Mehrgarh** · early farming. **Burzahom** · pit dwellings. **Bhimbetka** · rock shelters and paintings.
+- **Indus** · Harappan region. **Tigris–Euphrates** · Mesopotamia. **Nile** · Egypt. **Huang He** · early China.
+- The Harappan script remains undeciphered. Its exact language and meaning are uncertain.

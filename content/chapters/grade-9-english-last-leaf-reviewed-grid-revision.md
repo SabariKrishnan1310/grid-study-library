@@ -30,6 +30,17 @@ The painted leaf convinces Johnsy that it has survived the storm and helps resto
 The leaf appears to endure the storm. She reconsiders her fatalistic belief and begins to hope for recovery.
 
 
+## Additional source-checked study
+
+## Evidence and interpretation
+
+- **Belief** — Johnsy links her survival to the last falling ivy leaf.
+- **Support** — Sue cares for her; the doctor attends her.
+- **Storm** — The painted leaf appears to survive repeated wind and rain.
+- **Clues** — Ladder, lantern, brushes, green and yellow paint.
+- **Masterpiece** — Behrman dies of pneumonia after painting the leaf; his art helps restore hope.
+- **Technique** — The final revelation changes the meaning of earlier scenes.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Last Leaf](https://files.supercop.in/ncert-books/2025/class9/iemo107.pdf)

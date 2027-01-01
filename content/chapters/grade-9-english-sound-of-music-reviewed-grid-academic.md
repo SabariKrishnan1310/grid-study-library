@@ -42,6 +42,24 @@ He encouraged her to experience pitch and sound through bodily vibrations. She p
 His disciplined training and performances brought the shehnai to concert stages in India and abroad while preserving its connection with Benares.
 
 
+## Additional source-checked study
+
+### Evelyn’s path
+
+Her mother first noticed a hearing difficulty when Evelyn was eight. By eleven, a specialist found severe impairment linked to gradual nerve damage. Ron Forbes tuned two drums to different notes and encouraged her to sense their vibrations. She felt the higher and lower sounds in different parts of her body.
+
+At seventeen she entered the Royal Academy of Music in London. Her three-year course led to major awards, and she moved from orchestral work towards solo performance. On a wooden platform she removed her shoes to feel vibrations through her feet. Her free concerts in prisons and hospitals and classes for young musicians show how she shared music.
+
+### Bismillah’s path
+
+The chapter recounts the traditional story of a barber improving the pungi and playing the new instrument in the Shah’s chambers. The shehnai became associated with auspicious occasions. Bismillah learned from his uncle Ali Bux in Benares and practised near temples and the Ganga.
+
+All India Radio in Lucknow gave him a major opportunity in 1938. He played Raag Kafi from the Red Fort on 15 August 1947. International performances and the Bharat Ratna in 2001 mark his recognition. His reluctance to settle in the USA shows how deeply he valued Benares and the Ganga.
+
+### Compare the biographies
+
+Evelyn’s training shows how a musician can develop a distinctive way to sense sound. Bismillah’s career shows how an artist can bring a traditional instrument to wider audiences. Both sustained disciplined practice; their achievements should be explained through specific actions rather than a general claim about talent.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · The Sound of Music](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

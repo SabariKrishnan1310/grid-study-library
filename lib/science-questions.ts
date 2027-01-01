@@ -162,8 +162,9 @@ export const scienceQuestions: PracticeQuestion[] = [
     "explanation": "The lowest common multiple of 3 and 2 is 6. Two aluminium ions balance three oxide ions, so the formula is Al₂O₃.",
     "type": "Written response",
     "criteria": [
-      "The lowest common multiple of 3 and 2 is 6. Two aluminium ions balance three oxide ions, so the formula is Al₂O₃.",
-      "Connect the explanation to the concept asked in the question."
+      "Identifies Al³⁺ and O²⁻ as the ions.",
+      "Balances total charge using two aluminium ions and three oxide ions.",
+      "Writes the simplest neutral formula Al₂O₃."
     ]
   },
   {
@@ -172,15 +173,15 @@ export const scienceQuestions: PracticeQuestion[] = [
     "topic": "Structure of Atom",
     "chapter": "grade-9-chemistry-atom-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "How many neutrons does an atom with A = 35 and Z = 17 have?",
+    "prompt": "A neutral chlorine atom has atomic number 17. How many electrons does Cl⁻ have?",
     "options": [
+      "16",
       "17",
-      "35",
-      "52",
-      "18"
+      "18",
+      "35"
     ],
     "answer": "18",
-    "explanation": "Neutrons = mass number − atomic number = 35 − 17 = 18.",
+    "explanation": "A neutral atom has 17 electrons. The −1 ion has gained one electron, so it has 18; its proton number remains 17.",
     "type": "MCQ"
   },
   {
@@ -195,8 +196,9 @@ export const scienceQuestions: PracticeQuestion[] = [
     "explanation": "It has 17 protons, 17 electrons if neutral, and 35 − 17 = 18 neutrons.",
     "type": "Written response",
     "criteria": [
-      "It has 17 protons, 17 electrons if neutral, and 35 − 17 = 18 neutrons.",
-      "Connect the explanation to the concept asked in the question."
+      "Identifies 17 protons from Z = 17.",
+      "Identifies 17 electrons for the neutral atom.",
+      "Calculates 35 − 17 = 18 neutrons."
     ]
   },
   {
@@ -205,15 +207,15 @@ export const scienceQuestions: PracticeQuestion[] = [
     "topic": "Exploration of Mixtures and Their Separation Techniques",
     "chapter": "grade-9-chemistry-mixtures-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "A mixture contains iron filings and dry sand. Which property allows the iron to be removed with a magnet?",
+    "prompt": "A solution contains 5 g of solute in 200 mL of final solution. What is its mass/volume percentage?",
     "options": [
-      "Solubility in water",
-      "Particle size",
-      "Magnetism",
-      "Boiling point"
+      "0.025% (m/v)",
+      "2.5% (m/v)",
+      "5% (m/v)",
+      "40% (m/v)"
     ],
-    "answer": "Magnetism",
-    "explanation": "Iron is attracted to a magnet while ordinary sand is not. Magnetic separation exploits this difference.",
+    "answer": "2.5% (m/v)",
+    "explanation": "Mass/volume percentage is grams of solute per 100 mL of solution. (5/200) × 100 = 2.5 g per 100 mL, or 2.5% (m/v).",
     "type": "MCQ"
   },
   {
@@ -228,8 +230,9 @@ export const scienceQuestions: PracticeQuestion[] = [
     "explanation": "Distil the solution to collect condensed water. Salt remains in the vessel, with suitable care to avoid overheating.",
     "type": "Written response",
     "criteria": [
-      "Distil the solution to collect condensed water. Salt remains in the vessel, with suitable care to avoid overheating.",
-      "Connect the explanation to the concept asked in the question."
+      "Identifies distillation as the method.",
+      "Explains that water vapour is cooled and collected as liquid.",
+      "Identifies salt as the non-volatile residue left in the vessel."
     ]
   },
   {

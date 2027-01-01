@@ -22,6 +22,16 @@ kind: "Revision"
 - What is the story’s central contrast?
 
 
+## Additional source-checked study
+
+## Recall the evidence
+
+- Ruby → seamstress and sick son.
+- Sapphires → playwright, matchgirl.
+- Gold → the poor.
+- Egypt postponed; swallow stays.
+- Lead heart and dead bird → the two precious things.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Happy Prince](https://files.supercop.in/ncert-books/2025/class9/iemo105.pdf)

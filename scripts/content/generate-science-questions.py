@@ -24,4 +24,7 @@ for i,(slug,title,subject,source,labels,sections,qa) in enumerate(rows):
  q,a,wrong=choices[slug]; opts=[a]+wrong; offset=i%4;opts=opts[offset:]+opts[:offset]
  out.append(dict(id='grid-science-'+slug+'-mcq',subject=subject,topic=title,chapter=chapter,difficulty='Standard',prompt=q,options=opts,answer=a,explanation=explanations[slug],type='MCQ'))
  out.append(dict(id='grid-science-'+slug+'-written',subject=subject,topic=title,chapter=chapter,difficulty='Challenge',prompt=qa[0],options=[],answer=qa[1],explanation=qa[1],type='Written response',criteria=[qa[1], 'Connect the explanation to the concept asked in the question.']))
+# Source-reviewed questions take precedence over the initial template.
+overrides=json.loads((root/'scripts/content/science-question-overrides.json').read_text())
+out=[overrides.get(q['id'],q) for q in out]
 (root/'lib/science-questions.ts').write_text('import type { PracticeQuestion } from "./practice-data";\n\nexport const scienceQuestions: PracticeQuestion[] = '+json.dumps(out,ensure_ascii=False,indent=2)+';\n')

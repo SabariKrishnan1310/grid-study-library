@@ -18,6 +18,6 @@
 
 Einstein’s original scientific thinking is paired with concern about war and peace. The title values his intellect and his humanitarian commitments.
 
-**What was his Nobel Prize associated with?**
+**Why did Einstein write to President Roosevelt in 1939?**
 
-The chapter identifies his work on the photoelectric effect. His wider scientific fame also rests on relativity.
+Einstein and his colleagues feared Nazi Germany might develop an atomic bomb. The letter warned Roosevelt of this danger.

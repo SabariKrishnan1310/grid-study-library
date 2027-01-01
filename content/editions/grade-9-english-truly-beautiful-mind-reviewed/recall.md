@@ -11,4 +11,4 @@
 ## Test yourself
 
 - Why is the title appropriate?
-- What was his Nobel Prize associated with?
+- Why did Einstein write to President Roosevelt in 1939?

@@ -13,6 +13,6 @@ test("maths editions and question bank cover each syllabus chapter",()=>{
    assert.ok(published.includes(source));
    assert.ok(source.includes("grid-maths-"+slug+".svg"));
   }
-  assert.equal(mathsQuestions.filter(q=>q.chapter===id+"-grid-academic").length,2);
+  assert.equal(mathsQuestions.filter(q=>q.chapter===id+"-grid-academic").length,slug==="probability"?4:2);
  }
 });

@@ -22,6 +22,15 @@ kind: "Revision"
 - How is humour created on the train?
 
 
+## Additional source-checked study
+
+## Recall the evidence
+
+- Five rupees to buy, three to sell back.
+- Canvas kit-bag, dog fare, free tortoise.
+- Bath imitation, kettle danger, stolen pulao.
+- Circular ending, affection mixed with practical limits.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Adventures of Toto](https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf)

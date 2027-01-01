@@ -42,6 +42,22 @@ She became the first woman to scale Everest twice. Her story also highlights tra
 She trained far from home, separated from her mother and faced pressure from other trainees. She continued developing her tennis skills.
 
 
+## Additional source-checked study
+
+### Santosh Yadav, the prescribed account
+
+Santosh grew up in Joniyawas in Haryana as the sixth child, with five older brothers. Her grandmother welcomed the prospect of a daughter. Santosh challenged expectations about girls’ education and insisted on going to school.
+
+From her hostel she saw climbers in the Aravalli Hills. She joined them, saved money and enrolled at the Nehru Institute of Mountaineering in Uttarkashi. In 1992 she climbed Everest at about twenty. She shared oxygen with Mohan Singh, helping save him. Within twelve months she joined an Indo-Nepalese Women’s Expedition and climbed Everest again. The chapter also describes her environmental concern and the Padma Shri.
+
+### Additional reading, Maria Sharapova
+
+Maria went to the United States with her father for tennis training before she turned ten. Visa restrictions kept her mother in Siberia for two years. Older trainees mistreated her, and she describes becoming determined to continue. She won the Wimbledon women’s singles title in 2004 and reached world number one in 2005. The school portion names Santosh; treat Maria as additional textbook reading.
+
+### Compare with evidence
+
+Santosh’s choices about education and mountaineering show independence. Her oxygen-sharing illustrates responsibility for teammates. Maria’s account highlights separation and the pressures of training. Compare their actions without implying that hardship alone guarantees success.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · Reach for the Top](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

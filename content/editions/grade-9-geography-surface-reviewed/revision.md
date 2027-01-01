@@ -1,31 +1,17 @@
-## Revision outline
+## Processes and landforms
 
-- **Earth’s interior** · Earth has a crust, mantle and core.
+- **Convergent** plates approach. Collision can build mountains and subduction can produce volcanoes. **Divergent** plates separate. **Transform** plates slide past each other.
+- **Weathering** breaks down rock in place. Physical weathering changes size, chemical weathering changes minerals, and organisms can contribute to either.
+- **Erosion and transport** remove and move material. **Deposition** occurs when the agent can no longer carry it.
+- **Rivers** erode outer meander banks and deposit on inner banks. A cut-off bend can become an oxbow lake. Deltas form where sediment accumulates near some river mouths.
+- **Waves** can form cliffs, caves, arches and stacks through erosion. Deposition can build beaches.
+- **Glaciers** carve U-shaped valleys and leave moraines. **Wind** moves sand into dunes. **Groundwater** dissolves limestone to form karst features.
 
-- **Plate boundaries** · At convergent boundaries plates move toward each other.
+## Hazards and decisions
 
-- **Internal and external forces** · Internal processes include tectonic movement and volcanism.
+- **Landslide** · rock or soil moves downslope. Rain and slope cutting can increase instability.
+- **Avalanche** · snow moves rapidly downslope, often after a weak layer fails.
+- **GLOF** · sudden release of water from a glacial lake.
+- Match measures to the risk. Drainage may improve slope stability, while warnings and evacuation reduce exposure.
 
-- **Weathering** · Physical weathering breaks rock without changing its mineral composition.
-
-- **Erosion and deposition** · Erosion removes and transports material.
-
-- **Rivers and coasts** · Rivers can cut valleys and waterfalls, erode outer meander bends and deposit sediment on inner bends.
-
-- **Glaciers, wind and groundwater** · Glaciers erode U-shaped valleys and deposit debris as moraines.
-
-- **Hazards and responses** · Landslides move rock or soil down slopes.
-
-- **Worked application** · After prolonged rain, debris blocks a mountain road.
-
-## Key ideas
-
-- Lithosphere · rigid plates over deformable mantle.
-
-- Convergent · together. Divergent · apart. Transform · slide.
-
-- Weathering breaks down in place. Erosion transports.
-
-- Rivers, waves, glaciers, wind and groundwater shape landforms.
-
-- Landslides, avalanches and outburst floods have distinct causes.
+![Study model for Shaping of Earth’s Surface](__GRID_BASE__/media/grid-social-surface.svg)

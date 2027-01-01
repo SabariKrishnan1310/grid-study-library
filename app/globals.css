@@ -2855,3 +2855,35 @@ a[data-study-link]:focus-visible {
 .mobile-contents > summary {
   scroll-margin-top: 110px;
 }
+
+.probability-lab {
+  margin: 2rem 0;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--ink);
+}
+.probability-lab h2 { margin-top: .25rem; }
+.probability-lab-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 1rem 0;
+}
+.probability-lab button, .probability-lab select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .45rem .7rem;
+}
+.probability-lab button:disabled { opacity: .55; }
+.probability-lab-select { display: flex; align-items: center; gap: .7rem; }
+.probability-lab table { width: 100%; }
+.probability-lab caption { text-align: left; font-weight: 600; }
+.probability-lab :is(button, select):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}

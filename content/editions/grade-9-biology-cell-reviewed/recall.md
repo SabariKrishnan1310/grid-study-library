@@ -12,8 +12,17 @@
 
 - **Worked application** — A plant cell placed in concentrated salt solution loses water by osmosis.
 
-![The Fundamental Unit of Life teaching diagram: Cell boundary, Cytoplasm, Genetic control](__GRID_BASE__/media/grid-science-cell.svg)
+![Labelled plant cell](__GRID_BASE__/media/biology/plant-cell.svg)
+
+*[LadyofHats, Plant cell structure, public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg).*
 
 ## Recall question
 
 Why does a plant cell resist bursting in dilute water?
+
+
+## Rapid recall
+
+- Wall or membrane controls exchange? Membrane.
+- What is plasmolysis? Shrinkage of cell contents away from the wall after water loss.
+- Does a root cell always have chloroplasts? No.

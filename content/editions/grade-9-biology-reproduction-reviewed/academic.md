@@ -1,6 +1,8 @@
 ## Visual model
 
-![Reproduction: How Life Continues teaching diagram: Parent organism, Asexual or sexual process, New organism](__GRID_BASE__/media/grid-science-reproduction.svg)
+![Flower anatomy showing petal, sepal, stamen and pistil](__GRID_BASE__/media/biology/flower-anatomy.png)
+
+*[Pearson Scott Foresman, Flower Anatomy, public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flower_Anatomy_(PSF).png).* *The pistil includes the stigma, style and ovary. Pollination is the transfer of pollen to the stigma.*
 
 ## Continuity
 
@@ -51,6 +53,22 @@ Reliable information, consent and access to qualified healthcare support reprodu
 ## Comparing modes
 
 Amoeba can reproduce by binary fission, while yeast can reproduce by budding. These are examples of asexual reproduction. Sexual reproduction combines genetic material from gametes, creating opportunities for variation.
+
+## Flowering plant sequence
+
+The stamen consists of an anther and filament. The carpel contains the stigma, style and ovary; ovules develop within the ovary. Pollination moves pollen to a stigma. A compatible pollen grain can germinate and form a tube through the style. Fertilisation occurs when a male gamete fuses with the egg inside the ovule. The zygote develops into an embryo; the ovule generally becomes a seed and the ovary develops into a fruit.
+
+Self-pollination occurs within a flower or between flowers on the same plant. Cross-pollination occurs between plants of the same species. Wind and animals can carry pollen. Cross-pollination can bring together different genetic combinations, although the outcome depends on the plants involved.
+
+## Compare animal reproduction
+
+In external fertilisation, gametes unite outside the body, commonly in water. In internal fertilisation, they unite inside the reproductive tract. In humans, sperm travel through ducts and eggs are released from ovaries. Fertilisation usually occurs in an oviduct. Implantation occurs when an early embryo attaches to the uterine lining.
+
+Puberty involves hormonal changes and varies in timing. The menstrual cycle prepares the uterine lining for a possible pregnancy. If pregnancy does not occur, the lining is shed during menstruation. A cycle is not exactly 28 days for everyone. Seek accurate, age-appropriate healthcare information for personal questions.
+
+## Worked reasoning
+
+A strawberry runner can produce a new plant without gamete fusion. This is vegetative propagation. A strawberry seed develops following fertilisation and can contain a new combination of inherited traits. Both processes contribute to continuity, but sexual reproduction generally increases variation among offspring.
 
 ## Diagnose a misconception
 

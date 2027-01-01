@@ -19,14 +19,24 @@ kind: "Revision"
 
 - **Worked calculation** — For water, using H = 1 and O = 16, molar mass is 2(1) + 16 = 18 g/mol.
 
-![Atoms and Molecules teaching diagram: Atoms, Chemical bonds, Molecules and ions](__GRID_BASE__/media/grid-science-atoms-molecules.svg)
+![Ball-and-stick model of water](__GRID_BASE__/media/chemistry/water.png)
+
+*[Ben Mills, Water-3D-balls-A, public domain](https://commons.wikimedia.org/wiki/File:Water-3D-balls-A.png).*
 
 ## Recall question
 
 Find the formula for aluminium oxide using Al³⁺ and O²⁻.
 
 
+## Rapid recall
+
+- Water molar mass using rounded atomic masses? 18 g/mol.
+- Formula of calcium phosphate? Ca₃(PO₄)₂.
+- Atoms in 3H₂O? Six H and three O.
+
+
 ## Source references
 
 - Entrar Chemistry assignment 224
-- GRID original worked examples and diagrams
+- GRID original explanations and worked examples
+- Ben Mills, Water-3D-balls-A, public domain — https://commons.wikimedia.org/wiki/File:Water-3D-balls-A.png

@@ -28,3 +28,7 @@ for slug,title,source,kind,labels,sections,qa in rows:
             else: recall += '\n' + extra.read_text()
     for tier,body in [('academic',academic),('revision',revision),('recall',recall)]:
         (folder/(tier+'.md')).write_text(body)
+
+# Refresh the source-expanded probability family after the base editions.
+import subprocess, sys
+subprocess.run([sys.executable, str(ROOT / "scripts/content/refresh-maths-probability.py")], check=True)

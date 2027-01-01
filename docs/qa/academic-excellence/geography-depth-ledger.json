@@ -1,0 +1,74 @@
+[
+  {
+    "resourceId": "grade-9-geography-surface-reviewed-grid-academic",
+    "subject": "Geography",
+    "sha256": "01248c61883bf03c2224a71cd235d3ca58c578ab4c94117402f38b777d971436",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Plate movements, weathering, river/coastal/glacial/wind/groundwater landforms and hazards with NCERT Understanding Society Grade 9 Part I chapter 2 and supplied school handouts 156 and 157. Checked worked rainfall arithmetic and diagram applicability where relevant. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf",
+      "Entrar Grade 9 Social Studies assignments 156 and 157"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-surface-reviewed-grid-revision",
+    "subject": "Geography",
+    "sha256": "76711b8531b08f6061d7127c167b206f4105a931ca90f2f9776dd923e11f9db9",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Plate movements, weathering, river/coastal/glacial/wind/groundwater landforms and hazards with NCERT Understanding Society Grade 9 Part I chapter 2 and supplied school handouts 156 and 157. Checked worked rainfall arithmetic and diagram applicability where relevant. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf",
+      "Entrar Grade 9 Social Studies assignments 156 and 157"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-surface-reviewed-grid-recall",
+    "subject": "Geography",
+    "sha256": "b00a5c5ac5ef5e182b313a1f1e0df0ce854c2355bc032a79d938e6ebeda90c24",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Plate movements, weathering, river/coastal/glacial/wind/groundwater landforms and hazards with NCERT Understanding Society Grade 9 Part I chapter 2 and supplied school handouts 156 and 157. Checked worked rainfall arithmetic and diagram applicability where relevant. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-2.pdf",
+      "Entrar Grade 9 Social Studies assignments 156 and 157"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-climate-reviewed-grid-academic",
+    "subject": "Geography",
+    "sha256": "814047488a93db99b5852662b152f5f8c829243e1dc91925f0e3b67c08b2e276",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Atmospheric layers, heating and wind, monsoon, climate-table calculations and climate change with NCERT Understanding Society Grade 9 Part I chapter 3 and supplied school handouts 087. Checked worked rainfall arithmetic and diagram applicability where relevant. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf",
+      "Entrar Grade 9 Social Studies assignments 087"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-climate-reviewed-grid-revision",
+    "subject": "Geography",
+    "sha256": "4a3d2cb5cd08de68bc7bb604d8445f8235fe67137f9b22bf00fb3c804f34a92b",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Atmospheric layers, heating and wind, monsoon, climate-table calculations and climate change with NCERT Understanding Society Grade 9 Part I chapter 3 and supplied school handouts 087. Checked worked rainfall arithmetic and diagram applicability where relevant. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf",
+      "Entrar Grade 9 Social Studies assignments 087"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-geography-climate-reviewed-grid-recall",
+    "subject": "Geography",
+    "sha256": "4d477249d9cab78251a49aefa9aa9ef4ff5acc6a65386c6f91443f6eba2b0f1b",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Atmospheric layers, heating and wind, monsoon, climate-table calculations and climate change with NCERT Understanding Society Grade 9 Part I chapter 3 and supplied school handouts 087. Checked worked rainfall arithmetic and diagram applicability where relevant. Independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-3.pdf",
+      "Entrar Grade 9 Social Studies assignments 087"
+    ],
+    "score": null
+  }
+]

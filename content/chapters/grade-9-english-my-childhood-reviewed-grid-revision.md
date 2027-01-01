@@ -32,6 +32,16 @@ The teacher separates Kalam from his friend because of religious difference. Lak
 His support for further study encourages independence. He accepts the difficulty of separation so that Kalam can pursue learning.
 
 
+## Additional source-checked study
+
+### Evidence to recall
+
+- **Family** — Father’s honesty and discipline; mother’s kindness.
+- **Work** — Tamarind seeds, then newspaper bundles with Samsuddin.
+- **Classroom** — New teacher separates Kalam and Ramanadha; Lakshmana Sastry intervenes.
+- **Meal** — Iyer serves Kalam; his wife serves him on the next visit.
+- **Departure** — Father supports study in Ramanathapuram and uses the seagull image.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · My Childhood](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import Link from "./grid-link";
+import { ProbabilityLab } from "./probability-lab";
 import {
   ArrowLeft,
   Bookmark,
@@ -271,6 +272,9 @@ export function Reader({
             <div className="reader-rule" />
           </div>
           {children}
+          {(/^(grade-9-maths-probability-reviewed-grid|grade-9-probability-guided)-(academic|revision|recall)$/).test(c.id) && (
+            <ProbabilityLab key={c.id} />
+          )}
           <div className="reader-end no-print">
             <BookOpen size={19} />
             <span>Resource complete</span>

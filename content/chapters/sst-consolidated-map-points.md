@@ -12,6 +12,28 @@
 }
 ---
 
+## How to read this map
+
+Use the numbered key to revise the places in the supplied history maps. The outline and routes are schematic. Historical sites and territories do not necessarily follow present-day boundaries. The original PDF is available below for printing.
+
+| No. | Place | Association in the school maps |
+| --- | --- | --- |
+| 01 | Taxila / Takshashila | Gandhara capital and a historical centre of learning |
+| 02 | Hastinapura | Kuru capital |
+| 03 | Viratnagara | Matsya capital |
+| 04 | Sravasti | Kosala capital |
+| 05 | Kausambi | Vatsa capital |
+| 06 | Rajagriha | Magadha capital |
+| 07 | Nalanda | Historical centre of learning |
+| 08 | Vaishali | Trade centre |
+| 09 | Pataliputra | Trade centre |
+| 10 | Ujjayini | Trade centre |
+| 11 | Arikamedu | Trade centre near present-day Puducherry |
+
+The school trade-route map shows connections involving Ujjayini, Pataliputra, Vaishali and Arikamedu. Trace the lines in the source map before drawing your own. The consolidated route is illustrative, and the precise course of ancient routes can vary by period.
+
+**Practice** Locate the six Janapada capitals, then distinguish the two learning centres and four trade centres. Taxila appears in more than one category.
+
 ## Page 1
 
 Taxila / Takshashila

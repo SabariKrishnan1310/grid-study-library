@@ -19,14 +19,24 @@ kind: "Revision"
 
 - **Electronic configuration** — For the first twenty elements, use the shell arrangement taught in class.
 
-![Structure of Atom teaching diagram: Nucleus, Electron shells, Atomic identity](__GRID_BASE__/media/grid-science-atom.svg)
+![Historical Bohr model of hydrogen](__GRID_BASE__/media/chemistry/bohr-hydrogen.jpg)
+
+*[Jia.liu, Bohr model, public domain](https://commons.wikimedia.org/wiki/File:Bohr_model.jpg).* The circular orbit is a historical model; modern quantum theory describes electron probabilities.
 
 ## Recall question
 
 An atom has Z = 17 and A = 35. Find its particles.
 
 
+## Rapid recall
+
+- What changes when an atom forms an ion? Electron count.
+- Same Z, different A? Isotopes.
+- Maximum capacity of shell n? 2n².
+
+
 ## Source references
 
 - Entrar Chemistry assignment 158
-- GRID original worked examples and diagrams
+- GRID original explanations and worked examples
+- Jia.liu, Bohr model, public domain — https://commons.wikimedia.org/wiki/File:Bohr_model.jpg

@@ -12,7 +12,9 @@
 
 - **Worked separation** — For sand and salt, add water to dissolve salt, filter out sand and recover salt from the filtrate by evaporation or crystallisation. State which property makes each stage possible.
 
-![Exploration of Mixtures and Their Separation Techniques teaching diagram: Identify the mixture, Choose a property, Separate and check](__GRID_BASE__/media/grid-science-mixtures.svg)
+![Numbered simple distillation apparatus](__GRID_BASE__/media/chemistry/distillation.png)
+
+*[Quantockgoblin, Simple distillation apparatus, public domain](https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.png).* In the figure, 2 is the boiling vessel, 5 the condenser and 8 the receiving flask.
 
 ## Check your understanding
 
@@ -23,3 +25,9 @@ Distil the solution to collect condensed water. Salt remains in the vessel, with
 ## Concentration and separation
 
 Mass percentage = (mass of solute / mass of solution) × 100. Mass/volume percentage uses grams per 100 mL of solution; volume/volume percentage uses mL per 100 mL. A coagulant can aggregate fine particles before further treatment.
+
+## Concentration and separation checks
+
+- 12 g solute + 88 g solvent gives 12% by mass.
+- 5 g solute in 200 mL of solution gives 2.5% (m/v).
+- On cooling a saturated solution, use the difference in solubilities at the two temperatures to estimate crystal mass when solvent mass is unchanged.

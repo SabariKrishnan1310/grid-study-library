@@ -75,3 +75,37 @@ questions 121–140 were missing complete predicates or clear verb choices.
 Questions 252, 253, 255, 256 and 259 had time-reference answers inconsistent with
 the stated reporting date. These were corrected with regression checks for the
 time-reference items. The remaining deck answers require further review.
+
+## Moments narrative evidence
+
+The four school-prescribed Moments stories were checked against the complete
+NCERT 2025–26 chapter copies: [Toto](https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf),
+[The Happy Prince](https://files.supercop.in/ncert-books/2025/class9/iemo105.pdf),
+[The Last Leaf](https://files.supercop.in/ncert-books/2025/class9/iemo107.pdf)
+and [The Beggar](https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf).
+The academic, revision and recall editions now identify specific events,
+objects, endings and interpretive evidence. Two redundant written questions
+were replaced with distinct questions about the railway exchange and the
+delayed revelation in The Last Leaf. The latter distinguishes hope in the
+story from a medical cure for pneumonia.
+
+The checks cover narrative accuracy and selected interpretation, not every
+textbook exercise or exact equivalence to the school edition. The ledger
+therefore retains partial status. Run `python scripts/content/expand-moments-review.py`
+to reapply the source supplements and refresh their hashes. Run
+`node --test tests/moments-review.test.mjs` to check the 12 source hashes and
+the 12 linked questions.
+
+## Beehive prose narrative evidence
+
+The four prescribed prose families were compared with the
+[NCERT Beehive Class IX textbook copy](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf).
+The review covers named people, sequence, dates, incidents and selected
+interpretations in The Sound of Music, A Truly Beautiful Mind, My Childhood
+and Reach for the Top. The last family labels Maria Sharapova as additional
+reading because the school portion names Santosh Yadav. All three study
+tiers have specific evidence and retrieval cues. The full textbook exercises
+and equivalence to the school edition remain unverified.
+
+Run `python scripts/content/expand-beehive-prose-review.py` to reapply the
+supplements and refresh the corresponding partial-review ledger hashes.

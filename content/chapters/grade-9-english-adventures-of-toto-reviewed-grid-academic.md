@@ -42,6 +42,20 @@ His destructive behaviour caused repeated trouble and expense. Grandfather could
 The concealed monkey is discovered and the ticket collector treats him as a chargeable passenger. The unexpected rule-based exchange is comic.
 
 
+## Additional source-checked study
+
+## Narrative evidence and interpretation
+
+Grandfather pays five rupees to the tonga-driver. Toto tears the wallpaper and the narrator’s blazer while hidden from Grandmother. The family’s attempt to conceal a new animal makes the early damage especially comic. Toto later bothers the other animals, including Nana the donkey.
+
+On the trip to Saharanpur to collect his pension, Grandfather carries Toto in a canvas kit-bag. The ticket collector charges three rupees by classifying him as a dog, then charges nothing for the tortoise because it is not a dog. The contrast exposes the absurdity of the rule as applied.
+
+Toto copies the narrator’s bathing habits and nearly boils himself in a kettle. At lunch he steals the pulao, eats in the jackfruit tree and breaks the dish. The family cannot afford repeated losses. Selling him back for three rupees leaves Grandfather with a loss of two rupees on the purchase alone.
+
+### Evidence-based response
+
+The narrator balances affection with criticism. Toto’s lively intelligence makes him entertaining, yet the torn clothes and broken dishes make him unsuitable as a long-term pet for this household. The return to the same seller gives the story a circular ending.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Adventures of Toto](https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf)

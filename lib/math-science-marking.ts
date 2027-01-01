@@ -85,9 +85,9 @@ export const mathScienceMarking: Record<string, string[]> = {
     "Obtains 60°"
   ],
   "grid-maths-probability-written": [
-    "Identifies outcomes 1 and 2",
-    "Uses six equally likely outcomes",
-    "Simplifies 2/6 to 1/3"
+    "Identify the two paths, blue-red and red-blue.",
+    "Calculate 2/9 for each path using replacement.",
+    "Add the disjoint probabilities to obtain 4/9."
   ],
   "grid-maths-sequences-written": [
     "Identifies first term 2 and ratio 3",

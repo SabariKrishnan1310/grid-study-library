@@ -10,8 +10,17 @@
 
 - **Compare and apply** — A root tip grows because its apical meristem divides.
 
-![Tissues in Action teaching diagram: Cells, Tissues, Organ function](__GRID_BASE__/media/grid-science-tissues.svg)
+![Nervous, smooth muscle, bone and cartilage tissue illustrations](__GRID_BASE__/media/biology/animal-tissues.jpg)
+
+*[Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg).* *Panels, clockwise from top left: nervous tissue, smooth muscle, cartilage and bone.*
 
 ## Recall question
 
 How do xylem and phloem differ?
+
+
+## Rapid recall
+
+- Which tissue carries sugars? Phloem.
+- Which tissue allows rapid gas exchange in air sacs? Thin epithelium.
+- Which joint allows head rotation? Pivot joint in the upper neck.

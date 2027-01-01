@@ -17,9 +17,11 @@ kind: "Revision"
 
 - **Animal tissues** — Epithelial tissue covers surfaces and lines cavities. Connective tissue supports and links structures, including blood and bone. Muscular tissue contracts. Nervous tissue transmits signals. Structure varies with function.
 
-- **Compare and apply** — A root tip grows because its apical meristem divides. A leaf needs transport tissues to move water and sugars. In an animal, muscles generate movement while nerves coordinate responses. Draw each tissue with a function label.
+- **Compare and apply** — A root tip grows because its apical meristem divides. A leaf needs transport tissues to move water and sugars. In an animal, muscles generate movement while nerves coordinate responses. For each example, explain how its structure supports its function.
 
-![Tissues in Action teaching diagram: Cells, Tissues, Organ function](__GRID_BASE__/media/grid-science-tissues.svg)
+![Nervous, smooth muscle, bone and cartilage tissue illustrations](__GRID_BASE__/media/biology/animal-tissues.jpg)
+
+*[Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg).* *Panels, clockwise from top left: nervous tissue, smooth muscle, cartilage and bone.*
 
 ## Check your understanding
 
@@ -28,7 +30,15 @@ kind: "Revision"
 Xylem conducts water and minerals mainly from roots. Phloem transports organic nutrients from sources to sinks.
 
 
+## Structure and movement recap
+
+- Epidermis protects, xylem carries water and minerals, and phloem carries sugars between sources and sinks.
+- Apical meristems increase length, lateral meristems increase girth, and intercalary meristems support regrowth in some plants.
+- Tendons join muscle to bone; ligaments join bone to bone. Pivot, hinge and ball-and-socket joints allow different movements.
+
+
 ## Source references
 
 - Entrar Biology assignment 161
-- GRID original worked examples and diagrams
+- GRID original explanations and worked examples
+- Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg

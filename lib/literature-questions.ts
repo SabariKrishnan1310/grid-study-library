@@ -9,13 +9,13 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Standard",
     "prompt": "What helped Evelyn distinguish sounds?",
     "options": [
-      "Experiencing vibrations through her body",
-      "Reading musical scores alone",
-      "Changing instruments every day",
-      "Avoiding percussion"
+      "Feeling vibrations through her body",
+      "Reading a score without playing",
+      "Watching an audience react",
+      "Recognising the shape of an instrument"
     ],
-    "answer": "Experiencing vibrations through her body",
-    "explanation": "Experiencing vibrations through her body.",
+    "answer": "Feeling vibrations through her body",
+    "explanation": "Ron Forbes encouraged Evelyn to sense the sound vibrations. She learned to distinguish notes through different sensations in her body.",
     "type": "MCQ"
   },
   {
@@ -26,12 +26,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "How did Ron Forbes help Evelyn?",
     "options": [],
-    "answer": "He encouraged her to experience pitch and sound through bodily vibrations. She practised distinguishing these sensations and developed a personal approach to listening.",
-    "explanation": "He encouraged her to experience pitch and sound through bodily vibrations. She practised distinguishing these sensations and developed a personal approach to listening.",
+    "answer": "Ron Forbes tuned two large drums to different notes. He encouraged Evelyn to sense the vibrations rather than rely only on her ears. She practised noticing where different sounds could be felt.",
+    "explanation": "Ron Forbes tuned two large drums to different notes. He encouraged Evelyn to sense the vibrations rather than rely only on her ears. She practised noticing where different sounds could be felt.",
     "type": "Written response",
     "criteria": [
-      "He encouraged her to experience pitch and sound through bodily vibrations.",
-      "She practised distinguishing these sensations and developed a personal approach to listening."
+      "Identify Ron Forbes and the differently tuned drums.",
+      "Explain how feeling vibrations helped Evelyn distinguish sounds."
     ]
   },
   {
@@ -42,12 +42,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "How did Bismillah broaden the shehnai’s audience?",
     "options": [],
-    "answer": "His disciplined training and performances brought the shehnai to concert stages in India and abroad while preserving its connection with Benares.",
-    "explanation": "His disciplined training and performances brought the shehnai to concert stages in India and abroad while preserving its connection with Benares.",
+    "answer": "Bismillah Khan practised the shehnai under his uncle Ali Bux. He helped bring the instrument to the concert stage and performed internationally while remaining attached to Benares.",
+    "explanation": "Bismillah Khan practised the shehnai under his uncle Ali Bux. He helped bring the instrument to the concert stage and performed internationally while remaining attached to Benares.",
     "type": "Written response",
     "criteria": [
-      "His disciplined training and performances brought the shehnai to concert stages in India and abroad while preserving its connection with Benares.",
-      "Connect the textual detail explicitly to the question."
+      "Mention training under Ali Bux.",
+      "Connect concert and international performances with the shehnai’s wider audience."
     ]
   },
   {
@@ -64,7 +64,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "The photoelectric effect"
     ],
     "answer": "The photoelectric effect",
-    "explanation": "The photoelectric effect.",
+    "explanation": "The Nobel citation recognised Einstein’s work on the photoelectric effect. The chapter separately discusses relativity and the 1921 prize.",
     "type": "MCQ"
   },
   {
@@ -75,12 +75,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "Why is the title appropriate?",
     "options": [],
-    "answer": "Einstein’s original scientific thinking is paired with concern about war and peace. The title values his intellect and his humanitarian commitments.",
-    "explanation": "Einstein’s original scientific thinking is paired with concern about war and peace. The title values his intellect and his humanitarian commitments.",
+    "answer": "The title brings together Einstein’s scientific originality and his concern for humanity. His work in physics shows intellectual creativity, while his public efforts for peace reveal a moral dimension.",
+    "explanation": "The title brings together Einstein’s scientific originality and his concern for humanity. His work in physics shows intellectual creativity, while his public efforts for peace reveal a moral dimension.",
     "type": "Written response",
     "criteria": [
-      "Einstein’s original scientific thinking is paired with concern about war and peace.",
-      "The title values his intellect and his humanitarian commitments."
+      "Explain the intellectual dimension with a scientific contribution.",
+      "Explain the humanitarian dimension with his concern for peace."
     ]
   },
   {
@@ -89,14 +89,14 @@ export const literatureQuestions: PracticeQuestion[] = [
     "topic": "A Truly Beautiful Mind",
     "chapter": "grade-9-english-truly-beautiful-mind-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "What was his Nobel Prize associated with?",
+    "prompt": "Why did Einstein write to President Roosevelt in 1939?",
     "options": [],
-    "answer": "The chapter identifies his work on the photoelectric effect. His wider scientific fame also rests on relativity.",
-    "explanation": "The chapter identifies his work on the photoelectric effect. His wider scientific fame also rests on relativity.",
+    "answer": "Einstein and his colleagues feared Nazi Germany might develop an atomic bomb. The 1939 letter warned Roosevelt of the danger and urged attention to it.",
+    "explanation": "Einstein and his colleagues feared Nazi Germany might develop an atomic bomb. The 1939 letter warned Roosevelt of the danger and urged attention to it.",
     "type": "Written response",
     "criteria": [
-      "The chapter identifies his work on the photoelectric effect.",
-      "His wider scientific fame also rests on relativity."
+      "Identify the fear of Nazi Germany developing an atomic bomb.",
+      "Explain that the letter warned Roosevelt of this danger."
     ]
   },
   {
@@ -113,7 +113,7 @@ export const literatureQuestions: PracticeQuestion[] = [
       "Jallaluddin"
     ],
     "answer": "Lakshmana Sastry",
-    "explanation": "Lakshmana Sastry.",
+    "explanation": "Lakshmana Sastry, Ramanadha Sastry’s father, rebuked the new teacher for separating the boys on religious grounds.",
     "type": "MCQ"
   },
   {
@@ -124,12 +124,13 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "How does the classroom incident expose prejudice?",
     "options": [],
-    "answer": "The teacher separates Kalam from his friend because of religious difference. Lakshmana Sastry challenges the discrimination and the teacher recognises his error.",
-    "explanation": "The teacher separates Kalam from his friend because of religious difference. Lakshmana Sastry challenges the discrimination and the teacher recognises his error.",
+    "answer": "A new teacher made Kalam sit on the back bench because he was Muslim and sat beside Ramanadha Sastry, a Hindu. Ramanadha’s father, Lakshmana Sastry, challenged the teacher’s prejudice. The teacher later regretted his conduct.",
+    "explanation": "A new teacher made Kalam sit on the back bench because he was Muslim and sat beside Ramanadha Sastry, a Hindu. Ramanadha’s father, Lakshmana Sastry, challenged the teacher’s prejudice. The teacher later regretted his conduct.",
     "type": "Written response",
     "criteria": [
-      "The teacher separates Kalam from his friend because of religious difference.",
-      "Lakshmana Sastry challenges the discrimination and the teacher recognises his error."
+      "Identify the religious discrimination in the seating arrangement.",
+      "Name Lakshmana Sastry and explain his intervention.",
+      "Note the teacher’s change of heart."
     ]
   },
   {
@@ -140,12 +141,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "What does Kalam’s father teach about education?",
     "options": [],
-    "answer": "His support for further study encourages independence. He accepts the difficulty of separation so that Kalam can pursue learning.",
-    "explanation": "His support for further study encourages independence. He accepts the difficulty of separation so that Kalam can pursue learning.",
+    "answer": "Kalam wanted to leave Rameswaram to study at Ramanathapuram. His father supported the decision and asked whether a young seagull could fly alone without a nest. He also quoted Khalil Gibran to reassure Kalam’s mother. The images suggest that parents help children grow into independence.",
+    "explanation": "Kalam wanted to leave Rameswaram to study at Ramanathapuram. His father supported the decision and asked whether a young seagull could fly alone without a nest. He also quoted Khalil Gibran to reassure Kalam’s mother. The images suggest that parents help children grow into independence.",
     "type": "Written response",
     "criteria": [
-      "His support for further study encourages independence.",
-      "He accepts the difficulty of separation so that Kalam can pursue learning."
+      "Identify Kalam’s wish to study away from home.",
+      "Explain the seagull image or the quoted idea of children’s independent thoughts."
     ]
   },
   {
@@ -156,13 +157,13 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Standard",
     "prompt": "What did Santosh Yadav achieve twice?",
     "options": [
-      "Winning a Nobel Prize",
       "Climbing Everest",
-      "Winning Wimbledon",
-      "Crossing the Ganga"
+      "Winning a national tennis title",
+      "Leading a school expedition",
+      "Climbing Kanchenjunga"
     ],
     "answer": "Climbing Everest",
-    "explanation": "Climbing Everest.",
+    "explanation": "Santosh Yadav reached Everest twice. The chapter presents her second ascent as the first such achievement by a woman.",
     "type": "MCQ"
   },
   {
@@ -173,12 +174,12 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "What made Santosh’s achievement exceptional?",
     "options": [],
-    "answer": "She became the first woman to scale Everest twice. Her story also highlights training, independence and concern for teammates.",
-    "explanation": "She became the first woman to scale Everest twice. Her story also highlights training, independence and concern for teammates.",
+    "answer": "Santosh Yadav became the first woman to scale Everest twice. Her training and concern for fellow climbers also show the determination and responsibility behind the achievement.",
+    "explanation": "Santosh Yadav became the first woman to scale Everest twice. Her training and concern for fellow climbers also show the determination and responsibility behind the achievement.",
     "type": "Written response",
     "criteria": [
-      "She became the first woman to scale Everest twice.",
-      "Her story also highlights training, independence and concern for teammates."
+      "State the two Everest ascents and the distinction.",
+      "Support the achievement with a relevant example of training or care for teammates."
     ]
   },
   {
@@ -189,12 +190,13 @@ export const literatureQuestions: PracticeQuestion[] = [
     "difficulty": "Challenge",
     "prompt": "What difficulties did Maria face?",
     "options": [],
-    "answer": "She trained far from home, separated from her mother and faced pressure from other trainees. She continued developing her tennis skills.",
-    "explanation": "She trained far from home, separated from her mother and faced pressure from other trainees. She continued developing her tennis skills.",
+    "answer": "Maria Sharapova went to the United States for tennis training when she was young. She was separated from her mother and faced bullying by older trainees. She persisted with training despite these difficulties.",
+    "explanation": "Maria Sharapova went to the United States for tennis training when she was young. She was separated from her mother and faced bullying by older trainees. She persisted with training despite these difficulties.",
     "type": "Written response",
     "criteria": [
-      "She trained far from home, separated from her mother and faced pressure from other trainees.",
-      "She continued developing her tennis skills."
+      "Identify the move for tennis training and separation from her mother.",
+      "Mention bullying or pressure from older trainees.",
+      "Explain her persistence."
     ]
   },
   {
@@ -416,14 +418,14 @@ export const literatureQuestions: PracticeQuestion[] = [
     "topic": "The Adventures of Toto",
     "chapter": "grade-9-english-adventures-of-toto-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "Why was Toto returned?",
+    "prompt": "How does the ticket collector’s treatment of the tortoise sharpen the humour of Toto’s train fare?",
     "options": [],
-    "answer": "His destructive behaviour caused repeated trouble and expense. Grandfather could no longer justify keeping him.",
-    "explanation": "His destructive behaviour caused repeated trouble and expense. Grandfather could no longer justify keeping him.",
+    "answer": "The collector charges three rupees for Toto as a dog but nothing for the tortoise because it is not a dog. The inconsistent classification makes the exchange absurd.",
+    "explanation": "The collector charges three rupees for Toto as a dog but nothing for the tortoise because it is not a dog. The inconsistent classification makes the exchange absurd.",
     "type": "Written response",
     "criteria": [
-      "His destructive behaviour caused repeated trouble and expense.",
-      "Grandfather could no longer justify keeping him."
+      "Identify the charge for Toto and the free passage for the tortoise.",
+      "Explain how the collector’s classification creates humour."
     ]
   },
   {
@@ -530,14 +532,14 @@ export const literatureQuestions: PracticeQuestion[] = [
     "topic": "The Last Leaf",
     "chapter": "grade-9-english-last-leaf-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "What changes Johnsy’s outlook?",
+    "prompt": "Which clues reveal how the last leaf was made, and why is the late revelation effective?",
     "options": [],
-    "answer": "The leaf appears to endure the storm. She reconsiders her fatalistic belief and begins to hope for recovery.",
-    "explanation": "The leaf appears to endure the storm. She reconsiders her fatalistic belief and begins to hope for recovery.",
+    "answer": "The ladder, lantern, brushes and green and yellow paint suggest Behrman worked outside during the storm. Revealing the painting after Johnsy regains hope makes readers reconsider the leaf’s apparent endurance.",
+    "explanation": "The ladder, lantern, brushes and green and yellow paint suggest Behrman worked outside during the storm. Revealing the painting after Johnsy regains hope makes readers reconsider the leaf’s apparent endurance.",
     "type": "Written response",
     "criteria": [
-      "The leaf appears to endure the storm.",
-      "She reconsiders her fatalistic belief and begins to hope for recovery."
+      "Identify the ladder, lantern, brushes and paint as clues.",
+      "Explain how the delayed revelation changes the reader’s understanding."
     ]
   },
   {

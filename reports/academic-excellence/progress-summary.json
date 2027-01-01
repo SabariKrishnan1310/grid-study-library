@@ -1,0 +1,228 @@
+{
+  "resources": 647,
+  "chapterGroups": 134,
+  "subjects": {
+    "Advanced Mathematics": 15,
+    "Advanced Science": 24,
+    "Art": 3,
+    "Artificial Intelligence": 51,
+    "Biology": 15,
+    "Chemistry": 9,
+    "Civics": 15,
+    "Economics": 12,
+    "English": 111,
+    "French": 18,
+    "General": 2,
+    "Geography": 19,
+    "Hindi": 66,
+    "History": 17,
+    "Kannada": 66,
+    "Mathematics": 98,
+    "Physics": 15,
+    "Sanskrit": 36,
+    "Science": 54,
+    "Social Science": 1
+  },
+  "editions": {
+    "GRID Academic Edition": 201,
+    "GRID Recall Edition": 193,
+    "GRID Revision Edition": 212,
+    "GRID print edition": 3,
+    "Imported study guide": 37,
+    "Notes": 1
+  },
+  "sourceReview": {
+    "partial-source-review": 647
+  },
+  "questions": {
+    "total": 381,
+    "byReviewStatus": {
+      "current": 381
+    }
+  },
+  "dimensions": {
+    "syllabusAlignment": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "factualAccuracy": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "sourceVerification": {
+      "verified": 0,
+      "partial": 647,
+      "notApplicable": 0,
+      "pending": 0
+    },
+    "academicDepth": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "conceptualClarity": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "completeness": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "learningProgression": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "workedExamples": {
+      "verified": 0,
+      "partial": 6,
+      "notApplicable": 0,
+      "pending": 641
+    },
+    "misconceptions": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "diagramAccuracy": {
+      "verified": 0,
+      "partial": 6,
+      "notApplicable": 0,
+      "pending": 641
+    },
+    "mathematicalCorrectness": {
+      "verified": 0,
+      "partial": 6,
+      "notApplicable": 0,
+      "pending": 641
+    },
+    "mathRendering": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "formatting": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "academicWriting": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "examRelevance": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "questionQuality": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "answerQuality": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "editionConsistency": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "interactiveLearning": {
+      "verified": 0,
+      "partial": 6,
+      "notApplicable": 0,
+      "pending": 641
+    },
+    "accessibility": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "resourceIntegrity": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "learningEfficiency": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "knowledgeRetention": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "crossTopicConnections": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "duplicateHandling": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "uncertaintyHandling": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "discoverability": {
+      "verified": 0,
+      "partial": 0,
+      "notApplicable": 0,
+      "pending": 647
+    },
+    "browserReliability": {
+      "verified": 0,
+      "partial": 6,
+      "notApplicable": 0,
+      "pending": 641
+    },
+    "exportReliability": {
+      "verified": 0,
+      "partial": 6,
+      "notApplicable": 0,
+      "pending": 641
+    },
+    "offlineReliability": {
+      "verified": 0,
+      "partial": 6,
+      "notApplicable": 0,
+      "pending": 641
+    }
+  },
+  "verified100": 0,
+  "independentReviewPending": 647,
+  "caveat": "A scoped source comparison, structural check, or historical build result does not certify a resource."
+}

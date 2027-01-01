@@ -1,0 +1,104 @@
+{
+  "grid-science-atoms-molecules-mcq": {
+    "id": "grid-science-atoms-molecules-mcq",
+    "subject": "Chemistry",
+    "topic": "Atoms and Molecules",
+    "chapter": "grade-9-chemistry-atoms-molecules-reviewed-grid-academic",
+    "difficulty": "Standard",
+    "prompt": "How many moles are in 36 g of water of molar mass 18 g/mol?",
+    "options": [
+      "2 mol",
+      "0.5 mol",
+      "18 mol",
+      "648 mol"
+    ],
+    "answer": "2 mol",
+    "explanation": "Number of moles = mass / molar mass = 36 g / (18 g/mol) = 2 mol.",
+    "type": "MCQ"
+  },
+  "grid-science-atoms-molecules-written": {
+    "id": "grid-science-atoms-molecules-written",
+    "subject": "Chemistry",
+    "topic": "Atoms and Molecules",
+    "chapter": "grade-9-chemistry-atoms-molecules-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "Find the formula for aluminium oxide using Al³⁺ and O²⁻.",
+    "options": [],
+    "answer": "The lowest common multiple of 3 and 2 is 6. Two aluminium ions balance three oxide ions, so the formula is Al₂O₃.",
+    "explanation": "The lowest common multiple of 3 and 2 is 6. Two aluminium ions balance three oxide ions, so the formula is Al₂O₃.",
+    "type": "Written response",
+    "criteria": [
+      "Identifies Al³⁺ and O²⁻ as the ions.",
+      "Balances total charge using two aluminium ions and three oxide ions.",
+      "Writes the simplest neutral formula Al₂O₃."
+    ]
+  },
+  "grid-science-atom-mcq": {
+    "id": "grid-science-atom-mcq",
+    "subject": "Chemistry",
+    "topic": "Structure of Atom",
+    "chapter": "grade-9-chemistry-atom-reviewed-grid-academic",
+    "difficulty": "Standard",
+    "prompt": "A neutral chlorine atom has atomic number 17. How many electrons does Cl⁻ have?",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "35"
+    ],
+    "answer": "18",
+    "explanation": "A neutral atom has 17 electrons. The −1 ion has gained one electron, so it has 18; its proton number remains 17.",
+    "type": "MCQ"
+  },
+  "grid-science-atom-written": {
+    "id": "grid-science-atom-written",
+    "subject": "Chemistry",
+    "topic": "Structure of Atom",
+    "chapter": "grade-9-chemistry-atom-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "An atom has Z = 17 and A = 35. Find its particles.",
+    "options": [],
+    "answer": "It has 17 protons, 17 electrons if neutral, and 35 − 17 = 18 neutrons.",
+    "explanation": "It has 17 protons, 17 electrons if neutral, and 35 − 17 = 18 neutrons.",
+    "type": "Written response",
+    "criteria": [
+      "Identifies 17 protons from Z = 17.",
+      "Identifies 17 electrons for the neutral atom.",
+      "Calculates 35 − 17 = 18 neutrons."
+    ]
+  },
+  "grid-science-mixtures-mcq": {
+    "id": "grid-science-mixtures-mcq",
+    "subject": "Chemistry",
+    "topic": "Exploration of Mixtures and Their Separation Techniques",
+    "chapter": "grade-9-chemistry-mixtures-reviewed-grid-academic",
+    "difficulty": "Standard",
+    "prompt": "A solution contains 5 g of solute in 200 mL of final solution. What is its mass/volume percentage?",
+    "options": [
+      "0.025% (m/v)",
+      "2.5% (m/v)",
+      "5% (m/v)",
+      "40% (m/v)"
+    ],
+    "answer": "2.5% (m/v)",
+    "explanation": "Mass/volume percentage is grams of solute per 100 mL of solution. (5/200) × 100 = 2.5 g per 100 mL, or 2.5% (m/v).",
+    "type": "MCQ"
+  },
+  "grid-science-mixtures-written": {
+    "id": "grid-science-mixtures-written",
+    "subject": "Chemistry",
+    "topic": "Exploration of Mixtures and Their Separation Techniques",
+    "chapter": "grade-9-chemistry-mixtures-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "How can you recover both water and salt from salt solution?",
+    "options": [],
+    "answer": "Distil the solution to collect condensed water. Salt remains in the vessel, with suitable care to avoid overheating.",
+    "explanation": "Distil the solution to collect condensed water. Salt remains in the vessel, with suitable care to avoid overheating.",
+    "type": "Written response",
+    "criteria": [
+      "Identifies distillation as the method.",
+      "Explains that water vapour is cooled and collected as liquid.",
+      "Identifies salt as the non-volatile residue left in the vessel."
+    ]
+  }
+}

@@ -1,17 +1,23 @@
-## Recall in 60 seconds
+## Retrieve without looking
 
-- Distinguish society from state.
+1. How did a jana differ from a janapada?
+2. Name two factors that helped Magadha grow.
+3. What can an Ashokan edict reveal? What is its limitation?
+4. How did the Uttaramerur selection process work?
+5. Distinguish varna and jati.
+6. What is dharma? What did the ideal of chakravarti samrat express?
+7. Who were the Alvars and Nayanmars?
+8. How could a shreni serve a financial role?
 
-- Compare literary and archaeological evidence.
+## Check your answers
 
-- Trace clan to territorial states and mahajanapadas.
+- **Jana** · people or group. **Janapada** · territory associated with a people.
+- **Magadha** · fertile land and river routes, alongside political and military decisions.
+- **Edicts** · royal messages and policies. They reflect the ruler’s perspective.
+- **Uttaramerur** · eligible names on palm leaves were drawn for committees. Eligibility was restricted.
+- **Varna** · broad textual categories. **Jati** · specific communities.
+- **Dharma** · duty and ethical conduct in context. **Chakravarti samrat** · a claim to wide sovereignty.
+- **Alvars** · Tamil devotees of Vishnu. **Nayanmars** · Tamil devotees of Shiva.
+- **Shreni** · an association that could receive deposits and manage interest-bearing funds.
 
-- Explain Magadha using several factors.
-
-- Distinguish social ideals from lived experience.
-
-- Connect guilds, crafts and trade.
-
-## Test yourself
-
-Explain each key idea using one example. Check the Academic Edition for the full reasoning.
+![Study model for State and Society up to 1000 CE](__GRID_BASE__/media/grid-social-history-state.svg)

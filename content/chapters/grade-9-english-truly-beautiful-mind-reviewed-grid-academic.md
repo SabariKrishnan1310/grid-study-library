@@ -21,7 +21,7 @@ Einstein studies in Switzerland and later works at the patent office. Thinking a
 
 ## Scientific contribution
 
-His work on relativity changes how physicists understand space and time. The chapter also refers to his Nobel recognition for the photoelectric effect. Keep the prize distinct from the theory of relativity.
+His work on relativity changes how physicists understand space and time. The chapter mentions the 1921 Nobel Prize. The Nobel citation recognised his work on the photoelectric effect. Keep this distinction separate from the theory of relativity.
 
 ## War and responsibility
 
@@ -37,12 +37,33 @@ The title combines intellectual brilliance with concern for humanity. A strong a
 
 Einstein’s original scientific thinking is paired with concern about war and peace. The title values his intellect and his humanitarian commitments.
 
-### What was his Nobel Prize associated with?
+### Why did Einstein write to President Roosevelt in 1939?
 
-The chapter identifies his work on the photoelectric effect. His wider scientific fame also rests on relativity.
+The chapter mentions the 1921 Nobel Prize. Einstein and his colleagues feared Nazi Germany might develop an atomic bomb. The letter warned Roosevelt of this danger.
 
+
+## Additional source-checked study
+
+### Schooling and independence
+
+Einstein’s mother worried about his unusual appearance, and he spoke late. The account describes a childhood interest in mechanical toys and violin lessons begun at six. He earned good marks in Munich but disliked strict regimentation. At fifteen he left the school and later continued his education in Switzerland.
+
+### Work and discovery
+
+At Zurich he met Mileva Maric, whom he saw as an intellectual ally. In 1902 he became a technical expert at the patent office in Bern. His desk drawer held ideas for theoretical physics. The chapter connects the 1905 papers with special relativity and mass–energy equivalence, E = mc². The Nobel citation associates the prize with his work on the photoelectric effect. General relativity offered a new account of gravity; observations during the 1919 eclipse supported its prediction about light bending.
+
+### Public responsibility
+
+After leaving Germany in 1933, Einstein joined a warning to President Roosevelt in 1939 about the danger of Nazi Germany developing atomic weapons. The destruction at Hiroshima and Nagasaki deeply shook him. He later advocated peace and international cooperation.
+
+### Interpret the title
+
+A strong response pairs intellectual originality with a specific act of public concern. The title asks readers to consider both scientific achievement and the responsibilities of a world citizen.
 
 ## Source references
 
 - [NCERT Class 9 Beehive · A Truly Beautiful Mind](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)
 - GRID original study explanations and practice
+
+
+[Nobel Prize in Physics 1921 · citation context](https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2001-4.pdf)

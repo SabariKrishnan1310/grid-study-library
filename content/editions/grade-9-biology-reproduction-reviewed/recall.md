@@ -10,8 +10,17 @@
 
 - **Human reproduction and health** — Puberty brings physical and hormonal changes.
 
-![Reproduction: How Life Continues teaching diagram: Parent organism, Asexual or sexual process, New organism](__GRID_BASE__/media/grid-science-reproduction.svg)
+![Flower anatomy showing petal, sepal, stamen and pistil](__GRID_BASE__/media/biology/flower-anatomy.png)
+
+*[Pearson Scott Foresman, Flower Anatomy, public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flower_Anatomy_(PSF).png).* *The pistil includes the stigma, style and ovary. Pollination is the transfer of pollen to the stigma.*
 
 ## Recall question
 
 How does asexual reproduction differ from sexual reproduction?
+
+
+## Rapid recall
+
+- Potato buds producing shoots? Vegetative propagation.
+- Pollen arriving on a stigma? Pollination.
+- Where does an early human embryo implant? Uterine lining.

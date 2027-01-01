@@ -42,6 +42,26 @@ The teacher separates Kalam from his friend because of religious difference. Lak
 His support for further study encourages independence. He accepts the difficulty of separation so that Kalam can pursue learning.
 
 
+## Additional source-checked study
+
+### Home, work and friendship
+
+Kalam describes a modest but emotionally secure home in Rameswaram. He associates his father with honesty and self-discipline and his mother with kindness and faith in goodness. His close friends Ramanadha Sastry, Aravindan and Sivaprakasan came from Hindu Brahmin families. His household heard stories from both the Ramayana and the Prophet’s life.
+
+During the Second World War he sold collected tamarind seeds. When trains stopped halting at Rameswaram station, he helped his cousin Samsuddin catch newspaper bundles thrown from the moving train. This work brought his first wages.
+
+### Two encounters with prejudice
+
+A new teacher sent Kalam to the back bench because he had been sitting beside Ramanadha, a Hindu priest’s son. Pakshi Lakshmana Sastry challenged the teacher’s conduct; the teacher regretted it. Later, science teacher Sivasubramania Iyer served Kalam a meal when his wife initially refused. On the next visit she served Kalam herself. The incidents show different ways to confront a social barrier.
+
+### Leaving to study
+
+Kalam wanted to study at the district headquarters in Ramanathapuram. His father supported the decision despite the pain of separation. His image of the young seagull leaving its nest helps explain why growing independence matters to the family.
+
+### Evidence-based response
+
+To explain the chapter’s idea of equality, contrast the teacher’s seating instruction with Iyer’s decision to share a meal. Include what changed in each case and avoid presenting the whole community as uniformly prejudiced.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · My Childhood](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

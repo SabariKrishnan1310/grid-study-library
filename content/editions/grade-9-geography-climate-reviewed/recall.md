@@ -1,17 +1,19 @@
-## Recall in 60 seconds
+## Retrieve without looking
 
-- Weather · short term. Climate · long-term pattern.
+1. Which layer contains most weather? Where is much atmospheric ozone?
+2. Why does pressure generally decrease with altitude?
+3. What happens to rising moist air as it cools sufficiently?
+4. How do summer and cooler-season winds differ over India?
+5. Why can the leeward side of a mountain be drier?
+6. Distinguish weather, climate and carbon footprint.
 
-- Troposphere · most weather. Stratosphere · ozone.
+## Check your answers
 
-- Pressure falls with altitude.
+- **Troposphere** · most weather. **Stratosphere** · much ozone.
+- Less air lies above at higher altitudes.
+- Water vapour can condense into cloud droplets.
+- Summer winds often bring moist air toward land. Cooler-season winds often blow from land to sea.
+- Air rises and cools on the windward side, then descends and warms on the leeward side.
+- **Weather** · short term. **Climate** · long-term patterns. **Carbon footprint** · emissions associated with an activity or product.
 
-- Coriolis · right north, left south.
-
-- ITCZ · converging trade winds and rising air.
-
-- Greenhouse gases affect outgoing infrared radiation.
-
-## Test yourself
-
-Explain each key idea using one example. Check the Academic Edition for the full reasoning.
+![Study model for Atmosphere and Climate](__GRID_BASE__/media/grid-social-climate.svg)

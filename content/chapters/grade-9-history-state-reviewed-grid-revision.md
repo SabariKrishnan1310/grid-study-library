@@ -7,39 +7,27 @@ board: "CBSE"
 chapter: 5
 kind: "Revision"
 ---
-## Revision outline
+## Political change
 
-- **Society and state** · A society consists of relationships, customs and institutions such as families.
+- **Jana** · a people or group. **Kula** · family or household. **Raja** · a leader in the early Vedic context.
+- **Janapada** · territory associated with a people. **Mahajanapada** · a larger political unit. Magadha was a monarchy, while Vajji had collective rule restricted to particular groups.
+- **Mauryas** · officials and inscriptions. **Guptas** · provincial and local administration. **Cholas** · inscriptions record village assemblies and committees.
+- **Chakravarti samrat** · ideal of extensive sovereignty. A title alone does not establish actual control.
 
-- **Evidence for early India** · The Vedas preserve hymns and ritual material transmitted orally over long periods.
+## Society, culture and economy
 
-- **The Vedic period** · The handout distinguishes early and later Vedic society.
+- **Dharma** · duties and ethical conduct, with meanings depending on context. Ashoka’s dhamma emphasised conduct and compassion.
+- **Varna** is a broad textual classification. **Jati** refers to more specific communities. **Ashrama** describes ideal life stages.
+- **Bhakti** emphasises devotion. Tamil Alvars praised Vishnu and Nayanmars praised Shiva.
+- **Gurukula** · a setting for learning with a teacher. Takshashila and Nalanda were important centres of learning in different periods.
+- **Shreni** · association of merchants or artisans. Some guilds regulated work and handled deposits.
+- **Uttarapatha and Dakshinapatha** · broad networks of land routes. Ports connected inland and maritime exchange.
 
-- **From clans to territories** · As agriculture, settlements and trade expanded, territorial control grew in importance.
+## Apply the evidence
 
-- **Magadha and administration** · Fertile land, river routes and strategic advantages helped Magadha expand.
+An inscription records a donation invested with a guild. Explain the guild’s financial role and identify what the record cannot establish about every guild.
 
-- **Social organisation** · Texts describe a varna framework of Brahmana, Kshatriya, Vaishya and Shudra.
-
-- **Women and evidence** · Some women, including sages named in the Rig Veda, are associated with hymns.
-
-- **Trade and production** · Merchants and craft workers formed associations often called shrenis.
-
-- **Worked application** · Why did river routes matter to expanding states? Rivers could support transport, exchange and agriculture.
-
-## Key ideas
-
-- Distinguish society from state.
-
-- Compare literary and archaeological evidence.
-
-- Trace clan to territorial states and mahajanapadas.
-
-- Explain Magadha using several factors.
-
-- Distinguish social ideals from lived experience.
-
-- Connect guilds, crafts and trade.
+![Study model for State and Society up to 1000 CE](__GRID_BASE__/media/grid-social-history-state.svg)
 
 
 ## Source references

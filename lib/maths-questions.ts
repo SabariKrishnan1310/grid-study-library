@@ -238,15 +238,15 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "The Mathematics of Maybe: Introduction to Probability",
     "chapter": "grade-9-maths-probability-reviewed-grid-academic",
     "difficulty": "Standard",
-    "prompt": "A fair die is rolled. Find P(result greater than 4).",
+    "prompt": "A survey finds 18 of 60 students cycle to school. What is the observed proportion?",
     "options": [
-      "2/3",
-      "1/3",
-      "1/6",
-      "1/2"
+      "0.18",
+      "0.3",
+      "0.6",
+      "3"
     ],
-    "answer": "1/3",
-    "explanation": "The outcomes greater than 4 are 5 and 6. For a fair die, P = 2/6 = 1/3.",
+    "answer": "0.3",
+    "explanation": "The observed proportion is 18/60 = 0.3, or 30%. It estimates the population proportion only if the sample is representative.",
     "type": "MCQ"
   },
   {
@@ -255,14 +255,15 @@ export const mathsQuestions: PracticeQuestion[] = [
     "topic": "The Mathematics of Maybe: Introduction to Probability",
     "chapter": "grade-9-maths-probability-reviewed-grid-academic",
     "difficulty": "Challenge",
-    "prompt": "A fair die is rolled. What is P(number less than 3)?",
+    "prompt": "A bag contains two blue counters and one red counter. Draw twice with replacement, mixing each time. Find the probability of one counter of each colour and explain your method.",
     "options": [],
-    "answer": "The favourable outcomes are 1 and 2, so P = 2/6 = 1/3.",
-    "explanation": "The favourable outcomes are 1 and 2, so P = 2/6 = 1/3.",
+    "answer": "Blue then red has probability (2/3)(1/3) = 2/9. Red then blue also has probability 2/9. Add the disjoint paths to get 4/9.",
+    "explanation": "Blue then red has probability (2/3)(1/3) = 2/9. Red then blue also has probability 2/9. Add the disjoint paths to get 4/9.",
     "type": "Written response",
     "criteria": [
-      "The favourable outcomes are 1 and 2, so P = 2/6 = 1/3.",
-      "Show the relevant rule or reasoning and check the result."
+      "Identify the two paths, blue-red and red-blue.",
+      "Calculate 2/9 for each path using replacement.",
+      "Add the disjoint probabilities to obtain 4/9."
     ]
   },
   {
@@ -428,6 +429,40 @@ export const mathsQuestions: PracticeQuestion[] = [
     "criteria": [
       "A = (90/360) × π × 6² = 9π cm².",
       "Show the relevant rule or reasoning and check the result."
+    ]
+  },
+  {
+    "id": "grid-maths-probability-two-bag",
+    "subject": "Mathematics",
+    "topic": "The Mathematics of Maybe: Introduction to Probability",
+    "chapter": "grade-9-maths-probability-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "One card is drawn from each of two bags. The first holds 1, 3, 5, 7 and the second holds 2, 4, 6. Each card is equally likely within its bag. Find P(sum = 9) and explain using a tree or ordered pairs.",
+    "options": [],
+    "answer": "There are 4 × 3 = 12 equally likely pairs. The pairs (3, 6), (5, 4) and (7, 2) sum to 9. The probability is 3/12 = 1/4.",
+    "explanation": "There are 4 × 3 = 12 equally likely pairs. The pairs (3, 6), (5, 4) and (7, 2) sum to 9. The probability is 3/12 = 1/4.",
+    "type": "Written response",
+    "criteria": [
+      "Count 12 equally likely ordered pairs.",
+      "Identify (3, 6), (5, 4) and (7, 2).",
+      "Calculate 3/12 = 1/4."
+    ]
+  },
+  {
+    "id": "grid-maths-probability-table",
+    "subject": "Mathematics",
+    "topic": "The Mathematics of Maybe: Introduction to Probability",
+    "chapter": "grade-9-maths-probability-reviewed-grid-academic",
+    "difficulty": "Challenge",
+    "prompt": "A travel survey has 2,000 respondents. Of these, 180 are over 50 and prefer trains. Under 30, 250 prefer trains, 300 aeroplanes and 100 buses. Find the probabilities of selecting someone over 50 who prefers trains and someone under 30 who does not prefer a private car.",
+    "options": [],
+    "answer": "Over 50 and train is 180/2,000 = 9/100. Under 30 and not private car is (250 + 300 + 100)/2,000 = 650/2,000 = 13/40.",
+    "explanation": "Over 50 and train is 180/2,000 = 9/100. Under 30 and not private car is (250 + 300 + 100)/2,000 = 650/2,000 = 13/40.",
+    "type": "Written response",
+    "criteria": [
+      "Use 2,000 as the denominator for both events.",
+      "Calculate 180/2,000 = 9/100.",
+      "Calculate (250 + 300 + 100)/2,000 = 13/40."
     ]
   }
 ];

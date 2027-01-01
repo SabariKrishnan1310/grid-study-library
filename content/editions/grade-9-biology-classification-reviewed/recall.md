@@ -10,8 +10,23 @@
 
 - **Biodiversity** — Biodiversity includes variety within species, among species and among ecosystems.
 
-![Patterns in Life: Diversity and Classification teaching diagram: Observe traits, Compare shared traits, Group and name](__GRID_BASE__/media/grid-science-classification.svg)
+**Plant-group comparison**
+
+| Group | Distinguishing feature |
+| --- | --- |
+| Algae | Often lack true roots, stems and leaves |
+| Bryophytes | Lack well-developed vascular tissue |
+| Pteridophytes | Vascular tissue and spores |
+| Gymnosperms | Seeds not enclosed in fruit |
+| Angiosperms | Flowers and seeds enclosed in fruit |
 
 ## Recall question
 
 How do gymnosperms differ from angiosperms?
+
+
+## Rapid recall
+
+- Moss or fern has vascular tissue? Fern.
+- What encloses angiosperm seeds? Fruit.
+- Correct formatting of mango's scientific name? *Mangifera indica*.

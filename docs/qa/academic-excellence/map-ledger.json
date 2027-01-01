@@ -1,0 +1,14 @@
+[
+  {
+    "resourceId": "sst-consolidated-map-points",
+    "subject": "Social Science",
+    "sha256": "e250280b67cac3eab22f5f344aea22e34670478c461fcd007a3900f91dc6075a",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Visually compared the consolidated key with school assignments 171 (both pages) and 053 (blank outline). Checked all six capital associations, learning centres and trade centres. Added a text key and schematic-route caveat. Original PDF is preserved. Exact ancient route geometry and map boundaries are not independently certified.",
+    "sourceEvidence": [
+      "Entrar Social Studies assignment 171, State and Society up to 1000 CE map, pages 1–2",
+      "Entrar Social Studies assignment 053, practice outline map, page 1"
+    ],
+    "score": null
+  }
+]

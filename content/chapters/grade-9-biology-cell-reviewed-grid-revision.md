@@ -21,7 +21,9 @@ kind: "Revision"
 
 - **Worked application** — A plant cell placed in concentrated salt solution loses water by osmosis. The membrane can pull away from the wall, a process called plasmolysis. Compare water movement and the role of the wall when the solution is dilute.
 
-![The Fundamental Unit of Life teaching diagram: Cell boundary, Cytoplasm, Genetic control](__GRID_BASE__/media/grid-science-cell.svg)
+![Labelled plant cell](__GRID_BASE__/media/biology/plant-cell.svg)
+
+*[LadyofHats, Plant cell structure, public domain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg).*
 
 ## Check your understanding
 
@@ -30,7 +32,15 @@ kind: "Revision"
 Water enters by osmosis. The rigid cell wall resists expansion and helps establish turgor pressure.
 
 
+## Structure and transport recap
+
+- The membrane controls exchange; the wall provides support.
+- Water moves by osmosis across a selectively permeable membrane. A concentrated external solution can cause a plant cell to lose water and plasmolyse.
+- Ribosomes build proteins, the Golgi apparatus sorts products, and mitochondria produce ATP during aerobic respiration.
+
+
 ## Source references
 
 - Entrar Biology assignment 220
-- GRID original worked examples and diagrams
+- GRID original explanations and worked examples
+- LadyofHats, Plant cell structure, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg

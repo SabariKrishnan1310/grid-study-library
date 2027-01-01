@@ -32,6 +32,16 @@ She became the first woman to scale Everest twice. Her story also highlights tra
 She trained far from home, separated from her mother and faced pressure from other trainees. She continued developing her tennis skills.
 
 
+## Additional source-checked study
+
+### Evidence to recall
+
+- **Santosh** — Joniyawas; resists restrictions on education.
+- **Training** — Aravalli climbers inspire her; saves for Uttarkashi training.
+- **Everest** — 1992 ascent; shares oxygen with Mohan Singh; later climbs again.
+- **Recognition** — Padma Shri; environmental work.
+- **Additional reading** — Maria trains in the USA, separated from her mother; Wimbledon 2004, number one in 2005.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · Reach for the Top](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

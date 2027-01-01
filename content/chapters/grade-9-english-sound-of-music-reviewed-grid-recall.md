@@ -23,6 +23,16 @@ kind: "Revision"
 - How did Bismillah broaden the shehnai’s audience?
 
 
+## Additional source-checked study
+
+### Retrieval cues
+
+- Forbes → tuned drums → bodily vibration.
+- Royal Academy → solo percussion → teaching.
+- Ali Bux → shehnai → Benares.
+- Radio 1938 → Red Fort 1947 → Bharat Ratna 2001.
+- Compare their practice and contributions.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · The Sound of Music](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

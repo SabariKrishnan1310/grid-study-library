@@ -131,19 +131,42 @@ function clean(html) {
     disallowedTagsMode: "discard",
   });
 }
+// Read JPEG frame dimensions without adding an image-processing dependency.
+function jpegDimensions(bytes) {
+  if (bytes.length < 4 || bytes.readUInt16BE(0) !== 0xffd8) return [];
+  let offset = 2;
+  while (offset + 4 <= bytes.length) {
+    if (bytes[offset++] !== 0xff) return [];
+    while (offset < bytes.length && bytes[offset] === 0xff) offset++;
+    if (offset >= bytes.length) return [];
+    const marker = bytes[offset++];
+    if (marker === 0xd9 || marker === 0xda) return [];
+    if (marker === 0x01 || (marker >= 0xd0 && marker <= 0xd7)) continue;
+    if (offset + 2 > bytes.length) return [];
+    const length = bytes.readUInt16BE(offset);
+    if (length < 2 || offset + length > bytes.length) return [];
+    if ([0xc0,0xc1,0xc2,0xc3,0xc5,0xc6,0xc7,0xc9,0xca,0xcb,0xcd,0xce,0xcf].includes(marker) && length >= 7)
+      return [bytes.readUInt16BE(offset + 5), bytes.readUInt16BE(offset + 3)];
+    offset += length;
+  }
+  return [];
+}
 // Reserve space for imported diagrams before their files finish loading.
 function sizeLocalImages(html) {
   return html.replace(/<img\b[^>]*>/gi, (tag) => {
     if (/\bwidth=/.test(tag) && /\bheight=/.test(tag)) return tag;
-    const src = tag.match(/\bsrc="[^"]*\/media\/([^"/]+)"/i)?.[1];
+    const src = tag.match(/\bsrc="[^"]*\/media\/([^"?#]+)"/i)?.[1];
     if (!src) return tag;
-    const file = path.join("public/media", decodeURIComponent(src));
-    if (!fs.existsSync(file)) return tag;
+    const mediaRoot = path.resolve("public/media");
+    const file = path.resolve(mediaRoot, decodeURIComponent(src));
+    if (!file.startsWith(mediaRoot + path.sep) || !fs.existsSync(file)) return tag;
     const bytes = fs.readFileSync(file);
     let width, height;
     if (file.endsWith(".png") && bytes.length >= 24) {
       width = bytes.readUInt32BE(16);
       height = bytes.readUInt32BE(20);
+    } else if (/\.jpe?g$/i.test(file)) {
+      [width, height] = jpegDimensions(bytes);
     } else if (file.endsWith(".svg")) {
       const root = bytes.toString("utf8").match(/<svg\b[^>]*>/i)?.[0] || "";
       width = Number(root.match(/\bwidth="([\d.]+)(?:px)?"/i)?.[1]);

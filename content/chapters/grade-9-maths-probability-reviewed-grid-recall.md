@@ -7,26 +7,31 @@ board: "CBSE"
 chapter: 0
 kind: "Revision"
 ---
+## Visual model
+
+![Five equally likely counters, three red and two blue, with probabilities 3/5 and 2/5](__GRID_BASE__/media/grid-maths-probability.svg)
+
 ## Recall checklist
 
-- **Chance** — An experiment has possible outcomes.
+- **Random trial** — The next outcome is uncertain.
+- **Scale** — 0 impossible, 1/2 even chance, 1 certain.
+- **Sample space** — Every possible outcome, once.
+- **Event** — A subset of outcomes.
+- **Fair model** — P(E) = n(E)/n(S) when outcomes are equally likely.
+- **Complement** — P(not E) = 1 − P(E).
+- **Observed frequency** — Occurrences / trials.
+- **Sample** — Check representation before estimating a population.
+- **Tree** — Multiply along branches and add separate favourable paths.
+- **Independent** — Previous results do not change the next probability.
 
-- **Bounds** — Probability lies between 0 and 1.
+## Retrieval check
 
-- **Experimental probability** — Relative frequency is the number of observed occurrences divided by the number of trials.
+Two independent fair coins are tossed. What is P(exactly one head)?
 
-- **Counting outcomes** — A fair die has six equally likely outcomes.
-
-- **Worked example** — A bag contains 3 red and 2 blue identical-size counters.
-
-![The Mathematics of Maybe: Introduction to Probability visual model: List outcomes, Identify favourable outcomes, Calculate probability](__GRID_BASE__/media/grid-maths-probability.svg)
-
-## Test yourself
-
-A fair die is rolled. What is P(number less than 3)?
-
+**Answer** — HT and TH are two of four equally likely outcomes, so 1/2.
 
 ## Source references
 
+- [NCERT Ganita Manjari, Grade 9 Part I, Chapter 7, sections 7.1–7.4](https://ncert.nic.in/textbook/pdf/iemh107.pdf)
 - Entrar Mathematics assignment 064
-- GRID original worked examples and diagrams
+- GRID original examples and diagram

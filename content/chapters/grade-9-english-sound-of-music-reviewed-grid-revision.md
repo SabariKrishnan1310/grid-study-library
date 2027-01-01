@@ -32,6 +32,16 @@ He encouraged her to experience pitch and sound through bodily vibrations. She p
 His disciplined training and performances brought the shehnai to concert stages in India and abroad while preserving its connection with Benares.
 
 
+## Additional source-checked study
+
+### Evidence to recall
+
+- **Evelyn** — Hearing difficulty noticed at eight; Forbes uses two differently tuned drums. At seventeen she enters the Royal Academy.
+- **Practice** — Vibrations reach her fingertips through sticks and her legs through a wooden platform.
+- **Bismillah** — Learns from Ali Bux, practises in Benares, performs on All India Radio from 1938.
+- **Recognition** — Red Fort performance in 1947; Bharat Ratna in 2001.
+- **Compare** — Distinct instruments and challenges, sustained practice in both lives.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · The Sound of Music](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

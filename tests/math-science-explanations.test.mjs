@@ -17,7 +17,7 @@ test("generated MCQ explanations match their independently authored source", () 
     }
   }
 });
-test("explanations address the actual cell and separation questions", () => {
+test("explanations address the actual cell and concentration questions", () => {
   assert.match(scienceQuestions.find(q => q.id === "grid-science-cell-mcq").explanation, /membrane/i);
-  assert.match(scienceQuestions.find(q => q.id === "grid-science-mixtures-mcq").explanation, /magnet.*sand/i);
+  assert.match(scienceQuestions.find(q => q.id === "grid-science-mixtures-mcq").explanation, /5\/200.*2\.5%/i);
 });

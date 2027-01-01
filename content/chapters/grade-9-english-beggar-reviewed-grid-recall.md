@@ -22,6 +22,16 @@ kind: "Revision"
 - Why is the wood-chopping episode important?
 
 
+## Additional source-checked study
+
+## Recall the evidence
+
+- Teacher and student stories are false.
+- Former choir singer, dismissed for drunkenness.
+- Sergei offers work and a copying introduction.
+- Olga does the chopping and shows compassion.
+- Two years later, notary, thirty-five roubles monthly.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Beggar](https://files.supercop.in/ncert-books/2025/class9/iemo109.pdf)

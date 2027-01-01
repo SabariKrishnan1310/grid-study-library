@@ -81,171 +81,200 @@
     "resourceId": "grade-9-biology-cell-reviewed-grid-academic",
     "subject": "Biology",
     "title": "The Fundamental Unit of Life",
-    "sha256": "69520c6344077aa113cc18a7f5b2c58195685a14447762bae0edf8bba0675819",
+    "sha256": "087c5c6604f6d0c5c74f4936e2e4c2f663cc0bf78e5220a25a4da319c42c50b9",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
       "Entrar Biology assignment 220",
-      "GRID original worked examples and diagrams",
+      "GRID original explanations and worked examples",
+      "LadyofHats, Plant cell structure, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg",
       "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-cell-reviewed/manifest.json",
-    "evidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending.",
-    "sourceEvidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending."
+    "evidence": "Compared school assignment 220 and NCERT cell structure/transport outcomes. Expanded membrane, organelle, osmosis and division explanations; visually checked the sourced plant-cell labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 220 and NCERT cell structure/transport outcomes. Expanded membrane, organelle, osmosis and division explanations; visually checked the sourced plant-cell labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-cell-reviewed-grid-recall",
     "subject": "Biology",
     "title": "The Fundamental Unit of Life",
-    "sha256": "6e4d1c4d7cf4f44736fc68f73a8086c8690ccd195092a55603139cc571b3cac0",
+    "sha256": "5f13f5b531c56fbed81612b1e70056e54ce4343e6bfb617938f7fc91ca9567ce",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-biology-cell-reviewed-grid-academic"
+      "Entrar Biology assignment 220",
+      "GRID original explanations and worked examples",
+      "LadyofHats, Plant cell structure, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-cell-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school assignment 220 and NCERT cell structure/transport outcomes. Expanded membrane, organelle, osmosis and division explanations; visually checked the sourced plant-cell labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 220 and NCERT cell structure/transport outcomes. Expanded membrane, organelle, osmosis and division explanations; visually checked the sourced plant-cell labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-cell-reviewed-grid-revision",
     "subject": "Biology",
     "title": "The Fundamental Unit of Life",
-    "sha256": "ef0c31d14bb044f2d4820010c910a93e627a39f5d16d140847d45b07e509acf9",
+    "sha256": "32e8fa60c4d012f4099e2790d1ce55236c944e7f6d1f76a2c3c503a66c41f026",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-biology-cell-reviewed-grid-academic"
+      "Entrar Biology assignment 220",
+      "GRID original explanations and worked examples",
+      "LadyofHats, Plant cell structure, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-cell-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school assignment 220 and NCERT cell structure/transport outcomes. Expanded membrane, organelle, osmosis and division explanations; visually checked the sourced plant-cell labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 220 and NCERT cell structure/transport outcomes. Expanded membrane, organelle, osmosis and division explanations; visually checked the sourced plant-cell labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-classification-reviewed-grid-academic",
     "subject": "Biology",
     "title": "Patterns in Life: Diversity and Classification",
-    "sha256": "cdbb104ab1b8a98a2acef6b523412acdf11e3902692c318c54c3e0afccef9d2c",
+    "sha256": "168ed89a03fd501195800846d84bdec0c8152fa3194d9cdf3cd8f31eceaadced",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "../research/entrar_sources/2026-12-02/patterns_in_life_chapter.pdf"
+      "Entrar Biology assignment 068",
+      "GRID original worked examples and diagrams",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
-    "evidence": "Selected chapter sections compared with listed source or syllabus; supplemental worked reasoning and misconceptions added. Full claim, exercise and diagram verification remains pending.",
-    "sourceEvidence": "Selected chapter sections compared with listed source or syllabus; supplemental worked reasoning and misconceptions added. Full claim, exercise and diagram verification remains pending."
+    "evidence": "Compared school assignment 068 sections 12.3–12.9 and plant-group features. Added naming rules, distinctions and worked comparison; replaced the schematic with a factual comparison table. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 068 sections 12.3–12.9 and plant-group features. Added naming rules, distinctions and worked comparison; replaced the schematic with a factual comparison table. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-classification-reviewed-grid-recall",
     "subject": "Biology",
     "title": "Patterns in Life: Diversity and Classification",
-    "sha256": "a8f6c1b8b8f548a30986063cabd602f29ff7512d850a2846a498cdda868770c2",
+    "sha256": "34b6a4c3def48c0d5dfd33c1161cde45745527d56afa75a5d93cca3d2cacde46",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-biology-classification-reviewed-grid-academic"
+      "Entrar Biology assignment 068",
+      "GRID original worked examples and diagrams",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-classification-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school assignment 068 sections 12.3–12.9 and plant-group features. Added naming rules, distinctions and worked comparison; replaced the schematic with a factual comparison table. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 068 sections 12.3–12.9 and plant-group features. Added naming rules, distinctions and worked comparison; replaced the schematic with a factual comparison table. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-classification-reviewed-grid-revision",
     "subject": "Biology",
     "title": "Patterns in Life: Diversity and Classification",
-    "sha256": "1e7c47e75a52074c0875d7cdfa8bbf5f19eeb8fc882abe6fe0bf188445eca70e",
+    "sha256": "a7ef95aa4c531e0ab40c3c253c382acd97b5fc4fc7f329c74dbc750e64da7700",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-biology-classification-reviewed-grid-academic"
+      "Entrar Biology assignment 068",
+      "GRID original worked examples and diagrams",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-classification-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school assignment 068 sections 12.3–12.9 and plant-group features. Added naming rules, distinctions and worked comparison; replaced the schematic with a factual comparison table. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 068 sections 12.3–12.9 and plant-group features. Added naming rules, distinctions and worked comparison; replaced the schematic with a factual comparison table. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-reproduction-reviewed-grid-academic",
     "subject": "Biology",
     "title": "Reproduction: How Life Continues",
-    "sha256": "74e3280a03395a926c3580380df805005fb39e8ba24648d8a98431fd7bf2dbb9",
+    "sha256": "161ea17b72208accd18413250917b7bdead11fad0e6e2e170ced6888c1cb31e1",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "../research/entrar_sources/2026-12-02/reproduction_chapter.pdf",
+      "Entrar Biology assignment 069",
+      "GRID original explanations and worked examples",
+      "Pearson Scott Foresman, Flower Anatomy, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Flower_Anatomy_(PSF).png",
       "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
-    "evidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending.",
-    "sourceEvidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending."
+    "evidence": "Compared school assignment 069 sections 11.1–11.5. Added flower structure, pollination/fertilisation sequence and human reproductive processes. Visually checked sourced flower labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 069 sections 11.1–11.5. Added flower structure, pollination/fertilisation sequence and human reproductive processes. Visually checked sourced flower labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-reproduction-reviewed-grid-recall",
     "subject": "Biology",
     "title": "Reproduction: How Life Continues",
-    "sha256": "ea3826b023534cd66b8f6a58d6e62351fdf6bd8fea81755a152f1f05ad0fc78c",
+    "sha256": "d956e72a6d97b588d15e03251c876b4e5cd0e2980e417d6cc18fe9a9c3f4cc06",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-biology-reproduction-reviewed-grid-academic"
+      "Entrar Biology assignment 069",
+      "GRID original explanations and worked examples",
+      "Pearson Scott Foresman, Flower Anatomy, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Flower_Anatomy_(PSF).png",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-reproduction-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school assignment 069 sections 11.1–11.5. Added flower structure, pollination/fertilisation sequence and human reproductive processes. Visually checked sourced flower labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 069 sections 11.1–11.5. Added flower structure, pollination/fertilisation sequence and human reproductive processes. Visually checked sourced flower labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-reproduction-reviewed-grid-revision",
     "subject": "Biology",
     "title": "Reproduction: How Life Continues",
-    "sha256": "261097f770661070d9bfddb6dfb34dbc6fd8a033a7986dfcf8211e6ddffd950c",
+    "sha256": "b60af03a373f3d57390ef7b9256d44932a31f096368d3c55c1b90923fa3547ae",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-biology-reproduction-reviewed-grid-academic"
+      "Entrar Biology assignment 069",
+      "GRID original explanations and worked examples",
+      "Pearson Scott Foresman, Flower Anatomy, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Flower_Anatomy_(PSF).png",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-reproduction-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school assignment 069 sections 11.1–11.5. Added flower structure, pollination/fertilisation sequence and human reproductive processes. Visually checked sourced flower labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 069 sections 11.1–11.5. Added flower structure, pollination/fertilisation sequence and human reproductive processes. Visually checked sourced flower labels. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-tissues-reviewed-grid-academic",
     "subject": "Biology",
     "title": "Tissues in Action",
-    "sha256": "e3d596e4329e39e5e2bac9b5d936a80d2d47ed4ee7e9f6252d724cf7ebab4be1",
+    "sha256": "badb2481c4fa4dd05cb3643dc188d9d36781e7166f974f13a30e56c2cf2c1dde",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "../entrar-resource-archive/assignments/BIOLOGY/161-TISSUES-IN-ACTION",
+      "Entrar Biology assignment 161",
+      "GRID original explanations and worked examples",
+      "Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg",
       "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-tissues-reviewed/manifest.json",
-    "evidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending.",
-    "sourceEvidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending."
+    "evidence": "Compared school assignment 161 sections 3.2–3.6. Added meristem locations, epidermis, simple/complex tissues, animal tissue structure/function and joint movements. Visually checked sourced tissue panels against attribution. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 161 sections 3.2–3.6. Added meristem locations, epidermis, simple/complex tissues, animal tissue structure/function and joint movements. Visually checked sourced tissue panels against attribution. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-tissues-reviewed-grid-recall",
     "subject": "Biology",
     "title": "Tissues in Action",
-    "sha256": "1a031123e1018b5476a3e99a7fcedd8da4ef58bcf2d8ce5cf2ba00c2aaac92ab",
+    "sha256": "10e9119d22549b33d50c517530da203e8142b141c09f4c9c656fcc146f01df40",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-biology-tissues-reviewed-grid-academic"
+      "Entrar Biology assignment 161",
+      "GRID original explanations and worked examples",
+      "Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-tissues-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school assignment 161 sections 3.2–3.6. Added meristem locations, epidermis, simple/complex tissues, animal tissue structure/function and joint movements. Visually checked sourced tissue panels against attribution. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 161 sections 3.2–3.6. Added meristem locations, epidermis, simple/complex tissues, animal tissue structure/function and joint movements. Visually checked sourced tissue panels against attribution. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biology-tissues-reviewed-grid-revision",
     "subject": "Biology",
     "title": "Tissues in Action",
-    "sha256": "5e48a60274e4dc4e70bdc9fa0a4f9665f6f2ba68a9ed6254c12a607b8a59916e",
+    "sha256": "7bacb3ce61cfbe0446b561ffd7d80eccab56de6631c9e8153285564ab78152b7",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-biology-tissues-reviewed-grid-academic"
+      "Entrar Biology assignment 161",
+      "GRID original explanations and worked examples",
+      "Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-biology-tissues-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school assignment 161 sections 3.2–3.6. Added meristem locations, epidermis, simple/complex tissues, animal tissue structure/function and joint movements. Visually checked sourced tissue panels against attribution. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school assignment 161 sections 3.2–3.6. Added meristem locations, epidermis, simple/complex tissues, animal tissue structure/function and joint movements. Visually checked sourced tissue panels against attribution. Revision and recall checked against academic text. Selected claims reviewed; no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-biotechnology-study-grid-academic",
@@ -329,130 +358,153 @@
     "resourceId": "grade-9-chemistry-atom-reviewed-grid-academic",
     "subject": "Chemistry",
     "title": "Structure of Atom",
-    "sha256": "6d9ff94ed8ac45218d12ecffbbf98ed0958fb2da51f250870baceb6d7956b02b",
+    "sha256": "8defd305b9d25f6e09be1bcd67c8cacc0d15272ee04244644f4a59e9f8486d0c",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "../entrar-resource-archive/assignments/CHEMISTRY/158-Structure-of-Atom-PPT-Study-Material",
+      "Entrar Chemistry assignment 158",
+      "GRID original explanations and worked examples",
+      "Jia.liu, Bohr model, public domain — https://commons.wikimedia.org/wiki/File:Bohr_model.jpg",
       "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-chemistry-atom-reviewed/manifest.json",
-    "evidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending.",
-    "sourceEvidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending."
+    "evidence": "Compared school slides 158 and NCERT outcomes on particles, shells, valency and isotopes. Distinguished historical models from quantum descriptions, mass number from relative atomic mass, and ion charge from proton count. Visually checked the historical hydrogen model and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school slides 158 and NCERT outcomes on particles, shells, valency and isotopes. Distinguished historical models from quantum descriptions, mass number from relative atomic mass, and ion charge from proton count. Visually checked the historical hydrogen model and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-chemistry-atom-reviewed-grid-recall",
     "subject": "Chemistry",
     "title": "Structure of Atom",
-    "sha256": "bba169cc15447492e875153ab46b2c9d62726bde699fb4ddfe39fbd276b23faf",
+    "sha256": "dad4cc9a55acf5aaa633cf412a69fbc9124b1c3c254e463bb080c166866cde53",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-chemistry-atom-reviewed-grid-academic"
+      "Entrar Chemistry assignment 158",
+      "GRID original explanations and worked examples",
+      "Jia.liu, Bohr model, public domain — https://commons.wikimedia.org/wiki/File:Bohr_model.jpg",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-chemistry-atom-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school slides 158 and NCERT outcomes on particles, shells, valency and isotopes. Distinguished historical models from quantum descriptions, mass number from relative atomic mass, and ion charge from proton count. Visually checked the historical hydrogen model and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school slides 158 and NCERT outcomes on particles, shells, valency and isotopes. Distinguished historical models from quantum descriptions, mass number from relative atomic mass, and ion charge from proton count. Visually checked the historical hydrogen model and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-chemistry-atom-reviewed-grid-revision",
     "subject": "Chemistry",
     "title": "Structure of Atom",
-    "sha256": "efad284d50668fbb8046f22914fa7c283534030429df2ab4085eab361cb4d6b6",
+    "sha256": "7e6b0220e12e276585b3d30e5e8af59ed27cbba481f3da871872f7e1a28bc441",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-chemistry-atom-reviewed-grid-academic"
+      "Entrar Chemistry assignment 158",
+      "GRID original explanations and worked examples",
+      "Jia.liu, Bohr model, public domain — https://commons.wikimedia.org/wiki/File:Bohr_model.jpg",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-chemistry-atom-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school slides 158 and NCERT outcomes on particles, shells, valency and isotopes. Distinguished historical models from quantum descriptions, mass number from relative atomic mass, and ion charge from proton count. Visually checked the historical hydrogen model and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school slides 158 and NCERT outcomes on particles, shells, valency and isotopes. Distinguished historical models from quantum descriptions, mass number from relative atomic mass, and ion charge from proton count. Visually checked the historical hydrogen model and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-chemistry-atoms-molecules-reviewed-grid-academic",
     "subject": "Chemistry",
     "title": "Atoms and Molecules",
-    "sha256": "371fd1a7520398e90d45163744595d7d7b36c5d5f175a9dfbc601161b6541f84",
+    "sha256": "f13da0d6b6dc2f78ad7fc2c4b48002e725df24e326051b9198d6db6b76a63406",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "../entrar-resource-archive/assignments/CHEMISTRY/224-Atoms-and-Molecules-PPT",
+      "Entrar Chemistry assignment 224",
+      "GRID original explanations and worked examples",
+      "Ben Mills, Water-3D-balls-A, public domain — https://commons.wikimedia.org/wiki/File:Water-3D-balls-A.png",
       "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-chemistry-atoms-molecules-reviewed/manifest.json",
-    "evidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending.",
-    "sourceEvidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending."
+    "evidence": "Compared school slides 224 and NCERT outcomes on chemical combination, formulas, bonding and particle counts. Added charge-balanced examples, mass conservation and worked mole calculations. Visually checked the water model and the linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school slides 224 and NCERT outcomes on chemical combination, formulas, bonding and particle counts. Added charge-balanced examples, mass conservation and worked mole calculations. Visually checked the water model and the linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-chemistry-atoms-molecules-reviewed-grid-recall",
     "subject": "Chemistry",
     "title": "Atoms and Molecules",
-    "sha256": "d5157d15a04150d24bf45819eaedcbae2e861bca6cb5930d7d850503c6dd28dd",
+    "sha256": "01d9e9b7ffdcddc31026775e6a940d16725c7c2c355ed331db86f64bef0358c1",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-chemistry-atoms-molecules-reviewed-grid-academic"
+      "Entrar Chemistry assignment 224",
+      "GRID original explanations and worked examples",
+      "Ben Mills, Water-3D-balls-A, public domain — https://commons.wikimedia.org/wiki/File:Water-3D-balls-A.png",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-chemistry-atoms-molecules-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school slides 224 and NCERT outcomes on chemical combination, formulas, bonding and particle counts. Added charge-balanced examples, mass conservation and worked mole calculations. Visually checked the water model and the linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school slides 224 and NCERT outcomes on chemical combination, formulas, bonding and particle counts. Added charge-balanced examples, mass conservation and worked mole calculations. Visually checked the water model and the linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-chemistry-atoms-molecules-reviewed-grid-revision",
     "subject": "Chemistry",
     "title": "Atoms and Molecules",
-    "sha256": "e1d23b62345a1aebed40b04a0c9c38e0411b5063f3f06f7b2f06bca1b3a3863c",
+    "sha256": "399f5982df2950bfb4c6f8ba2f9561432b144c0d13708c564f9068ab14bace2c",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-chemistry-atoms-molecules-reviewed-grid-academic"
+      "Entrar Chemistry assignment 224",
+      "GRID original explanations and worked examples",
+      "Ben Mills, Water-3D-balls-A, public domain — https://commons.wikimedia.org/wiki/File:Water-3D-balls-A.png",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-chemistry-atoms-molecules-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school slides 224 and NCERT outcomes on chemical combination, formulas, bonding and particle counts. Added charge-balanced examples, mass conservation and worked mole calculations. Visually checked the water model and the linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school slides 224 and NCERT outcomes on chemical combination, formulas, bonding and particle counts. Added charge-balanced examples, mass conservation and worked mole calculations. Visually checked the water model and the linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-chemistry-mixtures-reviewed-grid-academic",
     "subject": "Chemistry",
     "title": "Exploration of Mixtures and Their Separation Techniques",
-    "sha256": "5202fdab2e1258aecefe9839a0a5c5ed86ecba4fa2b679b1db02804ae6f56223",
+    "sha256": "1d6d9e804add5b6e5e846ac41815806f7e0f768abcb20060eee7933c1d5ce6f4",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "../research/entrar_sources/2026-12-02/chemistry_mixtures_chapter_b.pdf",
-      "https://www.ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf",
+      "Entrar Chemistry assignment 091",
+      "GRID original explanations and worked examples",
+      "Quantockgoblin, Simple distillation apparatus, public domain — https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.png",
       "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
-    "evidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending.",
-    "sourceEvidence": "Compared selected academic sections against NCERT Grade 9 Part 2 syllabus and available chapter materials. Added targeted explanations for identified omissions. Full claim, exercise and diagram verification remains pending."
+    "evidence": "Compared school chapter 091 sections 5.1–5.3 and NCERT outcomes on mixture classification, concentration, solubility and separation. Added worked concentration and cooling examples, method-property comparisons and a numbered apparatus caption. Visually checked the distillation figure and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school chapter 091 sections 5.1–5.3 and NCERT outcomes on mixture classification, concentration, solubility and separation. Added worked concentration and cooling examples, method-property comparisons and a numbered apparatus caption. Visually checked the distillation figure and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-chemistry-mixtures-reviewed-grid-recall",
     "subject": "Chemistry",
     "title": "Exploration of Mixtures and Their Separation Techniques",
-    "sha256": "3c24b2f02b1de8c6803801340634f546942aa4a26f63c0384522375063a70d56",
+    "sha256": "b123faf488ec65af8930f6e4df0e49ab662fdbda62ca6570325579dba7993691",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-chemistry-mixtures-reviewed-grid-academic"
+      "Entrar Chemistry assignment 091",
+      "GRID original explanations and worked examples",
+      "Quantockgoblin, Simple distillation apparatus, public domain — https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.png",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-chemistry-mixtures-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school chapter 091 sections 5.1–5.3 and NCERT outcomes on mixture classification, concentration, solubility and separation. Added worked concentration and cooling examples, method-property comparisons and a numbered apparatus caption. Visually checked the distillation figure and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school chapter 091 sections 5.1–5.3 and NCERT outcomes on mixture classification, concentration, solubility and separation. Added worked concentration and cooling examples, method-property comparisons and a numbered apparatus caption. Visually checked the distillation figure and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-chemistry-mixtures-reviewed-grid-revision",
     "subject": "Chemistry",
     "title": "Exploration of Mixtures and Their Separation Techniques",
-    "sha256": "21afd71fc781fd55e4026603f133029caf35cafc28fcbf7fe1c4f1b99a81bd32",
+    "sha256": "1b3ab68ff337c5611f27e68225ce83066c9bec36b14f1a7dc398a98f30485ee5",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-chemistry-mixtures-reviewed-grid-academic"
+      "Entrar Chemistry assignment 091",
+      "GRID original explanations and worked examples",
+      "Quantockgoblin, Simple distillation apparatus, public domain — https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.png",
+      "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-chemistry-mixtures-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared school chapter 091 sections 5.1–5.3 and NCERT outcomes on mixture classification, concentration, solubility and separation. Added worked concentration and cooling examples, method-property comparisons and a numbered apparatus caption. Visually checked the distillation figure and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification.",
+    "sourceEvidence": "Compared school chapter 091 sections 5.1–5.3 and NCERT outcomes on mixture classification, concentration, solubility and separation. Added worked concentration and cooling examples, method-property comparisons and a numbered apparatus caption. Visually checked the distillation figure and linked answers. Revision and recall checked against academic text. Selected claims reviewed, with no exhaustive independent textbook certification."
   },
   {
     "resourceId": "grade-9-classification-guided-academic",
@@ -1393,42 +1445,48 @@
     "resourceId": "grade-9-maths-probability-reviewed-grid-academic",
     "subject": "Mathematics",
     "title": "The Mathematics of Maybe: Introduction to Probability",
-    "sha256": "6c0e755476f504f21607a71e7ddd3be96c4c85cd59c1e70be6519fff927cbde9",
+    "sha256": "78d100bb4e32c0ab03983b9bd46fe81339b240f2ae93faaf6b3d6cf742ce73dc",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "../research/sources/new_ch7.txt"
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064",
+      "docs/qa/academic-excellence/probability-review.md"
     ],
     "score": null,
-    "evidence": "Selected chapter sections compared with listed source or syllabus; supplemental worked reasoning and misconceptions added. Full claim, exercise and diagram verification remains pending.",
-    "sourceEvidence": "Selected chapter sections compared with listed source or syllabus; supplemental worked reasoning and misconceptions added. Full claim, exercise and diagram verification remains pending."
+    "evidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending.",
+    "sourceEvidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending."
   },
   {
     "resourceId": "grade-9-maths-probability-reviewed-grid-recall",
     "subject": "Mathematics",
     "title": "The Mathematics of Maybe: Introduction to Probability",
-    "sha256": "d8b6a0f67a13fc0412013e4daa89f48aa6ee0995e7bc75f2594fa20aa006de85",
+    "sha256": "1640347044bc52a42c3df11eaf201dc914321b251a28a4548de51f9c9598e243",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-maths-probability-reviewed-grid-academic"
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064",
+      "docs/qa/academic-excellence/probability-review.md"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-maths-probability-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending.",
+    "sourceEvidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending."
   },
   {
     "resourceId": "grade-9-maths-probability-reviewed-grid-revision",
     "subject": "Mathematics",
     "title": "The Mathematics of Maybe: Introduction to Probability",
-    "sha256": "5eef3c87544a32124ed2036895140fa79a33ddf701ef5c64e56fbe74fa55b286",
+    "sha256": "9150ffd8c59d190737b87fd221aa3aa139d6d4cf78a663b683c94f25a49d7229",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-maths-probability-reviewed-grid-academic"
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064",
+      "docs/qa/academic-excellence/probability-review.md"
     ],
     "score": null,
     "sourceMetadata": "content/editions/grade-9-maths-probability-reviewed/manifest.json",
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending.",
+    "sourceEvidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending."
   },
   {
     "resourceId": "grade-9-maths-propositions-reviewed-grid-academic",
@@ -2176,40 +2234,46 @@
     "resourceId": "grade-9-probability-guided-academic",
     "subject": "Mathematics",
     "title": "The Mathematics of Maybe",
-    "sha256": "674b190cacf2dac3096027aceaa1ad05333a6c088921447d48b5a16391b6806f",
+    "sha256": "b067b00f4dc73530315b1997b3ce24d4915b5626cfc778ebf1226289e7add53f",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "../research/sources/new_ch7.txt"
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064",
+      "docs/qa/academic-excellence/probability-review.md"
     ],
     "score": null,
-    "evidence": "NCERT new Ch. 7 §§7.1–7.4: checked sample spaces, independent coin outcomes and relative frequency. Full claim and diagram verification remains pending.",
-    "sourceEvidence": "NCERT new Ch. 7 §§7.1–7.4: checked sample spaces, independent coin outcomes and relative frequency. Full claim and diagram verification remains pending."
+    "evidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending.",
+    "sourceEvidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending."
   },
   {
     "resourceId": "grade-9-probability-guided-recall",
     "subject": "Mathematics",
     "title": "The Mathematics of Maybe",
-    "sha256": "f04497eafcd0f7814176be070634aac4c1ccd6c0a2a6c3084dd297b81de416f5",
+    "sha256": "bdbbb16e66b57bd8fba703c36ae1bb569fd5afeebe0ab7b501c8912aba1e9e99",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-probability-guided-academic"
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064",
+      "docs/qa/academic-excellence/probability-review.md"
     ],
     "score": null,
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending.",
+    "sourceEvidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending."
   },
   {
     "resourceId": "grade-9-probability-guided-revision",
     "subject": "Mathematics",
     "title": "The Mathematics of Maybe",
-    "sha256": "8ac2dbe61c32125454067f02d437d0af433d5cdf318e76aecc41f01959fe82ef",
+    "sha256": "f8a04597c2c5f16f5c1b32ad80e456cbebdff4a4d1b489fb57be42cb54cad691",
     "academicStatus": "partial-source-review",
     "sourceCandidates": [
-      "grade-9-probability-guided-academic"
+      "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "Entrar Mathematics assignment 064",
+      "docs/qa/academic-excellence/probability-review.md"
     ],
     "score": null,
-    "evidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending.",
-    "sourceEvidence": "Compared compressed edition structure and selected statements with the corresponding Academic edition. Generated edition parity checked where applicable. Full independent claim and diagram review remains pending."
+    "evidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending.",
+    "sourceEvidence": "Compared NCERT Ganita Manjari Chapter 7 §§7.1–7.4 and school worksheet 064; checked sample spaces, frequencies, weighted paths, table examples and diagrams. See probability-review.md. Full scorecard pending."
   },
   {
     "resourceId": "grade-9-propositions-study-grid-academic",

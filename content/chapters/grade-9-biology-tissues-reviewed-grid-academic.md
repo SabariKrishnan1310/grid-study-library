@@ -9,7 +9,9 @@ kind: "Notes"
 ---
 ## Visual model
 
-![Tissues in Action teaching diagram: Cells, Tissues, Organ function](__GRID_BASE__/media/grid-science-tissues.svg)
+![Nervous, smooth muscle, bone and cartilage tissue illustrations](__GRID_BASE__/media/biology/animal-tissues.jpg)
+
+*[Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg).* *Panels, clockwise from top left: nervous tissue, smooth muscle, cartilage and bone.*
 
 ## Levels of organisation
 
@@ -29,7 +31,7 @@ Epithelial tissue covers surfaces and lines cavities. Connective tissue supports
 
 ## Compare and apply
 
-A root tip grows because its apical meristem divides. A leaf needs transport tissues to move water and sugars. In an animal, muscles generate movement while nerves coordinate responses. Draw each tissue with a function label.
+A root tip grows because its apical meristem divides. A leaf needs transport tissues to move water and sugars. In an animal, muscles generate movement while nerves coordinate responses. For each example, explain how its structure supports its function.
 
 ## Check and explain
 
@@ -57,13 +59,38 @@ Parenchyma often has thin walls and stores substances. Collenchyma has unevenly 
 
 Bones support the body, joints allow movement and muscles pull on bones. Regular activity, adequate nutrition and good posture help maintain the system. An injury causing severe pain or inability to move needs assessment by a qualified health professional.
 
+## Plant tissues in detail
+
+Apical meristems at root and shoot tips increase length. Lateral meristems increase thickness in plants that undergo secondary growth. Intercalary meristems at the bases of leaves or internodes help some plants regrow. Meristematic cells divide and can differentiate into permanent tissues.
+
+The epidermis protects the plant surface. A waxy cuticle reduces water loss on many aerial surfaces. Root hairs increase the area available for absorption. Stomata are pores controlled by guard cells and allow gas exchange and water vapour loss.
+
+Simple permanent tissues contain broadly similar cell types. Parenchyma commonly stores substances and may photosynthesise. Collenchyma provides flexible support through unevenly thickened walls. Sclerenchyma has thick, often lignified walls and provides strength. Complex tissues contain different cell types working together. Xylem carries water and minerals mainly upwards; phloem carries sugars from sources to sinks and can transport in different directions in different tubes.
+
+## Animal tissues and movement
+
+| Tissue | Structure and function | Example |
+| --- | --- | --- |
+| Epithelium | Closely packed cells form coverings and linings | Thin cells in air sacs allow rapid gas exchange |
+| Connective | Cells lie within a matrix that varies by tissue | Bone supports; blood transports substances |
+| Muscular | Contractile cells generate force | Skeletal muscle moves bones |
+| Nervous | Neurons transmit signals; supporting cells help maintain them | Nerves communicate with muscles |
+
+Columnar epithelial cells are tall and can absorb or secrete; ciliated cells move material along a surface. Smooth muscle moves substances through organs, while cardiac muscle contracts rhythmically in the heart. Tendons connect muscle to bone and ligaments connect bone to bone. A pivot joint in the upper neck allows rotation, a hinge joint mainly bends and straightens, and a ball-and-socket joint permits movement in several directions. Fixed skull joints provide stability.
+
+## Worked comparison
+
+A leaf receives water through xylem and exports sugars through phloem when it acts as a source. A growing root can be a sink for those sugars. The direction of phloem transport depends on the positions of sources and sinks, so it is not always downwards.
+
 ## Diagnose a misconception
 
 Does phloem carry only downward?
 
 **Reasoning:** No. Phloem moves organic nutrients from a source to a sink. Direction depends on the locations of those tissues.
 
+
 ## Source references
 
 - Entrar Biology assignment 161
-- GRID original worked examples and diagrams
+- GRID original explanations and worked examples
+- Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg

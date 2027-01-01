@@ -3,20 +3,18 @@
 ## Scope and scoring
 
 The current inventory contains 647 resources in 134 catalogue groups across
-20 subject categories, 379 practice questions, 28 grammar questions and 8
+20 subject categories, 381 practice questions, 28 grammar questions and 8
 sample papers. The inventory is generated from the checkout.
 
-643 resources have a **scoped partial source comparison**. This count records
-some comparison work for each resource and does not establish that every claim,
-diagram, exercise or edition has been independently verified. Four resources
-still need a source comparison. No resource currently has a verified 100/100
-scorecard. The academic release gate therefore fails intentionally.
+All 647 resources have a **scoped partial source comparison**. This records
+selected comparisons and does not establish that every claim, diagram,
+exercise or edition has been independently verified. No resource currently has
+a verified 100/100 scorecard. The academic release gate remains open.
 
-The four pending resources are the three Kannada R3 editions and the
-consolidated social-science map PDF. The Kannada annual portion contains an
-ambiguous poem title in the pasted text. Obtain the original title page and
-lesson text before certifying those editions. The map's locations and routes
-need a source-by-source visual comparison.
+The Kannada R3 titles remain uncertain in the supplied transcription. The
+consolidated social-science map was visually compared with school assignments
+171 and 053. Its original PDF remains unchanged, and the reader now includes a
+text key and a warning that routes are schematic.
 
 ## Evidence
 
@@ -39,24 +37,25 @@ need a source-by-source visual comparison.
 
 ## Current review batch
 
-The latest batch expands 29 resources covering English grammar and AI
-mathematics, project cycle, data literacy, generative AI and Python.
-The academic comparisons remain scoped. The AI mathematics and generative
-families received a second review, and corrections were incorporated.
-The Python study programs were executed against their documented outputs.
-The project and data question keys and rubrics were checked against the
-revised scenarios.
+Recent batches expanded English grammar and prose, AI mathematics, project
+cycle, data literacy, generative AI and Python, biology, chemistry, probability,
+history and geography. The revised guides distinguish academic, revision and
+recall purposes. Licensed science illustrations are credited in the source
+files. Probability includes an interactive fair-die simulation.
 
-The current build regenerated the 29 changed Markdown, HTML and PDF
-downloads. Their PDF parsing and raster checks passed. Offline download and
-disconnected reading passed for all 29 changed chapters. The changed-route
-browser matrix is recorded in `browser-changed-matrix.jsonl` and its metadata.
-The earlier full matrix below describes its original build and is historical
-evidence. A fresh full-library sweep is still required before release.
+The review also corrected a literary attribution, distinguished the Nobel
+citation from what the Beehive chapter explicitly states, and preserved the
+uncertainty in the Kannada R3 transcription. Scoped question reviews cover the
+current 381 questions. These reviews do not establish independent school
+marking validation.
 
-The academic gate remains open. The current inventory has 643 scoped partial
-reviews and zero fully verified 100/100 scorecards. The changed-resource
-browser and export checks do not establish full academic certification.
+Focused browser, offline and export evidence is recorded in the numbered batch
+files. The latest batch source hashes are in `batch-3-source-hashes.json`.
+The historical full-library matrix below applies to its original build.
+A fresh full-library sweep is still required before release.
+
+See [the review report](./REVIEW-REPORT.md) and the generated
+`coverage-matrix.jsonl` and `progress-summary.json` for individual scope.
 
 ## Verification performed on the earlier full-library build
 

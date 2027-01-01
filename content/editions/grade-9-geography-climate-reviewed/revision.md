@@ -1,31 +1,19 @@
-## Revision outline
+## Atmosphere and weather
 
-- **Atmospheric layers** · Gravity holds the atmosphere around Earth.
+- **Troposphere** · most weather. **Stratosphere** · much atmospheric ozone. **Mesosphere** · many meteoroids burn up. **Thermosphere** · absorbs high-energy radiation. **Exosphere** · transition to space.
+- **Insolation** · incoming solar radiation. Latitude, season, cloud, altitude and surface conditions influence temperature.
+- **Pressure** generally decreases with height. Horizontal pressure differences drive wind. Rotation deflects moving air right in the Northern Hemisphere and left in the Southern Hemisphere.
+- **Humidity** · water vapour in air. Rising moist air can cool and condense. Precipitation includes rain, snow, sleet and hail.
 
-- **Weather and climate** · Weather describes short-term atmospheric conditions.
+## Monsoon and climate
 
-- **Heating and temperature** · Insolation is incoming solar radiation.
+- **Southwest monsoon** · moist summer winds move toward India. Mountains can increase windward rain and leave a leeward rain shadow.
+- **Northeast monsoon** · cooler-season winds often move toward the sea. Winds crossing the Bay of Bengal can bring rain to the southeastern coast.
+- **Weather** describes short-term conditions. **Climate** describes long-term patterns.
+- **Greenhouse gases** absorb and re-emit infrared radiation. **Carbon footprint** estimates direct and indirect emissions.
 
-- **Pressure and wind** · Air pressure generally decreases with altitude because there is less air above.
+## Interpret a table
 
-- **Humidity and precipitation** · Humidity describes water vapour in air.
+Compare matching units and periods. The textbook table on page 52 illustrates how Mumbai and Chennai have different seasonal rainfall patterns.
 
-- **Global circulation** · The intertropical convergence zone is a low-pressure belt where trade winds meet.
-
-- **Local winds and climate change** · The loo is a hot, dry summer wind in northern India.
-
-- **Worked application** · A coastal town has a smaller daily temperature range than an inland town.
-
-## Key ideas
-
-- Weather · short term. Climate · long-term pattern.
-
-- Troposphere · most weather. Stratosphere · ozone.
-
-- Pressure falls with altitude.
-
-- Coriolis · right north, left south.
-
-- ITCZ · converging trade winds and rising air.
-
-- Greenhouse gases affect outgoing infrared radiation.
+![Study model for Atmosphere and Climate](__GRID_BASE__/media/grid-social-climate.svg)

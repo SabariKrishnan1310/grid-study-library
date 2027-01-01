@@ -11,8 +11,12 @@
       "scope": "School handout used to determine scope"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "GRID original explanations and worked examples",
+      "scope": "Teaching explanations"
+    },
+    {
+      "reference": "LadyofHats, Plant cell structure, public domain, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg",
+      "scope": "Illustration; reproduced unchanged"
     }
   ]
 }

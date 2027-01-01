@@ -1,0 +1,74 @@
+[
+  {
+    "resourceId": "grade-9-history-early-reviewed-grid-academic",
+    "subject": "History",
+    "sha256": "5e1112c8adad2ba3508700ba51301b6c1e743e9a33d272cf3478546a0fd2ccf8",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Archaeological context, Stone Age and Chalcolithic transitions, sites, comparative river civilisations and limits of evidence with NCERT Understanding Society Grade 9 Part I chapter 4 and supplied school assignment 163. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf",
+      "Entrar school assignment 163, Grade 9 History handout"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-history-early-reviewed-grid-revision",
+    "subject": "History",
+    "sha256": "da873bafef8712762364cc4b4e6c486c7fb55c1f61c61a8eec1beaf0654d0eb1",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Archaeological context, Stone Age and Chalcolithic transitions, sites, comparative river civilisations and limits of evidence with NCERT Understanding Society Grade 9 Part I chapter 4 and supplied school assignment 163. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf",
+      "Entrar school assignment 163, Grade 9 History handout"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-history-early-reviewed-grid-recall",
+    "subject": "History",
+    "sha256": "126e192cbe753ea78af2a673092fac07f4dcd8b136b8cdeda14bc3c4814f5220",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Archaeological context, Stone Age and Chalcolithic transitions, sites, comparative river civilisations and limits of evidence with NCERT Understanding Society Grade 9 Part I chapter 4 and supplied school assignment 163. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-4.pdf",
+      "Entrar school assignment 163, Grade 9 History handout"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-history-state-reviewed-grid-academic",
+    "subject": "History",
+    "sha256": "a70d0711984cc618d69cfaad318f31f6d9f3bc62dafb7879003b67bd4ebbd099",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Vedic and territorial institutions, Mauryan/Gupta/Chola governance, social and religious life, learning, routes and guild evidence with NCERT Understanding Society Grade 9 Part I chapter 5 and supplied school assignment 170. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf",
+      "Entrar school assignment 170, Grade 9 History handout"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-history-state-reviewed-grid-revision",
+    "subject": "History",
+    "sha256": "b49370196637bb1408c7246326c6be823fd7eb673ec6ca35bcf2da555662731d",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Vedic and territorial institutions, Mauryan/Gupta/Chola governance, social and religious life, learning, routes and guild evidence with NCERT Understanding Society Grade 9 Part I chapter 5 and supplied school assignment 170. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf",
+      "Entrar school assignment 170, Grade 9 History handout"
+    ],
+    "score": null
+  },
+  {
+    "resourceId": "grade-9-history-state-reviewed-grid-recall",
+    "subject": "History",
+    "sha256": "8d218a0f674cae49a90dec2deac4c859aca95d890fbc0a6bfc464c8ffa6175d3",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "Compared Vedic and territorial institutions, Mauryan/Gupta/Chola governance, social and religious life, learning, routes and guild evidence with NCERT Understanding Society Grade 9 Part I chapter 5 and supplied school assignment 170. Expanded worked explanations and differentiated retrieval; wider independent certification remains pending.",
+    "sourceEvidence": [
+      "https://pdf.ncertarchive.com/ncert-books/new/class-9/social-science/part-1/class-9-social-science-chapter-5.pdf",
+      "Entrar school assignment 170, Grade 9 History handout"
+    ],
+    "score": null
+  }
+]

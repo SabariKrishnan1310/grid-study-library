@@ -7,12 +7,17 @@
   "chapter": 0,
   "sources": [
     {
-      "reference": "Entrar Mathematics assignment 064",
-      "scope": "School chapter worksheet or chapter material"
+      "reference": "NCERT Ganita Manjari, Grade 9 Part I, Chapter 7, sections 7.1–7.4",
+      "url": "https://ncert.nic.in/textbook/pdf/iemh107.pdf",
+      "scope": "Probability scale, evidence, sample spaces, events and trees"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "Entrar Mathematics assignment 064",
+      "scope": "School chapter-end probability worksheet"
+    },
+    {
+      "reference": "GRID original examples and diagram",
+      "scope": "Original explanations and teaching model"
     }
   ]
 }

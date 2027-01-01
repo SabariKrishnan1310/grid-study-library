@@ -30,6 +30,17 @@ His destructive behaviour caused repeated trouble and expense. Grandfather could
 The concealed monkey is discovered and the ticket collector treats him as a chargeable passenger. The unexpected rule-based exchange is comic.
 
 
+## Additional source-checked study
+
+## Evidence and interpretation
+
+- **Purchase** — Five rupees; the tonga-driver had kept Toto tied to a feeding trough.
+- **Damage** — Wallpaper and blazer are torn; Toto later takes the pulao and breaks the dish.
+- **Railway** — Saharanpur pension trip; the collector charges three rupees as for a dog but admits the tortoise free.
+- **Bath** — Toto imitates the narrator and nearly boils in the kettle.
+- **Ending** — Sold back for three rupees. Repeated damage is unaffordable for the family.
+- **Technique** — The rule about dogs and the reversal of the purchase create humour.
+
 ## Source references
 
 - [NCERT Class 9 Moments · The Adventures of Toto](https://files.supercop.in/ncert-books/2025/class9/iemo102.pdf)

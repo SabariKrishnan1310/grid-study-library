@@ -10,10 +10,20 @@
 
 - **Worked calculation** — For water, using H = 1 and O = 16, molar mass is 2(1) + 16 = 18 g/mol. A 36 g sample contains 36/18 = 2 mol of water molecules. It contains twice as many moles of hydrogen atoms as water molecules.
 
-![Atoms and Molecules teaching diagram: Atoms, Chemical bonds, Molecules and ions](__GRID_BASE__/media/grid-science-atoms-molecules.svg)
+![Ball-and-stick model of water](__GRID_BASE__/media/chemistry/water.png)
+
+*[Ben Mills, Water-3D-balls-A, public domain](https://commons.wikimedia.org/wiki/File:Water-3D-balls-A.png).*
 
 ## Check your understanding
 
 **Find the formula for aluminium oxide using Al³⁺ and O²⁻.**
 
 The lowest common multiple of 3 and 2 is 6. Two aluminium ions balance three oxide ions, so the formula is Al₂O₃.
+
+
+## Formula and mole checks
+
+- Balance ionic charges and reduce to the smallest whole-number ratio.
+- A coefficient multiplies the entire formula. Brackets group polyatomic ions.
+- n = m/M and N = nNₐ. Specify whether the entities are atoms, molecules or ions.
+- For 22 g CO₂, n = 0.50 mol and N ≈ 3.011 × 10²³ molecules.

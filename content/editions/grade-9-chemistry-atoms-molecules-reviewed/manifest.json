@@ -11,8 +11,12 @@
       "scope": "School handout used to determine scope"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "GRID original explanations and worked examples",
+      "scope": "Teaching explanations"
+    },
+    {
+      "reference": "Ben Mills, Water-3D-balls-A, public domain — https://commons.wikimedia.org/wiki/File:Water-3D-balls-A.png",
+      "scope": "Illustration; reproduced unchanged"
     }
   ]
 }

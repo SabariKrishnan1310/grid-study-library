@@ -20,8 +20,19 @@ kind: "Revision"
 ## Test yourself
 
 - Why is the title appropriate?
-- What was his Nobel Prize associated with?
+- Why did Einstein write to President Roosevelt in 1939?
 
+
+## Additional source-checked study
+
+### Retrieval cues
+
+- Munich → strict school → Switzerland.
+- Zurich → Mileva → Bern patent office.
+- 1905 → special relativity and mass–energy.
+- Nobel → photoelectric effect.
+- 1939 warning → later peace advocacy.
+- Title → intellect and public responsibility.
 
 ## Source references
 

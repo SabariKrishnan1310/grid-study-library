@@ -10,10 +10,19 @@
 
 - **Electronic configuration** — For the first twenty elements, use the shell arrangement taught in class. Sodium has 11 electrons arranged 2, 8, 1. Losing its outer electron gives Na⁺ with 10 electrons. The simple shell model has limits for larger atoms.
 
-![Structure of Atom teaching diagram: Nucleus, Electron shells, Atomic identity](__GRID_BASE__/media/grid-science-atom.svg)
+![Historical Bohr model of hydrogen](__GRID_BASE__/media/chemistry/bohr-hydrogen.jpg)
+
+*[Jia.liu, Bohr model, public domain](https://commons.wikimedia.org/wiki/File:Bohr_model.jpg).* The circular orbit is a historical model; modern quantum theory describes electron probabilities.
 
 ## Check your understanding
 
 **An atom has Z = 17 and A = 35. Find its particles.**
 
 It has 17 protons, 17 electrons if neutral, and 35 − 17 = 18 neutrons.
+
+
+## Particle counting
+
+- Protons = Z, neutrons = A − Z. Neutral atoms have Z electrons.
+- For a positive ion subtract the charge magnitude from Z. For a negative ion add it.
+- ²⁷₁₃Al³⁺ has 13 protons, 14 neutrons and 10 electrons.

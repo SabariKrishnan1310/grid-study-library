@@ -23,6 +23,16 @@ kind: "Revision"
 - What difficulties did Maria face?
 
 
+## Additional source-checked study
+
+### Retrieval cues
+
+- Santosh → education → Aravalli → Uttarkashi.
+- Everest twice → teamwork → Mohan Singh.
+- Padma Shri → environmental concern.
+- Maria, additional → visa separation → tennis training.
+- Wimbledon 2004 → number one 2005.
+
 ## Source references
 
 - [NCERT Class 9 Beehive · Reach for the Top](https://talktomeindia.org/wp-content/uploads/2020/05/NCERT-Class-IX-English-Textbook-Beehive.pdf)

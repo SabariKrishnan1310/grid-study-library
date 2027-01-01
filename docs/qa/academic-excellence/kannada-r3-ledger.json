@@ -1,0 +1,89 @@
+[
+  {
+    "resourceId": "grade-9-kannada-r3-reviewed-grid-academic",
+    "sha256": "c2c9824d975b663328e5f59581aaf88a185af73a7f1e89e4f33e316c620bc81f",
+    "academicReview": "partial",
+    "syllabusCoverage": "unverified",
+    "sources": [
+      {
+        "reference": "Entrar Kannada 172",
+        "sha256": "cc9a202a207ffafaf55940c4d907ac9dca1a37d9313148d0386e1ee5926bae32"
+      },
+      {
+        "reference": "Entrar Kannada 008",
+        "sha256": "2e87ca3e3aa4e588ba07685e3a12f651482523eda3a5c06ef105ab3df015e1be"
+      }
+    ],
+    "scope": "R3 transcription remains ambiguous. The annual-reading examples are optional and are not verified R3 titles. Confirm the original school list and poem before certifying.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "R3 transcription remains ambiguous. The annual-reading examples are optional and are not verified R3 titles. Confirm the original school list and poem before certifying.",
+    "sourceEvidence": [
+      {
+        "reference": "Entrar Kannada 172",
+        "sha256": "cc9a202a207ffafaf55940c4d907ac9dca1a37d9313148d0386e1ee5926bae32"
+      },
+      {
+        "reference": "Entrar Kannada 008",
+        "sha256": "2e87ca3e3aa4e588ba07685e3a12f651482523eda3a5c06ef105ab3df015e1be"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-kannada-r3-reviewed-grid-revision",
+    "sha256": "4a8823b3fd46054ee7e0d1cec60b18ba839b8c23d8f7b784a43d151be6bed967",
+    "academicReview": "partial",
+    "syllabusCoverage": "unverified",
+    "sources": [
+      {
+        "reference": "Entrar Kannada 172",
+        "sha256": "cc9a202a207ffafaf55940c4d907ac9dca1a37d9313148d0386e1ee5926bae32"
+      },
+      {
+        "reference": "Entrar Kannada 008",
+        "sha256": "2e87ca3e3aa4e588ba07685e3a12f651482523eda3a5c06ef105ab3df015e1be"
+      }
+    ],
+    "scope": "R3 transcription remains ambiguous. The annual-reading examples are optional and are not verified R3 titles. Confirm the original school list and poem before certifying.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "R3 transcription remains ambiguous. The annual-reading examples are optional and are not verified R3 titles. Confirm the original school list and poem before certifying.",
+    "sourceEvidence": [
+      {
+        "reference": "Entrar Kannada 172",
+        "sha256": "cc9a202a207ffafaf55940c4d907ac9dca1a37d9313148d0386e1ee5926bae32"
+      },
+      {
+        "reference": "Entrar Kannada 008",
+        "sha256": "2e87ca3e3aa4e588ba07685e3a12f651482523eda3a5c06ef105ab3df015e1be"
+      }
+    ]
+  },
+  {
+    "resourceId": "grade-9-kannada-r3-reviewed-grid-recall",
+    "sha256": "aa0eddfe4f2bdcdaae3fcf236d8cc1c1eb60af44fcf7edad3eed6f117040620c",
+    "academicReview": "partial",
+    "syllabusCoverage": "unverified",
+    "sources": [
+      {
+        "reference": "Entrar Kannada 172",
+        "sha256": "cc9a202a207ffafaf55940c4d907ac9dca1a37d9313148d0386e1ee5926bae32"
+      },
+      {
+        "reference": "Entrar Kannada 008",
+        "sha256": "2e87ca3e3aa4e588ba07685e3a12f651482523eda3a5c06ef105ab3df015e1be"
+      }
+    ],
+    "scope": "R3 transcription remains ambiguous. The annual-reading examples are optional and are not verified R3 titles. Confirm the original school list and poem before certifying.",
+    "academicStatus": "partial-source-review",
+    "sourceReview": "R3 transcription remains ambiguous. The annual-reading examples are optional and are not verified R3 titles. Confirm the original school list and poem before certifying.",
+    "sourceEvidence": [
+      {
+        "reference": "Entrar Kannada 172",
+        "sha256": "cc9a202a207ffafaf55940c4d907ac9dca1a37d9313148d0386e1ee5926bae32"
+      },
+      {
+        "reference": "Entrar Kannada 008",
+        "sha256": "2e87ca3e3aa4e588ba07685e3a12f651482523eda3a5c06ef105ab3df015e1be"
+      }
+    ]
+  }
+]

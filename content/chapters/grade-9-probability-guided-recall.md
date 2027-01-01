@@ -7,23 +7,28 @@ subject: "Mathematics"
 chapter: 7
 kind: "Revision"
 ---
+## Study model
 
-## Recall in 60 seconds
+![Probability outcome grid](__GRID_BASE__/media/grid-guide-probability.svg)
 
-P(A) = favourable / total for equally likely outcomes | P(not A) = 1 − P(A)
+## Recall checklist
 
-- List outcomes first.
+- **Outcome** — One possible result.
+- **Sample space** — All possible results.
+- **Event** — Selected outcomes.
+- **Complement** — Everything outside the event.
+- **Experimental** — Occurrences divided by trials.
+- **Theoretical** — Count equally likely outcomes.
+- **Tree** — Multiply along each path, then add disjoint paths.
 
-- Count favourable equally likely outcomes.
+## Retrieval check
 
-- Use the complement for not.
+What is P(not even) on a fair die?
 
-- Separate experimental frequency from theoretical probability.
+**Answer** — The odd outcomes are 1, 3 and 5, giving 3/6 = 1/2.
 
-## Test yourself
+## Source references
 
-- Find the probability of an odd number on a fair die.
-
-- Find the probability of two heads in two fair independent tosses.
-
-**Answers** P(odd) = 3/6 = 1/2. P(HH) = 1/4.
+- [NCERT Ganita Manjari, Grade 9 Part I, Chapter 7, sections 7.1–7.4](https://ncert.nic.in/textbook/pdf/iemh107.pdf)
+- Entrar Mathematics assignment 064
+- GRID original examples and diagram

@@ -1,6 +1,7 @@
 import { chromium } from "playwright-core";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { createHash } from "node:crypto";
 
 const base = process.env.GRID_TEST_URL || "http://localhost:8766";
 const ids = (process.env.GRID_QA_CHAPTER_IDS || "").split(",").filter(Boolean);
@@ -11,11 +12,18 @@ const browser = await chromium.launch({
   args: ["--no-sandbox"],
 });
 const context = await browser.newContext();
+const digest = data => createHash("sha256").update(data).digest("hex");
+const catalogHash = digest(fs.readFileSync("generated/catalog.json"));
 const results = [];
 try {
   const page = await context.newPage();
   for (const id of ids) {
-    const result = { id, errors: [] };
+    const result = {
+      id,
+      sourceHash: digest(fs.readFileSync("content/chapters/" + id + ".md")),
+      catalogHash,
+      errors: [],
+    };
     try {
       const route = base + "/chapter/" + id + "/";
       await page.goto(route);

@@ -23,3 +23,10 @@
 {"id": "carbon-cycle", "file": "source-carbon-cycle.jpg", "errors": [], "scientificAccuracy": "unverified"}
 {"id": "nitrogen-cycle", "file": "source-nitrogen-cycle.png", "errors": [], "scientificAccuracy": "unverified"}
 {"id": "units", "file": "source-units.jpg", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-plant-cell", "file": "biology/plant-cell.svg", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-animal-tissues", "file": "biology/animal-tissues.jpg", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-flower", "file": "biology/flower-anatomy.png", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-water", "file": "chemistry/water.png", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-bohr", "file": "chemistry/bohr-hydrogen.jpg", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-distillation", "file": "chemistry/distillation.png", "errors": [], "scientificAccuracy": "unverified"}
+{"id": "reviewed-rain-shadow", "file": "grid-geography-rain-shadow.png", "errors": [], "scientificAccuracy": "unverified"}

@@ -19,13 +19,28 @@ kind: "Revision"
 
 - **Biodiversity** — Biodiversity includes variety within species, among species and among ecosystems. Habitat loss and other pressures threaten it. Conservation protects habitats and the relationships that sustain living populations.
 
-![Patterns in Life: Diversity and Classification teaching diagram: Observe traits, Compare shared traits, Group and name](__GRID_BASE__/media/grid-science-classification.svg)
+**Plant-group comparison**
+
+| Group | Distinguishing feature |
+| --- | --- |
+| Algae | Often lack true roots, stems and leaves |
+| Bryophytes | Lack well-developed vascular tissue |
+| Pteridophytes | Vascular tissue and spores |
+| Gymnosperms | Seeds not enclosed in fruit |
+| Angiosperms | Flowers and seeds enclosed in fruit |
 
 ## Check your understanding
 
 **How do gymnosperms differ from angiosperms?**
 
 Gymnosperm seeds are not enclosed within a fruit. Angiosperms produce flowers and seeds enclosed in fruits.
+
+
+## Group comparison recap
+
+- Bryophytes lack well-developed vascular tissue; pteridophytes have it and produce spores.
+- Gymnosperms have seeds not enclosed in fruit; angiosperms have flowers and enclosed seeds.
+- Scientific names combine the capitalised genus and lower-case specific epithet.
 
 
 ## Source references

@@ -10,6 +10,8 @@ source register, question checks and diagram checks live under
 ```bash
 npm run content:check
 npm run qa:academic:inventory
+node scripts/content/report-academic-progress.mjs
+node scripts/content/report-syllabus-candidates.mjs
 npm run qa:academic:questions
 python3 scripts/content/audit-diagrams.py
 npm run qa:academic:gate
@@ -21,6 +23,8 @@ not establish factual accuracy. The reviewer ledgers record the specific scope
 of partial comparisons and the SHA-256 of the exact Markdown reviewed.
 
 ## Completing a scorecard
+
+Partial evidence can be recorded with `status: "partial"`, `score: null` and evidence references. The inventory also derives partial source-verification evidence from the scoped review ledgers.
 
 Record reviewed entries in `verified-scorecards.json`. Each entry needs
 `resourceId`, `sha256`, `dimensions`, `criticalIssues` and

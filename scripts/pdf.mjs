@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { embedMedia as embedded } from "./embed-media.mjs";
 import { chromium } from "playwright-core";
 import { printCSS } from "./print-style.mjs";
 import { standaloneMathCSS } from "./math-style.mjs";
@@ -17,32 +18,6 @@ const esc = (s) =>
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
-const mime = {
-  svg: "image/svg+xml",
-  png: "image/png",
-  jpg: "image/jpeg",
-  jpeg: "image/jpeg",
-  webp: "image/webp",
-  gif: "image/gif",
-};
-function embedded(html) {
-  return html.replace(
-    /(src|href)="([^"]*\/media\/([^"/]+))"/g,
-    (m, attr, src, name) => {
-      const f = path.join("public/media", decodeURIComponent(name));
-      if (!fs.existsSync(f)) return m;
-      const ext = path.extname(f).slice(1).toLowerCase();
-      return (
-        attr +
-        '="data:' +
-        (mime[ext] || "application/octet-stream") +
-        ";base64," +
-        fs.readFileSync(f).toString("base64") +
-        '"'
-      );
-    },
-  );
-}
 let browser;
 const executable =
   process.env.CHROME_PATH ||

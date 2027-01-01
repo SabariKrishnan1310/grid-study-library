@@ -59,7 +59,13 @@ const records = catalog.map(c => {
       Array.isArray(entry.evidence) && entry.evidence.length > 0 &&
       entry.evidence.every(e => typeof e === "string" && e.trim());
     const inapplicable = entry?.status === "not-applicable" && entry.reason?.trim();
-    return [d, verified || inapplicable ? entry : { status: "unverified", score: null, evidence: [] }];
+    const partial = entry?.status === "partial" && Array.isArray(entry.evidence) &&
+      entry.evidence.length > 0 && entry.evidence.every(e => typeof e === "string" && e.trim());
+    if (verified || inapplicable || partial) return [d, entry];
+    if (d === "sourceVerification" && currentReviews.length) {
+      return [d, { status: "partial", score: null, evidence: currentReviews.map(r => r.file) }];
+    }
+    return [d, { status: "unverified", score: null, evidence: [] }];
   }));
   const completeCard = !!card && Object.values(reviewedDimensions).every(d =>
     d.status === "verified" || d.status === "not-applicable") &&

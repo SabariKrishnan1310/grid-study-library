@@ -9,7 +9,15 @@ kind: "Notes"
 ---
 ## Visual model
 
-![Patterns in Life: Diversity and Classification teaching diagram: Observe traits, Compare shared traits, Group and name](__GRID_BASE__/media/grid-science-classification.svg)
+**Plant-group comparison**
+
+| Group | Distinguishing feature |
+| --- | --- |
+| Algae | Often lack true roots, stems and leaves |
+| Bryophytes | Lack well-developed vascular tissue |
+| Pteridophytes | Vascular tissue and spores |
+| Gymnosperms | Seeds not enclosed in fruit |
+| Angiosperms | Flowers and seeds enclosed in fruit |
 
 ## Why classify
 
@@ -53,11 +61,32 @@ A hotspot combines high endemism with serious habitat loss. The Western Ghats, H
 
 Fossils preserve evidence of past organisms. Comparing fossils with living organisms helps scientists infer changes in life over time. The record is incomplete because many organisms do not fossilise.
 
+## Compare plant groups
+
+| Group | Key features | Example |
+| --- | --- | --- |
+| Algae | Often have a simple body without true roots, stems or leaves | Spirogyra |
+| Bryophytes | Lack well-developed vascular tissue; often need water for fertilisation | Moss |
+| Pteridophytes | Have vascular tissue and reproduce by spores | Fern |
+| Gymnosperms | Produce seeds not enclosed in fruits | Pine |
+| Angiosperms | Produce flowers and seeds enclosed in fruits | Mango |
+
+These are school-level comparison groups. Algae are diverse and are not all placed in the plant kingdom by modern classification systems. The rows do not imply that living mosses turned into living ferns. Compare shared characteristics and use evolutionary evidence when inferring relationships.
+
+## Naming and hierarchy
+
+A scientific binomial has a genus name followed by a specific epithet, such as *Mangifera indica*. The genus begins with a capital letter and the epithet with a lower-case letter. Italicise both when printed or underline each separately when handwritten. A genus can contain multiple species. A species belongs to a genus, family, order, class, phylum or division, and kingdom.
+
+## Worked reasoning
+
+A fern and a moss both produce spores. The fern has vascular tissue and the moss lacks well-developed vascular tissue. This distinction helps separate the school-level groups. Sharing one trait alone is insufficient to establish that two organisms are the closest relatives.
+
 ## Diagnose a misconception
 
 A plant has vascular tissue and spores but no seeds. Which traditional group fits?
 
 **Reasoning:** Pteridophytes fit these features. Bryophytes lack well-developed vascular tissue, while seed plants produce seeds.
+
 
 ## Source references
 

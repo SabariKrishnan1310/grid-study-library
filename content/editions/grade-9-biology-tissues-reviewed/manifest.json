@@ -11,8 +11,12 @@
       "scope": "School handout used to determine scope"
     },
     {
-      "reference": "GRID original worked examples and diagrams",
-      "scope": "Explanations and teaching models"
+      "reference": "GRID original explanations and worked examples",
+      "scope": "Teaching explanations"
+    },
+    {
+      "reference": "Eosino, Animal tissues, CC BY-SA 4.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Animal_tissues.jpg",
+      "scope": "Illustration; reproduced unchanged"
     }
   ]
 }
